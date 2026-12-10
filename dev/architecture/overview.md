@@ -72,7 +72,7 @@ text (the mode, the effect, the step they started at…), and computes the rest.
 | `extension.h`, `setup.h`, `settings_store.h` | the extensions, their assistants, the kept settings |
 | `capabilities.h` | the seven capabilities and the values they sense |
 | `display_state.h` | the display state published to the mirrors |
-| `types.h`, `params.h`, `inputs.h` | the step, the time, the notifications, the options, the Home Assistant inputs |
+| `types.h`, `params.h`, `inputs.h` | the step, the time, the notifications, the options, the Home Assistant inputs and their changes |
 | `e131*.h` | E1.31 reception and the arbitration of the sources |
 | `zilloscope_esphome.*` | the ESPHome binding |
 

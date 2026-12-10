@@ -64,6 +64,14 @@ entrées, un générateur amorcé par (graine, nom du mode, pas). Il ne garde pa
 entité, un attribut). La liaison ESPHome s’y abonne ; le simulateur les propose sur sa page. Le mode les lit dans
 `Inputs`, qui écarte les valeurs `unavailable` et `unknown`.
 
+**Le changement d’une valeur.** `Inputs` garde aussi, pour chaque valeur, celle d’avant son dernier changement
+(`previous`) et le pas où elle a changé (`changed_ms`, sur l’horloge du `now_ms` que reçoit un mode) : l’âge d’un
+changement est `now_ms − changed_ms`, de quoi l’animer sans état. Celui qui reçoit la valeur la date, au pas d’où elle
+s’applique : l’appareil, le simulateur et chaque miroir. La première valeur reçue n’a pas de valeur précédente : un
+miroir qui arrive après un changement ne le joue pas, et les animations sont courtes. La carte et l’appareil reçoivent
+une valeur de Home Assistant à quelques centaines de millisecondes d’écart : une animation de changement peut montrer
+cet écart tant qu’elle dure.
+
 ## Les vues
 
 Chaque type de mode a **une interface de vue** (`ClockView`, `WeatherView`…), et chaque projet en apporte une, pour sa

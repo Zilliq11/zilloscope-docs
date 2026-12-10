@@ -64,6 +64,13 @@ inputs, a generator seeded by (seed, mode name, step). It keeps no state of its 
 attribute). The ESPHome binding subscribes to them; the simulator offers them on its page. The mode reads them in
 `Inputs`, which leaves out the `unavailable` and `unknown` values.
 
+**The change of a value.** `Inputs` also keeps, for each value, the one before its last change (`previous`) and the
+step it changed at (`changed_ms`, on the clock of the `now_ms` a mode gets): the age of a change is
+`now_ms − changed_ms`, enough to animate it without state. Whoever receives the value dates it, at the step it applies
+from: the device, the simulator and each mirror. The first value received has no previous one: a mirror that joins
+after a change does not play it, and the animations are short. The card and the device receive a value from Home
+Assistant a few hundred milliseconds apart, so an animation of a change can show that gap while it lasts.
+
 ## The views
 
 Each mode type has **a view interface** (`ClockView`, `WeatherView`…), and each project brings one, for its size,

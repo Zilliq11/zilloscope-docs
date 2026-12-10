@@ -71,7 +71,7 @@ et ce que vérifient [Les garanties](/fr/dev/architecture/guarantees).
 | `extension.h`, `setup.h`, `settings_store.h` | les extensions, leurs assistants, les réglages gardés |
 | `capabilities.h` | les sept capabilities et les valeurs qu’elles captent |
 | `display_state.h` | l’état d’affichage publié aux miroirs |
-| `types.h`, `params.h`, `inputs.h` | le pas, l’heure, les notifications, les options, les entrées Home Assistant |
+| `types.h`, `params.h`, `inputs.h` | le pas, l’heure, les notifications, les options, les entrées Home Assistant et leurs changements |
 | `e131*.h` | la réception E1.31 et l’arbitrage des sources |
 | `zilloscope_esphome.*` | la liaison ESPHome |
 
