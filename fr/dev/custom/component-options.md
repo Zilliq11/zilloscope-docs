@@ -65,6 +65,26 @@ schema=cv.Schema({cv.Optional("tilt"): registry.needs("motion", cv.boolean)})
 Écrite dans le YAML d’un afficheur sans la capability `motion`, l’option est refusée par `esphome config`, avec ce
 qu’il faut ajouter. Sa valeur par défaut, elle, ne demande rien. Le banc marque l’option (`needs`).
 
+## Une option qui nomme une icône
+
+Une option qui nomme une icône dessinée à une taille donnée passe par `registry.icon` :
+
+```python
+schema=cv.Schema({cv.Required("icon"): registry.icon(48)})
+```
+
+Le YAML donne un nom (`icon: youtube_views`) ; le fichier `youtube_views_48.gif` ou `.png` du dossier d’icônes de
+l’afficheur (`icons_dir`, par défaut le `assets/icons/` du projet) est lu à la compilation, refusé par
+`esphome config` s’il manque, s’il ne fait pas 48 × 48 ou s’il dépasse les limites (64 images, 255 couleurs, 64 Ko de
+pixels), puis compilé : les mêmes tableaux pour l’appareil, le simulateur et les miroirs, leur condensé dans
+l’empreinte. Le C++ reçoit le nom de l’icône (`youtube_views_48`) et la retrouve dans le registre ; `draw_icon`
+dessine l’image d’un instant donné (`components/zilloscope_gfx/icon.h`) :
+
+```cpp
+const Icon *icon = registry.icons().find(param_text(params, "icon"));  // dans la fabrique
+draw_icon(canvas, x, y, *icon, now_ms);                                 // dans render
+```
+
 ## Des valeurs en texte
 
 Le C++ reçoit les options en `Params` (`components/zilloscope/params.h`), une table de textes : le code généré pour

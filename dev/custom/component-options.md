@@ -64,6 +64,26 @@ schema=cv.Schema({cv.Optional("tilt"): registry.needs("motion", cv.boolean)})
 Written in the YAML of a display without the `motion` capability, the option is refused by `esphome config`, with
 what to add. Its default asks for nothing. The bench marks the option (`needs`).
 
+## An option that names an icon
+
+An option that names an icon drawn at a given size goes through `registry.icon`:
+
+```python
+schema=cv.Schema({cv.Required("icon"): registry.icon(48)})
+```
+
+The YAML gives a name (`icon: youtube_views`); the file `youtube_views_48.gif` or `.png` of the display’s icons
+folder (`icons_dir`, the project’s `assets/icons/` by default) is read at build time, refused by `esphome config` when
+it is missing, not 48 × 48, or over the limits (64 frames, 255 colours, 64 KB of pixels), and compiled in: the same
+arrays for the device, the simulator and the mirrors, their digest in the fingerprint. The C++ receives the icon’s
+name (`youtube_views_48`) and finds it in the registry; `draw_icon` draws the frame of a given time
+(`components/zilloscope_gfx/icon.h`):
+
+```cpp
+const Icon *icon = registry.icons().find(param_text(params, "icon"));  // in the factory
+draw_icon(canvas, x, y, *icon, now_ms);                                 // in render
+```
+
 ## Values as text
 
 The C++ receives the options as `Params` (`components/zilloscope/params.h`), a table of texts: the code generated for

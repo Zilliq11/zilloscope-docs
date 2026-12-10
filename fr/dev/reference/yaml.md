@@ -30,6 +30,7 @@ Le bloc du socle, dans le YAML partagé.
 | `max_watts` | 0 | la limite de puissance du pilote, en watts ; 0 : aucune |
 | `ota_light_id` | | la lumière adressable de l’afficheur (ESP32) : l’écran d’OTA y est poussé depuis une tâche |
 | `effect_timing` | `false` | une construction de mesure : le temps de dessin dans le journal, toutes les 10 s ; l’appareil seul, hors de l’empreinte |
+| `icons_dir` | `../../assets/icons` | le dossier des icônes que nomment les types, depuis le dossier du YAML : le `assets/icons/` du projet |
 
 **Les entités du socle**, chacune par son option (un bloc d’entité ESPHome : `name`, `icon`…) :
 

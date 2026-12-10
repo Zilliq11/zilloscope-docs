@@ -30,6 +30,7 @@ The core’s block, in the shared YAML.
 | `max_watts` | 0 | the driver’s power limit, in watts; 0: none |
 | `ota_light_id` | | the display’s addressable light (ESP32): the OTA screen is pushed to it from a task |
 | `effect_timing` | `false` | a measurement build: the render time in the log, every 10 s; the device only, outside the fingerprint |
+| `icons_dir` | `../../assets/icons` | the folder of the icons the types name, from the YAML’s folder: the project’s `assets/icons/` |
 
 **The core’s entities**, each by its option (an ESPHome entity block: `name`, `icon`…):
 

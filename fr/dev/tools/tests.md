@@ -16,7 +16,7 @@ Il lance, dans l’ordre :
 | les tests des outils (`tests/tools/`) | les scripts Python : options de l’add-on, tableaux de bord, tables recopiées du socle, `/setup`… |
 | le registre (`tests/registry/`), avec le Python d’ESPHome | les déclarations des types et des extensions, les refus attendus |
 | les icônes (`tests/icons/`), avec le Python d’ESPHome | les icônes du mode tiles : les règles du style, chaque GIF tel que le dessine son module de `tools/icons/` |
-| les tests natifs (`tests/*.cpp`), construits dans `build/native/` | le contrôleur, le mode stream, l’E1.31, le canal web et ses fonctions, paint, le kit de dessin, les assistants, les contrats du socle (`contracts_test.cpp` : le format des valeurs, les glyphes d’un texte), les témoins de pixels, le miroir arrivé en route |
+| les tests natifs (`tests/*.cpp`), construits dans `build/native/` | le contrôleur, le mode stream, l’E1.31, le canal web et ses fonctions, paint, le kit de dessin, les assistants, les contrats du socle (`contracts_test.cpp` : le format des valeurs, les glyphes d’un texte, le dessin d’une icône), les témoins de pixels, le miroir arrivé en route |
 | les contrats du socle en WebAssembly (`contracts_test.cpp` construit par Emscripten dans `build/wasm/`, lancé par Node) | les mêmes vecteurs qu’en natif : le compilateur de l’appareil et celui des miroirs s’accordent |
 | les tests Rust de l’add-on (`cargo test` dans `addon/`), puis `clippy` et `cargo fmt --check` | le relais, son client du canal web, ses messages aux cartes, sa galerie, l’arbitrage ; le cast |
 | les tests web (`npm test` dans `web/`) et la vérification des types (`npm run check`) | la page, la carte, le simulateur |
@@ -46,7 +46,7 @@ Un même fichier de messages est lu par les tests de plusieurs langages ; un cô
 | `tests/web-channel/vectors.txt`, `payloads.txt` | le C++ (l’appareil), le TypeScript (la page), le Rust (le relais) |
 | `tests/relay-card/vectors.txt` | le relais et la carte |
 | `tests/paint/vectors.txt` | le C++ et la page |
-| `tests/format/vectors.txt`, `tests/glyphs/vectors.txt` | le C++, en natif et en WebAssembly |
+| `tests/format/vectors.txt`, `tests/glyphs/vectors.txt`, `tests/icon-drawing/vectors.txt` | le C++, en natif et en WebAssembly |
 | `tests/e131-packets/packets.txt` | l’appareil, le simulateur, le relais et le cast |
 | `tests/e131-arbitration/` | le C++ et le relais |
 
