@@ -63,7 +63,7 @@ of the icons (`speed`) and the colour of the temperature by steps (`temp_colors`
 
 The `zilloscope_mode_tiles` mode shows Home Assistant values in turn, each item with its icon: YouTube views, GitHub
 stars, Claude's usage, a 3D print's progress. Megazillo has it (view `megazillo_tiles`): the icon on the left, the
-value as large as it fits on the right, or two rows with their gauges; a value that changes rolls like a counter.
+value as large as it fits on the right, or two rows with their gauges; a value that changes is animated.
 
 ```yaml
   - platform: zilloscope_mode_tiles
@@ -94,6 +94,7 @@ value as large as it fits on the right, or two rows with their gauges; a value t
 | `icon` | the item's icon, by its name: a file of the project's `assets/icons/` (`youtube_views_48.gif`) |
 | `format` | how the value is written: `thousands`, `decimals`, `compact` (`1.23 M`), `locale` (`fr`: a comma), `duration`, `countdown` |
 | `rows` | two values in one item, each with its label, its gauge and a smaller detail |
+| `on_change` | how a value that changes is animated: `roll` (its digits roll like a counter, the default), `count` (it counts from the old value to the new one, its gauge with it), `flash`, `bounce` (the icon jumps), `celebrate` with `milestone` (confetti when it goes past a multiple: `milestone: 1000000` for the million views), `none` |
 | `show_if` | the item only while an entity is in one of these states |
 | `dwell`, `transition` | each item's time on screen (`8s`), and how the next one comes (`slide_left`, `fade`, `dissolve`…) |
 

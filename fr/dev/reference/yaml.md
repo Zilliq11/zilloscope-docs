@@ -154,7 +154,7 @@ zilloscope_mode:
 | `label`, `unit` | ligne | son libellé ; son unité (`auto` : le `unit_of_measurement` de l’entité) |
 | `color`, `thresholds` | ligne | sa couleur ; la couleur du plus haut `above` sous la valeur |
 | `style`, `min`, `max` | ligne | `value` ou un autre style de la vue (`gauge` et `bar` demandent `min` et `max`) |
-| `on_change`, `milestone` | ligne | l’animation d’un changement, parmi celles de la vue (`roll` si elle l’a) ; un changement qui monte au-delà d’un multiple de `milestone` |
+| `on_change`, `milestone` | ligne | l’animation d’un changement, parmi celles de la vue (`roll` si elle l’a) : `none`, `roll`, `count` (le mode compte le texte depuis la valeur d’avant, pendant le `change_ms` de la vue ; la jauge et la couleur des seuils suivent), `flash`, `bounce`, `celebrate` (exige `milestone` : un changement qui monte au-delà d’un multiple) |
 | `detail` | ligne | une deuxième valeur, plus petite : `entity_id`, `attribute`, `format`, `states` |
 
 `esphome config` refuse ce que la vue ne dessine pas : plus de lignes qu’elle n’en montre, un autre style ou une autre

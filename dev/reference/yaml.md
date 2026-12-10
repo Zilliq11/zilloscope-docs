@@ -154,7 +154,7 @@ zilloscope_mode:
 | `label`, `unit` | row | its label; its unit (`auto`: the entity's `unit_of_measurement`) |
 | `color`, `thresholds` | row | its colour; the colour of the highest `above` below the value |
 | `style`, `min`, `max` | row | `value` or another style of the view (`gauge` and `bar` need `min` and `max`) |
-| `on_change`, `milestone` | row | the animation of a change, among the view's (`roll` when it has it); a change up past a multiple of `milestone` |
+| `on_change`, `milestone` | row | the animation of a change, among the view's (`roll` when it has it): `none`, `roll`, `count` (the mode counts the text from the value before, for the view's `change_ms`; the gauge and the thresholds' colour follow), `flash`, `bounce`, `celebrate` (needs `milestone`: a change up past a multiple of it) |
 | `detail` | row | a second value, smaller: `entity_id`, `attribute`, `format`, `states` |
 
 `esphome config` refuses what the view does not draw: more rows than it shows, another style or animation, an icon

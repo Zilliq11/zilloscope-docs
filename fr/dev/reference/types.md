@@ -40,7 +40,7 @@ Toutes les options sont facultatives. `speed` règle l’allure (1 : celle d’o
 | `megazillo_notification` | `notification` | |
 | `megazillo_clock` | vue du mode `clock` | |
 | `megazillo_weather` | vue du mode `weather` | |
-| `megazillo_tiles` | vue du mode `tiles` | icônes de 48 × 48, 2 lignes, les styles `value` et `gauge`, les animations `none`, `roll` et `flash` |
+| `megazillo_tiles` | vue du mode `tiles` | icônes de 48 × 48, 2 lignes, les styles `value` et `gauge`, les animations `none`, `roll`, `count`, `flash`, `bounce` et `celebrate` (des confettis au-delà d’un `milestone`), `change_ms` 1800 |
 
 ## Zillominee (35 × 25)
 

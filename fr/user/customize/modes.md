@@ -64,7 +64,7 @@ la vitesse des icônes (`speed`) et la couleur de la température par paliers (`
 Le mode `zilloscope_mode_tiles` montre des valeurs de Home Assistant à tour de rôle, chaque élément avec son icône :
 les vues YouTube, les étoiles GitHub, l’usage de Claude, l’avancement d’une impression 3D. Megazillo l’a (vue
 `megazillo_tiles`) : l’icône à gauche, la valeur aussi grande qu’elle tient à droite, ou deux lignes avec leurs jauges ;
-une valeur qui change roule comme un compteur.
+une valeur qui change est animée.
 
 ```yaml
   - platform: zilloscope_mode_tiles
@@ -95,6 +95,7 @@ une valeur qui change roule comme un compteur.
 | `icon` | l’icône de l’élément, par son nom : un fichier du `assets/icons/` du projet (`youtube_views_48.gif`) |
 | `format` | la façon d’écrire la valeur : `thousands`, `decimals`, `compact` (`1,23 M`), `locale` (`fr` : une virgule), `duration`, `countdown` |
 | `rows` | deux valeurs dans un élément, chacune avec son libellé, sa jauge et un détail plus petit |
+| `on_change` | l’animation d’une valeur qui change : `roll` (ses chiffres roulent comme un compteur, par défaut), `count` (elle compte de l’ancienne valeur à la nouvelle, sa jauge avec elle), `flash`, `bounce` (l’icône saute), `celebrate` avec `milestone` (des confettis quand elle passe un multiple : `milestone: 1000000` pour le million de vues), `none` |
 | `show_if` | l’élément seulement quand une entité est dans l’un de ces états |
 | `dwell`, `transition` | le temps de chaque élément à l’écran (`8s`), et la façon dont le suivant arrive (`slide_left`, `fade`, `dissolve`…) |
 
