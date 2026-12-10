@@ -161,7 +161,8 @@ zilloscope_mode:
 `esphome config` refuses what the view does not draw: more rows than it shows, another style or animation, an icon
 when it has none, a missing icon file; and a `transition_ms` not shorter than an item's `dwell`; a downloaded icon
 without an address (neither a whole `file` nor `base_url`), a name both compiled and downloaded, and an icon kept on
-the display where nothing keeps it (`storage` without the page's `storage:`, `sd` without `zilloscope_sd:`).
+the display without its page (`zilloscope_web:`). The page's `storage:` (for `storage`) and the memory card
+(`zilloscope_sd:`, for `sd`) are in the hardware's YAML: without them, the icon is never found and nothing is drawn.
 
 **Downloaded icons.** An icon can also come from an address instead of the firmware: `source: url`, for one icon or
 for every icon of the display (`zilloscope: icons: source: url`). The device downloads it (ESP32, http or https), and

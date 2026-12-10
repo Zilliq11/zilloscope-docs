@@ -161,8 +161,9 @@ zilloscope_mode:
 `esphome config` refuse ce que la vue ne dessine pas : plus de lignes qu’elle n’en montre, un autre style ou une autre
 animation, une icône quand elle n’en a pas, un fichier d’icône absent ; et un `transition_ms` qui n’est pas plus court
 que le `dwell` d’un élément ; une icône téléchargée sans adresse (ni `file` entier ni `base_url`), un nom à la fois
-compilé et téléchargé, et une icône gardée sur l’afficheur là où rien ne la garde (`storage` sans le `storage:` de la
-page, `sd` sans `zilloscope_sd:`).
+compilé et téléchargé, et une icône gardée sur l’afficheur sans sa page (`zilloscope_web:`). Le `storage:` de la page
+(pour `storage`) et la carte mémoire (`zilloscope_sd:`, pour `sd`) sont dans le YAML du matériel : sans eux, l’icône
+n’est jamais trouvée et rien n’est dessiné.
 
 **Icônes téléchargées.** Une icône peut aussi venir d’une adresse plutôt que du firmware : `source: url`, pour une
 icône ou pour toutes celles de l’afficheur (`zilloscope: icons: source: url`). L’appareil la télécharge (ESP32, http ou

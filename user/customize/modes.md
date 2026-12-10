@@ -62,7 +62,7 @@ of the icons (`speed`) and the colour of the temperature by steps (`temp_colors`
 ## Tiles
 
 The `zilloscope_mode_tiles` mode shows Home Assistant values in turn, each item with its icon: YouTube views, GitHub
-stars, Claude's usage, a 3D print's progress. Megazillo has it (view `megazillo_tiles`): the icon on the left, the
+stars, Claude's usage, a 3D print's progress, the display's Wi-Fi. Megazillo has it (view `megazillo_tiles`): the icon on the left, the
 value as large as it fits on the right, or two rows with their gauges; a value that changes is animated.
 
 ```yaml
@@ -86,6 +86,10 @@ value as large as it fits on the right, or two rows with their gauges; a value t
             min: 0
             max: 100
             detail: { entity_id: sensor.u1_time_left, format: { duration: units } }
+      - entity_id: sensor.megazillo_wifi_signal
+        label: Wi-Fi
+        icon: { name: wifi_signal, source: storage }   # sent from the display's page
+        format: { decimals: 0, suffix: " dBm" }
 ```
 
 | Setting | Role |

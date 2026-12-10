@@ -62,7 +62,7 @@ la vitesse des icônes (`speed`) et la couleur de la température par paliers (`
 ## Les tuiles
 
 Le mode `zilloscope_mode_tiles` montre des valeurs de Home Assistant à tour de rôle, chaque élément avec son icône :
-les vues YouTube, les étoiles GitHub, l’usage de Claude, l’avancement d’une impression 3D. Megazillo l’a (vue
+les vues YouTube, les étoiles GitHub, l’usage de Claude, l’avancement d’une impression 3D, le Wi-Fi de l’afficheur. Megazillo l’a (vue
 `megazillo_tiles`) : l’icône à gauche, la valeur aussi grande qu’elle tient à droite, ou deux lignes avec leurs jauges ;
 une valeur qui change est animée.
 
@@ -87,6 +87,10 @@ une valeur qui change est animée.
             min: 0
             max: 100
             detail: { entity_id: sensor.u1_time_left, format: { duration: units } }
+      - entity_id: sensor.megazillo_wifi_signal
+        label: Wi-Fi
+        icon: { name: wifi_signal, source: storage }   # sent from the display's page
+        format: { decimals: 0, suffix: " dBm" }
 ```
 
 | Réglage | Rôle |
