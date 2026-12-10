@@ -40,6 +40,7 @@ All options are optional. `speed` sets the pace (1: the original one).
 | `megazillo_notification` | `notification` | |
 | `megazillo_clock` | view of the `clock` mode | |
 | `megazillo_weather` | view of the `weather` mode | |
+| `megazillo_tiles` | view of the `tiles` mode | icons of 48 × 48, 2 rows, the styles `value` and `gauge`, the animations `none`, `roll` and `flash` |
 
 ## Zillominee (35 × 25)
 

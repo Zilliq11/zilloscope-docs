@@ -6,7 +6,7 @@ qu’il faut pour l’essayer sans matériel. Ses cartes :
 | Carte | Rôle |
 |---|---|
 | l’afficheur | l’image de l’appareil simulé, au rendu LED du projet, et celle du miroir de la page |
-| **Inputs** | les valeurs de Home Assistant que lisent les modes (la météo…), réglables à la main |
+| **Inputs** | les valeurs de Home Assistant que lisent les modes, une carte par mode, réglables à la main (les températures de la météo en nombres, toute autre valeur en texte : un état, un horodatage) ; un simulateur relié à Home Assistant les reçoit de lui |
 | **Test bench** | un type essayé avec ses options |
 | **Capabilities** | chaque capability présente ou non, et ses valeurs |
 | **Extensions** | les entités des extensions, comme Home Assistant les voit |

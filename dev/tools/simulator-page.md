@@ -6,7 +6,7 @@ what you need to try it without hardware. Its cards:
 | Card | Role |
 |---|---|
 | the display | the simulated device’s frame, in the project’s LED look, and that of the page’s mirror |
-| **Inputs** | the Home Assistant values the modes read (the weather…), set by hand |
+| **Inputs** | the Home Assistant values the modes read, one card per mode, set by hand (the weather's temperatures as numbers, any other value as text: a state, a timestamp); a simulator connected to Home Assistant gets them from it |
 | **Test bench** | a type tried with its options |
 | **Capabilities** | each capability present or not, and its values |
 | **Extensions** | the extensions’ entities, as Home Assistant sees them |

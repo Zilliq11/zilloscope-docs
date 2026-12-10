@@ -59,6 +59,48 @@ vue de Megazillo n’a pas d’option non plus. Celle de la Zillominee en a :
 L’entité doit exister dans votre Home Assistant, sinon le mode affiche « -- ». La vue de la Zillominee règle en plus
 la vitesse des icônes (`speed`) et la couleur de la température par paliers (`temp_colors`).
 
+## Les tuiles
+
+Le mode `zilloscope_mode_tiles` montre des valeurs de Home Assistant à tour de rôle, chaque élément avec son icône :
+les vues YouTube, les étoiles GitHub, l’usage de Claude, l’avancement d’une impression 3D. Megazillo l’a (vue
+`megazillo_tiles`) : l’icône à gauche, la valeur aussi grande qu’elle tient à droite, ou deux lignes avec leurs jauges ;
+une valeur qui change roule comme un compteur.
+
+```yaml
+  - platform: zilloscope_mode_tiles
+    name: tiles
+    view: megazillo_tiles
+    items:
+      - entity_id: sensor.youtube_views
+        label: YouTube
+        icon: youtube_views
+        unit: views
+        format: { thousands: true, locale: fr }
+      - label: U1 printing
+        icon: print_progress
+        show_if: { entity_id: sensor.u1_state, states: [printing, paused] }
+        rows:
+          - label: Progress
+            entity_id: sensor.u1_progress
+            format: { decimals: 0, suffix: "%" }
+            style: gauge
+            min: 0
+            max: 100
+            detail: { entity_id: sensor.u1_time_left, format: { duration: units } }
+```
+
+| Réglage | Rôle |
+|---|---|
+| `items` | les valeurs montrées à tour de rôle ; un élément dont les valeurs sont indisponibles est sauté |
+| `icon` | l’icône de l’élément, par son nom : un fichier du `assets/icons/` du projet (`youtube_views_48.gif`) |
+| `format` | la façon d’écrire la valeur : `thousands`, `decimals`, `compact` (`1,23 M`), `locale` (`fr` : une virgule), `duration`, `countdown` |
+| `rows` | deux valeurs dans un élément, chacune avec son libellé, sa jauge et un détail plus petit |
+| `show_if` | l’élément seulement quand une entité est dans l’un de ces états |
+| `dwell`, `transition` | le temps de chaque élément à l’écran (`8s`), et la façon dont le suivant arrive (`slide_left`, `fade`, `dissolve`…) |
+
+Toutes les options : [la référence du YAML](/fr/dev/reference/yaml#le-mode-tiles). Les nouvelles icônes se dessinent
+dans le style de la série (`tools/icons/`).
+
 ## Les effets
 
 Le mode `zilloscope_mode_effects` montre la liste des effets : voir [Les effets](./effects).

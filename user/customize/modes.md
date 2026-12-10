@@ -59,6 +59,47 @@ Megazillo's view has no option either. The Zillominee's has some:
 The entity must exist in your Home Assistant, otherwise the mode shows "--". The Zillominee's view also sets the pace
 of the icons (`speed`) and the colour of the temperature by steps (`temp_colors`).
 
+## Tiles
+
+The `zilloscope_mode_tiles` mode shows Home Assistant values in turn, each item with its icon: YouTube views, GitHub
+stars, Claude's usage, a 3D print's progress. Megazillo has it (view `megazillo_tiles`): the icon on the left, the
+value as large as it fits on the right, or two rows with their gauges; a value that changes rolls like a counter.
+
+```yaml
+  - platform: zilloscope_mode_tiles
+    name: tiles
+    view: megazillo_tiles
+    items:
+      - entity_id: sensor.youtube_views
+        label: YouTube
+        icon: youtube_views
+        unit: views
+        format: { thousands: true, locale: fr }
+      - label: U1 printing
+        icon: print_progress
+        show_if: { entity_id: sensor.u1_state, states: [printing, paused] }
+        rows:
+          - label: Progress
+            entity_id: sensor.u1_progress
+            format: { decimals: 0, suffix: "%" }
+            style: gauge
+            min: 0
+            max: 100
+            detail: { entity_id: sensor.u1_time_left, format: { duration: units } }
+```
+
+| Setting | Role |
+|---|---|
+| `items` | the values shown in turn; an item whose values are unavailable is skipped |
+| `icon` | the item's icon, by its name: a file of the project's `assets/icons/` (`youtube_views_48.gif`) |
+| `format` | how the value is written: `thousands`, `decimals`, `compact` (`1.23 M`), `locale` (`fr`: a comma), `duration`, `countdown` |
+| `rows` | two values in one item, each with its label, its gauge and a smaller detail |
+| `show_if` | the item only while an entity is in one of these states |
+| `dwell`, `transition` | each item's time on screen (`8s`), and how the next one comes (`slide_left`, `fade`, `dissolve`…) |
+
+Every option: [the YAML reference](/dev/reference/yaml#the-tiles-mode). New icons are drawn in the set's style
+(`tools/icons/`).
+
 ## Effects
 
 The `zilloscope_mode_effects` mode shows the list of effects: see [Effects](./effects).
