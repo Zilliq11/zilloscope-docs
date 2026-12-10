@@ -109,12 +109,19 @@ de son haut-parleur (musique, annonces, synthèse vocale : voir [Les sons](../ca
 `sensor.megazillo_sound_level`, le niveau sonore de la pièce, moyenné sur 5 s (voir
 [Le niveau sonore](../capabilities/mic)).
 
+## L’élément
+
+**Current Item** donne l’élément que montre le mode `tiles` (son `name`, ou son `label` : `YouTube`), vide dans un
+autre mode ; il change à chaque élément. **Item Rotation** arrête la rotation (l’élément montré reste) ou la remet ;
+**Next Item** et **Previous Item** montrent l’élément suivant ou précédent. Ce sont les
+[services des éléments](./services#les-elements).
+
 ## Selon l’afficheur
 
 Chaque entité est facultative dans le firmware, et son nom y est choisi. La Zillominee, par exemple, nomme les
 siennes **Mode**, **Effect**, **Display state**… ; sur l’appareil, sa luminosité est celle de sa lumière ESPHome, sans
 entité **Brightness**.
 
-Le firmware peut aussi ajouter quatre boutons, qui appellent `mode_next`, `mode_prev`, `next_effect` et
-`previous_effect`. Megazillo n’en a pas. Les options de ces entités sont décrites dans le guide développeur :
+Le firmware peut aussi ajouter des boutons, qui appellent `mode_next`, `mode_prev`, `next_effect`, `previous_effect`,
+`item_next` et `item_prev`. Megazillo n’a que les deux derniers. Les options de ces entités sont décrites dans le guide développeur :
 [les options YAML](/fr/dev/reference/yaml).

@@ -107,12 +107,18 @@ Its hardware YAML also adds two ordinary ESPHome entities: `media_player.megazil
 speaker (music, announcements, text-to-speech: see [Sounds](../capabilities/speaker)), and
 `sensor.megazillo_sound_level`, the room's sound level, averaged over 5 s (see [Sound level](../capabilities/mic)).
 
+## The item
+
+**Current Item** gives the item the `tiles` mode shows (its `name`, or its `label`: `YouTube`), empty in another mode;
+it changes with each item. **Item Rotation** turns the rotation off (the item shown stays) or on again; **Next Item**
+and **Previous Item** show the next or the previous one. These are the [item services](./services#items).
+
 ## Depending on the display
 
 Each entity is optional in the firmware, and its name is chosen there. The Zillominee, for instance, names its own
 **Mode**, **Effect**, **Display state**…; on the device, its brightness is that of its ESPHome light, with no
 **Brightness** entity.
 
-The firmware can also add four buttons, which call `mode_next`, `mode_prev`, `next_effect` and `previous_effect`.
-Megazillo has none. The options of these entities are described in the developer guide:
+The firmware can also add buttons, which call `mode_next`, `mode_prev`, `next_effect`, `previous_effect`, `item_next`
+and `item_prev`. Megazillo has the last two only. The options of these entities are described in the developer guide:
 [the YAML options](/dev/reference/yaml).

@@ -1,6 +1,6 @@
 # Services
 
-A display offers 11 services to Home Assistant, the same on every Zilloscope display. ESPHome prefixes them with
+A display offers 15 services to Home Assistant, the same on every Zilloscope display. ESPHome prefixes them with
 `esphome.` and the display's ESPHome name: on Megazillo, `esphome.megazillo_mode`, `esphome.megazillo_notify`…
 
 | Service | Arguments | What it does |
@@ -14,6 +14,9 @@ A display offers 11 services to Home Assistant, the same on every Zilloscope dis
 | `notify_timed` | `type`, `content`, `timeout` | shows a notification for `timeout` seconds |
 | `start_stream` | — | holds the `stream` mode |
 | `stop_stream` | — | leaves the `stream` mode |
+| `item` | `name` | shows the named item of a mode shown item by item (the `tiles` mode), in its mode |
+| `item_next`, `item_prev` | — | shows the next or the previous item |
+| `item_rotation` | `on` | the items' rotation on, or off: the item shown stays |
 
 A display with the [paint extension](../web/paint) has two more, `paint_show` and
 `paint_clear` ([below](#the-drawing)).
@@ -51,6 +54,30 @@ data:
 | `stop_effect` | stops the effect: the `effects` mode's screen stays black until the next effect |
 
 Megazillo's effect names are in [Everyday use](../start/everyday-use#effects).
+
+## Items
+
+The `tiles` mode shows its items in turn ([Modes](../customize/modes#tiles)). Home Assistant can choose one, and stop
+the rotation:
+
+```yaml
+actions:
+  - action: switch.turn_off                       # the item shown stays
+    target: { entity_id: switch.megazillo_item_rotation }
+  - action: esphome.megazillo_item
+    data: { name: YouTube }
+  - delay: 30
+  - action: switch.turn_on                        # the rotation goes on from there
+    target: { entity_id: switch.megazillo_item_rotation }
+```
+
+| Service | Detail |
+|---|---|
+| `item` | `name`: the item's `name`, or its `label` (`YouTube`); switches to its mode if it was not there, and shows it even when its `show_if` hides it; then the rotation goes on from the item after it |
+| `item_next`, `item_prev` | among the items the mode would show, coming back to the first after the last |
+| `item_rotation` | `on: false`: the item shown stays, until another is chosen or the rotation comes back; `on: true`: the rotation goes on from the item shown. The **Item Rotation** switch does the same, and is kept across restarts |
+
+**Current Item** says the item shown ([Entities](./entities#the-item)).
 
 ## Notifications
 
@@ -113,5 +140,7 @@ in ESPHome, tell it: `Service start_effect refused`.
 | `start_effect` | the name is not one of the display's effects, or the display has no `effects` mode |
 | `next_effect`, `previous_effect` | the mode shown is not `effects` |
 | `notify`, `notify_timed` | the text is empty |
+| `item` | the name is not an item of the display's modes |
+| `item_next`, `item_prev` | the mode shown has no items |
 
 Mode and effect names are written in lowercase, as in the firmware: `Fire` is refused, `fire` is accepted.

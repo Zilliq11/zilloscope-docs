@@ -103,6 +103,10 @@ une valeur qui change est animée.
 | `show_if` | l’élément seulement quand une entité est dans l’un de ces états |
 | `dwell`, `transition` | le temps de chaque élément à l’écran (`8s`), et la façon dont le suivant arrive (`slide_left`, `fade`, `dissolve`…) |
 
+Home Assistant peut montrer un élément et arrêter la rotation : le capteur **Current Item**, l’interrupteur
+**Item Rotation**, le service `item` avec le `label` de l’élément (ou son `name:`, quand deux éléments ont le même
+`label`) ([Les services](../home-assistant/services#les-elements)).
+
 Toutes les options : [la référence du YAML](/fr/dev/reference/yaml#le-mode-tiles). Les nouvelles icônes se dessinent
 dans le style de la série (`tools/icons/`).
 

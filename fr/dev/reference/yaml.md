@@ -46,6 +46,9 @@ Le bloc du socle, dans le YAML partagé.
 | `notification_text`, `notification_type`, `notification_button` | `text`, `select`, `button` | une notification envoyée depuis Home Assistant ; les trois ensemble, ou aucun |
 | `mode_next_button`, `mode_prev_button` | `button` | le mode suivant, précédent |
 | `next_effect_button`, `previous_effect_button` | `button` | l’effet suivant, précédent |
+| `item_sensor` | `text_sensor` | l’élément que montre un mode montré élément par élément (`tiles`), vide dans un autre mode |
+| `item_next_button`, `item_prev_button` | `button` | l’élément suivant, précédent |
+| `item_rotation_switch` | `switch` | la rotation des éléments ; arrêtée, l’élément montré reste ; gardée d’un redémarrage à l’autre |
 
 Les services du socle (`mode`, `start_effect`, `notify`…) : [Les services](/fr/user/home-assistant/services).
 
@@ -146,6 +149,7 @@ zilloscope_mode:
 | Option | Où | Rôle |
 |---|---|---|
 | `label`, `icon` | élément | son titre ; son icône par son nom, à la taille de la vue, dans le `icons_dir` de l’afficheur ; ou `{ name, source, file }` : `source` `compiled`, `url`, `storage` ou `sd` ; `file` le fichier sous `base_url` ou une adresse entière (`<name>_<taille>.gif` par défaut), ou le nom sous lequel l’afficheur la garde (le nom de l’icône par défaut) |
+| `name` | élément | le nom par lequel Home Assistant le choisit (le service `item`, le `item_sensor`) ; son `label` par défaut, puis `item <n>` ; un par élément |
 | `dwell`, `transition` | élément | son temps à l’écran ; la transition qui l’amène (`cut`, `slide_left`, `slide_up`, `fade`, `wipe`, `dissolve`) |
 | `show_if` | élément | `entity_id` (et `attribute`) avec `state`, `states`, ou `above` et/ou `below` |
 | `rows` | élément | ses lignes, autant que la vue en montre au plus ; sans elles, l’élément est une seule ligne |

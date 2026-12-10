@@ -7,7 +7,7 @@ faut à un miroir, sauf le texte de la notification (capteur `display_notificati
 champs. Son rôle : [Simulateur et miroir](/fr/dev/architecture/simulator-and-mirror).
 
 ```text
-2;project;width;height;fingerprint;at;state;since;mode;effect;effect_since;ntype;nsince;ntimeout;brightness;seed;live;clock;shift;utc_offset;capabilities;setup
+2;project;width;height;fingerprint;at;state;since;mode;effect;effect_since;ntype;nsince;ntimeout;brightness;seed;live;clock;shift;utc_offset;capabilities;setup;item
 ```
 
 ## Les champs
@@ -35,6 +35,7 @@ champs. Son rôle : [Simulateur et miroir](/fr/dev/architecture/simulator-and-mi
 | 19 | `utc_offset` | l’écart de l’heure montrée avec UTC, en minutes ; 0 sans l’heure |
 | 20 | `capabilities` | les capabilities présentes, un masque en hexadécimal |
 | 21 | `setup` | l’assistant en cours, `<extension>:<pas>` (le pas depuis 0) ; vide sans assistant |
+| 22 | `item` | l’élément choisi par Home Assistant dans le mode en cours (les tuiles) : `<élément>:<depuis>:<pas>:<rotation>` en hexadécimal, l’indice de l’élément, celui qui était montré au moment du choix (vide : aucun), le pas du choix, `1` la rotation en marche ou `0` arrêtée ; vide sans choix (la rotation depuis l’epoch) |
 
 ## Les noms
 
@@ -45,7 +46,7 @@ réservés. Cette limite garde l’état sous ses 255 caractères.
 
 Le premier champ est la version du format. Un état d’une autre version est refusé. Les champs après la graine peuvent
 manquer, venant d’un appareil plus ancien qu’eux : `live` et `clock` valent alors vrai, `shift` 0, l’écart avec UTC est
-inconnu (le miroir prend son propre fuseau), aucune capability, aucun assistant.
+inconnu (le miroir prend son propre fuseau), aucune capability, aucun assistant, aucun élément choisi.
 
 **Un champ ajouté** se met à la fin, avec sa valeur par défaut pour un appareil plus ancien, dans `display_state.cpp`
 et `display-state.ts` à la fois : `test_core_tables.py` vérifie qu’ils ont les mêmes champs.

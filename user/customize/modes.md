@@ -102,6 +102,10 @@ value as large as it fits on the right, or two rows with their gauges; a value t
 | `show_if` | the item only while an entity is in one of these states |
 | `dwell`, `transition` | each item's time on screen (`8s`), and how the next one comes (`slide_left`, `fade`, `dissolve`…) |
 
+Home Assistant can show one item and stop the rotation: the **Current Item** sensor, the **Item Rotation** switch, the
+`item` service with the item's `label` (or its `name:`, when two items share a label)
+([Services](../home-assistant/services#items)).
+
 Every option: [the YAML reference](/dev/reference/yaml#the-tiles-mode). New icons are drawn in the set's style
 (`tools/icons/`).
 

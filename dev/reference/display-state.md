@@ -7,7 +7,7 @@ needs, except the notification’s text (`display_notification` sensor). Encoded
 same fields. Its role: [Simulator and mirror](/dev/architecture/simulator-and-mirror).
 
 ```text
-2;project;width;height;fingerprint;at;state;since;mode;effect;effect_since;ntype;nsince;ntimeout;brightness;seed;live;clock;shift;utc_offset;capabilities;setup
+2;project;width;height;fingerprint;at;state;since;mode;effect;effect_since;ntype;nsince;ntimeout;brightness;seed;live;clock;shift;utc_offset;capabilities;setup;item
 ```
 
 ## The fields
@@ -35,6 +35,7 @@ same fields. Its role: [Simulator and mirror](/dev/architecture/simulator-and-mi
 | 19 | `utc_offset` | the offset of the time shown from UTC, in minutes; 0 without the time |
 | 20 | `capabilities` | the capabilities present, a mask in hexadecimal |
 | 21 | `setup` | the assistant running, `<extension>:<step>` (the step from 0); empty without one |
+| 22 | `item` | Home Assistant's choice of an item in the current mode (the tiles): `<item>:<from>:<since>:<rotate>` in hexadecimal, the item's index, the one shown when it was chosen (empty: none), the step it was chosen at, `1` the rotation on or `0` off; empty when none is chosen (the rotation from the epoch) |
 
 ## The names
 
@@ -45,7 +46,7 @@ reserved. This limit keeps the state under its 255 characters.
 
 The first field is the format’s version. A state of another version is refused. The fields after the seed may be
 missing, coming from a device older than them: `live` and `clock` are then true, `shift` 0, the UTC offset unknown (the
-mirror takes its own time zone), no capability, no assistant.
+mirror takes its own time zone), no capability, no assistant, no item chosen.
 
 **An added field** goes at the end, with its default for an older device, in `display_state.cpp` and
 `display-state.ts` at once: `test_core_tables.py` checks that they have the same fields.

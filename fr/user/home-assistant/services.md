@@ -1,6 +1,6 @@
 # Les services
 
-Un afficheur offre 11 services à Home Assistant, les mêmes sur tous les afficheurs Zilloscope. ESPHome les préfixe
+Un afficheur offre 15 services à Home Assistant, les mêmes sur tous les afficheurs Zilloscope. ESPHome les préfixe
 par `esphome.` et par le nom ESPHome de l’afficheur : sur Megazillo, `esphome.megazillo_mode`,
 `esphome.megazillo_notify`…
 
@@ -15,6 +15,9 @@ par `esphome.` et par le nom ESPHome de l’afficheur : sur Megazillo, `esphome.
 | `notify_timed` | `type`, `content`, `timeout` | affiche une notification pendant `timeout` secondes |
 | `start_stream` | — | garde le mode `stream` |
 | `stop_stream` | — | quitte le mode `stream` |
+| `item` | `name` | montre l’élément nommé d’un mode montré élément par élément (le mode `tiles`), dans son mode |
+| `item_next`, `item_prev` | — | montre l’élément suivant ou précédent |
+| `item_rotation` | `on` | la rotation des éléments en marche, ou arrêtée : l’élément montré reste |
 
 Un afficheur qui a l’[extension paint](../web/paint) en a deux de plus, `paint_show` et
 `paint_clear` ([plus bas](#le-dessin)).
@@ -52,6 +55,30 @@ data:
 | `stop_effect` | arrête l’effet : l’écran du mode `effects` reste noir jusqu’au prochain effet |
 
 Les noms des effets de Megazillo sont dans [Au quotidien](../start/everyday-use#les-effets).
+
+## Les éléments
+
+Le mode `tiles` montre ses éléments à tour de rôle ([Les modes](../customize/modes#tiles)). Home Assistant peut en
+choisir un, et arrêter la rotation :
+
+```yaml
+actions:
+  - action: switch.turn_off                       # the item shown stays
+    target: { entity_id: switch.megazillo_item_rotation }
+  - action: esphome.megazillo_item
+    data: { name: YouTube }
+  - delay: 30
+  - action: switch.turn_on                        # the rotation goes on from there
+    target: { entity_id: switch.megazillo_item_rotation }
+```
+
+| Service | Détail |
+|---|---|
+| `item` | `name` : le `name` de l’élément, ou son `label` (`YouTube`) ; passe dans son mode s’il n’y était pas, et le montre même quand son `show_if` le cache ; puis la rotation reprend à partir de l’élément qui le suit |
+| `item_next`, `item_prev` | parmi les éléments que le mode montrerait, en revenant au premier après le dernier |
+| `item_rotation` | `on: false` : l’élément montré reste, jusqu’au choix d’un autre ou au retour de la rotation ; `on: true` : la rotation reprend à partir de l’élément montré. L’interrupteur **Item Rotation** fait de même, et il est gardé d’un redémarrage à l’autre |
+
+**Current Item** dit l’élément montré ([Les entités](./entities#l-element)).
 
 ## Les notifications
 
@@ -114,6 +141,8 @@ journaux de l’afficheur, dans ESPHome, le disent : `Service start_effect refus
 | `start_effect` | le nom n’est pas un effet de l’afficheur, ou l’afficheur n’a pas de mode `effects` |
 | `next_effect`, `previous_effect` | le mode affiché n’est pas `effects` |
 | `notify`, `notify_timed` | le texte est vide |
+| `item` | le nom n’est pas un élément des modes de l’afficheur |
+| `item_next`, `item_prev` | le mode affiché n’a pas d’éléments |
 
 Les noms des modes et des effets s’écrivent en minuscules, comme dans le firmware : `Fire` est refusé, `fire` est
 accepté.

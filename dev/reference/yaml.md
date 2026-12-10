@@ -46,6 +46,9 @@ The core’s block, in the shared YAML.
 | `notification_text`, `notification_type`, `notification_button` | `text`, `select`, `button` | a notification sent from Home Assistant; all three, or none |
 | `mode_next_button`, `mode_prev_button` | `button` | the next, previous mode |
 | `next_effect_button`, `previous_effect_button` | `button` | the next, previous effect |
+| `item_sensor` | `text_sensor` | the item a mode shown item by item (`tiles`) shows, empty in another mode |
+| `item_next_button`, `item_prev_button` | `button` | the next, previous item |
+| `item_rotation_switch` | `switch` | the items' rotation; off, the item shown stays; kept across restarts |
 
 The core’s services (`mode`, `start_effect`, `notify`…): [Services](/user/home-assistant/services).
 
@@ -146,6 +149,7 @@ zilloscope_mode:
 | Option | Where | Role |
 |---|---|---|
 | `label`, `icon` | item | its title; its icon by name, at the view's size, from the display's `icons_dir`; or `{ name, source, file }`: `source` `compiled`, `url`, `storage` or `sd`; `file` the file under `base_url` or a whole address (`<name>_<size>.gif` by default), or the name it is kept under on the display (the icon's name by default) |
+| `name` | item | the name Home Assistant chooses it by (the `item` service, the `item_sensor`); its `label` by default, then `item <n>`; one per item |
 | `dwell`, `transition` | item | its own time on screen; the transition that brings it (`cut`, `slide_left`, `slide_up`, `fade`, `wipe`, `dissolve`) |
 | `show_if` | item | `entity_id` (and `attribute`) with `state`, `states`, or `above` and/or `below` |
 | `rows` | item | its rows, as many as the view shows at most; without them, the item is one row |
