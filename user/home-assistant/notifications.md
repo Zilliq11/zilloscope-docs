@@ -62,10 +62,14 @@ The display draws unaccented letters, digits, common punctuation and the degree 
 | `IT’S` | IT'S |
 | `« YES »`, `“YES”` | "YES" |
 | `10–12`, `WAIT…` | 10-12, WAIT. |
+| `ŁÓDŹ`, `DVOŘÁK` | LODZ, DVORAK |
+| `5 m³`, `12 µg/m³` | 5 m3, 12 ug/m3 |
 | an emoji, a letter of another alphabet | ? |
 
-Accents are removed, and typographic apostrophes and quotes become straight. The spaces of French typography
-(no-break spaces, the narrow one before `: ; ! ?`) are drawn as spaces, dashes as `-`, the ellipsis as `.`. Megazillo's examples are written in capitals,
+Accents are removed (those of the Latin letters of Western and Central Europe), and typographic apostrophes and
+quotes become straight. The no-break space is drawn as a space; the narrow ones (before `: ; ! ?`, between
+thousands) as half a space. Dashes become `-`, the ellipsis `.`, the superscripts of units (`²`, `³`) digits, `µ` a
+`u`. Megazillo's examples are written in capitals,
 which read better on its LEDs.
 
 ## The queue

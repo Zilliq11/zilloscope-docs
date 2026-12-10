@@ -28,7 +28,7 @@ les flux de pixels, qui viennent de l’extérieur, le dessin du mode `paint`, e
 ## Pourquoi mes accents disparaissent-ils dans une notification ?
 
 L’afficheur dessine les lettres sans accent : les accents sont retirés (`É` devient `E`). Le signe degré `°` est
-gardé ; les guillemets, les tirets et les espaces insécables deviennent leurs formes simples ; un emoji ou une lettre
+gardé ; les guillemets, les tirets et les espaces insécables deviennent leurs formes simples (une espace fine, une demi-espace) ; un emoji ou une lettre
 d’un autre alphabet devient `?`. Voir [Les notifications](../home-assistant/notifications).
 
 ## Combien de notifications peuvent attendre ?

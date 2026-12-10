@@ -31,7 +31,9 @@ python3 tools/make_font.py pixelmix.ttf 8 pixelmix_8 components/zilloscope_fonts
 Each glyph is drawn **without anti-aliasing** at the given size, cropped to its ink, and packed one bit per pixel,
 row by row. `NAME` gives the font’s name in the code (`pixelmix_8` becomes `fonts::PIXELMIX_8`). Characters 32 to
 126 are kept; slot 127 holds the degree sign, which text drawing finds from UTF-8 (`°`). Other accented characters
-are not in the fonts: a text that needs them draws them by hand.
+are not in the fonts: text drawing replaces them by their ASCII stand-in (`é` by `e`, `ł` by `l`, `²` by `2`, a
+narrow space by half a space, anything else by `?`: `components/zilloscope_gfx/canvas.h`, checked by
+`tests/glyphs/vectors.txt`); a text that needs the accents draws them by hand.
 
 A font useful to one project goes in its project; a font useful to several goes in `zilloscope_fonts`, with a line in
 `fonts.h`. Check its licence before committing it.

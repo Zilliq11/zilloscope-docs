@@ -63,11 +63,14 @@ L’afficheur dessine les lettres sans accent, les chiffres, la ponctuation cour
 | `L’ÉTÉ` | L'ETE |
 | `« OUI »`, `“OUI”` | "OUI" |
 | `10–12`, `ATTENDEZ…` | 10-12, ATTENDEZ. |
+| `ŁÓDŹ`, `DVOŘÁK` | LODZ, DVORAK |
+| `5 m³`, `12 µg/m³` | 5 m3, 12 ug/m3 |
 | un emoji, une lettre d’un autre alphabet | ? |
 
-Les accents sont retirés, et les apostrophes et les guillemets typographiques deviennent droits. Les espaces de la
-typographie française (insécables, et l’espace fine avant `: ; ! ?`) sont dessinées comme des espaces, les tirets
-comme `-`, les points de suspension comme `.`. Les exemples de Megazillo sont écrits
+Les accents sont retirés (ceux des lettres latines d’Europe de l’Ouest et d’Europe centrale), et les apostrophes et
+les guillemets typographiques deviennent droits. L’espace insécable est dessinée comme une espace ; les espaces fines
+(avant `: ; ! ?`, entre les milliers) comme une demi-espace. Les tirets deviennent `-`, les points de suspension `.`,
+les exposants des unités (`²`, `³`) des chiffres, `µ` un `u`. Les exemples de Megazillo sont écrits
 en majuscules, qui se lisent mieux sur ses LED.
 
 ## La file d’attente

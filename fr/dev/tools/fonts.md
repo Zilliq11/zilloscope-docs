@@ -30,8 +30,10 @@ python3 tools/make_font.py pixelmix.ttf 8 pixelmix_8 components/zilloscope_fonts
 
 Chaque glyphe est dessiné **sans anticrénelage** à la taille donnée, recadré sur son encre, et rangé un bit par pixel,
 ligne par ligne. `NOM` donne le nom de la police dans le code (`pixelmix_8` devient `fonts::PIXELMIX_8`). Les caractères 32 à 126 sont gardés ; la case 127 tient le signe degré, que le dessin du texte trouve
-depuis l’UTF-8 (`°`). Les autres caractères accentués ne sont pas dans les polices : un texte qui en a besoin les
-dessine à la main.
+depuis l’UTF-8 (`°`). Les autres caractères accentués ne sont pas dans les polices : le dessin du texte les remplace
+par leur équivalent ASCII (`é` par `e`, `ł` par `l`, `²` par `2`, une espace fine par une demi-espace, tout autre
+caractère par `?` : `components/zilloscope_gfx/canvas.h`, vérifié par `tests/glyphs/vectors.txt`) ; un texte qui a
+besoin des accents les dessine à la main.
 
 Une police utile à un seul projet va dans son projet ; une police utile à plusieurs va dans `zilloscope_fonts`, avec
 une ligne dans `fonts.h`. Vérifiez sa licence avant de la commiter.

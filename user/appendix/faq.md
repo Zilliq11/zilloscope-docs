@@ -28,7 +28,7 @@ come from outside, the `paint` mode's drawing, and the values a live effect sens
 ## Why do my accents disappear in a notification?
 
 The display draws letters without accents: accents are removed (`É` becomes `E`). The degree sign `°` is kept;
-typographic quotes, dashes and no-break spaces become their plain forms; an emoji or a letter of another alphabet
+typographic quotes, dashes and no-break spaces become their plain forms (a narrow space, half a space); an emoji or a letter of another alphabet
 becomes `?`. See [Notifications](../home-assistant/notifications).
 
 ## How many notifications can wait?
