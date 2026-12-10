@@ -33,6 +33,7 @@ commit** (un témoin enregistré de nouveau, une liste de référence récrite, 
 | le texte d’une valeur selon un format (celui du mode tiles) | `value_format.h` | `tests/format/vectors.txt`, en natif et en WebAssembly |
 | les glyphes d’un texte UTF-8 (lettres sans accent, espaces fines, `?`) | `canvas.h` | `tests/glyphs/vectors.txt`, en natif et en WebAssembly |
 | une transition d’une image à la suivante (celle du mode tiles) | `transition.h` | `tests/transitions/vectors.txt` en natif et en WebAssembly ; le témoin de l’afficheur de test (`tests/esphome/witness/tiles.txt`) |
+| un PNG ou un GIF décodé, à la taille demandée (icônes distantes, pochettes) | `image_decoder.h` | `tests/image-decoding/vectors.txt` en natif et en WebAssembly, produits par `tests/image-decoding/make_vectors.py` ; `tests/image_decoder_test.cpp` |
 | l’historique d’une valeur de Home Assistant (celle d’avant son dernier changement, le pas du changement, aucune pour la première) | `inputs.h` | `tests/input-history/vectors.txt` en natif et en WebAssembly ; `controller_test` |
 | une icône dessinée à un instant ; les icônes qu’un afficheur compile, les mêmes pour l’appareil, le simulateur et les miroirs, dans l’empreinte | `icon.h`, `icons.py` | `tests/icon-drawing/vectors.txt` en natif et en WebAssembly ; `gen_config.py --check` ; `tests/registry/test_compiled_icons.py` |
 | les paquets E1.31 et l’arbitrage | `e131*` | `tests/e131-packets/`, `tests/e131-arbitration/`, partagés avec le Rust |
