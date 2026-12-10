@@ -31,6 +31,7 @@ Le bloc du socle, dans le YAML partagé.
 | `ota_light_id` | | la lumière adressable de l’afficheur (ESP32) : l’écran d’OTA y est poussé depuis une tâche |
 | `effect_timing` | `false` | une construction de mesure : le temps de dessin dans le journal, toutes les 10 s ; l’appareil seul, hors de l’empreinte |
 | `icons_dir` | `../../assets/icons` | le dossier des icônes que nomment les types, depuis le dossier du YAML : le `assets/icons/` du projet |
+| `icons` | `source: compiled` | d’où vient une icône quand son option ne le dit pas : `source` `compiled` (depuis `icons_dir`, compilée dans le firmware et les miroirs) ou `url` (téléchargée, [plus bas](#le-mode-tiles)) ; `base_url` : l’adresse des fichiers des icônes téléchargées |
 
 **Les entités du socle**, chacune par son option (un bloc d’entité ESPHome : `name`, `icon`…) :
 
@@ -108,7 +109,7 @@ chiffres et `_`, 24 au plus ; ni `stream` ni `none`).
 | `zilloscope_mode_weather` | `view` (requis) : une vue `weather` ; `entity_id` (requis) : une entité `weather.*` ; `low_entity_id`, `high_entity_id` : les capteurs du minimum et du maximum du jour |
 | `zilloscope_mode_effects` | aucune |
 | `zilloscope_mode_paint` | aucune ; demande `zilloscope_paint:` |
-| `zilloscope_mode_tiles` | `view` (requis) : une vue `tiles` ; `items` (requis) : les valeurs montrées à tour de rôle (plus bas) ; `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`) |
+| `zilloscope_mode_tiles` | `view` (requis) : une vue `tiles` ; `items` (requis) : les valeurs montrées à tour de rôle (plus bas) ; `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`), `reload_entity_id` : une entité dont le changement fait retélécharger les icônes |
 
 Une vue avec des options s’écrit `view: { type: zillominee_clock, style: analog }`.
 
@@ -144,7 +145,7 @@ zilloscope_mode:
 
 | Option | Où | Rôle |
 |---|---|---|
-| `label`, `icon` | élément | son titre ; son icône par son nom, à la taille de la vue, dans le `icons_dir` de l’afficheur |
+| `label`, `icon` | élément | son titre ; son icône par son nom, à la taille de la vue, dans le `icons_dir` de l’afficheur ; ou `{ name, source, file }` : `source` `compiled` ou `url`, `file` le fichier sous `base_url` ou une adresse entière (`<name>_<taille>.gif` par défaut) |
 | `dwell`, `transition` | élément | son temps à l’écran ; la transition qui l’amène (`cut`, `slide_left`, `slide_up`, `fade`, `wipe`, `dissolve`) |
 | `show_if` | élément | `entity_id` (et `attribute`) avec `state`, `states`, ou `above` et/ou `below` |
 | `rows` | élément | ses lignes, autant que la vue en montre au plus ; sans elles, l’élément est une seule ligne |
@@ -159,7 +160,37 @@ zilloscope_mode:
 
 `esphome config` refuse ce que la vue ne dessine pas : plus de lignes qu’elle n’en montre, un autre style ou une autre
 animation, une icône quand elle n’en a pas, un fichier d’icône absent ; et un `transition_ms` qui n’est pas plus court
-que le `dwell` d’un élément.
+que le `dwell` d’un élément ; une icône téléchargée sans adresse (ni `file` entier ni `base_url`), et un nom à la fois
+compilé et téléchargé.
+
+**Icônes téléchargées.** Une icône peut aussi venir d’une adresse plutôt que du firmware : `source: url`, pour une
+icône ou pour toutes celles de l’afficheur (`zilloscope: icons: source: url`). L’appareil la télécharge (ESP32, http ou
+https), et chaque miroir aussi (la page du simulateur par son serveur, la carte depuis le navigateur) : le même fichier
+décodé par le même code, donc les mêmes pixels que l’icône compilée (un GIF ou un PNG, mis à la taille de la vue s’il
+ne l’est pas). Elle est récupérée au démarrage, quand on entre dans son mode, et quand le `reload_entity_id` du mode
+change (un `input_text`, un `input_button` d’automatisation…) ; un serveur qui envoie un ETag répond aux demandes
+suivantes par un 304 et rien n’est retéléchargé. Tant qu’elle n’est pas arrivée, rien n’est dessiné à sa place, et un
+fichier impossible à récupérer ou à décoder laisse l’image déjà là (le journal de l’appareil dit pourquoi). L’adresse
+d’un fichier servi par Home Assistant (`/config/www/icons/`) est `http://<home assistant>:8123/local/icons/<fichier>` ;
+un miroir la charge depuis la page de la carte, un autre site doit donc l’autoriser (CORS : le
+`raw.githubusercontent.com` de GitHub le fait).
+
+```yaml
+zilloscope:
+  icons:
+    base_url: http://homeassistant.local:8123/local/icons/   # where the files are, for source: url
+
+zilloscope_mode:
+  - platform: zilloscope_mode_tiles
+    name: social
+    view: megazillo_tiles
+    reload_entity_id: input_button.reload_icons             # fetched again when it changes
+    items:
+      - entity_id: sensor.my_channel_views
+        icon: { name: my_logo, source: url }                 # base_url + my_logo_<the view's size>.gif
+      - entity_id: sensor.github_stars
+        icon: { name: stars, source: url, file: https://example.org/stars.png }   # a whole address
+```
 
 ## `zilloscope_effects:`
 

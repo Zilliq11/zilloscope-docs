@@ -91,7 +91,7 @@ value as large as it fits on the right, or two rows with their gauges; a value t
 | Setting | Role |
 |---|---|
 | `items` | the values shown in turn; an item whose values are unavailable is skipped |
-| `icon` | the item's icon, by its name: a file of the project's `assets/icons/` (`youtube_views_48.gif`) |
+| `icon` | the item's icon, by its name: a file of the project's `assets/icons/` (`youtube_views_48.gif`); or downloaded from an address, `{ name: my_logo, source: url, file: http://homeassistant.local:8123/local/icons/my_logo.gif }`, by the display and by each card, again when `reload_entity_id` changes |
 | `format` | how the value is written: `thousands`, `decimals`, `compact` (`1.23 M`), `locale` (`fr`: a comma), `duration`, `countdown` |
 | `rows` | two values in one item, each with its label, its gauge and a smaller detail |
 | `on_change` | how a value that changes is animated: `roll` (its digits roll like a counter, the default), `count` (it counts from the old value to the new one, its gauge with it), `flash`, `bounce` (the icon jumps), `celebrate` with `milestone` (confetti when it goes past a multiple: `milestone: 1000000` for the million views), `none` |

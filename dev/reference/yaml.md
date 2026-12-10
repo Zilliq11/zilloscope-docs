@@ -31,6 +31,7 @@ The core’s block, in the shared YAML.
 | `ota_light_id` | | the display’s addressable light (ESP32): the OTA screen is pushed to it from a task |
 | `effect_timing` | `false` | a measurement build: the render time in the log, every 10 s; the device only, outside the fingerprint |
 | `icons_dir` | `../../assets/icons` | the folder of the icons the types name, from the YAML’s folder: the project’s `assets/icons/` |
+| `icons` | `source: compiled` | where an icon comes from when its option does not say: `source` `compiled` (from `icons_dir`, built into the firmware and the mirrors) or `url` (downloaded, [below](#the-tiles-mode)); `base_url`: the address of the downloaded icons' files |
 
 **The core’s entities**, each by its option (an ESPHome entity block: `name`, `icon`…):
 
@@ -108,7 +109,7 @@ A list of modes, one platform each. All have `name` (required, seen by Home Assi
 | `zilloscope_mode_weather` | `view` (required): a `weather` view; `entity_id` (required): a `weather.*` entity; `low_entity_id`, `high_entity_id`: the sensors of the day’s low and high |
 | `zilloscope_mode_effects` | none |
 | `zilloscope_mode_paint` | none; needs `zilloscope_paint:` |
-| `zilloscope_mode_tiles` | `view` (required): a `tiles` view; `items` (required): the values shown in turn (below); `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`) |
+| `zilloscope_mode_tiles` | `view` (required): a `tiles` view; `items` (required): the values shown in turn (below); `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`), `reload_entity_id`: an entity whose change fetches the downloaded icons again |
 
 A view with options is written `view: { type: zillominee_clock, style: analog }`.
 
@@ -144,7 +145,7 @@ zilloscope_mode:
 
 | Option | Where | Role |
 |---|---|---|
-| `label`, `icon` | item | its title; its icon by name, at the view's size, from the display's `icons_dir` |
+| `label`, `icon` | item | its title; its icon by name, at the view's size, from the display's `icons_dir`; or `{ name, source, file }`: `source` `compiled` or `url`, `file` the file under `base_url` or a whole address (`<name>_<size>.gif` by default) |
 | `dwell`, `transition` | item | its own time on screen; the transition that brings it (`cut`, `slide_left`, `slide_up`, `fade`, `wipe`, `dissolve`) |
 | `show_if` | item | `entity_id` (and `attribute`) with `state`, `states`, or `above` and/or `below` |
 | `rows` | item | its rows, as many as the view shows at most; without them, the item is one row |
@@ -158,7 +159,36 @@ zilloscope_mode:
 | `detail` | row | a second value, smaller: `entity_id`, `attribute`, `format`, `states` |
 
 `esphome config` refuses what the view does not draw: more rows than it shows, another style or animation, an icon
-when it has none, a missing icon file; and a `transition_ms` not shorter than an item's `dwell`.
+when it has none, a missing icon file; and a `transition_ms` not shorter than an item's `dwell`; a downloaded icon
+without an address (neither a whole `file` nor `base_url`), and a name both compiled and downloaded.
+
+**Downloaded icons.** An icon can also come from an address instead of the firmware: `source: url`, for one icon or
+for every icon of the display (`zilloscope: icons: source: url`). The device downloads it (ESP32, http or https), and
+so does each mirror (the simulator's page through its server, the card from the browser): the same file decoded by the
+same code, so the same pixels as the compiled icon (a GIF or a PNG, resized to the view's size when it is not). It is
+fetched at the start, when its mode is entered, and when the mode's `reload_entity_id` changes (an `input_text`, an
+automation's `input_button`…); a server that sends an ETag answers the next requests with a 304 and nothing is
+fetched again. Until it arrives nothing is drawn in its place, and a file that cannot be fetched or decoded keeps the
+image held (the device's log says why). The address of a file served by Home Assistant (`/config/www/icons/`) is
+`http://<home assistant>:8123/local/icons/<file>`; a mirror loads it from the card's page, so another site must allow
+it (CORS: GitHub's `raw.githubusercontent.com` does).
+
+```yaml
+zilloscope:
+  icons:
+    base_url: http://homeassistant.local:8123/local/icons/   # where the files are, for source: url
+
+zilloscope_mode:
+  - platform: zilloscope_mode_tiles
+    name: social
+    view: megazillo_tiles
+    reload_entity_id: input_button.reload_icons             # fetched again when it changes
+    items:
+      - entity_id: sensor.my_channel_views
+        icon: { name: my_logo, source: url }                 # base_url + my_logo_<the view's size>.gif
+      - entity_id: sensor.github_stars
+        icon: { name: stars, source: url, file: https://example.org/stars.png }   # a whole address
+```
 
 ## `zilloscope_effects:`
 
