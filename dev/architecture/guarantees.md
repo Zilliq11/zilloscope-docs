@@ -32,6 +32,7 @@ recorded again, a reference list rewritten, a version raised).
 | paint’s drawing operations | `paint.h`, `web/common/paint.ts` | `tests/paint/vectors.txt` |
 | the text of a value by a format (the tiles mode’s) | `value_format.h` | `tests/format/vectors.txt`, natively and in WebAssembly |
 | the glyphs of a UTF-8 text (letters without accents, thin spaces, `?`) | `canvas.h` | `tests/glyphs/vectors.txt`, natively and in WebAssembly |
+| a transition from one picture to the next (the tiles mode's) | `transition.h` | `tests/transitions/vectors.txt` natively and in WebAssembly; the test display's witness (`tests/esphome/witness/tiles.txt`) |
 | the history of a Home Assistant value (the one before its last change, the step it changed at, none for the first) | `inputs.h` | `tests/input-history/vectors.txt` natively and in WebAssembly; `controller_test` |
 | an icon drawn at a time; the icons a display compiles in, the same for the device, the simulator and the mirrors, in the fingerprint | `icon.h`, `icons.py` | `tests/icon-drawing/vectors.txt` natively and in WebAssembly; `gen_config.py --check`; `tests/registry/test_compiled_icons.py` |
 | E1.31 packets and arbitration | `e131*` | `tests/e131-packets/`, `tests/e131-arbitration/`, shared with the Rust |

@@ -108,8 +108,57 @@ A list of modes, one platform each. All have `name` (required, seen by Home Assi
 | `zilloscope_mode_weather` | `view` (required): a `weather` view; `entity_id` (required): a `weather.*` entity; `low_entity_id`, `high_entity_id`: the sensors of the day’s low and high |
 | `zilloscope_mode_effects` | none |
 | `zilloscope_mode_paint` | none; needs `zilloscope_paint:` |
+| `zilloscope_mode_tiles` | `view` (required): a `tiles` view; `items` (required): the values shown in turn (below); `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`) |
 
 A view with options is written `view: { type: zillominee_clock, style: analog }`.
+
+### The tiles mode
+
+A list of Home Assistant values shown in turn, each item for its `dwell`, a transition from one to the next. An item
+whose values are all unavailable, or whose `show_if` is false, is skipped. With `show_on_change: true`, a value that
+changes brings its item on screen while its change animates. A `countdown` counts on the display's clock, and shows
+nothing until the display has the time.
+
+```yaml
+zilloscope_mode:
+  - platform: zilloscope_mode_tiles
+    name: social
+    view: megazillo_tiles
+    items:
+      - entity_id: sensor.my_channel_views    # one row: its options at the item's level
+        label: YouTube
+        icon: youtube_views                   # assets/icons/youtube_views_<the view's size>.gif
+        format: { compact: true, decimals: 2, locale: fr }
+      - label: Claude
+        icon: claude_usage
+        show_if: { entity_id: binary_sensor.claude_active, state: "on" }
+        rows:
+          - label: Session
+            entity_id: sensor.claude_usage_session
+            style: gauge
+            min: 0
+            max: 100
+            thresholds: [ { above: 70, color: "#ff9000" }, { above: 90, color: "#ff2020" } ]
+            detail: { entity_id: sensor.claude_reset_session, format: { countdown: true, duration: units } }
+```
+
+| Option | Where | Role |
+|---|---|---|
+| `label`, `icon` | item | its title; its icon by name, at the view's size, from the display's `icons_dir` |
+| `dwell`, `transition` | item | its own time on screen; the transition that brings it (`cut`, `slide_left`, `slide_up`, `fade`, `wipe`, `dissolve`) |
+| `show_if` | item | `entity_id` (and `attribute`) with `state`, `states`, or `above` and/or `below` |
+| `rows` | item | its rows, as many as the view shows at most; without them, the item is one row |
+| `entity_id`, `attribute` | row | the value: the entity's state, or one of its attributes |
+| `format` | row | `locale` (`en`, `fr`), `decimals`, `scale`, `compact`, `thousands`, `duration` (`units`, `clock`), `countdown`, `prefix`, `suffix` |
+| `states` | row | a text per state (`{ on: Open }`) |
+| `label`, `unit` | row | its label; its unit (`auto`: the entity's `unit_of_measurement`) |
+| `color`, `thresholds` | row | its colour; the colour of the highest `above` below the value |
+| `style`, `min`, `max` | row | `value` or another style of the view (`gauge` and `bar` need `min` and `max`) |
+| `on_change`, `milestone` | row | the animation of a change, among the view's (`roll` when it has it); a change up past a multiple of `milestone` |
+| `detail` | row | a second value, smaller: `entity_id`, `attribute`, `format`, `states` |
+
+`esphome config` refuses what the view does not draw: more rows than it shows, another style or animation, an icon
+when it has none, a missing icon file; and a `transition_ms` not shorter than an item's `dwell`.
 
 ## `zilloscope_effects:`
 

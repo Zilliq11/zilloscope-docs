@@ -83,6 +83,7 @@ d’extensions.
 | `test_screen` | écran (tout emplacement) | `color`, `label`, `duration_ms` |
 | `test_notification` | notification | |
 | `test_clock`, `test_weather` | vues | |
+| `test_tiles` | vue du mode `tiles` | icônes de 16 × 16, 2 lignes, les styles `value` et `gauge`, les animations `none`, `roll` et `flash` |
 
 ## Les modes
 

@@ -82,6 +82,7 @@ The core’s test project (`tests/esphome/devices/testbed.yaml`): simple types f
 | `test_screen` | screen (any slot) | `color`, `label`, `duration_ms` |
 | `test_notification` | notification | |
 | `test_clock`, `test_weather` | views | |
+| `test_tiles` | view of the `tiles` mode | icons of 16 × 16, 2 rows, the styles `value` and `gauge`, the animations `none`, `roll` and `flash` |
 
 ## The modes
 

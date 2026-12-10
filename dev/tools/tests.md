@@ -16,7 +16,7 @@ It runs, in order:
 | the tools’ tests (`tests/tools/`) | the Python scripts: the add-on’s options, dashboards, tables copied from the core, `/setup`… |
 | the registry (`tests/registry/`), with ESPHome’s Python | the declarations of the types and the extensions, the expected refusals |
 | the icons (`tests/icons/`), with ESPHome’s Python | the tiles mode’s icons: the style’s rules, each GIF what its module of `tools/icons/` draws |
-| the native tests (`tests/*.cpp`), built in `build/native/` | the controller, the stream mode, E1.31, the web channel and its features, paint, the drawing kit, the assistants, the core’s contracts (`contracts_test.cpp`: the format of values, the glyphs of a text, an icon drawn, the history of the inputs), the pixel witnesses, the late mirror |
+| the native tests (`tests/*.cpp`), built in `build/native/` | the controller, the stream mode, E1.31, the web channel and its features, paint, the tiles mode, the drawing kit, the assistants, the core’s contracts (`contracts_test.cpp`: the format of values, the glyphs of a text, an icon drawn, the history of the inputs, the transitions), the pixel witnesses, the late mirror |
 | the core’s contracts in WebAssembly (`contracts_test.cpp` built by Emscripten in `build/wasm/`, run by Node) | the same vectors as natively: the device’s compiler and the mirrors’ agree |
 | the add-on’s Rust tests (`cargo test` in `addon/`), then `clippy` and `cargo fmt --check` | the relay, its web channel client, its messages to the cards, its gallery, the arbitration; the cast |
 | the web tests (`npm test` in `web/`) and the type check (`npm run check`) | the page, the card, the simulator |
@@ -46,7 +46,7 @@ The same file of messages is read by the tests of several languages; a side that
 | `tests/web-channel/vectors.txt`, `payloads.txt` | the C++ (the device), the TypeScript (the page), the Rust (the relay) |
 | `tests/relay-card/vectors.txt` | the relay and the card |
 | `tests/paint/vectors.txt` | the C++ and the page |
-| `tests/format/vectors.txt`, `tests/glyphs/vectors.txt`, `tests/icon-drawing/vectors.txt`, `tests/input-history/vectors.txt` | the C++, natively and in WebAssembly |
+| `tests/format/vectors.txt`, `tests/glyphs/vectors.txt`, `tests/icon-drawing/vectors.txt`, `tests/input-history/vectors.txt`, `tests/transitions/vectors.txt` | the C++, natively and in WebAssembly |
 | `tests/e131-packets/packets.txt` | the device, the simulator, the relay and the cast |
 | `tests/e131-arbitration/` | the C++ and the relay |
 

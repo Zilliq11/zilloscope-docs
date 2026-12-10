@@ -108,8 +108,58 @@ chiffres et `_`, 24 au plus ; ni `stream` ni `none`).
 | `zilloscope_mode_weather` | `view` (requis) : une vue `weather` ; `entity_id` (requis) : une entité `weather.*` ; `low_entity_id`, `high_entity_id` : les capteurs du minimum et du maximum du jour |
 | `zilloscope_mode_effects` | aucune |
 | `zilloscope_mode_paint` | aucune ; demande `zilloscope_paint:` |
+| `zilloscope_mode_tiles` | `view` (requis) : une vue `tiles` ; `items` (requis) : les valeurs montrées à tour de rôle (plus bas) ; `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`) |
 
 Une vue avec des options s’écrit `view: { type: zillominee_clock, style: analog }`.
+
+### Le mode tiles
+
+Une liste de valeurs de Home Assistant montrées à tour de rôle, chaque élément pendant son `dwell`, une transition de
+l’un au suivant. Un élément dont toutes les valeurs sont indisponibles, ou dont le `show_if` est faux, est sauté. Avec
+`show_on_change: true`, une valeur qui change amène son élément à l’écran pendant l’animation de son changement. Un `countdown` compte sur l’horloge de
+l’afficheur, et ne montre rien tant que l’afficheur n’a pas l’heure.
+
+```yaml
+zilloscope_mode:
+  - platform: zilloscope_mode_tiles
+    name: social
+    view: megazillo_tiles
+    items:
+      - entity_id: sensor.my_channel_views    # one row: its options at the item's level
+        label: YouTube
+        icon: youtube_views                   # assets/icons/youtube_views_<the view's size>.gif
+        format: { compact: true, decimals: 2, locale: fr }
+      - label: Claude
+        icon: claude_usage
+        show_if: { entity_id: binary_sensor.claude_active, state: "on" }
+        rows:
+          - label: Session
+            entity_id: sensor.claude_usage_session
+            style: gauge
+            min: 0
+            max: 100
+            thresholds: [ { above: 70, color: "#ff9000" }, { above: 90, color: "#ff2020" } ]
+            detail: { entity_id: sensor.claude_reset_session, format: { countdown: true, duration: units } }
+```
+
+| Option | Où | Rôle |
+|---|---|---|
+| `label`, `icon` | élément | son titre ; son icône par son nom, à la taille de la vue, dans le `icons_dir` de l’afficheur |
+| `dwell`, `transition` | élément | son temps à l’écran ; la transition qui l’amène (`cut`, `slide_left`, `slide_up`, `fade`, `wipe`, `dissolve`) |
+| `show_if` | élément | `entity_id` (et `attribute`) avec `state`, `states`, ou `above` et/ou `below` |
+| `rows` | élément | ses lignes, autant que la vue en montre au plus ; sans elles, l’élément est une seule ligne |
+| `entity_id`, `attribute` | ligne | la valeur : l’état de l’entité, ou l’un de ses attributs |
+| `format` | ligne | `locale` (`en`, `fr`), `decimals`, `scale`, `compact`, `thousands`, `duration` (`units`, `clock`), `countdown`, `prefix`, `suffix` |
+| `states` | ligne | un texte par état (`{ on: Open }`) |
+| `label`, `unit` | ligne | son libellé ; son unité (`auto` : le `unit_of_measurement` de l’entité) |
+| `color`, `thresholds` | ligne | sa couleur ; la couleur du plus haut `above` sous la valeur |
+| `style`, `min`, `max` | ligne | `value` ou un autre style de la vue (`gauge` et `bar` demandent `min` et `max`) |
+| `on_change`, `milestone` | ligne | l’animation d’un changement, parmi celles de la vue (`roll` si elle l’a) ; un changement qui monte au-delà d’un multiple de `milestone` |
+| `detail` | ligne | une deuxième valeur, plus petite : `entity_id`, `attribute`, `format`, `states` |
+
+`esphome config` refuse ce que la vue ne dessine pas : plus de lignes qu’elle n’en montre, un autre style ou une autre
+animation, une icône quand elle n’en a pas, un fichier d’icône absent ; et un `transition_ms` qui n’est pas plus court
+que le `dwell` d’un élément.
 
 ## `zilloscope_effects:`
 

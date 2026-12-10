@@ -85,4 +85,11 @@ mode weather (socle)  ──données──►  vue megazillo_weather (projet)  �
 Un nouveau type de mode est donc une plateforme de mode dans le socle (`register_mode_platform`) et une vue dans
 chaque projet qui l’utilise.
 
+**Ce qu’une vue déclare.** Une vue peut déclarer ce qu’elle sait dessiner (`register_view(..., traits={...})`), pour
+que sa plateforme de mode refuse le reste à `esphome config`. Les vues du mode `tiles` déclarent la taille de leurs
+icônes, les lignes d’un élément qu’elles montrent, leurs styles, leurs animations de changement et leur durée. Le mode
+`tiles` dessine un élément à la fois par sa vue ; la transition d’un élément au suivant est celle du socle
+(`zilloscope_gfx/transition.h`), la même pour tous les projets : les deux éléments dessinés chacun sur son canevas,
+puis composés.
+
 Les écrire : [Un mode et sa vue](/fr/dev/custom/component-mode), [Un écran](/fr/dev/custom/component-screen).
