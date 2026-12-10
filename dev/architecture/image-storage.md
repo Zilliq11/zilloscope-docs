@@ -57,8 +57,8 @@ for another size (the YAML changed since) is marked `other_size`, and reading it
 
 For an icon, `SAVE` adds the kind (1), the file's length (u32) and the volume after the name (an icon's name: `a-z`,
 `0-9`, `_`); `ITEMS` marks it `"icon": true` with its `length`, `IMAGE` carries the file, and the paint tab's lists
-leave it out. Sending it (or deleting it) makes the display reload the icons of that address at once
-(`storage_icons.h`).
+leave it out. An icon sent again under its name replaces the older file on its volume. Sending it (or deleting it)
+makes the display reload the icons of that address at once, and its log says what it showed (`storage_icons.h`).
 
 One upload at a time: another one gets `BUSY`, unless the first has sent nothing for a while (its page closed).
 

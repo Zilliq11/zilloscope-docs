@@ -59,8 +59,9 @@ lecture est refusée.
 
 Pour une icône, `SAVE` ajoute après le nom le genre (1), la longueur du fichier (u32) et le volume (un nom d’icône :
 `a-z`, `0-9`, `_`) ; `ITEMS` la marque `"icon": true` avec sa `length`, `IMAGE` porte le fichier, et les listes de
-l’onglet de dessin la laissent de côté. L’envoyer (ou la supprimer) fait recharger aussitôt par l’afficheur les icônes
-de cette adresse (`storage_icons.h`).
+l’onglet de dessin la laissent de côté. Une icône renvoyée sous son nom remplace l’ancien fichier sur son volume. L’envoyer (ou la
+supprimer) fait recharger aussitôt par l’afficheur les icônes de cette adresse, et son journal dit ce qu’il a montré
+(`storage_icons.h`).
 
 Un seul enregistrement à la fois : un autre reçoit `BUSY`, sauf si le premier n’envoie plus rien depuis un moment (sa
 page fermée).
