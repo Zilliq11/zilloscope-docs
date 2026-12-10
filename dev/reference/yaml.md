@@ -31,7 +31,7 @@ The core’s block, in the shared YAML.
 | `ota_light_id` | | the display’s addressable light (ESP32): the OTA screen is pushed to it from a task |
 | `effect_timing` | `false` | a measurement build: the render time in the log, every 10 s; the device only, outside the fingerprint |
 | `icons_dir` | `../../assets/icons` | the folder of the icons the types name, from the YAML’s folder: the project’s `assets/icons/` |
-| `icons` | `source: compiled` | where an icon comes from when its option does not say: `source` `compiled` (from `icons_dir`, built into the firmware and the mirrors) or `url` (downloaded, [below](#the-tiles-mode)); `base_url`: the address of the downloaded icons' files |
+| `icons` | `source: compiled` | where an icon comes from when its option does not say: `source` `compiled` (from `icons_dir`, built into the firmware and the mirrors), `url` (downloaded), `storage` or `sd` (kept on the display, sent from its page), [below](#the-tiles-mode); `base_url`: the address of the downloaded icons' files |
 
 **The core’s entities**, each by its option (an ESPHome entity block: `name`, `icon`…):
 
@@ -145,7 +145,7 @@ zilloscope_mode:
 
 | Option | Where | Role |
 |---|---|---|
-| `label`, `icon` | item | its title; its icon by name, at the view's size, from the display's `icons_dir`; or `{ name, source, file }`: `source` `compiled` or `url`, `file` the file under `base_url` or a whole address (`<name>_<size>.gif` by default) |
+| `label`, `icon` | item | its title; its icon by name, at the view's size, from the display's `icons_dir`; or `{ name, source, file }`: `source` `compiled`, `url`, `storage` or `sd`; `file` the file under `base_url` or a whole address (`<name>_<size>.gif` by default), or the name it is kept under on the display (the icon's name by default) |
 | `dwell`, `transition` | item | its own time on screen; the transition that brings it (`cut`, `slide_left`, `slide_up`, `fade`, `wipe`, `dissolve`) |
 | `show_if` | item | `entity_id` (and `attribute`) with `state`, `states`, or `above` and/or `below` |
 | `rows` | item | its rows, as many as the view shows at most; without them, the item is one row |
@@ -160,7 +160,8 @@ zilloscope_mode:
 
 `esphome config` refuses what the view does not draw: more rows than it shows, another style or animation, an icon
 when it has none, a missing icon file; and a `transition_ms` not shorter than an item's `dwell`; a downloaded icon
-without an address (neither a whole `file` nor `base_url`), and a name both compiled and downloaded.
+without an address (neither a whole `file` nor `base_url`), a name both compiled and downloaded, and an icon kept on
+the display where nothing keeps it (`storage` without the page's `storage:`, `sd` without `zilloscope_sd:`).
 
 **Downloaded icons.** An icon can also come from an address instead of the firmware: `source: url`, for one icon or
 for every icon of the display (`zilloscope: icons: source: url`). The device downloads it (ESP32, http or https), and
@@ -188,6 +189,27 @@ zilloscope_mode:
         icon: { name: my_logo, source: url }                 # base_url + my_logo_<the view's size>.gif
       - entity_id: sensor.github_stars
         icon: { name: stars, source: url, file: https://example.org/stars.png }   # a whole address
+```
+
+**Icons kept on the display.** `source: storage` (the flash of its page's `storage:`) or `source: sd` (the memory
+card, `zilloscope_sd:`): the file is sent from the **Icons** section of the page's Home tab, under the icon's name (or
+`file:`), a GIF or a PNG of 60 KB at most, and kept as it is; the display decodes it where it shows it, at the view's
+size. Sent again under its name, it replaces the one shown at once, on the display and on the page. The page's mirror
+reads it from the display; a card asks the add-on's relay, which reads it on the display (the card's `relay` option:
+`http://<ha>:8771/icon/<display>?url=storage:<name>`); a card without `relay` draws nothing in its place. A card
+learns of a new file at its next fetch (the start, the mode entered, `reload_entity_id`).
+
+```yaml
+zilloscope_web:
+  storage: 512KB
+
+zilloscope_mode:
+  - platform: zilloscope_mode_tiles
+    name: home
+    view: megazillo_tiles
+    items:
+      - entity_id: sensor.my_channel_views
+        icon: { name: my_logo, source: storage }              # sent from the page under "my_logo"
 ```
 
 ## `zilloscope_effects:`

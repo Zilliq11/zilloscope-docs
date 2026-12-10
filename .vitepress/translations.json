@@ -44,8 +44,8 @@
     "fr": "ac1d3583585e767a"
   },
   "dev/architecture/addon.md": {
-    "en": "e65083613d6c675f",
-    "fr": "25ab307fc1ea6182"
+    "en": "551b39335c23f8d3",
+    "fr": "131a22d1768cbde0"
   },
   "dev/architecture/controller.md": {
     "en": "99547ae07b0813d3",
@@ -72,12 +72,12 @@
     "fr": "d914972566eeb9e7"
   },
   "dev/architecture/guarantees.md": {
-    "en": "44b529fa66911a7e",
-    "fr": "d318de05a3eb4562"
+    "en": "3da12fe49515ed1e",
+    "fr": "bde6a2fb00add598"
   },
   "dev/architecture/image-storage.md": {
-    "en": "6803456c1b448a80",
-    "fr": "a1a49da661ba3129"
+    "en": "ab1e044a27de8ae9",
+    "fr": "fb6199a66b29ef2e"
   },
   "dev/architecture/live-effects.md": {
     "en": "8940e1612739969a",
@@ -176,8 +176,8 @@
     "fr": "0a5a8d36913d176d"
   },
   "dev/reference/yaml.md": {
-    "en": "97f1bd8d6607406c",
-    "fr": "69fb2128fcf14645"
+    "en": "78d4b919b1fdacfb",
+    "fr": "e34aafa09446cdca"
   },
   "dev/start/first-simulator.md": {
     "en": "359cb5b2b1475ed0",
@@ -248,8 +248,8 @@
     "fr": "6b4a4eb3efd3fafd"
   },
   "dev/tools/tests.md": {
-    "en": "f31bfb71252f788c",
-    "fr": "c3ad1bf962c6c6a2"
+    "en": "b112615f857aa658",
+    "fr": "5d7055eea7c23d65"
   },
   "dev/tools/toolchain.md": {
     "en": "2f1f3d6fd8b9ff88",
@@ -316,8 +316,8 @@
     "fr": "ab6891b077590934"
   },
   "user/customize/modes.md": {
-    "en": "2dbea0d60b15001a",
-    "fr": "007ae577a77fee8c"
+    "en": "88e28cecc7a72a87",
+    "fr": "3df4ea10a874fb81"
   },
   "user/customize/settings.md": {
     "en": "77e2188e70b9b023",
@@ -340,8 +340,8 @@
     "fr": "1aa0871d5dd00dc1"
   },
   "user/home-assistant/card.md": {
-    "en": "fc5a5f6876dc1825",
-    "fr": "db1c9bf0d5d767fe"
+    "en": "4dfe9648735f93f9",
+    "fr": "b30e0cc2086d53c1"
   },
   "user/home-assistant/cast-addon.md": {
     "en": "0247539a09975263",
@@ -412,8 +412,8 @@
     "fr": "b2dbca6e614548c4"
   },
   "user/web/overview.md": {
-    "en": "af37034ec37e90c4",
-    "fr": "a3a15f953dcce76f"
+    "en": "10f90bb8e9b6ed07",
+    "fr": "5a039fb3d33e1680"
   },
   "user/web/paint.md": {
     "en": "a31fe5e40fb002c2",

@@ -39,6 +39,9 @@ Both volumes, and the simulator, keep the images in the same format, one file pe
 | header | `ZSI1`, the save date (u32), the name’s length (u8) and its bytes |
 | pixels | the RGB bytes, row by row from the top |
 
+The tiles mode's icons kept on the display (`source: storage` or `sd`) are files of the same folder: the header
+starts with `ZSF1` instead, and the file sent (a GIF or a PNG, 60 KB at most) follows it as it is.
+
 An image being written goes to a `.part`, renamed once whole. The list of the images and the room used are read
 once, at mount, then kept up to date: listing and uploading do not read the memory in the device’s loop. An image saved
 for another size (the YAML changed since) is marked `other_size`, and reading it is refused.
@@ -51,6 +54,11 @@ for another size (the YAML changed since) is marked `other_size`, and reading it
 | `SAVE`, `DATA`, `NEXT` | client → device | an upload, in pieces: one `DATA` at a time, the device says the offset it expects |
 | `GET` / `IMAGE` | client → device → client | read an image |
 | `DELETE` | client → device | delete an image; the new list goes to every client |
+
+For an icon, `SAVE` adds the kind (1), the file's length (u32) and the volume after the name (an icon's name: `a-z`,
+`0-9`, `_`); `ITEMS` marks it `"icon": true` with its `length`, `IMAGE` carries the file, and the paint tab's lists
+leave it out. Sending it (or deleting it) makes the display reload the icons of that address at once
+(`storage_icons.h`).
 
 One upload at a time: another one gets `BUSY`, unless the first has sent nothing for a while (its page closed).
 

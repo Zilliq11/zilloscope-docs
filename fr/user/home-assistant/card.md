@@ -196,6 +196,14 @@ Il faut pour cela :
 Sans `relay`, ou en attendant le premier instantané, la carte montre un remplaçant, « LIVE », sur un écran sombre.
 Une carte reliée à un simulateur (option `simulator`) suit l’effet par la page du simulateur, sans relais.
 
+## Les icônes gardées sur l’afficheur
+
+Une icône du mode tiles gardée sur l’afficheur (`source: storage` ou `sd`, envoyée depuis sa page) n’est sur aucun
+serveur que la carte puisse joindre : avec l’option `relay`, la carte la demande au relais, qui lit le fichier sur la
+page web de l’afficheur. Sans `relay`, rien n’est dessiné à sa place. La carte la récupère quand l’afficheur le fait
+(au démarrage, à l’entrée dans le mode, quand `reload_entity_id` change) : un fichier renvoyé apparaît sur la carte à
+sa demande suivante.
+
 ## Ce que la carte dessine comme l’afficheur
 
 La carte dessine aussi, comme l’afficheur, deux écrans qui ne viennent pas d’un mode :

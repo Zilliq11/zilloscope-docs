@@ -92,7 +92,7 @@ une valeur qui change est animée.
 | Réglage | Rôle |
 |---|---|
 | `items` | les valeurs montrées à tour de rôle ; un élément dont les valeurs sont indisponibles est sauté |
-| `icon` | l’icône de l’élément, par son nom : un fichier du `assets/icons/` du projet (`youtube_views_48.gif`) ; ou téléchargée depuis une adresse, `{ name: my_logo, source: url, file: http://homeassistant.local:8123/local/icons/my_logo.gif }`, par l’afficheur et par chaque carte, de nouveau quand `reload_entity_id` change |
+| `icon` | l’icône de l’élément, par son nom : un fichier du `assets/icons/` du projet (`youtube_views_48.gif`) ; ou téléchargée depuis une adresse, `{ name: my_logo, source: url, file: http://homeassistant.local:8123/local/icons/my_logo.gif }`, par l’afficheur et par chaque carte, de nouveau quand `reload_entity_id` change ; ou gardée sur l’afficheur, `{ name: my_logo, source: storage }` (ou `sd`, la carte mémoire), envoyée depuis la section **Icons** de l’onglet Home de sa page |
 | `format` | la façon d’écrire la valeur : `thousands`, `decimals`, `compact` (`1,23 M`), `locale` (`fr` : une virgule), `duration`, `countdown` |
 | `rows` | deux valeurs dans un élément, chacune avec son libellé, sa jauge et un détail plus petit |
 | `on_change` | l’animation d’une valeur qui change : `roll` (ses chiffres roulent comme un compteur, par défaut), `count` (elle compte de l’ancienne valeur à la nouvelle, sa jauge avec elle), `flash`, `bounce` (l’icône saute), `celebrate` avec `milestone` (des confettis quand elle passe un multiple : `milestone: 1000000` pour le million de vues), `none` |

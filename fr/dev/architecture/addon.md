@@ -57,6 +57,16 @@ en E1.31 au relais.
 Pour un afficheur avec l’option `gallery`, le relais garde des images pour sa page web : l’onglet de dessin les
 enregistre et les montre depuis n’importe quel navigateur (`http://<ha>:8771/gallery/<afficheur>`).
 
+## Les icônes gardées
+
+Une icône du mode tiles gardée sur l’afficheur (`source: storage` ou `sd`) est servie aux cartes à
+`http://<ha>:8771/icon/<afficheur>?url=storage:<nom>` (`/icon?url=…` : le premier afficheur). Le relais la lit sur
+l’appareil par son repli HTTP (`POST /zilloscope/message` : le `LIST` de la fonction storage, puis le `GET` de l’icône
+la plus récente de ce nom sur ce volume), qui ne prend aucune de ses places WebSocket ; l’identifiant du fichier sert
+d’ETag, et une demande qui le détient reçoit un 304 après le seul `LIST`. En lecture seule, pour toute origine (CORS
+`*`). Code : `addon/relay/src/icons.rs` ; la même lecture dans `web/common/kept-icons.ts` pour la page et le
+simulateur.
+
 ## La sécurité
 
 | Réglage | Effet |

@@ -66,6 +66,7 @@ Puis des **sections qui se replient** ; la page se souvient de celles qui sont o
 | **Effects** | un bouton par effet, et **stop** pour arrêter l’effet en cours |
 | **Brightness and power** | l’interrupteur de l’écran et le curseur de luminosité |
 | **Notification** | un type, un texte, **Send** : la notification s’affiche aussitôt |
+| **Icons** | avec le `storage:` de la page : les icônes du mode tiles que garde l’afficheur (`source: storage` ou `sd`), chacune avec sa taille et un bouton pour la supprimer ; un GIF ou un PNG envoyé sous le nom de l’icône (proposé d’après celui du fichier), sur un volume quand la carte mémoire est là. Renvoyée sous son nom, elle est montrée aussitôt |
 | **Device** | le nom de l’afficheur, son projet, sa taille, son empreinte, l’état de la liaison avec la page et son délai |
 
 ## L’onglet Logs

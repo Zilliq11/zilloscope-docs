@@ -191,6 +191,13 @@ This needs:
 Without `relay`, or while waiting for the first snapshot, the card shows a placeholder, "LIVE", on a dark screen. A
 card linked to a simulator (`simulator` option) follows the effect through the simulator's page, without a relay.
 
+## Icons kept on the display
+
+A tiles mode's icon kept on the display (`source: storage` or `sd`, sent from its page) is not on any server the card
+can reach: with the `relay` option, the card asks the relay, which reads the file on the display's web page. Without
+`relay`, nothing is drawn in its place. The card fetches it when the display does (at the start, when the mode is
+entered, when `reload_entity_id` changes): a file sent again shows on the card at its next fetch.
+
 ## What the card draws as the display does
 
 The card also draws, as the display does, two screens that do not come from a mode:

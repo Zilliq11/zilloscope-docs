@@ -40,6 +40,9 @@ Les deux volumes, et le simulateur, gardent les images dans le même format, un 
 | en-tête | `ZSI1`, la date d’enregistrement (u32), la longueur du nom (u8) et ses octets |
 | pixels | les octets RGB, ligne par ligne depuis le haut |
 
+Les icônes du mode tiles gardées sur l’afficheur (`source: storage` ou `sd`) sont des fichiers du même dossier :
+l’en-tête commence alors par `ZSF1`, et le fichier envoyé (un GIF ou un PNG, 60 Ko au plus) le suit tel quel.
+
 Une image en cours d’écriture va dans un `.part`, renommé une fois entière. La liste des images et la place utilisée
 sont lues une fois, au montage, puis tenues à jour : lister et enregistrer ne lisent pas la mémoire dans la boucle de
 l’appareil. Une image enregistrée pour une autre taille (le YAML a changé depuis) est marquée `other_size`, et sa
@@ -53,6 +56,11 @@ lecture est refusée.
 | `SAVE`, `DATA`, `NEXT` | client → appareil | un enregistrement, en morceaux : un `DATA` à la fois, l’appareil dit l’offset attendu |
 | `GET` / `IMAGE` | client → appareil → client | lire une image |
 | `DELETE` | client → appareil | supprimer une image ; la nouvelle liste va à tous les clients |
+
+Pour une icône, `SAVE` ajoute après le nom le genre (1), la longueur du fichier (u32) et le volume (un nom d’icône :
+`a-z`, `0-9`, `_`) ; `ITEMS` la marque `"icon": true` avec sa `length`, `IMAGE` porte le fichier, et les listes de
+l’onglet de dessin la laissent de côté. L’envoyer (ou la supprimer) fait recharger aussitôt par l’afficheur les icônes
+de cette adresse (`storage_icons.h`).
 
 Un seul enregistrement à la fois : un autre reçoit `BUSY`, sauf si le premier n’envoie plus rien depuis un moment (sa
 page fermée).

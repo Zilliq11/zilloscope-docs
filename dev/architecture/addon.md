@@ -57,6 +57,15 @@ E1.31 to the relay.
 For a display with the `gallery` option, the relay keeps images for its web page: the drawing tab saves them and shows
 them from any browser (`http://<ha>:8771/gallery/<display>`).
 
+## The kept icons
+
+A tiles mode's icon kept on the display (`source: storage` or `sd`) is served to the cards at
+`http://<ha>:8771/icon/<display>?url=storage:<name>` (`/icon?url=…`: the first display). The relay reads it on the
+device through its HTTP fallback (`POST /zilloscope/message`: the storage feature's `LIST`, then `GET` of the newest
+icon of that name on that volume), which takes none of its WebSocket places; the file's id is the ETag, and a request
+that holds it gets a 304 after the `LIST` alone. Read only, for any origin (CORS `*`). Code: `addon/relay/src/icons.rs`;
+the same reading in `web/common/kept-icons.ts` for the page and the simulator.
+
 ## Security
 
 | Setting | Effect |

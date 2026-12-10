@@ -31,7 +31,7 @@ Le bloc du socle, dans le YAML partagé.
 | `ota_light_id` | | la lumière adressable de l’afficheur (ESP32) : l’écran d’OTA y est poussé depuis une tâche |
 | `effect_timing` | `false` | une construction de mesure : le temps de dessin dans le journal, toutes les 10 s ; l’appareil seul, hors de l’empreinte |
 | `icons_dir` | `../../assets/icons` | le dossier des icônes que nomment les types, depuis le dossier du YAML : le `assets/icons/` du projet |
-| `icons` | `source: compiled` | d’où vient une icône quand son option ne le dit pas : `source` `compiled` (depuis `icons_dir`, compilée dans le firmware et les miroirs) ou `url` (téléchargée, [plus bas](#le-mode-tiles)) ; `base_url` : l’adresse des fichiers des icônes téléchargées |
+| `icons` | `source: compiled` | d’où vient une icône quand son option ne le dit pas : `source` `compiled` (depuis `icons_dir`, compilée dans le firmware et les miroirs), `url` (téléchargée), `storage` ou `sd` (gardée sur l’afficheur, envoyée depuis sa page), [plus bas](#le-mode-tiles) ; `base_url` : l’adresse des fichiers des icônes téléchargées |
 
 **Les entités du socle**, chacune par son option (un bloc d’entité ESPHome : `name`, `icon`…) :
 
@@ -145,7 +145,7 @@ zilloscope_mode:
 
 | Option | Où | Rôle |
 |---|---|---|
-| `label`, `icon` | élément | son titre ; son icône par son nom, à la taille de la vue, dans le `icons_dir` de l’afficheur ; ou `{ name, source, file }` : `source` `compiled` ou `url`, `file` le fichier sous `base_url` ou une adresse entière (`<name>_<taille>.gif` par défaut) |
+| `label`, `icon` | élément | son titre ; son icône par son nom, à la taille de la vue, dans le `icons_dir` de l’afficheur ; ou `{ name, source, file }` : `source` `compiled`, `url`, `storage` ou `sd` ; `file` le fichier sous `base_url` ou une adresse entière (`<name>_<taille>.gif` par défaut), ou le nom sous lequel l’afficheur la garde (le nom de l’icône par défaut) |
 | `dwell`, `transition` | élément | son temps à l’écran ; la transition qui l’amène (`cut`, `slide_left`, `slide_up`, `fade`, `wipe`, `dissolve`) |
 | `show_if` | élément | `entity_id` (et `attribute`) avec `state`, `states`, ou `above` et/ou `below` |
 | `rows` | élément | ses lignes, autant que la vue en montre au plus ; sans elles, l’élément est une seule ligne |
@@ -160,8 +160,9 @@ zilloscope_mode:
 
 `esphome config` refuse ce que la vue ne dessine pas : plus de lignes qu’elle n’en montre, un autre style ou une autre
 animation, une icône quand elle n’en a pas, un fichier d’icône absent ; et un `transition_ms` qui n’est pas plus court
-que le `dwell` d’un élément ; une icône téléchargée sans adresse (ni `file` entier ni `base_url`), et un nom à la fois
-compilé et téléchargé.
+que le `dwell` d’un élément ; une icône téléchargée sans adresse (ni `file` entier ni `base_url`), un nom à la fois
+compilé et téléchargé, et une icône gardée sur l’afficheur là où rien ne la garde (`storage` sans le `storage:` de la
+page, `sd` sans `zilloscope_sd:`).
 
 **Icônes téléchargées.** Une icône peut aussi venir d’une adresse plutôt que du firmware : `source: url`, pour une
 icône ou pour toutes celles de l’afficheur (`zilloscope: icons: source: url`). L’appareil la télécharge (ESP32, http ou
@@ -190,6 +191,28 @@ zilloscope_mode:
         icon: { name: my_logo, source: url }                 # base_url + my_logo_<the view's size>.gif
       - entity_id: sensor.github_stars
         icon: { name: stars, source: url, file: https://example.org/stars.png }   # a whole address
+```
+
+**Icônes gardées sur l’afficheur.** `source: storage` (la flash du `storage:` de sa page) ou `source: sd` (la carte
+mémoire, `zilloscope_sd:`) : le fichier s’envoie depuis la section **Icons** de l’onglet Home de la page, sous le nom
+de l’icône (ou `file:`), un GIF ou un PNG de 60 Ko au plus, gardé tel quel ; l’afficheur le décode là où il le montre,
+à la taille de la vue. Renvoyé sous son nom, il remplace aussitôt celui qui est montré, sur l’afficheur et sur la page.
+Le miroir de la page le lit sur l’afficheur ; une carte le demande au relais de l’add-on, qui le lit sur l’afficheur
+(l’option `relay` de la carte : `http://<ha>:8771/icon/<afficheur>?url=storage:<nom>`) ; une carte sans `relay` ne
+dessine rien à sa place. Une carte apprend un nouveau fichier à sa demande suivante (le démarrage, l’entrée dans le
+mode, `reload_entity_id`).
+
+```yaml
+zilloscope_web:
+  storage: 512KB
+
+zilloscope_mode:
+  - platform: zilloscope_mode_tiles
+    name: home
+    view: megazillo_tiles
+    items:
+      - entity_id: sensor.my_channel_views
+        icon: { name: my_logo, source: storage }              # sent from the page under "my_logo"
 ```
 
 ## `zilloscope_effects:`

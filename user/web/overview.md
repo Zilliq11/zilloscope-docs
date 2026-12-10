@@ -66,6 +66,7 @@ Then **sections that fold**; the page remembers which ones are open:
 | **Effects** | a button per effect, and **stop** to stop the current effect |
 | **Brightness and power** | the screen's switch and the brightness slider |
 | **Notification** | a type, a text, **Send**: the notification shows at once |
+| **Icons** | with the page's `storage:`: the tiles mode's icons the display keeps (`source: storage` or `sd`), each with its size and a delete button; a GIF or a PNG sent under the icon's name (suggested from the file's), on a volume when the memory card is there. One sent again under its name is shown at once |
 | **Device** | the display's name, its project, its size, its fingerprint, the state of the page's link and its delay |
 
 ## The Logs tab
