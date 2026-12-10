@@ -30,6 +30,7 @@ commit** (un témoin enregistré de nouveau, une liste de référence récrite, 
 | les appels du module miroir, versionnés | `sim/mirror/mirror.cpp`, `web/common/mirror.ts` | `mirror.test.ts` ; la carte refuse un module d’une autre version |
 | le canal web | `protocol.json` | `gen_protocol.py --check`, `test_protocol.py`, les vecteurs de `tests/web-channel/` |
 | les opérations de dessin de paint | `paint.h`, `web/common/paint.ts` | `tests/paint/vectors.txt` |
+| le texte d’une valeur selon un format (celui du mode tiles) | `value_format.h` | `tests/format/vectors.txt`, en natif et en WebAssembly |
 | les paquets E1.31 et l’arbitrage | `e131*` | `tests/e131-packets/`, `tests/e131-arbitration/`, partagés avec le Rust |
 | le relais et les cartes | `addon/relay/` | `tests/relay-card/vectors.txt` |
 

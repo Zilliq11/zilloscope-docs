@@ -30,6 +30,7 @@ recorded again, a reference list rewritten, a version raised).
 | the mirror module’s calls, versioned | `sim/mirror/mirror.cpp`, `web/common/mirror.ts` | `mirror.test.ts`; the card refuses a module of another version |
 | the web channel | `protocol.json` | `gen_protocol.py --check`, `test_protocol.py`, the vectors of `tests/web-channel/` |
 | paint’s drawing operations | `paint.h`, `web/common/paint.ts` | `tests/paint/vectors.txt` |
+| the text of a value by a format (the tiles mode’s) | `value_format.h` | `tests/format/vectors.txt`, natively and in WebAssembly |
 | E1.31 packets and arbitration | `e131*` | `tests/e131-packets/`, `tests/e131-arbitration/`, shared with the Rust |
 | the relay and the cards | `addon/relay/` | `tests/relay-card/vectors.txt` |
 
