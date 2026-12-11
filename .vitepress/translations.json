@@ -223,13 +223,17 @@
     "en": "852afa96180575df",
     "fr": "a83c0fe67214081b"
   },
+  "dev/tools/integrations.md": {
+    "en": "42674c5a03da7f81",
+    "fr": "cb74dc7f52d8254f"
+  },
   "dev/tools/new-display.md": {
     "en": "0e6c9b1a0378aee9",
     "fr": "1dec864aceced319"
   },
   "dev/tools/overview.md": {
-    "en": "f3e26e5db9c462ee",
-    "fr": "fa17643bd4830a09"
+    "en": "7e6e5c286e8e6140",
+    "fr": "b5ce1ab88cf89552"
   },
   "dev/tools/recording.md": {
     "en": "f76a603ac4a525e1",
@@ -360,8 +364,8 @@
     "fr": "fc0aa37ea885737a"
   },
   "user/home-assistant/flights-integration.md": {
-    "en": "93a5087842ac1e06",
-    "fr": "1b4c9bccb2b4d5e0"
+    "en": "209a219b2c71c1a4",
+    "fr": "228841d63713b861"
   },
   "user/home-assistant/notifications.md": {
     "en": "b6d21e228f49b023",

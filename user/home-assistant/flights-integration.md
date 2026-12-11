@@ -12,7 +12,8 @@ It lives in the repository, in `integrations/zilloscope-flights/`. It is a fork 
 
 The integration is not in HACS. Copy the `custom_components/zilloscope_flights/` folder of
 `integrations/zilloscope-flights/` into Home Assistant's `config/custom_components/` folder, restart Home Assistant,
-then **Settings → Devices & services → Add integration → Zilloscope Flights**.
+then **Settings → Devices & services → Add integration → Zilloscope Flights**. From the repository,
+`tools/deploy_integration.py` copies it for you: [The integrations](/dev/tools/integrations).
 
 ## Configuring it
 

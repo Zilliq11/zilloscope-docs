@@ -30,7 +30,8 @@ build_addon.py ──► build/addon/zilloscope_cast/ ──► deploy_addon.py 
 | `tools/run_tests.py [--strict] [--record-witness]` | all the tests | [Tests](/dev/tools/tests) |
 | `npm run card`, `tools/deploy_card.py` | the card and the mirror modules, copied to Home Assistant | [The card](/dev/tools/card) |
 | `tools/build_addon.py`, `tools/deploy_addon.py`, `tools/addon_options.py` | the Cast add-on | [The Cast add-on](/dev/tools/cast-addon) |
-| `tools/ha_api.py` | Home Assistant’s API: the card’s resource, the add-on | [The Cast add-on](/dev/tools/cast-addon) |
+| `tools/deploy_integration.py` | the Home Assistant integrations, copied to Home Assistant | [The integrations](/dev/tools/integrations) |
+| `tools/ha_api.py` | Home Assistant’s API: the card’s resource, the add-on, a restart, an integration’s state | [The Cast add-on](/dev/tools/cast-addon), [The integrations](/dev/tools/integrations) |
 | `tools/new_display.py <name> --size WxH` | a new display’s skeleton | [A new display](/dev/tools/new-display) |
 | `tools/make_font.py` | a TTF font into a bitmap font | [Fonts](/dev/tools/fonts) |
 | `tools/bench_effects.py`, `tools/measure_effects.py` | the effects’ render time | [Fast on the ESP32](/dev/custom/component-performance) |
@@ -47,6 +48,7 @@ The agent goes through its skills, which know in what order to run these tools a
 | `simulator` | `simulator.py`, `build_wasm.py`, `api_check.py` |
 | `card-deploy` | `deploy_card.py`, `ha_api.py card-resource` |
 | `cast-addon` | `build_addon.py`, `deploy_addon.py`, `addon_options.py`, `ha_api.py addon` |
+| `integration-deploy` | `deploy_integration.py`, `ha_api.py restart`, `ha_api.py integration` |
 | `new-display` | `new_display.py`, then the simulator and the card |
 | `new-effect` | `bench_effects.py`, `measure_effects.py`, `run_tests.py`, `simulator.py test mirror` |
 | `setup` | `doctor.py`, `toolchain.py` |

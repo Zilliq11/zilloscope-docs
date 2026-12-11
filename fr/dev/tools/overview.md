@@ -31,7 +31,8 @@ build_addon.py ──► build/addon/zilloscope_cast/ ──► deploy_addon.py 
 | `tools/run_tests.py [--strict] [--record-witness]` | tous les tests | [Les tests](/fr/dev/tools/tests) |
 | `npm run card`, `tools/deploy_card.py` | la carte et les modules miroirs, copiés dans Home Assistant | [La carte](/fr/dev/tools/card) |
 | `tools/build_addon.py`, `tools/deploy_addon.py`, `tools/addon_options.py` | l’add-on Cast | [L’add-on Cast](/fr/dev/tools/cast-addon) |
-| `tools/ha_api.py` | l’API de Home Assistant : la ressource de la carte, l’add-on | [L’add-on Cast](/fr/dev/tools/cast-addon) |
+| `tools/deploy_integration.py` | les intégrations de Home Assistant, copiées dans Home Assistant | [Les intégrations](/fr/dev/tools/integrations) |
+| `tools/ha_api.py` | l’API de Home Assistant : la ressource de la carte, l’add-on, un redémarrage, l’état d’une intégration | [L’add-on Cast](/fr/dev/tools/cast-addon), [Les intégrations](/fr/dev/tools/integrations) |
 | `tools/new_display.py <nom> --size LxH` | le squelette d’un nouvel afficheur | [Un nouvel afficheur](/fr/dev/tools/new-display) |
 | `tools/make_font.py` | une police TTF en police bitmap | [Les polices](/fr/dev/tools/fonts) |
 | `tools/bench_effects.py`, `tools/measure_effects.py` | le temps de dessin des effets | [Rapide sur l’ESP32](/fr/dev/custom/component-performance) |
@@ -48,6 +49,7 @@ L’agent passe par ses skills, qui savent dans quel ordre lancer ces outils et 
 | `simulator` | `simulator.py`, `build_wasm.py`, `api_check.py` |
 | `card-deploy` | `deploy_card.py`, `ha_api.py card-resource` |
 | `cast-addon` | `build_addon.py`, `deploy_addon.py`, `addon_options.py`, `ha_api.py addon` |
+| `integration-deploy` | `deploy_integration.py`, `ha_api.py restart`, `ha_api.py integration` |
 | `new-display` | `new_display.py`, puis le simulateur et la carte |
 | `new-effect` | `bench_effects.py`, `measure_effects.py`, `run_tests.py`, `simulator.py test mirror` |
 | `setup` | `doctor.py`, `toolchain.py` |

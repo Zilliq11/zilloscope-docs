@@ -706,12 +706,12 @@ export const TOC: TocSection[] = [
         planned: {
           en: [
             'In git: setup, new-effect, zilloscope-review.',
-            'Written by /setup for the machine, from .claude/setup/templates/: simulator, card-deploy, cast-addon, new-display.',
+            'Written by /setup for the machine, from .claude/setup/templates/: simulator, card-deploy, cast-addon, integration-deploy, new-display.',
             'When each one loads (its description), and asking for one by name.',
           ],
           fr: [
             'Dans git : setup, new-effect, zilloscope-review.',
-            'Écrits par /setup pour la machine, depuis .claude/setup/templates/ : simulator, card-deploy, cast-addon, new-display.',
+            'Écrits par /setup pour la machine, depuis .claude/setup/templates/ : simulator, card-deploy, cast-addon, integration-deploy, new-display.',
             'Quand chacun se charge (sa description), et en demander un par son nom.',
           ],
         },
@@ -1264,6 +1264,9 @@ export const TOC: TocSection[] = [
           fr: ['build_addon.py et deploy_addon.py : les fichiers changés, les binaires d’abord, config.yaml en dernier.', 'addon_options.py : l’option displays écrite depuis les fichiers des projets, et comparée à celle de l’add-on.'],
         },
       },
+      page('dev/tools/integrations', 'The Home Assistant integrations', 'Les intégrations de Home Assistant',
+        'deploy_integration.py: the changed files copied to custom_components/; ha_api.py restart and integration: restarting Home Assistant, checking the entries and entities.',
+        'deploy_integration.py : les fichiers changés copiés dans custom_components/ ; ha_api.py restart et integration : redémarrer Home Assistant, contrôler les entrées et les entités.'),
       page('dev/tools/new-display', 'A new display', 'Un nouvel afficheur',
         'new_display.py: the skeleton it writes, and the steps that follow.',
         'new_display.py : le squelette qu’il écrit, et les étapes qui suivent.'),

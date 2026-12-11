@@ -12,7 +12,8 @@ d’[ADSB Nearby Aircraft](https://github.com/matthewgall/homeassistant-nearbyai
 
 L’intégration n’est pas dans HACS. Copiez le dossier `custom_components/zilloscope_flights/` de
 `integrations/zilloscope-flights/` dans le dossier `config/custom_components/` de Home Assistant, redémarrez Home
-Assistant, puis **Paramètres → Appareils et services → Ajouter une intégration → Zilloscope Flights**.
+Assistant, puis **Paramètres → Appareils et services → Ajouter une intégration → Zilloscope Flights**. Depuis le
+dépôt, `tools/deploy_integration.py` la copie pour vous : [Les intégrations](/fr/dev/tools/integrations).
 
 ## La configurer
 
