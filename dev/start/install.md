@@ -50,6 +50,7 @@ With `local`, you need:
 | Emscripten (emsdk) | 6.0.6 | the simulator and the mirrors in WebAssembly |
 | Node.js | 22.12 or later | the simulator’s server, the pages, the card |
 | Rust | 1.100.1 (`addon/rust-toolchain.toml`) | the add-on, only if you rebuild it |
+| Python | 3.14, in a venv of its own | the Home Assistant integrations’ tests (`integrations/`) |
 
 The tools’ venv:
 
@@ -60,6 +61,15 @@ python3 -m venv ~/.venvs/zilloscope
 
 then `ZS_PYTHON=~/.venvs/zilloscope/bin/python` in `.env` (otherwise the tools look for `~/esphome/venv`). An emsdk
 placed elsewhere than `~/sdk/emsdk` or `~/emsdk` is given by `EMSDK_DIR`.
+
+The Home Assistant integrations’ tests run in a venv of their own, with the Home Assistant they pin:
+
+```sh
+python3.14 -m venv ~/.cache/zilloscope/venv-ha-test
+~/.cache/zilloscope/venv-ha-test/bin/pip install -r integrations/zilloscope-flights/requirements_test.txt
+```
+
+The tools find it there; elsewhere, `ZS_HA_TEST_PYTHON` in `.env` names its Python.
 
 With `docker`, you need Docker (Docker Desktop on Windows and macOS), then build the image once (several GB, long the
 first time):

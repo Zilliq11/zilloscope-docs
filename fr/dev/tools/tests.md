@@ -19,9 +19,10 @@ Il lance, dans l’ordre :
 | les tests natifs (`tests/*.cpp`), construits dans `build/native/` | le contrôleur, le mode stream, l’E1.31, le canal web et ses fonctions, paint, le mode tiles, le kit de dessin, les assistants, les contrats du socle (`contracts_test.cpp` : le format des valeurs, les glyphes d’un texte, le dessin d’une icône, l’historique des entrées, les transitions, le décodeur d’images, les icônes faites d’images), la robustesse du décodeur d’images (`image_decoder_test.cpp`), les témoins de pixels, le miroir arrivé en route |
 | les contrats du socle en WebAssembly (`contracts_test.cpp` construit par Emscripten dans `build/wasm/`, lancé par Node) | les mêmes vecteurs qu’en natif : le compilateur de l’appareil et celui des miroirs s’accordent |
 | les tests Rust de l’add-on (`cargo test` dans `addon/`), puis `clippy` et `cargo fmt --check` | le relais, son client du canal web, ses messages aux cartes, sa galerie, l’arbitrage ; le cast |
+| les tests des intégrations de Home Assistant (`pytest` dans `integrations/<nom>/`), avec leur propre venv | Zilloscope Flights : ses sources, ses capteurs, sa configuration |
 | les tests web (`npm test` dans `web/`) et la vérification des types (`npm run check`) | la page, la carte, le simulateur |
 
-Une suite qui ne peut pas tourner (pas de `cargo`, pas de `web/node_modules`) est **sautée** et listée à la fin.
+Une suite qui ne peut pas tourner (pas de `cargo`, pas de venv pour les intégrations, pas de `web/node_modules`) est **sautée** et listée à la fin.
 `--strict`, ou la variable `CI`, en fait un échec : c’est ce que lance l’intégration continue. `--sanitize` construit
 les tests natifs avec AddressSanitizer et UndefinedBehaviorSanitizer, dans `build/native-sanitize/`.
 

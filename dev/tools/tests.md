@@ -19,9 +19,10 @@ It runs, in order:
 | the native tests (`tests/*.cpp`), built in `build/native/` | the controller, the stream mode, E1.31, the web channel and its features, paint, the tiles mode, the drawing kit, the assistants, the core’s contracts (`contracts_test.cpp`: the format of values, the glyphs of a text, an icon drawn, the history of the inputs, the transitions, the image decoder, the icons made from images), the image decoder's robustness (`image_decoder_test.cpp`), the pixel witnesses, the late mirror |
 | the core’s contracts in WebAssembly (`contracts_test.cpp` built by Emscripten in `build/wasm/`, run by Node) | the same vectors as natively: the device’s compiler and the mirrors’ agree |
 | the add-on’s Rust tests (`cargo test` in `addon/`), then `clippy` and `cargo fmt --check` | the relay, its web channel client, its messages to the cards, its gallery, the arbitration; the cast |
+| the Home Assistant integrations’ tests (`pytest` in `integrations/<name>/`), with their own venv | Zilloscope Flights: its sources, its sensors, its configuration flow |
 | the web tests (`npm test` in `web/`) and the type check (`npm run check`) | the page, the card, the simulator |
 
-A suite that cannot run (no `cargo`, no `web/node_modules`) is **skipped** and listed at the end. `--strict`, or the
+A suite that cannot run (no `cargo`, no venv for the integrations, no `web/node_modules`) is **skipped** and listed at the end. `--strict`, or the
 `CI` variable, makes that a failure: it is what continuous integration runs. `--sanitize` builds the native tests
 with AddressSanitizer and UndefinedBehaviorSanitizer, in `build/native-sanitize/`.
 
