@@ -599,13 +599,13 @@ export const TOC: TocSection[] = [
           en: [
             'Cloning github.com/docteurzoidberg/zilloscope-sdk.',
             'With Claude Code: /setup, which surveys the machine and prepares the rest (next page).',
-            'By hand: Python 3.10 or later, ESPHome 2026.11.1 in a venv (Python 3.12 or later), Emscripten, Node 22.12 or later, Rust for the add-on; or the repository’s Docker image (ZS_TOOLCHAIN=docker).',
+            'By hand: Python 3.10 or later, ESPHome 2026.11.3 in a venv (Python 3.12 or later), Emscripten, Node 22.12 or later, Rust for the add-on; or the repository’s Docker image (ZS_TOOLCHAIN=docker).',
             '.env from .env.example, readable by your account only: ZS_HA_URL (and ZS_HA_CA), ZS_PC_HOST, the token; doctor.py, what the machine has and what is missing.',
           ],
           fr: [
             'Cloner github.com/docteurzoidberg/zilloscope-sdk.',
             'Avec Claude Code : /setup, qui relève la machine et prépare le reste (page suivante).',
-            'À la main : Python 3.10 ou plus récent, ESPHome 2026.11.1 dans un venv (Python 3.12 ou plus récent), Emscripten, Node 22.12 ou plus récent, Rust pour l’add-on ; ou l’image Docker du dépôt (ZS_TOOLCHAIN=docker).',
+            'À la main : Python 3.10 ou plus récent, ESPHome 2026.11.3 dans un venv (Python 3.12 ou plus récent), Emscripten, Node 22.12 ou plus récent, Rust pour l’add-on ; ou l’image Docker du dépôt (ZS_TOOLCHAIN=docker).',
             '.env depuis .env.example, lisible par votre seul compte : ZS_HA_URL (et ZS_HA_CA), ZS_PC_HOST, le jeton ; doctor.py, ce qu’a la machine et ce qui manque.',
           ],
         },

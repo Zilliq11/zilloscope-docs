@@ -7,11 +7,13 @@ The versions the repository is built and tested with. They hold for the machine 
 
 | Tool | Version | Where it is set |
 |---|---|---|
-| ESPHome | 2026.11.1 (the displays’ YAML asks for 2026.11.0 at least) | `tools/requirements.txt`, pinned in `tools/requirements.lock` |
+| ESPHome | 2026.11.3 (the displays’ YAML asks for 2026.11.0 at least) | `tools/requirements.txt`, pinned in `tools/requirements.lock` |
 | Emscripten (emsdk) | 6.0.6 | `tools/toolchain.versions` |
 | Node | 22.18.0 in the image; 22.12 at least on the machine | `tools/toolchain.versions`, `web/package.json` |
 | Rust | 1.100.1 | `addon/rust-toolchain.toml` |
 | Debian (image) | trixie, by its digest | `tools/toolchain.versions` |
+| Python of the integrations’ tests | 3.14.11 in the image (python-build-standalone 20261211); 3.14.2 at least on the machine | `tools/toolchain.versions` |
+| Home Assistant (integrations’ tests) | 2026.12.2 (`pytest-homeassistant`) | `integrations/zilloscope-flights/requirements_test.txt`, pinned in `requirements_test.lock` |
 | esp-hub75 (Megazillo) | 0.4.0, fork `v0.4.0-fastdraw.1` | `megazillo-waveshare.yaml` |
 
 A version that changes goes through these files, and the Docker image’s tag changes with them

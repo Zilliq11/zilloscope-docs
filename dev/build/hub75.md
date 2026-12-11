@@ -5,7 +5,7 @@ says how, and what is left of it for the effects.
 
 ## The driver
 
-ESPHome’s `hub75` component builds on the **esp-hub75** library. ESPHome 2026.11.1 provides version 0.3.5, whose
+ESPHome’s `hub75` component builds on the **esp-hub75** library. ESPHome 2026.11.3 provides version 0.3.5, whose
 frames can only live in internal RAM. Version 0.4.0 can put them in **PSRAM** (two 96 KB frames in 8 bits, double
 buffered), provided the PSRAM is octal at 80 MHz.
 

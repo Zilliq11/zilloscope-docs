@@ -5,7 +5,7 @@ page dit comment, et ce qu’il en reste pour les effets.
 
 ## Le pilote
 
-Le composant `hub75` d’ESPHome s’appuie sur la bibliothèque **esp-hub75**. ESPHome 2026.11.1 fournit la version 0.3.5,
+Le composant `hub75` d’ESPHome s’appuie sur la bibliothèque **esp-hub75**. ESPHome 2026.11.3 fournit la version 0.3.5,
 dont les images ne peuvent vivre qu’en mémoire interne. La 0.4.0 peut les mettre en **PSRAM** (deux images de 96 Ko en
 8 bits, double tampon), à condition d’une PSRAM octale à 80 MHz.
 

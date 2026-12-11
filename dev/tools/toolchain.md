@@ -36,8 +36,9 @@ python3 tools/toolchain.py run esphome compile projects/megazillo/esphome/device
 ```
 
 **The image’s tag** is a digest of the files it is made from: `docker/toolchain/Dockerfile`,
-`tools/toolchain.versions`, `tools/requirements.lock` and `addon/rust-toolchain.toml`. When one of them changes, the
-tools ask for the new image (`build-image`) instead of building with an old one.
+`tools/toolchain.versions`, `tools/requirements.lock`, `integrations/zilloscope-flights/requirements_test.lock` and
+`addon/rust-toolchain.toml`. When one of them changes, the tools ask for the new image (`build-image`) instead of
+building with an old one.
 
 ## The versions
 
@@ -46,6 +47,8 @@ tools ask for the new image (`build-image`) instead of building with an old one.
 | ESPHome and the Python packages | `tools/requirements.txt`, pinned in `tools/requirements.lock` |
 | Rust | `addon/rust-toolchain.toml` |
 | Emscripten, Node, Debian, rustup | `tools/toolchain.versions` |
+| the Home Assistant integrations’ tests: their Python 3.14 (the image’s comes from python-build-standalone, Debian having 3.13) | `HA_PYTHON` in `tools/toolchain.versions` |
+| the integrations’ tests’ packages | `integrations/zilloscope-flights/requirements_test.txt`, pinned in `requirements_test.lock` next to it |
 
 The same versions hold for the machine and the image: `doctor.py` compares the machine’s.
 

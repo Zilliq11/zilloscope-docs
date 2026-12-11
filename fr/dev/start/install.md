@@ -46,7 +46,7 @@ Avec `local`, il vous faut :
 | Outil | Version | Pour |
 |---|---|---|
 | Python | 3.10 ou plus récent pour les outils, 3.12 ou plus récent pour le venv d’ESPHome | les outils, ESPHome |
-| ESPHome | 2026.11.1, dans un venv avec `tools/requirements.txt` | le firmware, la configuration du simulateur |
+| ESPHome | 2026.11.3, dans un venv avec `tools/requirements.txt` | le firmware, la configuration du simulateur |
 | Emscripten (emsdk) | 6.0.6 | le simulateur et les miroirs en WebAssembly |
 | Node.js | 22.12 ou plus récent | le serveur du simulateur, les pages, la carte |
 | Rust | 1.100.1 (`addon/rust-toolchain.toml`) | l’add-on, seulement si vous le reconstruisez |
@@ -69,7 +69,8 @@ python3.14 -m venv ~/.cache/zilloscope/venv-ha-test
 ~/.cache/zilloscope/venv-ha-test/bin/pip install -r integrations/zilloscope-flights/requirements_test.txt
 ```
 
-Les outils le trouvent là ; ailleurs, `ZS_HA_TEST_PYTHON` dans `.env` donne son Python.
+Les outils le trouvent là ; ailleurs, `ZS_HA_TEST_PYTHON` dans `.env` donne son Python. L’image Docker a déjà ce
+venv, avec son propre Python 3.14.
 
 Avec `docker`, il faut Docker (Docker Desktop sur Windows et macOS), puis construire l’image une fois (plusieurs Go,
 long la première fois) :
