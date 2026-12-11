@@ -174,7 +174,7 @@ n’est jamais trouvée et rien n’est dessiné.
 **Icônes téléchargées.** Une icône peut aussi venir d’une adresse plutôt que du firmware : `source: url`, pour une
 icône ou pour toutes celles de l’afficheur (`zilloscope: icons: source: url`). L’appareil la télécharge (ESP32, http ou
 https), et chaque miroir aussi (la page du simulateur par son serveur, la carte depuis le navigateur) : le même fichier
-décodé par le même code, donc les mêmes pixels que l’icône compilée (un GIF ou un PNG, mis à la taille de la vue s’il
+décodé par le même code, donc les mêmes pixels que l’icône compilée (un GIF, un PNG ou un JPEG de base, mis à la taille de la vue s’il
 ne l’est pas : le journal de l’appareil et du simulateur avertit alors, `a 32 x 32 image, resized to 48 x 48`, car une
 icône redimensionnée perd la netteté de ses pixels). Elle est récupérée au démarrage, quand on entre dans son mode, et quand le `reload_entity_id` du mode
 change (un `input_text`, un `input_button` d’automatisation…) ; un serveur qui envoie un ETag répond aux demandes

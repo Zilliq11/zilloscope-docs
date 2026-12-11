@@ -173,7 +173,7 @@ on the display without its page (`zilloscope_web:`). The page's `storage:` (for 
 **Downloaded icons.** An icon can also come from an address instead of the firmware: `source: url`, for one icon or
 for every icon of the display (`zilloscope: icons: source: url`). The device downloads it (ESP32, http or https), and
 so does each mirror (the simulator's page through its server, the card from the browser): the same file decoded by the
-same code, so the same pixels as the compiled icon (a GIF or a PNG, resized to the view's size when it is not: the
+same code, so the same pixels as the compiled icon (a GIF, a PNG or a baseline JPEG, resized to the view's size when it is not: the
 log of the device and of the simulator then warns, `a 32 x 32 image, resized to 48 x 48`, as a resized icon loses its
 sharp pixels). It is
 fetched at the start, when its mode is entered, and when the mode's `reload_entity_id` changes (an `input_text`, an
