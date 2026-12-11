@@ -42,6 +42,8 @@ illustrations:
   # Views of the modes
   views/clock: { view: clock }
   views/weather: { view: weather }
+  # The media mode's view, with the players of the simulator.json's inputs (a track, a radio)
+  views/media: { view: media }
   # Backgrounds of the home page: long seamless loops (`loop`: seconds faded into the start)
   home/aurora: { effect_type: aurora, seconds: 12, loop: 2 }
   home/matrix: { effect_type: matrix, seconds: 12, loop: 2 }

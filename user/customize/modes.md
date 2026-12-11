@@ -109,6 +109,41 @@ Home Assistant can show one item and stop the rotation: the **Current Item** sen
 Every option: [the YAML reference](/dev/reference/yaml#the-tiles-mode). New icons are drawn in the set's style
 (`tools/icons/`).
 
+## Media
+
+The `zilloscope_mode_media` mode shows what Home Assistant's media players play: the title, the artist, the album,
+the state (playing, paused, loading) and the progress, and the volume for 2 seconds when it changes. Megazillo has it
+(view `megazillo_media`): the cover's place on the left (a note for now), the texts on the right, a long title
+scrolling, then the elapsed time, the bar and the duration; a radio, which has no duration, shows a small equaliser.
+
+![Megazillo's media view](/media/megazillo/views/media.webp)
+
+```yaml
+  - platform: zilloscope_mode_media
+    name: media
+    view: megazillo_media
+    players:
+      - entity_id: media_player.megazillo_ma
+        name: Music Assistant
+      - entity_id: media_player.megazillo
+        name: Cast
+```
+
+| Setting | Role |
+|---|---|
+| `players` | the media players shown, 8 at most: those that play are shown in turn, each for its `dwell`; when none plays, those paused; none paused either, the "nothing playing" screen |
+| `name` | the player's name on the screen, and the one Home Assistant chooses it by; without it, the screen shows its name in Home Assistant |
+| `show_volume` | the volume for 2 seconds when it changes (`true`) |
+| `dwell`, `transition` | each player's time on screen (`8s`) when several play, and how the next one comes |
+| `view: { type: megazillo_media, clock: true }` | Megazillo: the time on the "nothing playing" screen |
+
+The progress is computed by the display from what Home Assistant publishes (`media_position`, and when it was read):
+it moves by whole seconds, and a player that publishes no position shows `-:--`. Home Assistant chooses a player as
+it chooses an item ([Services](../home-assistant/services#items)). The mode does not come on by itself when music
+starts: an automation does it ([Automations](../home-assistant/automations#when-music-plays)).
+
+Every option: [the YAML reference](/dev/reference/yaml#the-media-mode).
+
 ## Effects
 
 The `zilloscope_mode_effects` mode shows the list of effects: see [Effects](./effects).

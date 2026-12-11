@@ -15,7 +15,7 @@ par `esphome.` et par le nom ESPHome de l’afficheur : sur Megazillo, `esphome.
 | `notify_timed` | `type`, `content`, `timeout` | affiche une notification pendant `timeout` secondes |
 | `start_stream` | — | garde le mode `stream` |
 | `stop_stream` | — | quitte le mode `stream` |
-| `item` | `name` | montre l’élément nommé d’un mode montré élément par élément (le mode `tiles`), dans son mode |
+| `item` | `name` | montre l’élément nommé d’un mode montré élément par élément (le mode `tiles`, les lecteurs du mode `media`), dans son mode |
 | `item_next`, `item_prev` | — | montre l’élément suivant ou précédent |
 | `item_rotation` | `on` | la rotation des éléments en marche, ou arrêtée : l’élément montré reste |
 
@@ -58,7 +58,8 @@ Les noms des effets de Megazillo sont dans [Au quotidien](../start/everyday-use#
 
 ## Les éléments
 
-Le mode `tiles` montre ses éléments à tour de rôle ([Les modes](../customize/modes#tiles)). Home Assistant peut en
+Le mode `tiles` montre ses éléments à tour de rôle ([Les modes](../customize/modes#tiles)), le mode `media` ses
+lecteurs ([Les modes](../customize/modes#les-medias)), par leur `name`. Home Assistant peut en
 choisir un, et arrêter la rotation :
 
 ```yaml

@@ -74,6 +74,37 @@ actions:
 
 ![La vue météo de Megazillo](/media/megazillo/views/weather.webp)
 
+## Quand la musique joue
+
+Le mode `media` tant qu’un lecteur joue, puis retour à l’horloge quand plus rien n’a joué depuis une minute.
+L’afficheur ne change pas de mode seul ([Modes](../customize/modes#les-medias)) : cette automatisation choisit quand.
+
+```yaml
+alias: Music on Megazillo
+triggers:
+  - trigger: state
+    entity_id: [media_player.megazillo_ma, media_player.megazillo]
+    to: playing
+    id: media
+  - trigger: state
+    entity_id: [media_player.megazillo_ma, media_player.megazillo]
+    from: playing
+    for: "00:01:00"
+    id: clock
+conditions:
+  # back to the clock only when no player plays any more
+  - condition: template
+    value_template: >-
+      {{ trigger.id == 'media' or
+         not is_state('media_player.megazillo_ma', 'playing') and not is_state('media_player.megazillo', 'playing') }}
+actions:
+  - action: esphome.megazillo_mode
+    data:
+      name: "{{ trigger.id }}"
+```
+
+![La vue média de Megazillo](/media/megazillo/views/media.webp)
+
 ## Un effet le soir
 
 Au coucher du soleil, l’effet `sunset` et une luminosité plus douce.

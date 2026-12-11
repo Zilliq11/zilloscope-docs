@@ -14,7 +14,7 @@ A display offers 15 services to Home Assistant, the same on every Zilloscope dis
 | `notify_timed` | `type`, `content`, `timeout` | shows a notification for `timeout` seconds |
 | `start_stream` | — | holds the `stream` mode |
 | `stop_stream` | — | leaves the `stream` mode |
-| `item` | `name` | shows the named item of a mode shown item by item (the `tiles` mode), in its mode |
+| `item` | `name` | shows the named item of a mode shown item by item (the `tiles` mode, the `media` mode's players), in its mode |
 | `item_next`, `item_prev` | — | shows the next or the previous item |
 | `item_rotation` | `on` | the items' rotation on, or off: the item shown stays |
 
@@ -57,7 +57,8 @@ Megazillo's effect names are in [Everyday use](../start/everyday-use#effects).
 
 ## Items
 
-The `tiles` mode shows its items in turn ([Modes](../customize/modes#tiles)). Home Assistant can choose one, and stop
+The `tiles` mode shows its items in turn ([Modes](../customize/modes#tiles)), the `media` mode its players
+([Modes](../customize/modes#media)), by their `name`. Home Assistant can choose one, and stop
 the rotation:
 
 ```yaml

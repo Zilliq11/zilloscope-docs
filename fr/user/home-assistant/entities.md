@@ -111,8 +111,8 @@ de son haut-parleur (musique, annonces, synthèse vocale : voir [Les sons](../ca
 
 ## L’élément
 
-**Current Item** donne l’élément que montre le mode `tiles` (son `name`, ou son `label` : `YouTube`), vide dans un
-autre mode ; il change à chaque élément. **Item Rotation** arrête la rotation (l’élément montré reste) ou la remet ;
+**Current Item** donne l’élément que montre le mode `tiles` (son `name`, ou son `label` : `YouTube`), ou le lecteur
+du mode `media` (son `name`), vide dans un autre mode ; il change à chaque élément. **Item Rotation** arrête la rotation (l’élément montré reste) ou la remet ;
 **Next Item** et **Previous Item** montrent l’élément suivant ou précédent. Ce sont les
 [services des éléments](./services#les-elements).
 

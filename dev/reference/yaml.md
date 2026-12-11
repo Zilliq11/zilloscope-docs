@@ -242,8 +242,9 @@ zilloscope_mode:
 ```
 
 The progress is computed at each step without state, from `media_position`, `media_position_updated_at` and
-`media_duration`: the device, the simulator and the mirrors show the same second at the same step. No project has a
-`media` view yet; the test display (`tests/esphome/devices/testbed.yaml`) has `test_media`.
+`media_duration`: the device, the simulator and the mirrors show the same second at the same step. Megazillo's view is
+`megazillo_media` (option `clock`: the time on the "nothing playing" screen); the test display
+(`tests/esphome/devices/testbed.yaml`) has `test_media`.
 
 ## `zilloscope_effects:`
 

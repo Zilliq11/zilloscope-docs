@@ -110,6 +110,43 @@ Home Assistant peut montrer un élément et arrêter la rotation : le capteur **
 Toutes les options : [la référence du YAML](/fr/dev/reference/yaml#le-mode-tiles). Les nouvelles icônes se dessinent
 dans le style de la série (`tools/icons/`).
 
+## Les médias
+
+Le mode `zilloscope_mode_media` montre ce que jouent les lecteurs multimédias de Home Assistant : le titre, l’artiste,
+l’album, l’état (en lecture, en pause, en chargement) et la progression, et le volume pendant 2 secondes quand il
+change. Megazillo l’a (vue `megazillo_media`) : la place de la pochette à gauche (une note pour l’instant), les textes
+à droite, un titre long qui défile, puis le temps écoulé, la barre et la durée ; une radio, qui n’a pas de durée,
+montre un petit égaliseur.
+
+![La vue média de Megazillo](/media/megazillo/views/media.webp)
+
+```yaml
+  - platform: zilloscope_mode_media
+    name: media
+    view: megazillo_media
+    players:
+      - entity_id: media_player.megazillo_ma
+        name: Music Assistant
+      - entity_id: media_player.megazillo
+        name: Cast
+```
+
+| Réglage | Rôle |
+|---|---|
+| `players` | les lecteurs montrés, 8 au plus : ceux qui jouent sont montrés à tour de rôle, chacun pendant son `dwell` ; quand aucun ne joue, ceux en pause ; aucun en pause non plus, l’écran « rien en lecture » |
+| `name` | le nom du lecteur à l’écran, et celui par lequel Home Assistant le choisit ; sans lui, l’écran montre son nom dans Home Assistant |
+| `show_volume` | le volume pendant 2 secondes quand il change (`true`) |
+| `dwell`, `transition` | le temps de chaque lecteur à l’écran (`8s`) quand plusieurs jouent, et la façon dont le suivant arrive |
+| `view: { type: megazillo_media, clock: true }` | Megazillo : l’heure sur l’écran « rien en lecture » |
+
+La progression est calculée par l’afficheur d’après ce que publie Home Assistant (`media_position`, et l’heure où elle
+a été lue) : elle avance par secondes entières, et un lecteur qui ne publie pas de position montre `-:--`. Home
+Assistant choisit un lecteur comme il choisit un élément ([Services](../home-assistant/services#les-elements)). Le
+mode ne vient pas seul quand la musique démarre : une automatisation s’en charge
+([Automatisations](../home-assistant/automations#quand-la-musique-joue)).
+
+Toutes les options : [la référence YAML](/fr/dev/reference/yaml#le-mode-media).
+
 ## Les effets
 
 Le mode `zilloscope_mode_effects` montre la liste des effets : voir [Les effets](./effects).

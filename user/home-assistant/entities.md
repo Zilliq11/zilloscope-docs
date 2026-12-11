@@ -109,7 +109,8 @@ speaker (music, announcements, text-to-speech: see [Sounds](../capabilities/spea
 
 ## The item
 
-**Current Item** gives the item the `tiles` mode shows (its `name`, or its `label`: `YouTube`), empty in another mode;
+**Current Item** gives the item the `tiles` mode shows (its `name`, or its `label`: `YouTube`), or the `media` mode's
+player (its `name`), empty in another mode;
 it changes with each item. **Item Rotation** turns the rotation off (the item shown stays) or on again; **Next Item**
 and **Previous Item** show the next or the previous one. These are the [item services](./services#items).
 

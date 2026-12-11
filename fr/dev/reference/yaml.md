@@ -245,8 +245,9 @@ zilloscope_mode:
 ```
 
 La progression est calculée à chaque pas, sans état, d’après `media_position`, `media_position_updated_at` et
-`media_duration` : l’appareil, le simulateur et les miroirs montrent la même seconde au même pas. Aucun projet n’a
-encore de vue `media` ; l’afficheur d’essai (`tests/esphome/devices/testbed.yaml`) a `test_media`.
+`media_duration` : l’appareil, le simulateur et les miroirs montrent la même seconde au même pas. La vue de Megazillo est
+`megazillo_media` (option `clock` : l’heure sur l’écran « rien en lecture ») ; l’afficheur d’essai
+(`tests/esphome/devices/testbed.yaml`) a `test_media`.
 
 ## `zilloscope_effects:`
 
