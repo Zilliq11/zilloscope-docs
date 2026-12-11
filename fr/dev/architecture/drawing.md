@@ -23,7 +23,8 @@ Trois composants du socle servent à dessiner.
 | `text(x, y, font, text, color, scale, align)` | un texte, en UTF-8, aligné à gauche, au centre ou à droite |
 | `data()` | les octets bruts (3 par pixel), pour écrire sans appel par pixel |
 
-`text_width(font, text, scale)` donne la largeur d’un texte telle que `text` le dessine.
+`text_width(font, text, scale)` donne la largeur d’un texte telle que `text` le dessine. `draw_rows(canvas, rows, x, y,
+color, scale)` dessine une petite image écrite en lignes de caractères, `#` allumé (une icône, une note, un haut-parleur).
 
 ## Les couleurs
 
@@ -36,6 +37,10 @@ Trois composants du socle servent à dessiner.
 `below(n)` (de 0 à n exclu), `range(bas, haut)` (bornes comprises). Chaque scène reçoit le sien
 ([Pas et déterminisme](/fr/dev/architecture/steps-and-determinism)).
 
+Les hachages, pour ce qui se tire d’un nombre plutôt que d’un générateur (le cycle d’une particule, la couleur d’un
+titre) : `zilloscope/hash.h` a `fnv1a`, `mix32` (le finaliseur de MurmurHash3) et `lowbias32`, les mêmes 32 bits
+partout.
+
 ## Le kit `fx`
 
 `zilloscope_fx/fx.h`, repris du laboratoire d’animations de Megazillo pour que ses animations se portent ligne à ligne :
@@ -47,6 +52,8 @@ Trois composants du socle servent à dessiner.
 | `fx::wave(a)` | la table lue entre ses pas |
 | `fx::sin_phase(phase, période)`, `cos_phase` | le sinus d’une fraction de tour, exact quelle que soit la durée écoulée |
 | `fx::tmul`, `fx::round_js`, `fx::below`, `fx::rangef` | les calculs du laboratoire, à l’identique |
+| `fx::smoothstep(t)`, `smoothstep(a, b, v)` | le pas lissé 3t² − 2t³, de t ou de v entre a et b |
+| `fx::table_phase(now, rate)` | un angle sur la table tournant de `rate` millièmes de pas par seconde, exact quelle que soit la durée |
 | `fx::gradient` | une table de couleurs depuis des arrêts |
 | `fx::make_sprite`, `make_palette` | des sprites écrits en lignes de texte, et leurs variantes de couleurs |
 | `fx::Fb` | le canevas avec les aides du laboratoire : `set`, `add` (saturé), `max`, lignes, cercles, sprites, texte 5 × 7 |

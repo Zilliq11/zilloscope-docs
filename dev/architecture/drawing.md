@@ -23,7 +23,8 @@ of the core serve to draw.
 | `text(x, y, font, text, color, scale, align)` | a text, in UTF-8, aligned left, centre or right |
 | `data()` | the raw bytes (3 per pixel), to write without a call per pixel |
 
-`text_width(font, text, scale)` gives a text’s width as `text` draws it.
+`text_width(font, text, scale)` gives a text’s width as `text` draws it. `draw_rows(canvas, rows, x, y, color, scale)`
+draws a small picture written as rows of characters, `#` lit (an icon, a note, a speaker).
 
 ## The colours
 
@@ -36,6 +37,9 @@ of the core serve to draw.
 `below(n)` (0 to n excluded), `range(low, high)` (bounds included). Each scene gets its own
 ([Steps and determinism](/dev/architecture/steps-and-determinism)).
 
+Hashes, for what is drawn from a number rather than from a generator (a particle's cycle, a title's colour):
+`zilloscope/hash.h` has `fnv1a`, `mix32` (MurmurHash3's finalizer) and `lowbias32`, the same 32 bits everywhere.
+
 ## The `fx` kit
 
 `zilloscope_fx/fx.h`, taken from Megazillo’s animation lab so that its animations port line by line:
@@ -47,6 +51,8 @@ of the core serve to draw.
 | `fx::wave(a)` | the table read between its steps |
 | `fx::sin_phase(phase, period)`, `cos_phase` | the sine of a fraction of a turn, exact however long the time elapsed |
 | `fx::tmul`, `fx::round_js`, `fx::below`, `fx::rangef` | the lab’s computations, identical |
+| `fx::smoothstep(t)`, `smoothstep(a, b, v)` | the smooth step 3t² − 2t³, of t or of v between a and b |
+| `fx::table_phase(now, rate)` | an angle on the table turning at `rate` thousandths of a step per second, exact however long the time |
 | `fx::gradient` | a colour table from stops |
 | `fx::make_sprite`, `make_palette` | sprites written as lines of text, and their colour variants |
 | `fx::Fb` | the canvas with the lab’s helpers: `set`, `add` (saturated), `max`, lines, circles, sprites, 5 × 7 text |
