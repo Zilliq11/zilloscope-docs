@@ -46,7 +46,7 @@ The core’s block, in the shared YAML.
 | `notification_text`, `notification_type`, `notification_button` | `text`, `select`, `button` | a notification sent from Home Assistant; all three, or none |
 | `mode_next_button`, `mode_prev_button` | `button` | the next, previous mode |
 | `next_effect_button`, `previous_effect_button` | `button` | the next, previous effect |
-| `item_sensor` | `text_sensor` | the item a mode shown item by item (`tiles`) shows, empty in another mode |
+| `item_sensor` | `text_sensor` | the item a mode shown item by item (`tiles`, `media`) shows, empty in another mode |
 | `item_next_button`, `item_prev_button` | `button` | the next, previous item |
 | `item_rotation_switch` | `switch` | the items' rotation; off, the item shown stays; kept across restarts |
 
@@ -113,6 +113,7 @@ A list of modes, one platform each. All have `name` (required, seen by Home Assi
 | `zilloscope_mode_effects` | none |
 | `zilloscope_mode_paint` | none; needs `zilloscope_paint:` |
 | `zilloscope_mode_tiles` | `view` (required): a `tiles` view; `items` (required): the values shown in turn (below); `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`), `reload_entity_id`: an entity whose change fetches the downloaded icons again |
+| `zilloscope_mode_media` | `view` (required): a `media` view; `players` (required, 1 to 8): the media players shown (below); `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_volume` (`true`), `cover` (`false`, the only value for now) |
 
 A view with options is written `view: { type: zillominee_clock, style: analog }`.
 
@@ -219,6 +220,30 @@ zilloscope_mode:
       - entity_id: sensor.my_channel_views
         icon: { name: my_logo, source: storage }              # sent from the page under "my_logo"
 ```
+
+### The media mode
+
+What Home Assistant's media players play: title, artist, album, state, progress, and the volume for 2 s when it
+changes (`show_volume`). The players that play (or buffer) are shown in turn, each for its `dwell`; when none plays,
+those paused; none paused either, the view's "nothing playing" screen. A player chosen from Home Assistant (the item
+service, by its `name`, else its entity id) that plays nothing shows that screen too.
+
+```yaml
+zilloscope_mode:
+  - platform: zilloscope_mode_media
+    name: media
+    view: megazillo_media
+    dwell: 10s
+    players:
+      - entity_id: media_player.living_room
+      - entity_id: media_player.everywhere
+        name: Everywhere        # shown, and chosen from Home Assistant by it; else its friendly_name is shown
+        dwell: 12s              # a player may have its own dwell and transition
+```
+
+The progress is computed at each step without state, from `media_position`, `media_position_updated_at` and
+`media_duration`: the device, the simulator and the mirrors show the same second at the same step. No project has a
+`media` view yet; the test display (`tests/esphome/devices/testbed.yaml`) has `test_media`.
 
 ## `zilloscope_effects:`
 

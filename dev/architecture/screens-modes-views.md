@@ -87,7 +87,8 @@ uses it.
 **What a view declares.** A view may declare what it can draw (`register_view(..., traits={...})`), for its mode
 platform to refuse the rest at `esphome config`. The `tiles` mode's views declare their icon size, the rows of an item
 they show, their styles, their change animations and how long these last. The `tiles` mode draws one item at a time
-through its view. What every mode shown item by item shares is the core's (`zilloscope/item_rotation.h`, its YAML
+through its view; the `media` mode one media player at a time (`MediaView`: `render` for a player, `render_idle` for
+the "nothing playing" screen), its progress computed at each step (`zilloscope_mode_media/media_position.h`). What every mode shown item by item shares is the core's (`zilloscope/item_rotation.h`, its YAML
 options in `item_rotation.py`): the rotation (each item for its dwell, in turn, from the epoch, among those the mode can
 show), Home Assistant's choice (the item service, Current Item, next and previous, Item Rotation) and the transition
 from one item to the next (`zilloscope_gfx/transition.h`), the same for every project: both items drawn on their

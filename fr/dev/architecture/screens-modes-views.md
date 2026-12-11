@@ -88,7 +88,9 @@ chaque projet qui l’utilise.
 **Ce qu’une vue déclare.** Une vue peut déclarer ce qu’elle sait dessiner (`register_view(..., traits={...})`), pour
 que sa plateforme de mode refuse le reste à `esphome config`. Les vues du mode `tiles` déclarent la taille de leurs
 icônes, les lignes d’un élément qu’elles montrent, leurs styles, leurs animations de changement et leur durée. Le mode
-`tiles` dessine un élément à la fois par sa vue. Ce que partagent tous les modes montrés élément par élément est au
+`tiles` dessine un élément à la fois par sa vue ; le mode `media` un lecteur multimédia à la fois (`MediaView` :
+`render` pour un lecteur, `render_idle` pour l’écran « rien en lecture »), sa progression calculée à chaque pas
+(`zilloscope_mode_media/media_position.h`). Ce que partagent tous les modes montrés élément par élément est au
 socle (`zilloscope/item_rotation.h`, ses options YAML dans `item_rotation.py`) : la rotation (chaque élément pendant
 sa durée, à tour de rôle, depuis l’époque, parmi ceux que le mode peut montrer), le choix de Home Assistant (le
 service item, Current Item, suivant et précédent, Item Rotation) et la transition d’un élément au suivant

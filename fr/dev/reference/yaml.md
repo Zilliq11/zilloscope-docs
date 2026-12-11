@@ -46,7 +46,7 @@ Le bloc du socle, dans le YAML partagé.
 | `notification_text`, `notification_type`, `notification_button` | `text`, `select`, `button` | une notification envoyée depuis Home Assistant ; les trois ensemble, ou aucun |
 | `mode_next_button`, `mode_prev_button` | `button` | le mode suivant, précédent |
 | `next_effect_button`, `previous_effect_button` | `button` | l’effet suivant, précédent |
-| `item_sensor` | `text_sensor` | l’élément que montre un mode montré élément par élément (`tiles`), vide dans un autre mode |
+| `item_sensor` | `text_sensor` | l’élément que montre un mode montré élément par élément (`tiles`, `media`), vide dans un autre mode |
 | `item_next_button`, `item_prev_button` | `button` | l’élément suivant, précédent |
 | `item_rotation_switch` | `switch` | la rotation des éléments ; arrêtée, l’élément montré reste ; gardée d’un redémarrage à l’autre |
 
@@ -113,6 +113,7 @@ chiffres et `_`, 24 au plus ; ni `stream` ni `none`).
 | `zilloscope_mode_effects` | aucune |
 | `zilloscope_mode_paint` | aucune ; demande `zilloscope_paint:` |
 | `zilloscope_mode_tiles` | `view` (requis) : une vue `tiles` ; `items` (requis) : les valeurs montrées à tour de rôle (plus bas) ; `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`), `reload_entity_id` : une entité dont le changement fait retélécharger les icônes |
+| `zilloscope_mode_media` | `view` (requis) : une vue `media` ; `players` (requis, 1 à 8) : les lecteurs montrés (plus bas) ; `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_volume` (`true`), `cover` (`false`, seule valeur pour l’instant) |
 
 Une vue avec des options s’écrit `view: { type: zillominee_clock, style: analog }`.
 
@@ -221,6 +222,31 @@ zilloscope_mode:
       - entity_id: sensor.my_channel_views
         icon: { name: my_logo, source: storage }              # sent from the page under "my_logo"
 ```
+
+### Le mode media
+
+Ce que jouent les lecteurs multimédias de Home Assistant : titre, artiste, album, état, progression, et le volume
+pendant 2 s quand il change (`show_volume`). Les lecteurs qui jouent (ou chargent) sont montrés à tour de rôle,
+chacun pendant son `dwell` ; quand aucun ne joue, ceux en pause ; aucun en pause non plus, l’écran « rien en lecture »
+de la vue. Un lecteur choisi depuis Home Assistant (le service item, par son `name`, sinon son identifiant d’entité)
+qui ne joue rien montre aussi cet écran.
+
+```yaml
+zilloscope_mode:
+  - platform: zilloscope_mode_media
+    name: media
+    view: megazillo_media
+    dwell: 10s
+    players:
+      - entity_id: media_player.living_room
+      - entity_id: media_player.everywhere
+        name: Everywhere        # shown, and chosen from Home Assistant by it; else its friendly_name is shown
+        dwell: 12s              # a player may have its own dwell and transition
+```
+
+La progression est calculée à chaque pas, sans état, d’après `media_position`, `media_position_updated_at` et
+`media_duration` : l’appareil, le simulateur et les miroirs montrent la même seconde au même pas. Aucun projet n’a
+encore de vue `media` ; l’afficheur d’essai (`tests/esphome/devices/testbed.yaml`) a `test_media`.
 
 ## `zilloscope_effects:`
 
