@@ -72,4 +72,7 @@ In `web/simulator/.state/<project>/`, from one restart to the next:
 | the pid and the log | at the folder’s root |
 
 `ZS_WEB_STORAGE` gives the image storage another size, `ZS_STORAGE_DIR` another folder, `ZS_SD_STORAGE` the size of
-the simulated SD card.
+the simulated SD card. `ZS_HA_URL` (or `homeassistant_url` in the `simulator.json`) is Home Assistant's address for the
+pictures it serves (a media player's cover, `cover: true`); without it, the simulator takes the address its API
+client "Home Assistant" connects from, as the device does: give it in a container, where that address is the
+container network's.

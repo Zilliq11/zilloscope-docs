@@ -90,7 +90,11 @@ que sa plateforme de mode refuse le reste à `esphome config`. Les vues du mode 
 icônes, les lignes d’un élément qu’elles montrent, leurs styles, leurs animations de changement et leur durée. Le mode
 `tiles` dessine un élément à la fois par sa vue ; le mode `media` un lecteur multimédia à la fois (`MediaView` :
 `render` pour un lecteur, `render_idle` pour l’écran « rien en lecture »), sa progression calculée à chaque pas
-(`zilloscope_mode_media/media_position.h`). Ce que partagent tous les modes montrés élément par élément est au
+(`zilloscope_mode_media/media_position.h`), et avec `cover: true` la pochette de chaque lecteur à la taille que demande
+la vue (`cover_size()`), donnée dans `MediaItem::cover` (une `Picture`, `zilloscope_gfx/picture.h`, dessinée par
+`draw_picture`). Un mode demande ces images à chaque pas (`Mode::pictures`, leurs adresses tirées de ses entrées) ; le
+socle les télécharge comme les icônes (`zilloscope/remote_icons.h`), sur l’appareil et dans chaque miroir, et le mode
+les trouve dans `ModeContext::images`. Ce que partagent tous les modes montrés élément par élément est au
 socle (`zilloscope/item_rotation.h`, ses options YAML dans `item_rotation.py`) : la rotation (chaque élément pendant
 sa durée, à tour de rôle, depuis l’époque, parmi ceux que le mode peut montrer), le choix de Home Assistant (le
 service item, Current Item, suivant et précédent, Item Rotation) et la transition d’un élément au suivant

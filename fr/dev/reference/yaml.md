@@ -32,6 +32,7 @@ Le bloc du socle, dans le YAML partagé.
 | `effect_timing` | `false` | une construction de mesure : le temps de dessin dans le journal, toutes les 10 s ; l’appareil seul, hors de l’empreinte |
 | `icons_dir` | `../../assets/icons` | le dossier des icônes que nomment les types, depuis le dossier du YAML : le `assets/icons/` du projet |
 | `icons` | `source: compiled` | d’où vient une icône quand son option ne le dit pas : `source` `compiled` (depuis `icons_dir`, compilée dans le firmware et les miroirs), `url` (téléchargée), `storage` ou `sd` (gardée sur l’afficheur, envoyée depuis sa page), [plus bas](#le-mode-tiles) ; `base_url` : l’adresse des fichiers des icônes téléchargées |
+| `homeassistant_url` | | l’adresse de Home Assistant pour une image qu’il sert (la pochette d’un lecteur) : par défaut `http://<l’adresse d’où se connecte Home Assistant>:8123` ; à donner en HTTPS, sur un autre port ou derrière un proxy |
 
 **Les entités du socle**, chacune par son option (un bloc d’entité ESPHome : `name`, `icon`…) :
 
@@ -113,7 +114,7 @@ chiffres et `_`, 24 au plus ; ni `stream` ni `none`).
 | `zilloscope_mode_effects` | aucune |
 | `zilloscope_mode_paint` | aucune ; demande `zilloscope_paint:` |
 | `zilloscope_mode_tiles` | `view` (requis) : une vue `tiles` ; `items` (requis) : les valeurs montrées à tour de rôle (plus bas) ; `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`), `reload_entity_id` : une entité dont le changement fait retélécharger les icônes |
-| `zilloscope_mode_media` | `view` (requis) : une vue `media` ; `players` (requis, 1 à 8) : les lecteurs montrés (plus bas) ; `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_volume` (`true`), `cover` (`false`, seule valeur pour l’instant) |
+| `zilloscope_mode_media` | `view` (requis) : une vue `media` ; `players` (requis, 1 à 8) : les lecteurs montrés (plus bas) ; `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_volume` (`true`), `cover` (`false` : `true` télécharge la pochette de chaque lecteur, `entity_picture`, à la taille de la vue ; une vue qui n’en dessine pas l’ignore) |
 
 Une vue avec des options s’écrit `view: { type: zillominee_clock, style: analog }`.
 

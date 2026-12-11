@@ -72,4 +72,7 @@ Dans `web/simulator/.state/<projet>/`, d’un redémarrage à l’autre :
 | le pid et le journal | à la racine du dossier |
 
 `ZS_WEB_STORAGE` donne une autre taille au stockage des images, `ZS_STORAGE_DIR` un autre dossier, `ZS_SD_STORAGE` la
-taille de la carte SD simulée.
+taille de la carte SD simulée. `ZS_HA_URL` (ou `homeassistant_url` dans le `simulator.json`) est l’adresse de Home
+Assistant pour les images qu’il sert (la pochette d’un lecteur, `cover: true`) ; sans elle, le simulateur prend
+l’adresse d’où se connecte son client d’API « Home Assistant », comme l’appareil : à donner dans un conteneur, où cette
+adresse est celle du réseau du conteneur.

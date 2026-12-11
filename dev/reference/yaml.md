@@ -32,6 +32,7 @@ The core’s block, in the shared YAML.
 | `effect_timing` | `false` | a measurement build: the render time in the log, every 10 s; the device only, outside the fingerprint |
 | `icons_dir` | `../../assets/icons` | the folder of the icons the types name, from the YAML’s folder: the project’s `assets/icons/` |
 | `icons` | `source: compiled` | where an icon comes from when its option does not say: `source` `compiled` (from `icons_dir`, built into the firmware and the mirrors), `url` (downloaded), `storage` or `sd` (kept on the display, sent from its page), [below](#the-tiles-mode); `base_url`: the address of the downloaded icons' files |
+| `homeassistant_url` | | Home Assistant's address for a picture it serves (a media player's cover): by default `http://<the address Home Assistant connects from>:8123`; give it for HTTPS, another port or a proxy |
 
 **The core’s entities**, each by its option (an ESPHome entity block: `name`, `icon`…):
 
@@ -113,7 +114,7 @@ A list of modes, one platform each. All have `name` (required, seen by Home Assi
 | `zilloscope_mode_effects` | none |
 | `zilloscope_mode_paint` | none; needs `zilloscope_paint:` |
 | `zilloscope_mode_tiles` | `view` (required): a `tiles` view; `items` (required): the values shown in turn (below); `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`), `reload_entity_id`: an entity whose change fetches the downloaded icons again |
-| `zilloscope_mode_media` | `view` (required): a `media` view; `players` (required, 1 to 8): the media players shown (below); `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_volume` (`true`), `cover` (`false`, the only value for now) |
+| `zilloscope_mode_media` | `view` (required): a `media` view; `players` (required, 1 to 8): the media players shown (below); `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_volume` (`true`), `cover` (`false`: `true` downloads each player's cover, `entity_picture`, at the view's size; a view that draws none ignores it) |
 
 A view with options is written `view: { type: zillominee_clock, style: analog }`.
 
