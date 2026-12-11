@@ -131,10 +131,10 @@ zilloscope_mode:
     items:
       - label: YouTube                        # one row: its options at the item's level
         entity_id: sensor.my_channel_views
-        icon: youtube_views                   # assets/icons/youtube_views_<the view's size>.gif
+        icon: youtube_views_48.gif            # its file in assets/icons/, at the view's size
         format: { compact: true, decimals: 2, locale: fr }
       - label: Claude
-        icon: claude_usage
+        icon: claude_usage_48.gif
         show_if: { entity_id: binary_sensor.claude_active, state: "on" }
         rows:
           - label: Session
@@ -148,7 +148,7 @@ zilloscope_mode:
 
 | Option | Where | Role |
 |---|---|---|
-| `label`, `icon` | item | its title; its icon by name, at the view's size, from the display's `icons_dir`; or `{ name, source, file }`: `source` `compiled`, `url`, `storage` or `sd`; `file` the file under `base_url` or a whole address (`<name>_<size>.gif` by default), or the name it is kept under on the display (the icon's name by default) |
+| `label`, `icon` | item | its title; its icon by the name of its file in the display's `icons_dir` (`youtube_views_48.gif`, a GIF or a PNG at the view's size); or `{ name, source, file }`: `source` `compiled`, `url`, `storage` or `sd`; `name` the name of its file (`compiled`: in `icons_dir`; `url`: under `base_url`), or for `storage` and `sd` the name it was sent under from the display's page, without an extension; `file` the address to fetch instead (a whole one, or a file under `base_url`), or the name it is kept under on the display |
 | `name` | item | the name Home Assistant chooses it by (the `item` service, the `item_sensor`); its `label` by default, then `item <n>`; one per item |
 | `dwell`, `transition` | item | its own time on screen; the transition that brings it (`cut`, `slide_left`, `slide_up`, `fade`, `wipe`, `dissolve`) |
 | `show_if` | item | `entity_id` (and `attribute`) with `state`, `states`, or `above` and/or `below` |
@@ -163,9 +163,10 @@ zilloscope_mode:
 | `detail` | row | a second value, smaller: `entity_id`, `attribute`, `format`, `states` |
 
 `esphome config` refuses what the view does not draw: more rows than it shows, another style or animation, an icon
-when it has none, a missing icon file; and a `transition_ms` not shorter than an item's `dwell`; a downloaded icon
-without an address (neither a whole `file` nor `base_url`), a name both compiled and downloaded, and an icon kept on
-the display without its page (`zilloscope_web:`). The page's `storage:` (for `storage`) and the memory card
+when it has none, a missing icon file or one of another size; and a `transition_ms` not shorter than an item's
+`dwell`; a compiled or downloaded icon named without its file's extension, a kept one named with one, a downloaded
+icon without an address (neither a whole `file` nor `base_url`), a name both compiled and downloaded, and an icon kept
+on the display without its page (`zilloscope_web:`). The page's `storage:` (for `storage`) and the memory card
 (`zilloscope_sd:`, for `sd`) are in the hardware's YAML: without them, the icon is never found and nothing is drawn.
 
 **Downloaded icons.** An icon can also come from an address instead of the firmware: `source: url`, for one icon or
@@ -191,7 +192,7 @@ zilloscope_mode:
     reload_entity_id: input_button.reload_icons             # fetched again when it changes
     items:
       - entity_id: sensor.my_channel_views
-        icon: { name: my_logo, source: url }                 # base_url + my_logo_<the view's size>.gif
+        icon: { name: my_logo.gif, source: url }             # base_url + my_logo.gif
       - entity_id: sensor.github_stars
         icon: { name: stars, source: url, file: https://example.org/stars.png }   # a whole address
 ```

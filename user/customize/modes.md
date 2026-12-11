@@ -72,11 +72,11 @@ value as large as it fits on the right, or two rows with their gauges; a value t
     items:
       - label: YouTube
         entity_id: sensor.youtube_views
-        icon: youtube_views
+        icon: youtube_views_48.gif
         unit: views
         format: { thousands: true, locale: fr }
       - label: U1 printing
-        icon: print_progress
+        icon: print_progress_48.gif
         show_if: { entity_id: sensor.u1_state, states: [printing, paused] }
         rows:
           - label: Progress
@@ -95,7 +95,7 @@ value as large as it fits on the right, or two rows with their gauges; a value t
 | Setting | Role |
 |---|---|
 | `items` | the values shown in turn; an item whose values are unavailable is skipped |
-| `icon` | the item's icon, by its name: a file of the project's `assets/icons/` (`youtube_views_48.gif`); or downloaded from an address, `{ name: my_logo, source: url, file: http://homeassistant.local:8123/local/icons/my_logo.gif }`, by the display and by each card, again when `reload_entity_id` changes; or kept on the display, `{ name: my_logo, source: storage }` (or `sd`, the memory card), sent from the **Icons** section of its page's Home tab |
+| `icon` | the item's icon, by the name of its file in the project's `assets/icons/` (`youtube_views_48.gif`, at the view's size: 48 × 48 on Megazillo); or downloaded from an address, `{ name: my_logo.gif, source: url, file: http://homeassistant.local:8123/local/icons/my_logo.gif }`, by the display and by each card, again when `reload_entity_id` changes; or kept on the display, `{ name: my_logo, source: storage }` (or `sd`, the memory card), sent from the **Icons** section of its page's Home tab |
 | `format` | how the value is written: `thousands`, `decimals`, `compact` (`1.23 M`), `locale` (`fr`: a comma), `duration`, `countdown` |
 | `rows` | two values in one item, each with its label, its gauge and a smaller detail |
 | `on_change` | how a value that changes is animated: `roll` (its digits roll like a counter, the default), `count` (it counts from the old value to the new one, its gauge with it), `flash`, `bounce` (the icon jumps), `celebrate` with `milestone` (confetti when it goes past a multiple: `milestone: 1000000` for the million views), `none` |
