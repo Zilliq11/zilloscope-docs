@@ -116,6 +116,9 @@ the state (playing, paused, loading) and the progress, and the volume for 2 seco
 (view `megazillo_media`): the cover on the left (with `cover: true`; else, or while it loads, a note), the texts on
 the right, a long title
 scrolling, then the elapsed time, the bar and the duration; a radio, which has no duration, shows a small equaliser.
+The Zillominee has it too (view `zillominee_media`, without a cover): a record turning with the track (still when
+paused), its label a colour drawn from the title, its outer grooves lit with the sound; the title crosses the screen
+once, the bottom row shows the progress in amber (a glint running along it for a radio).
 
 ![Megazillo's media view](/media/megazillo/views/media.webp)
 
@@ -139,7 +142,7 @@ Music Assistant's through it) comes to the display as a pixel stream, and the `s
 | `show_volume` | the volume for 2 seconds when it changes (`true`) |
 | `cover` | the player's cover (`false`): downloaded at the view's size, its centred square, shown until the next track's arrives; none when the player gives none |
 | `dwell`, `transition` | each player's time on screen (`8s`) when several play, and how the next one comes |
-| `view: { type: megazillo_media, clock: true }` | Megazillo: the time on the "nothing playing" screen |
+| `view: { type: megazillo_media, clock: true }` | Megazillo: the time on the "nothing playing" screen (the Zillominee's `zillominee_media` has the same option) |
 
 The progress is computed by the display from what Home Assistant publishes (`media_position`, and when it was read):
 it moves by whole seconds, and a player that publishes no position shows `-:--`. Home Assistant chooses a player as

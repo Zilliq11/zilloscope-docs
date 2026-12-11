@@ -111,8 +111,8 @@ l’écran hors ligne gardent par défaut la ligne de couleurs de l’afficheur 
 
 Au démarrage, ZILLO puis MINEE tombent lettre par lettre, pendant 5 secondes.
 
-Les modes de la Zillominee sont l’heure (`time`, au démarrage), la météo (`meteo`), les effets (`effects`) et le
-dessin (`paint`). Les modes communs à tous les afficheurs sont décrits dans [Les modes](/fr/user/customize/modes).
+Les modes de la Zillominee sont l’heure (`time`, au démarrage), la météo (`meteo`), les effets (`effects`), le
+dessin (`paint`) et ce que jouent les télévisions (`media`). Les modes communs à tous les afficheurs sont décrits dans [Les modes](/fr/user/customize/modes).
 
 ## Ses effets
 

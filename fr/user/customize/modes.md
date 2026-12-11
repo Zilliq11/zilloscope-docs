@@ -116,7 +116,10 @@ Le mode `zilloscope_mode_media` montre ce que jouent les lecteurs multimédias d
 l’album, l’état (en lecture, en pause, en chargement) et la progression, et le volume pendant 2 secondes quand il
 change. Megazillo l’a (vue `megazillo_media`) : la pochette à gauche (avec `cover: true` ; sinon, ou pendant qu’elle se charge, une note), les textes
 à droite, un titre long qui défile, puis le temps écoulé, la barre et la durée ; une radio, qui n’a pas de durée,
-montre un petit égaliseur.
+montre un petit égaliseur. La Zillominee l’a aussi (vue `zillominee_media`, sans pochette) : un disque qui tourne avec
+le morceau (arrêté en pause), son étiquette d’une couleur tirée du titre, ses sillons extérieurs éclairés par le son ;
+le titre traverse l’écran une fois, la dernière ligne montre la progression en ambre (un reflet qui la parcourt pour
+une radio).
 
 ![La vue média de Megazillo](/media/megazillo/views/media.webp)
 
@@ -141,7 +144,7 @@ DLNA de l’add-on, celui de Music Assistant qui passe par lui) arrive sur l’a
 | `show_volume` | le volume pendant 2 secondes quand il change (`true`) |
 | `cover` | la pochette du lecteur (`false`) : téléchargée à la taille de la vue, son carré central, montrée jusqu’à l’arrivée de celle du morceau suivant ; aucune quand le lecteur n’en donne pas |
 | `dwell`, `transition` | le temps de chaque lecteur à l’écran (`8s`) quand plusieurs jouent, et la façon dont le suivant arrive |
-| `view: { type: megazillo_media, clock: true }` | Megazillo : l’heure sur l’écran « rien en lecture » |
+| `view: { type: megazillo_media, clock: true }` | Megazillo : l’heure sur l’écran « rien en lecture » (la vue `zillominee_media` de la Zillominee a la même option) |
 
 La progression est calculée par l’afficheur d’après ce que publie Home Assistant (`media_position`, et l’heure où elle
 a été lue) : elle avance par secondes entières, et un lecteur qui ne publie pas de position montre `-:--`. Home
