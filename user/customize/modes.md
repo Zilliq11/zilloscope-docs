@@ -70,8 +70,8 @@ value as large as it fits on the right, or two rows with their gauges; a value t
     name: tiles
     view: megazillo_tiles
     items:
-      - entity_id: sensor.youtube_views
-        label: YouTube
+      - label: YouTube
+        entity_id: sensor.youtube_views
         icon: youtube_views
         unit: views
         format: { thousands: true, locale: fr }
@@ -86,8 +86,8 @@ value as large as it fits on the right, or two rows with their gauges; a value t
             min: 0
             max: 100
             detail: { entity_id: sensor.u1_time_left, format: { duration: units } }
-      - entity_id: sensor.megazillo_wifi_signal
-        label: Wi-Fi
+      - label: Wi-Fi
+        entity_id: sensor.megazillo_wifi_signal
         icon: { name: wifi_signal, source: storage }   # sent from the display's page
         format: { decimals: 0, suffix: " dBm" }
 ```

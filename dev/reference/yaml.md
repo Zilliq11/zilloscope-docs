@@ -129,8 +129,8 @@ zilloscope_mode:
     name: social
     view: megazillo_tiles
     items:
-      - entity_id: sensor.my_channel_views    # one row: its options at the item's level
-        label: YouTube
+      - label: YouTube                        # one row: its options at the item's level
+        entity_id: sensor.my_channel_views
         icon: youtube_views                   # assets/icons/youtube_views_<the view's size>.gif
         format: { compact: true, decimals: 2, locale: fr }
       - label: Claude
