@@ -115,6 +115,7 @@ A list of modes, one platform each. All have `name` (required, seen by Home Assi
 | `zilloscope_mode_paint` | none; needs `zilloscope_paint:` |
 | `zilloscope_mode_tiles` | `view` (required): a `tiles` view; `items` (required): the values shown in turn (below); `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`), `reload_entity_id`: an entity whose change fetches the downloaded icons again |
 | `zilloscope_mode_media` | `view` (required): a `media` view; `players` (required, 1 to 8): the media players shown (below); `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_volume` (`true`), `cover` (`false`: `true` downloads each player's cover, `entity_picture`, at the view's size; a view that draws none ignores it) |
+| `zilloscope_mode_flights` | `view` (required): a `flights` view; `entity_id` (`sensor.zilloscope_flights_display_feed`): the sensor whose `contract` attribute gives the aircraft; `cards` (`3`, 1 to 16), `dwell` (`6s`), `transition` (`slide_up`), `transition_ms` (`400ms`), `blend` (`1s`, `0s`: none) |
 
 A view with options is written `view: { type: zillominee_clock, style: analog }`.
 
@@ -247,6 +248,29 @@ The progress is computed at each step without state, from `media_position`, `med
 `megazillo_media` (option `clock`: the time on the "nothing playing" screen), the Zillominee's `zillominee_media`
 (the same option, no cover); the test display
 (`tests/esphome/devices/testbed.yaml`) has `test_media`.
+
+### The flights mode
+
+The aircraft around the home, from the [Zilloscope Flights integration](/user/home-assistant/flights-integration):
+its Display Feed sensor's `contract` attribute (the flights contract `v1`). The mode moves each aircraft along its
+track to the step's time and blends it from the previous reading over `blend`; the view draws a radar, cards or both.
+The cards take turns, each for its `dwell`: the tracked aircraft first (the integration chooses it), then the closest,
+at most `cards`. A reading older than 150 s is not shown, and the view says why there is nothing to show (no reading
+yet, the source unreachable or limited, the integration's Reading switch off, no aircraft).
+
+```yaml
+zilloscope_mode:
+  - platform: zilloscope_mode_flights
+    name: flights
+    view: test_flights
+    cards: 3
+    dwell: 6s
+    transition: slide_up
+```
+
+Without state, in integer arithmetic: the device, the simulator and the mirrors draw the same aircraft at the same
+step. No project has its view yet (Megazillo's and the Zillominee's are being written); the test display
+(`tests/esphome/devices/testbed.yaml`) has `test_flights`.
 
 ## `zilloscope_effects:`
 

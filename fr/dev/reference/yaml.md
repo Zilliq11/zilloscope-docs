@@ -115,6 +115,7 @@ chiffres et `_`, 24 au plus ; ni `stream` ni `none`).
 | `zilloscope_mode_paint` | aucune ; demande `zilloscope_paint:` |
 | `zilloscope_mode_tiles` | `view` (requis) : une vue `tiles` ; `items` (requis) : les valeurs montrées à tour de rôle (plus bas) ; `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_on_change` (`false`), `reload_entity_id` : une entité dont le changement fait retélécharger les icônes |
 | `zilloscope_mode_media` | `view` (requis) : une vue `media` ; `players` (requis, 1 à 8) : les lecteurs montrés (plus bas) ; `dwell` (`8s`), `transition` (`slide_left`), `transition_ms` (`400ms`), `show_volume` (`true`), `cover` (`false` : `true` télécharge la pochette de chaque lecteur, `entity_picture`, à la taille de la vue ; une vue qui n’en dessine pas l’ignore) |
+| `zilloscope_mode_flights` | `view` (requis) : une vue `flights` ; `entity_id` (`sensor.zilloscope_flights_display_feed`) : le capteur dont l’attribut `contract` donne les avions ; `cards` (`3`, 1 à 16), `dwell` (`6s`), `transition` (`slide_up`), `transition_ms` (`400ms`), `blend` (`1s`, `0s` : aucun) |
 
 Une vue avec des options s’écrit `view: { type: zillominee_clock, style: analog }`.
 
@@ -250,6 +251,30 @@ La progression est calculée à chaque pas, sans état, d’après `media_positi
 `megazillo_media` (option `clock` : l’heure sur l’écran « rien en lecture »), celle de la Zillominee
 `zillominee_media` (la même option, sans pochette) ; l’afficheur d’essai
 (`tests/esphome/devices/testbed.yaml`) a `test_media`.
+
+### Le mode flights
+
+Les avions autour de la maison, venus de l’[intégration Zilloscope Flights](/fr/user/home-assistant/flights-integration) :
+l’attribut `contract` de son capteur Display Feed (le contrat des vols `v1`). Le mode avance chaque avion le long de
+son cap jusqu’à l’heure du pas et le fait glisser depuis la lecture précédente pendant `blend` ; la vue dessine un
+radar, des fiches ou les deux. Les fiches passent à tour de rôle, chacune pendant son `dwell` : l’avion suivi d’abord
+(l’intégration le choisit), puis les plus proches, `cards` au plus. Une lecture de plus de 150 s n’est pas montrée, et
+la vue dit pourquoi il n’y a rien à montrer (pas encore de lecture, source injoignable ou limitée, interrupteur
+Reading de l’intégration coupé, aucun avion).
+
+```yaml
+zilloscope_mode:
+  - platform: zilloscope_mode_flights
+    name: flights
+    view: test_flights
+    cards: 3
+    dwell: 6s
+    transition: slide_up
+```
+
+Sans état, en arithmétique entière : l’appareil, le simulateur et les miroirs dessinent les mêmes avions au même pas.
+Aucun projet n’a encore sa vue (celles de Megazillo et de la Zillominee sont en cours d’écriture) ; l’afficheur
+d’essai (`tests/esphome/devices/testbed.yaml`) a `test_flights`.
 
 ## `zilloscope_effects:`
 
