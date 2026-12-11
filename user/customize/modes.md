@@ -123,11 +123,12 @@ scrolling, then the elapsed time, the bar and the duration; a radio, which has n
     name: media
     view: megazillo_media
     players:
-      - entity_id: media_player.megazillo_ma
-        name: Music Assistant
-      - entity_id: media_player.megazillo
-        name: Cast
+      - entity_id: media_player.tv_salon
+      - entity_id: media_player.tv_chambre
 ```
+
+The players to show are those of other rooms: what plays on a display's own players (the add-on's DLNA player,
+Music Assistant's through it) comes to the display as a pixel stream, and the `stream` mode then takes over.
 
 | Setting | Role |
 |---|---|

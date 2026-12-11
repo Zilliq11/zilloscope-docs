@@ -125,11 +125,13 @@ montre un petit égaliseur.
     name: media
     view: megazillo_media
     players:
-      - entity_id: media_player.megazillo_ma
-        name: Music Assistant
-      - entity_id: media_player.megazillo
-        name: Cast
+      - entity_id: media_player.tv_salon
+      - entity_id: media_player.tv_chambre
 ```
+
+Les lecteurs à montrer sont ceux d’autres pièces : ce que jouent les lecteurs de l’afficheur lui-même (le lecteur
+DLNA de l’add-on, celui de Music Assistant qui passe par lui) arrive sur l’afficheur en flux de pixels, et le mode
+`stream` prend alors la main.
 
 | Réglage | Rôle |
 |---|---|

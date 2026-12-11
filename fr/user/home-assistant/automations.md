@@ -80,14 +80,14 @@ Le mode `media` tant qu’un lecteur joue, puis retour à l’horloge quand plus
 L’afficheur ne change pas de mode seul ([Modes](../customize/modes#les-medias)) : cette automatisation choisit quand.
 
 ```yaml
-alias: Music on Megazillo
+alias: What plays, on Megazillo
 triggers:
   - trigger: state
-    entity_id: [media_player.megazillo_ma, media_player.megazillo]
+    entity_id: [media_player.tv_salon, media_player.tv_chambre]
     to: playing
     id: media
   - trigger: state
-    entity_id: [media_player.megazillo_ma, media_player.megazillo]
+    entity_id: [media_player.tv_salon, media_player.tv_chambre]
     from: playing
     for: "00:01:00"
     id: clock
@@ -96,7 +96,7 @@ conditions:
   - condition: template
     value_template: >-
       {{ trigger.id == 'media' or
-         not is_state('media_player.megazillo_ma', 'playing') and not is_state('media_player.megazillo', 'playing') }}
+         not is_state('media_player.tv_salon', 'playing') and not is_state('media_player.tv_chambre', 'playing') }}
 actions:
   - action: esphome.megazillo_mode
     data:
