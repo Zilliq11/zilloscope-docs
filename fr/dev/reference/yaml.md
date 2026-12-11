@@ -174,7 +174,8 @@ n’est jamais trouvée et rien n’est dessiné.
 icône ou pour toutes celles de l’afficheur (`zilloscope: icons: source: url`). L’appareil la télécharge (ESP32, http ou
 https), et chaque miroir aussi (la page du simulateur par son serveur, la carte depuis le navigateur) : le même fichier
 décodé par le même code, donc les mêmes pixels que l’icône compilée (un GIF ou un PNG, mis à la taille de la vue s’il
-ne l’est pas). Elle est récupérée au démarrage, quand on entre dans son mode, et quand le `reload_entity_id` du mode
+ne l’est pas : le journal de l’appareil et du simulateur avertit alors, `a 32 x 32 image, resized to 48 x 48`, car une
+icône redimensionnée perd la netteté de ses pixels). Elle est récupérée au démarrage, quand on entre dans son mode, et quand le `reload_entity_id` du mode
 change (un `input_text`, un `input_button` d’automatisation…) ; un serveur qui envoie un ETag répond aux demandes
 suivantes par un 304 et rien n’est retéléchargé. Tant qu’elle n’est pas arrivée, rien n’est dessiné à sa place, et un
 fichier impossible à récupérer ou à décoder laisse l’image déjà là (le journal de l’appareil dit pourquoi). L’adresse
@@ -202,7 +203,7 @@ zilloscope_mode:
 **Icônes gardées sur l’afficheur.** `source: storage` (la flash du `storage:` de sa page) ou `source: sd` (la carte
 mémoire, `zilloscope_sd:`) : le fichier s’envoie depuis la section **Icons** de l’onglet Home de la page, sous le nom
 de l’icône (ou `file:`), un GIF ou un PNG de 60 Ko au plus, gardé tel quel ; l’afficheur le décode là où il le montre,
-à la taille de la vue. Renvoyé sous son nom, il remplace aussitôt celui qui est montré, sur l’afficheur et sur la page.
+à la taille de la vue (une autre taille est redimensionnée, avec le même avertissement dans le journal). Renvoyé sous son nom, il remplace aussitôt celui qui est montré, sur l’afficheur et sur la page.
 Le miroir de la page le lit sur l’afficheur ; une carte le demande au relais de l’add-on, qui le lit sur l’afficheur
 (l’option `relay` de la carte : `http://<ha>:8771/icon/<afficheur>?url=storage:<nom>`) ; une carte sans `relay` ne
 dessine rien à sa place. Une carte apprend un nouveau fichier à sa demande suivante (le démarrage, l’entrée dans le

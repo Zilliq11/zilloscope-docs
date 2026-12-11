@@ -172,7 +172,9 @@ on the display without its page (`zilloscope_web:`). The page's `storage:` (for 
 **Downloaded icons.** An icon can also come from an address instead of the firmware: `source: url`, for one icon or
 for every icon of the display (`zilloscope: icons: source: url`). The device downloads it (ESP32, http or https), and
 so does each mirror (the simulator's page through its server, the card from the browser): the same file decoded by the
-same code, so the same pixels as the compiled icon (a GIF or a PNG, resized to the view's size when it is not). It is
+same code, so the same pixels as the compiled icon (a GIF or a PNG, resized to the view's size when it is not: the
+log of the device and of the simulator then warns, `a 32 x 32 image, resized to 48 x 48`, as a resized icon loses its
+sharp pixels). It is
 fetched at the start, when its mode is entered, and when the mode's `reload_entity_id` changes (an `input_text`, an
 automation's `input_button`…); a server that sends an ETag answers the next requests with a 304 and nothing is
 fetched again. Until it arrives nothing is drawn in its place, and a file that cannot be fetched or decoded keeps the
@@ -200,7 +202,7 @@ zilloscope_mode:
 **Icons kept on the display.** `source: storage` (the flash of its page's `storage:`) or `source: sd` (the memory
 card, `zilloscope_sd:`): the file is sent from the **Icons** section of the page's Home tab, under the icon's name (or
 `file:`), a GIF or a PNG of 60 KB at most, and kept as it is; the display decodes it where it shows it, at the view's
-size. Sent again under its name, it replaces the one shown at once, on the display and on the page. The page's mirror
+size (another size is resized, with the same warning in the log). Sent again under its name, it replaces the one shown at once, on the display and on the page. The page's mirror
 reads it from the display; a card asks the add-on's relay, which reads it on the display (the card's `relay` option:
 `http://<ha>:8771/icon/<display>?url=storage:<name>`); a card without `relay` draws nothing in its place. A card
 learns of a new file at its next fetch (the start, the mode entered, `reload_entity_id`).
