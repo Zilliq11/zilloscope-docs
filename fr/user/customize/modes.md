@@ -142,7 +142,7 @@ DLNA de l’add-on, celui de Music Assistant qui passe par lui) arrive sur l’a
 | `players` | les lecteurs montrés, 8 au plus : ceux qui jouent sont montrés à tour de rôle, chacun pendant son `dwell` ; quand aucun ne joue, ceux en pause ; aucun en pause non plus, l’écran « rien en lecture » |
 | `name` | le nom du lecteur à l’écran, et celui par lequel Home Assistant le choisit ; sans lui, l’écran montre son nom dans Home Assistant |
 | `show_volume` | le volume pendant 2 secondes quand il change (`true`) |
-| `cover` | la pochette du lecteur (`false`) : téléchargée à la taille de la vue, son carré central, montrée jusqu’à l’arrivée de celle du morceau suivant ; aucune quand le lecteur n’en donne pas |
+| `cover` | la pochette du lecteur (`false`) : téléchargée à la taille de la vue, son carré central, montrée jusqu’à l’arrivée de celle du morceau suivant ; aucune quand le lecteur n’en donne pas. Megazillo : 48 × 48 à gauche ; la Zillominee : l’étiquette du disque (9 × 9), la lumière des sillons de la couleur de la pochette |
 | `dwell`, `transition` | le temps de chaque lecteur à l’écran (`8s`) quand plusieurs jouent, et la façon dont le suivant arrive |
 | `view: { type: megazillo_media, clock: true }` | Megazillo : l’heure sur l’écran « rien en lecture » (la vue `zillominee_media` de la Zillominee a la même option) |
 
@@ -155,7 +155,9 @@ mode ne vient pas seul quand la musique démarre : une automatisation s’en cha
 L’afficheur va chercher la pochette chez Home Assistant, à l’adresse qu’il trouve seul (celle d’où Home Assistant se
 connecte, port 8123) ; en HTTPS, sur un autre port ou derrière un proxy, donnez-la dans `homeassistant_url:` du bloc
 `zilloscope:`. Une carte la prend aussi chez Home Assistant, et le simulateur à l’adresse de `ZS_HA_URL` (dans un
-conteneur, d’où il ne voit pas celle de Home Assistant). La pochette est une photo : elle arrive une seconde ou deux
+conteneur, d’où il ne voit pas celle de Home Assistant). Une pochette JPEG se décode au fil du téléchargement, quelques kilo-octets tenus : la Zillominee, qui n’a pas la
+mémoire d’une photo entière, en montre une aussi (une image d’un autre format est lue en entier, et refusée si elle est
+trop grande). La pochette est une photo : elle arrive une seconde ou deux
 après le changement de morceau, et chaque écran (l’afficheur, une carte) la montre dès qu’il l’a.
 
 Toutes les options : [la référence YAML](/fr/dev/reference/yaml#le-mode-media).

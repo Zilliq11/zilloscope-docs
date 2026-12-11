@@ -140,7 +140,7 @@ Music Assistant's through it) comes to the display as a pixel stream, and the `s
 | `players` | the media players shown, 8 at most: those that play are shown in turn, each for its `dwell`; when none plays, those paused; none paused either, the "nothing playing" screen |
 | `name` | the player's name on the screen, and the one Home Assistant chooses it by; without it, the screen shows its name in Home Assistant |
 | `show_volume` | the volume for 2 seconds when it changes (`true`) |
-| `cover` | the player's cover (`false`): downloaded at the view's size, its centred square, shown until the next track's arrives; none when the player gives none |
+| `cover` | the player's cover (`false`): downloaded at the view's size, its centred square, shown until the next track's arrives; none when the player gives none. Megazillo: 48 x 48 on the left; the Zillominee: the record's label (9 x 9), the light on its grooves in the cover's colour |
 | `dwell`, `transition` | each player's time on screen (`8s`) when several play, and how the next one comes |
 | `view: { type: megazillo_media, clock: true }` | Megazillo: the time on the "nothing playing" screen (the Zillominee's `zillominee_media` has the same option) |
 
@@ -152,7 +152,9 @@ starts: an automation does it ([Automations](../home-assistant/automations#when-
 The display fetches the cover from Home Assistant, at the address it finds by itself (the one Home Assistant connects
 from, port 8123); with HTTPS, another port or a proxy, give it in `homeassistant_url:` of the `zilloscope:` block. A
 card fetches it from Home Assistant too, and the simulator from the address of `ZS_HA_URL` (in a container, where it
-cannot see Home Assistant's). The cover is a photo: it takes a second or two to come after the track changes, and
+cannot see Home Assistant's). A JPEG cover is decoded as it downloads, a few kilobytes held: the Zillominee, without the memory for a whole
+photo, shows one too (another kind of image is read whole, and refused when it is too large). The cover is a photo:
+it takes a second or two to come after the track changes, and
 each screen (the display, a card) shows it from when it has it.
 
 Every option: [the YAML reference](/dev/reference/yaml#the-media-mode).
