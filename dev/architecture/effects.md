@@ -16,8 +16,8 @@ class Effect {
   virtual EffectCapabilities capabilities() const { return {}; }
   // live effect
   virtual bool saves_state() const { return false; }
-  virtual void save_state(StateWriter &out) const {}
-  virtual bool load_state(StateReader &in) { return false; }
+  virtual void save_state(ByteWriter &out) const {}
+  virtual bool load_state(ByteReader &in) { return false; }
   virtual void render_unavailable(Canvas &canvas, const EffectContext &ctx, CapabilityMask missing);
 };
 ```

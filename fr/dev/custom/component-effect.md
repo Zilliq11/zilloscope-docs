@@ -182,7 +182,7 @@ cartes, le simulateur à sa page. L’instantané garde le pas, le générateur 
 ```cpp
 bool saves_state() const override { return true; }
 
-void MarblesEffect::save_state(zilloscope::StateWriter &out) const {
+void MarblesEffect::save_state(zilloscope::ByteWriter &out) const {
   out.u16(uint16_t(marbles_.size()));
   for (const Marble &m : marbles_) {
     out.f32(m.x);
@@ -194,7 +194,7 @@ void MarblesEffect::save_state(zilloscope::StateWriter &out) const {
   out.u8(taps_known_ ? 1 : 0);
 }
 
-bool MarblesEffect::load_state(zilloscope::StateReader &in) {
+bool MarblesEffect::load_state(zilloscope::ByteReader &in) {
   if (in.u16() != marbles_.size())
     return false;  // another count: another configuration
   std::vector<Marble> loaded = marbles_;
@@ -206,7 +206,7 @@ bool MarblesEffect::load_state(zilloscope::StateReader &in) {
   }
   const uint32_t taps = in.u32();
   const bool known = in.u8() != 0;
-  if (!in.ok() || !in.at_end())
+  if (!in.done())
     return false;
   // ... refuse a value that is not finite, then keep what was read
   marbles_ = loaded;
@@ -222,10 +222,10 @@ bool MarblesEffect::load_state(zilloscope::StateReader &in) {
 | `save_state(out)` | écrit, après un pas, tout ce dont ses pas suivants dépendent, hors du générateur et des valeurs captées (le contrôleur les garde) |
 | `load_state(in)` | relit ce que `save_state` a écrit, sur un effet du même type et des mêmes options, démarré de la même façon ; `false` s’il ne peut pas (rien de changé alors) |
 
-`StateWriter` et `StateReader` (`components/zilloscope/live_state.h`) écrivent et lisent `u8`, `u16`, `u32`, `i16`,
-`f32` et `text`, petit-boutistes. Les flottants passent **bit pour bit** : une simulation s’écarte de la moindre
-erreur. Au-delà de la fin, toute lecture donne 0 et `ok()` devient faux : `load_state` vérifie `ok()` et `at_end()`
-une fois, à la fin, et refuse une valeur qui n’est pas un nombre fini avant qu’elle n’atteigne un `int`.
+`ByteWriter` et `ByteReader` (`components/zilloscope/bytes.h`, la seule façon du socle d’écrire et de lire des
+octets) écrivent et lisent `u8`, `u16`, `u32`, `i16`, `f32` et `text`, petit-boutistes. Les flottants passent **bit pour bit** : une simulation s’écarte de la moindre
+erreur. Au-delà de la fin, toute lecture donne 0 et `ok()` devient faux : `load_state` vérifie `done()` (tous les
+octets lus, aucun au-delà de la fin) une fois, à la fin, et refuse une valeur qui n’est pas un nombre fini avant qu’elle n’atteigne un `int`.
 
 `tests/live_effects_test.cpp` vérifie qu’un miroir parti d’un instantané pris à un pas quelconque, nourri des mêmes
 valeurs, dessine les images de l’appareil ; `tests/join_test.cpp` compte les effets live suivis ainsi.

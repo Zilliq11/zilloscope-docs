@@ -181,7 +181,7 @@ writes and reads back its own state:
 ```cpp
 bool saves_state() const override { return true; }
 
-void MarblesEffect::save_state(zilloscope::StateWriter &out) const {
+void MarblesEffect::save_state(zilloscope::ByteWriter &out) const {
   out.u16(uint16_t(marbles_.size()));
   for (const Marble &m : marbles_) {
     out.f32(m.x);
@@ -193,7 +193,7 @@ void MarblesEffect::save_state(zilloscope::StateWriter &out) const {
   out.u8(taps_known_ ? 1 : 0);
 }
 
-bool MarblesEffect::load_state(zilloscope::StateReader &in) {
+bool MarblesEffect::load_state(zilloscope::ByteReader &in) {
   if (in.u16() != marbles_.size())
     return false;  // another count: another configuration
   std::vector<Marble> loaded = marbles_;
@@ -205,7 +205,7 @@ bool MarblesEffect::load_state(zilloscope::StateReader &in) {
   }
   const uint32_t taps = in.u32();
   const bool known = in.u8() != 0;
-  if (!in.ok() || !in.at_end())
+  if (!in.done())
     return false;
   // ... refuse a value that is not finite, then keep what was read
   marbles_ = loaded;
@@ -221,10 +221,10 @@ bool MarblesEffect::load_state(zilloscope::StateReader &in) {
 | `save_state(out)` | writes, after a step, everything its following steps depend on, apart from the generator and the sensed values (the controller keeps those) |
 | `load_state(in)` | reads back what `save_state` wrote, on an effect of the same type and options, started the same way; `false` if it cannot (nothing changed then) |
 
-`StateWriter` and `StateReader` (`components/zilloscope/live_state.h`) write and read `u8`, `u16`, `u32`, `i16`,
-`f32` and `text`, little endian. Floats travel **bit for bit**: a simulation drifts apart from the smallest error.
-Past the end, every read gives 0 and `ok()` becomes false: `load_state` checks `ok()` and `at_end()` once, at the
-end, and refuses a value that is not a finite number before it reaches an `int`.
+`ByteWriter` and `ByteReader` (`components/zilloscope/bytes.h`, the core's one way to write and read bytes) write
+and read `u8`, `u16`, `u32`, `i16`, `f32` and `text`, little endian. Floats travel **bit for bit**: a simulation drifts apart from the smallest error.
+Past the end, every read gives 0 and `ok()` becomes false: `load_state` checks `done()` (every byte read, none past the end)
+once, at the end, and refuses a value that is not a finite number before it reaches an `int`.
 
 `tests/live_effects_test.cpp` checks that a mirror started from a snapshot taken at any step, fed with the same
 values, draws the device’s frames; `tests/join_test.cpp` counts the live effects followed this way.
