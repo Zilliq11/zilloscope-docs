@@ -26,6 +26,14 @@ repeatable, faster than real time.
 | `mode:<name>`, `effect:<name>` | a mode, an effect of the YAML |
 | a JSON | a type with its options, for example `'{"effect_type":"matrix","options":{"style":"glyphs"}}'` |
 
+An effect that senses motion (Megazillo's `marbles`) is recorded with `motion`: the display's attitude at given
+seconds of the recording, linear between them, in the angles of the simulator page's sliders (`roll`, turned
+clockwise, its right side down; `lean`, back from upright, 90 lying face up), and `tap: true` for a tap on the frame:
+
+```sh
+npx tsx simulator/tools/record.ts '{"effect":"marbles","seconds":8,"motion":[{"at":0,"roll":0},{"at":3,"roll":35},{"at":6,"roll":-35,"tap":true}]}' marbles.bin 15
+```
+
 `OUTPUT.bin` holds the size and the frame rate, then the frames; `OUTPUT.bin.json`, the project’s LED look.
 `ZS_PROJECT=<project>` picks the display when several are built.
 

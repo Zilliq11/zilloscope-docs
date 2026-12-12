@@ -26,6 +26,15 @@ reproductible, plus rapide que le temps réel.
 | `mode:<nom>`, `effect:<nom>` | un mode, un effet du YAML |
 | un JSON | un type avec ses options, par exemple `'{"effect_type":"matrix","options":{"style":"glyphs"}}'` |
 
+Un effet qui sent les mouvements (`marbles` de Megazillo) s’enregistre avec `motion` : l’attitude de l’afficheur à
+des secondes données de l’enregistrement, linéaire entre elles, dans les angles des curseurs de la page du simulateur
+(`roll`, tourné dans le sens des aiguilles d’une montre, son côté droit vers le bas ; `lean`, penché en arrière depuis
+la verticale, 90 couché face en haut), et `tap: true` pour une tape sur le cadre :
+
+```sh
+npx tsx simulator/tools/record.ts '{"effect":"marbles","seconds":8,"motion":[{"at":0,"roll":0},{"at":3,"roll":35},{"at":6,"roll":-35,"tap":true}]}' marbles.bin 15
+```
+
 `SORTIE.bin` contient la taille et la cadence, puis les images ; `SORTIE.bin.json`, le rendu LED du projet.
 `ZS_PROJECT=<projet>` choisit l’afficheur quand plusieurs sont construits.
 
