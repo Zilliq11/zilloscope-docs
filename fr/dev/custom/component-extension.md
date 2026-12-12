@@ -293,10 +293,10 @@ Son C++ le rend par `setup()`, une `SetupProcedure` (`components/zilloscope/setu
 | `info()` | la description, en données : titre, étapes (consigne, valeurs en direct, boutons et curseurs), clés du résultat, version |
 | `begin(contexte)` | une session commence |
 | `on_step(étape, contexte, valeurs)` | à chaque pas : mesurer, donner les valeurs en direct |
-| `on_command(étape, clé, valeur)` | un bouton (`"press"`) ou un curseur de l’étape |
+| `on_command(étape, clé, valeur)` | un bouton (`"press"`) ou un curseur de l’étape : sa valeur, un nombre déjà compris entre le `min` et le `max` du curseur (le contrôleur refuse toute autre) |
 | `ready(étape)` | la condition de l’étape : la session ne va plus loin qu’une fois remplie |
 | `result()` | après la dernière étape : le résultat, en texte par clé |
-| `use(valeurs)` | le résultat en service : celui qui est gardé, sinon la `calibration:` du YAML, sinon rien |
+| `use(valeurs)` | le résultat en service : celui qui est gardé, sinon la `calibration:` du YAML, sinon rien ; `kept_number` (`setup.h`) en lit un nombre, dans des bornes |
 
 Le contrôleur mène un assistant à la fois : commencer, commande, suivant, annuler (le résultat d’avant revient),
 appliquer après la dernière étape, remettre à zéro (les valeurs du YAML reviennent). Il garde le résultat avec les

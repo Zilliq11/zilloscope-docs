@@ -292,10 +292,10 @@ tab, the `setup` feature of its web channel (`components/zilloscope_web/setup_fe
 | `info()` | the description, as data: title, steps (instruction, live values, buttons and sliders), the result’s keys, version |
 | `begin(context)` | a session starts |
 | `on_step(step, context, values)` | at each step: measuring, giving the live values |
-| `on_command(step, key, value)` | a button (`"press"`) or a slider of the step |
+| `on_command(step, key, value)` | a button (`"press"`) or a slider of the step: its value a number already within the slider’s `min` and `max` (the controller refuses any other) |
 | `ready(step)` | the step’s condition: the session goes no further until it is met |
 | `result()` | after the last step: the result, as text by key |
-| `use(values)` | the result in use: the one kept, else the YAML’s `calibration:`, else none |
+| `use(values)` | the result in use: the one kept, else the YAML’s `calibration:`, else none; `kept_number` (`setup.h`) reads a number of it, within bounds |
 
 The controller leads one assistant at a time: begin, command, next, cancel (the result before comes back), apply
 after the last step, reset (the YAML’s values come back). It keeps the result with the declared settings, under the
