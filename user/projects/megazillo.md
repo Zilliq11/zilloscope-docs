@@ -171,41 +171,61 @@ Megazillo’s modes are the clock (`clock`, at start-up), the weather (`weather`
 Megazillo has 26 effects, made from 13 effect types. One type gives several effects with different options:
 `sunset`, for instance, gives a sunset behind a city, above the sea, or a sun that sets and rises in a loop.
 
-| `fire` | `fire_fine` | `fire_coarse` |
-|---|---|---|
-| ![The fire effect](/media/megazillo/effects/fire.webp) | ![The fire_fine effect](/media/megazillo/effects/fire-fine.webp) | ![The fire_coarse effect](/media/megazillo/effects/fire-coarse.webp) |
+<div class="zs-effects">
 
-| `bubbles` | `aquarium` | `aquarium_full` |
-|---|---|---|
-| ![The bubbles effect](/media/megazillo/effects/bubbles.webp) | ![The aquarium effect](/media/megazillo/effects/aquarium.webp) | ![The aquarium_full effect](/media/megazillo/effects/aquarium-full.webp) |
+![The fire effect](/media/megazillo/effects/fire.webp) `fire`
 
-| `snow` | `crystals` | `matrix` |
-|---|---|---|
-| ![The snow effect](/media/megazillo/effects/snow.webp) | ![The crystals effect](/media/megazillo/effects/crystals.webp) | ![The matrix effect](/media/megazillo/effects/matrix.webp) |
+![The fire_fine effect](/media/megazillo/effects/fire-fine.webp) `fire_fine`
 
-| `matrix_origin` | `trees` | `aliens` |
-|---|---|---|
-| ![The matrix_origin effect](/media/megazillo/effects/matrix-origin.webp) | ![The trees effect](/media/megazillo/effects/trees.webp) | ![The aliens effect](/media/megazillo/effects/aliens.webp) |
+![The fire_coarse effect](/media/megazillo/effects/fire-coarse.webp) `fire_coarse`
 
-| `aurora` | `warp` | `hyperspace` |
-|---|---|---|
-| ![The aurora effect](/media/megazillo/effects/aurora.webp) | ![The warp effect](/media/megazillo/effects/warp.webp) | ![The hyperspace effect](/media/megazillo/effects/hyperspace.webp) |
+![The bubbles effect](/media/megazillo/effects/bubbles.webp) `bubbles`
 
-| `warp_tunnel` | `warp_rainbow` | `sunset` |
-|---|---|---|
-| ![The warp_tunnel effect](/media/megazillo/effects/warp-tunnel.webp) | ![The warp_rainbow effect](/media/megazillo/effects/warp-rainbow.webp) | ![The sunset effect](/media/megazillo/effects/sunset.webp) |
+![The aquarium effect](/media/megazillo/effects/aquarium.webp) `aquarium`
 
-| `sunset_cycle` | `sunset_city` | `sunset_sea` |
-|---|---|---|
-| ![The sunset_cycle effect](/media/megazillo/effects/sunset-cycle.webp) | ![The sunset_city effect](/media/megazillo/effects/sunset-city.webp) | ![The sunset_sea effect](/media/megazillo/effects/sunset-sea.webp) |
+![The aquarium_full effect](/media/megazillo/effects/aquarium-full.webp) `aquarium_full`
 
-| `sunset_all` | `plasma` | `plasma_lava` |
-|---|---|---|
-| ![The sunset_all effect](/media/megazillo/effects/sunset-all.webp) | ![The plasma effect](/media/megazillo/effects/plasma.webp) | ![The plasma_lava effect](/media/megazillo/effects/plasma-lava.webp) |
+![The snow effect](/media/megazillo/effects/snow.webp) `snow`
 
-| `plasma_neon` | `marbles` |  |
-|---|---|---|
-| ![The plasma_neon effect](/media/megazillo/effects/plasma-neon.webp) | ![The marbles effect](/media/megazillo/effects/marbles.webp) |  |
+![The crystals effect](/media/megazillo/effects/crystals.webp) `crystals`
+
+![The matrix effect](/media/megazillo/effects/matrix.webp) `matrix`
+
+![The matrix_origin effect](/media/megazillo/effects/matrix-origin.webp) `matrix_origin`
+
+![The trees effect](/media/megazillo/effects/trees.webp) `trees`
+
+![The aliens effect](/media/megazillo/effects/aliens.webp) `aliens`
+
+![The aurora effect](/media/megazillo/effects/aurora.webp) `aurora`
+
+![The warp effect](/media/megazillo/effects/warp.webp) `warp`
+
+![The hyperspace effect](/media/megazillo/effects/hyperspace.webp) `hyperspace`
+
+![The warp_tunnel effect](/media/megazillo/effects/warp-tunnel.webp) `warp_tunnel`
+
+![The warp_rainbow effect](/media/megazillo/effects/warp-rainbow.webp) `warp_rainbow`
+
+![The sunset effect](/media/megazillo/effects/sunset.webp) `sunset`
+
+![The sunset_cycle effect](/media/megazillo/effects/sunset-cycle.webp) `sunset_cycle`
+
+![The sunset_city effect](/media/megazillo/effects/sunset-city.webp) `sunset_city`
+
+![The sunset_sea effect](/media/megazillo/effects/sunset-sea.webp) `sunset_sea`
+
+![The sunset_all effect](/media/megazillo/effects/sunset-all.webp) `sunset_all`
+
+![The plasma effect](/media/megazillo/effects/plasma.webp) `plasma`
+
+![The plasma_lava effect](/media/megazillo/effects/plasma-lava.webp) `plasma_lava`
+
+![The plasma_neon effect](/media/megazillo/effects/plasma-neon.webp) `plasma_neon`
+
+![The marbles effect](/media/megazillo/effects/marbles.webp) `marbles`
+
+</div>
 
 The `marbles` effect needs the motion capability: here the display is tilted to the right, then to the left, laid flat and turned in a circle, stood up again, then tapped.
 

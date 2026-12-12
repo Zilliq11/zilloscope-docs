@@ -133,33 +133,51 @@ redessinés pour 35 × 25.
 | `warp` | `warp`, `hyperespace`, `warp_tunnel`, `warp_arc_en_ciel` |
 | `sunset` | `sunset`, `sunset_coucher`, `sunset_ville`, `sunset_mer` |
 
-| `feu` | `aquarium` | `sapin` |
-|---|---|---|
-| ![L’effet feu](/media/zillominee/effects/feu.webp) | ![L’effet aquarium](/media/zillominee/effects/aquarium.webp) | ![L’effet sapin](/media/zillominee/effects/sapin.webp) |
+<div class="zs-effects">
 
-| `neige` | `aliens` | `aurora` |
-|---|---|---|
-| ![L’effet neige](/media/zillominee/effects/neige.webp) | ![L’effet aliens](/media/zillominee/effects/aliens.webp) | ![L’effet aurora](/media/zillominee/effects/aurora.webp) |
+![L’effet feu](/media/zillominee/effects/feu.webp) `feu`
 
-| `matrice` | `matrice_glyphes` | `matrice_origine` |
-|---|---|---|
-| ![L’effet matrice](/media/zillominee/effects/matrice.webp) | ![L’effet matrice_glyphes](/media/zillominee/effects/matrice-glyphes.webp) | ![L’effet matrice_origine](/media/zillominee/effects/matrice-origine.webp) |
+![L’effet aquarium](/media/zillominee/effects/aquarium.webp) `aquarium`
 
-| `plasma` | `plasma_arc_en_ciel` | `plasma_lave` |
-|---|---|---|
-| ![L’effet plasma](/media/zillominee/effects/plasma.webp) | ![L’effet plasma_arc_en_ciel](/media/zillominee/effects/plasma-arc-en-ciel.webp) | ![L’effet plasma_lave](/media/zillominee/effects/plasma-lave.webp) |
+![L’effet sapin](/media/zillominee/effects/sapin.webp) `sapin`
 
-| `plasma_neon` | `warp` | `hyperespace` |
-|---|---|---|
-| ![L’effet plasma_neon](/media/zillominee/effects/plasma-neon.webp) | ![L’effet warp](/media/zillominee/effects/warp.webp) | ![L’effet hyperespace](/media/zillominee/effects/hyperespace.webp) |
+![L’effet neige](/media/zillominee/effects/neige.webp) `neige`
 
-| `warp_tunnel` | `warp_arc_en_ciel` | `sunset` |
-|---|---|---|
-| ![L’effet warp_tunnel](/media/zillominee/effects/warp-tunnel.webp) | ![L’effet warp_arc_en_ciel](/media/zillominee/effects/warp-arc-en-ciel.webp) | ![L’effet sunset](/media/zillominee/effects/sunset.webp) |
+![L’effet aliens](/media/zillominee/effects/aliens.webp) `aliens`
 
-| `sunset_coucher` | `sunset_ville` | `sunset_mer` |
-|---|---|---|
-| ![L’effet sunset_coucher](/media/zillominee/effects/sunset-coucher.webp) | ![L’effet sunset_ville](/media/zillominee/effects/sunset-ville.webp) | ![L’effet sunset_mer](/media/zillominee/effects/sunset-mer.webp) |
+![L’effet aurora](/media/zillominee/effects/aurora.webp) `aurora`
+
+![L’effet matrice](/media/zillominee/effects/matrice.webp) `matrice`
+
+![L’effet matrice_glyphes](/media/zillominee/effects/matrice-glyphes.webp) `matrice_glyphes`
+
+![L’effet matrice_origine](/media/zillominee/effects/matrice-origine.webp) `matrice_origine`
+
+![L’effet plasma](/media/zillominee/effects/plasma.webp) `plasma`
+
+![L’effet plasma_arc_en_ciel](/media/zillominee/effects/plasma-arc-en-ciel.webp) `plasma_arc_en_ciel`
+
+![L’effet plasma_lave](/media/zillominee/effects/plasma-lave.webp) `plasma_lave`
+
+![L’effet plasma_neon](/media/zillominee/effects/plasma-neon.webp) `plasma_neon`
+
+![L’effet warp](/media/zillominee/effects/warp.webp) `warp`
+
+![L’effet hyperespace](/media/zillominee/effects/hyperespace.webp) `hyperespace`
+
+![L’effet warp_tunnel](/media/zillominee/effects/warp-tunnel.webp) `warp_tunnel`
+
+![L’effet warp_arc_en_ciel](/media/zillominee/effects/warp-arc-en-ciel.webp) `warp_arc_en_ciel`
+
+![L’effet sunset](/media/zillominee/effects/sunset.webp) `sunset`
+
+![L’effet sunset_coucher](/media/zillominee/effects/sunset-coucher.webp) `sunset_coucher`
+
+![L’effet sunset_ville](/media/zillominee/effects/sunset-ville.webp) `sunset_ville`
+
+![L’effet sunset_mer](/media/zillominee/effects/sunset-mer.webp) `sunset_mer`
+
+</div>
 
 Le sapin est propre à la Zillominee : un sapin illuminé dans la neige, que le traîneau du père Noël traverse toutes
 les 18 secondes, avec les sprites du firmware d’origine.
