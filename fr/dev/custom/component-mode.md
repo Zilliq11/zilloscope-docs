@@ -47,27 +47,37 @@ class WeatherMode : public Mode {
   void render(Canvas &canvas, const ModeContext &ctx) override;
   std::vector<InputSpec> inputs() const override;
  private:
+  void named() override;  // makes keys_
   std::unique_ptr<WeatherView> view_;
   std::string entity_, low_entity_, high_entity_;
+  enum Key { CONDITION, TEMPERATURE, LOW, HIGH, KEY_COUNT };
+  std::string keys_[KEY_COUNT];  // "<name>.condition"...
 };
 ```
 
 | Méthode | Rôle |
 |---|---|
 | le constructeur | reçoit sa vue, déjà créée, et lit ses options (`param_text(params, "entity")`…) |
+| `named()` | son nom est donné (juste après sa création) : il y fait ses clés d’entrée, une fois |
 | `inputs()` | déclare les valeurs de Home Assistant qu’il lit |
 | `render(canvas, ctx)` | à chaque pas : lit ses entrées dans `ctx.inputs`, remplit ses données, appelle la vue |
 | `mirrored()` | `true` par défaut ; `false` pour un mode que les miroirs ne peuvent pas calculer (le dessin de `paint`) |
 
 **Les entrées.** Chaque `InputSpec` relie une clé `<nom du mode>.<champ>` à une entité, et éventuellement à un de ses
-attributs :
+attributs. Les clés sont faites une fois, quand le mode reçoit son nom :
 
 ```cpp
+void WeatherMode::named() {
+  keys_[CONDITION] = name() + ".condition";
+  keys_[TEMPERATURE] = name() + ".temperature";
+  // LOW, HIGH...
+}
+
 std::vector<InputSpec> WeatherMode::inputs() const {
   std::vector<InputSpec> specs;
   if (!entity_.empty()) {
-    specs.push_back({name() + ".condition", entity_, ""});             // its state
-    specs.push_back({name() + ".temperature", entity_, "temperature"});  // its attribute
+    specs.push_back({keys_[CONDITION], entity_, ""});               // its state
+    specs.push_back({keys_[TEMPERATURE], entity_, "temperature"});  // its attribute
   }
   // low_entity, high_entity...
   return specs;
@@ -82,17 +92,12 @@ La liaison ESPHome s’abonne à ces valeurs ; le simulateur les propose dans sa
 (`clock`), les entrées, et un générateur tiré de (graine, nom du mode, pas). Il ne garde **pas d’état** d’un pas à
 l’autre : un miroir qui arrive en route dessine la même image.
 
-**L’enregistrement C++.** La fabrique crée la vue nommée par l’option `view`, puis le mode :
+**L’enregistrement C++.** `add_view_mode` (`registry.h`) crée la vue nommée par l’option `view`, puis le mode (depuis
+sa vue, sa vue et ses options, ou sa vue, ses options et les icônes du registre, selon ce que prend son constructeur) :
 
 ```cpp
 void zilloscope_mode_weather_register(Registry &registry) {
-  registry.modes().add("weather", [](const Params &params, Registry &registry) -> std::unique_ptr<Mode> {
-    std::unique_ptr<WeatherView> view =
-        registry.views<WeatherView>().make(param_text(params, "view"), params, registry);
-    if (!view)
-      return nullptr;
-    return std::unique_ptr<Mode>(new WeatherMode(std::move(view), params));
-  });
+  add_view_mode<WeatherMode, WeatherView>(registry, "weather");
 }
 ```
 

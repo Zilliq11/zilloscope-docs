@@ -47,27 +47,37 @@ class WeatherMode : public Mode {
   void render(Canvas &canvas, const ModeContext &ctx) override;
   std::vector<InputSpec> inputs() const override;
  private:
+  void named() override;  // makes keys_
   std::unique_ptr<WeatherView> view_;
   std::string entity_, low_entity_, high_entity_;
+  enum Key { CONDITION, TEMPERATURE, LOW, HIGH, KEY_COUNT };
+  std::string keys_[KEY_COUNT];  // "<name>.condition"...
 };
 ```
 
 | Method | Role |
 |---|---|
 | the constructor | receives its view, already created, and reads its options (`param_text(params, "entity")`…) |
+| `named()` | its name is set (right after it is made): where it makes its input keys, once |
 | `inputs()` | declares the Home Assistant values it reads |
 | `render(canvas, ctx)` | at each step: reads its inputs from `ctx.inputs`, fills its data, calls the view |
 | `mirrored()` | `true` by default; `false` for a mode the mirrors cannot compute (`paint`’s drawing) |
 
 **The inputs.** Each `InputSpec` ties a key `<mode name>.<field>` to an entity, and possibly to one of its
-attributes:
+attributes. The keys are made once, when the mode is named:
 
 ```cpp
+void WeatherMode::named() {
+  keys_[CONDITION] = name() + ".condition";
+  keys_[TEMPERATURE] = name() + ".temperature";
+  // LOW, HIGH...
+}
+
 std::vector<InputSpec> WeatherMode::inputs() const {
   std::vector<InputSpec> specs;
   if (!entity_.empty()) {
-    specs.push_back({name() + ".condition", entity_, ""});             // its state
-    specs.push_back({name() + ".temperature", entity_, "temperature"});  // its attribute
+    specs.push_back({keys_[CONDITION], entity_, ""});               // its state
+    specs.push_back({keys_[TEMPERATURE], entity_, "temperature"});  // its attribute
   }
   // low_entity, high_entity...
   return specs;
@@ -82,17 +92,12 @@ The ESPHome binding subscribes to these values; the simulator offers them in its
 inputs, and a generator drawn from (seed, mode name, step). It keeps **no state** from one step to the next: a mirror
 that arrives midway draws the same frame.
 
-**The C++ registration.** The factory creates the view named by the `view` option, then the mode:
+**The C++ registration.** `add_view_mode` (`registry.h`) creates the view named by the `view` option, then the mode
+(from its view, its view and options, or its view, options and the registry's icons, as its constructor takes them):
 
 ```cpp
 void zilloscope_mode_weather_register(Registry &registry) {
-  registry.modes().add("weather", [](const Params &params, Registry &registry) -> std::unique_ptr<Mode> {
-    std::unique_ptr<WeatherView> view =
-        registry.views<WeatherView>().make(param_text(params, "view"), params, registry);
-    if (!view)
-      return nullptr;
-    return std::unique_ptr<Mode>(new WeatherMode(std::move(view), params));
-  });
+  add_view_mode<WeatherMode, WeatherView>(registry, "weather");
 }
 ```
 
