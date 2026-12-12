@@ -36,7 +36,8 @@ network, no secret read. Only the review files are written, in `plans/`, out of 
 
 ## Correcting
 
-You choose the lots to correct; the agent can write their plan (`plans/PLAN-REVIEW-FIXES.md`). Each lot is corrected
+You choose the lots to correct; the agent can write their plan (`plans/plan-review-fixes.md`, one step per lot,
+marked when done). Each lot is corrected
 in its own commit, then the finding is marked corrected in its review, with the commit, and the overview keeps the
 count: “N findings corrected out of M”. Deliveries to the device or to Home Assistant are grouped, for a single flash
 at the end.

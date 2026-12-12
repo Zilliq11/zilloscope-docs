@@ -199,7 +199,7 @@ are in the tables above (`index`).
 | `ZsVisual:cast` | casting from a phone, the plasma effect | the recording |
 | `ZsVisual:simulator` | the simulator in a browser, the boot scenario | the recording |
 | `ZsVisual:code` | an excerpt of the plasma effect's code | `E/plasma.cpp` (`CODE.code`) |
-| `ZsVisual:lambda` | a planned YAML lambda | `plans/STUDY-CUSTOM-LAMBDAS.md` (not in the code yet; `CODE.lambda`) |
+| `ZsVisual:lambda` | a planned YAML lambda | `plans/study-custom-lambdas.md` (not in the code yet; `CODE.lambda`) |
 | `ZsVisual:sizes` | the Zillominee and Megazillo side by side | the recordings |
 | `ZsVisual:terminal` | creating a display with `tools/new_display.py` | `tools/new_display.py` (its output, `CODE.terminal`) |
 | `ZsVisual:editor` | the plasma effect's code in an editor | `E/plasma.cpp` (`CODE.editor`) |

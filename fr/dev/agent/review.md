@@ -36,7 +36,8 @@ le réseau, aucun secret lu. Seuls les fichiers de revue sont écrits, dans `pla
 
 ## Corriger
 
-Vous choisissez les lots à corriger ; l’agent peut en écrire le plan (`plans/PLAN-REVIEW-FIXES.md`). Chaque lot se
+Vous choisissez les lots à corriger ; l’agent peut en écrire le plan (`plans/plan-review-fixes.md`, une étape par lot,
+marquée une fois faite). Chaque lot se
 corrige dans son propre commit, puis le constat est marqué corrigé dans sa revue, avec le commit, et la vue d’ensemble
 tient le compte : « N constats corrigés sur M ». Les livraisons à l’appareil ou à Home Assistant se regroupent, pour
 un seul flash à la fin.
