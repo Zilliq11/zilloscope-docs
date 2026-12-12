@@ -21,10 +21,16 @@ of the core serve to draw.
 | `fill_rect`, `rect`, `hline`, `vline` | rectangles and straight lines |
 | `line`, `circle`, `fill_circle` | lines and circles |
 | `text(x, y, font, text, color, scale, align)` | a text, in UTF-8, aligned left, centre or right |
+| `blit(from, x, y, w, h)` | another canvas, or its top left `w` × `h`, copied there |
 | `data()` | the raw bytes (3 per pixel), to write without a call per pixel |
 
 `text_width(font, text, scale)` gives a text’s width as `text` draws it. `draw_rows(canvas, rows, x, y, color, scale)`
 draws a small picture written as rows of characters, `#` lit (an icon, a note, a speaker).
+
+A text longer than its column (an airline, a title): `ScrolledText` (`zilloscope_gfx/scroll.h`) holds it at its start,
+then scrolls it to the left in a loop, counted from a time the view gives (the item that came on screen), with a
+`Scroll` (pixels a second, hold, gap); it draws on a strip copied into the column, so nothing spills out. A view keeps
+one for all its lines: `scrolled_.draw(canvas, x, y, width, height, font, text, color, background, since_ms, kScroll)`.
 
 ## The colours
 

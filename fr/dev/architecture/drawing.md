@@ -21,10 +21,17 @@ Trois composants du socle servent à dessiner.
 | `fill_rect`, `rect`, `hline`, `vline` | des rectangles et des lignes droites |
 | `line`, `circle`, `fill_circle` | des lignes et des cercles |
 | `text(x, y, font, text, color, scale, align)` | un texte, en UTF-8, aligné à gauche, au centre ou à droite |
+| `blit(from, x, y, w, h)` | un autre canevas, ou son coin haut gauche de `w` × `h`, recopié là |
 | `data()` | les octets bruts (3 par pixel), pour écrire sans appel par pixel |
 
 `text_width(font, text, scale)` donne la largeur d’un texte telle que `text` le dessine. `draw_rows(canvas, rows, x, y,
 color, scale)` dessine une petite image écrite en lignes de caractères, `#` allumé (une icône, une note, un haut-parleur).
+
+Un texte plus long que sa colonne (une compagnie, un titre) : `ScrolledText` (`zilloscope_gfx/scroll.h`) le tient à son
+début, puis le fait défiler vers la gauche en boucle, compté depuis un moment que la vue donne (l’élément arrivé à
+l’écran), avec un `Scroll` (pixels par seconde, tenue, écart) ; il dessine sur une bande recopiée dans la colonne, rien
+ne déborde. Une vue en garde un pour toutes ses lignes : `scrolled_.draw(canvas, x, y, width, height, font, text, color,
+background, since_ms, kScroll)`.
 
 ## Les couleurs
 
