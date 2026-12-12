@@ -98,8 +98,9 @@ show), Home Assistant's choice (the item service, Current Item, next and previou
 from one item to the next (`zilloscope_gfx/transition.h`), the same for every project: both items drawn on their
 canvases, then composed. The `flights` mode gives its view the whole sky at once (`FlightsView::render` with a `FlightsSky`,
 `zilloscope_mode_flights/flights_mode.h`): the source's state, each aircraft at the step's time with its distance,
-bearing and closest approach, the tracked one, and the cards in turn with their transition, which the view composes in
-its own box; its drawings come from the core's radar kit (`zilloscope_gfx/radar.h`: rings, the sweep and its trail,
+bearing and closest approach, the tracked one, and the cards in turn with their transition: the same rotation as the
+items (`ItemRotation`), drawn by the view into its own box through the core's `TransitionCanvases`
+(`item_rotation.h`); its drawings come from the core's radar kit (`zilloscope_gfx/radar.h`: rings, the sweep and its trail,
 the afterglow, an aircraft in eight headings and its wake; `zilloscope_gfx/angle.h`: sines and bearings in integers).
 
 Writing them: [A mode and its view](/dev/custom/component-mode), [A screen](/dev/custom/component-screen).

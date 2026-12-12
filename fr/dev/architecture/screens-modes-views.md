@@ -101,8 +101,9 @@ service item, Current Item, suivant et précédent, Item Rotation) et la transit
 (`zilloscope_gfx/transition.h`), la même pour tous les projets : les deux éléments dessinés chacun sur son canevas,
 puis composés. Le mode `flights` donne à sa vue tout le ciel d’un coup (`FlightsView::render` avec un `FlightsSky`,
 `zilloscope_mode_flights/flights_mode.h`) : l’état de la source, chaque avion à l’heure du pas avec sa distance, sa
-direction et sa plus courte approche, l’avion suivi, et les fiches à tour de rôle avec leur transition, que la vue
-compose dans son propre cadre ; ses dessins viennent du kit radar du socle (`zilloscope_gfx/radar.h` : anneaux,
+direction et sa plus courte approche, l’avion suivi, et les fiches à tour de rôle avec leur transition : la même
+rotation que les éléments (`ItemRotation`), dessinée par la vue dans son propre cadre par les `TransitionCanvases` du
+socle (`item_rotation.h`) ; ses dessins viennent du kit radar du socle (`zilloscope_gfx/radar.h` : anneaux,
 balayage et sa traînée, rémanence, avion en huit caps et sa traînée ; `zilloscope_gfx/angle.h` : sinus et directions
 en entiers).
 
