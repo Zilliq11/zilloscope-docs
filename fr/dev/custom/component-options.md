@@ -16,7 +16,7 @@ Le schéma se passe à la déclaration du type (`schema=`) :
 
 ```python
 registry.register_effect("sweep", "megazillo::register_sweep", sizes=_SIZE,
-                         schema=cv.Schema({cv.Optional("speed"): cv.float_range(0.25, 4)}),
+                         schema=cv.Schema({cv.Optional("speed"): registry.SPEED}),
                          sources=["sweep.cpp"], component=__name__)
 ```
 

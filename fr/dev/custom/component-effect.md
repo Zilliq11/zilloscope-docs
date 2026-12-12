@@ -48,7 +48,7 @@ class SweepEffect : public zilloscope::Effect {
   void render(zilloscope::Canvas &canvas, uint64_t now_ms, uint32_t dt_ms, zilloscope::Rng &rng) override;
 
  private:
-  uint32_t pace_;     // the speed option, in thousandths
+  zilloscope::fx::Pace pace_;  // the speed option (fx.h)
   uint8_t hue_ = 0;   // the first colour, drawn at the start
 };
 
@@ -84,12 +84,12 @@ namespace megazillo {
 using namespace zilloscope;
 
 SweepEffect::SweepEffect(const Params &params)
-    : pace_(uint32_t(std::max(1L, std::lround(param_float(params, "speed", 1.0f) * 1000)))) {}
+    : pace_(params) {}
 
 void SweepEffect::start(Canvas &canvas, Rng &rng) { hue_ = uint8_t(rng.below(256)); }
 
 void SweepEffect::render(Canvas &canvas, uint64_t now_ms, uint32_t dt_ms, Rng &rng) {
-  const uint64_t now = now_ms * pace_ / 1000;
+  const uint64_t now = pace_.at(now_ms);
   const int width = canvas.width(), height = canvas.height();
   // One way and back in 4 s; the colour turns once in 25.6 s
   const float bar = (fx::sin_phase(now, 4000) + 1.0f) * 0.5f * float(width - 1);
@@ -249,7 +249,7 @@ void register_sweep(Registry &registry) {
 ```python
 # sweep: a bar of light sweeping across the display and back.
 # speed: pace of the sweep, 1 = one way and back in 4 s.
-_effect("sweep", cv.Schema({cv.Optional("speed"): cv.float_range(0.25, 4)}))
+_effect("sweep", cv.Schema({cv.Optional("speed"): registry.SPEED}))
 ```
 
 `_effect` appelle `registry.register_effect` avec la taille du projet (`registry.exactly(192, 64)` : ESPHome refuse
