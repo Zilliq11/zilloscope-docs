@@ -67,7 +67,7 @@ From the cheapest to the heaviest:
 |---|---|---|
 | 1. the PC | `tools/bench_effects.py <project> [effect…]` | whether the frames changed since the last commit, and the time before and after; the PC is 40 to 200 times faster: it compares two versions, it does not give the budget |
 | 2. a board of the chip | `tools/bench_effects.py <project> [effect…] --port /dev/ttyUSB0` | the computation’s time alone on the chip, and whether it draws the same frames as the PC; about 15 % under the time in the device’s loop |
-| 3. the display | `effect_timing: true`, then `tools/measure_effects.py <yaml> [effect…]` | the render time in the real loop, and the passes that caught up steps |
+| 3. the display | `effect_timing: true`, then `tools/measure_effects.py <yaml> [effect…]` (`--mode <mode>…` for a mode’s view) | the render time in the real loop, and the passes that caught up steps |
 
 The second stage flashes the board: a test board, never a display in service. The third needs a measurement firmware
 flashed, then the usual firmware put back, built from the last commit. The first two in detail:

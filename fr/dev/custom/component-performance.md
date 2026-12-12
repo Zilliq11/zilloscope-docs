@@ -69,7 +69,7 @@ Du moins cher au plus lourd :
 |---|---|---|
 | 1. le PC | `tools/bench_effects.py <projet> [effet…]` | si les images ont changé depuis le dernier commit, et le temps avant et après ; le PC est 40 à 200 fois plus rapide : il compare deux versions, il ne donne pas le budget |
 | 2. une carte de la puce | `tools/bench_effects.py <projet> [effet…] --port /dev/ttyUSB0` | le temps de calcul seul sur la puce, et si elle dessine les mêmes images que le PC ; environ 15 % sous le temps dans la boucle de l’appareil |
-| 3. l’afficheur | `effect_timing: true`, puis `tools/measure_effects.py <yaml> [effet…]` | le temps de dessin dans la vraie boucle, et les passages qui ont rattrapé des pas |
+| 3. l’afficheur | `effect_timing: true`, puis `tools/measure_effects.py <yaml> [effet…]` (`--mode <mode>…` pour la vue d’un mode) | le temps de dessin dans la vraie boucle, et les passages qui ont rattrapé des pas |
 
 Le deuxième étage flashe la carte : une carte de test, jamais un afficheur en service. Le troisième demande de flasher
 un firmware de mesure, puis de remettre le firmware habituel, construit depuis le dernier commit. Le détail des deux

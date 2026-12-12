@@ -22,7 +22,8 @@ the controller.
 ## The measurement
 
 With `effect_timing: true` in the `zilloscope:` block (for a measurement build only), the binding writes to the log,
-every 10 s, the running effect’s render time and the number of passes that had to catch up more than one step.
+every 10 s, the running effect’s render time (outside the effects mode, the mode shown, `mode:<name>`: its view’s)
+and the number of passes that had to catch up more than one step.
 `tools/measure_effects.py` reads these lines ([Fast on the ESP32](/dev/custom/component-performance)).
 
 ## The schemas

@@ -22,8 +22,8 @@ fait les mêmes appels au contrôleur.
 ## La mesure
 
 Avec `effect_timing: true` dans le bloc `zilloscope:` (pour une construction de mesure seulement), la liaison écrit
-dans le journal, toutes les 10 s, le temps de dessin de l’effet en cours et le nombre de passages qui ont dû rattraper
-plus d’un pas. `tools/measure_effects.py` lit ces lignes ([Rapide sur l’ESP32](/fr/dev/custom/component-performance)).
+dans le journal, toutes les 10 s, le temps de dessin de l’effet en cours (hors du mode des effets, celui du mode
+montré, `mode:<nom>` : de sa vue) et le nombre de passages qui ont dû rattraper plus d’un pas. `tools/measure_effects.py` lit ces lignes ([Rapide sur l’ESP32](/fr/dev/custom/component-performance)).
 
 ## Les schémas
 
