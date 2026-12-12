@@ -30,7 +30,7 @@ recorded again, a reference list rewritten, a version raised).
 | the mirror module’s calls, versioned | `sim/mirror/mirror.cpp`, `web/common/mirror.ts` | `mirror.test.ts`; the card refuses a module of another version |
 | the web channel | `protocol.json` | `gen_protocol.py --check`, `test_protocol.py`, the vectors of `tests/web-channel/` |
 | paint’s drawing operations | `paint.h`, `web/common/paint.ts` | `tests/paint/vectors.txt` |
-| the text of a value by a format (the tiles mode’s) | `value_format.h` | `tests/format/vectors.txt`, natively and in WebAssembly |
+| the text of a value by a format (the tiles mode’s) | `value_format.h`, `wall_time.h` | `tests/format/vectors.txt`, natively and in WebAssembly |
 | the glyphs of a UTF-8 text (letters without accents, thin spaces, `?`) | `canvas.h` | `tests/glyphs/vectors.txt`, natively and in WebAssembly |
 | a transition from one picture to the next (the tiles mode's) | `transition.h` | `tests/transitions/vectors.txt` natively and in WebAssembly; the test display's witness (`tests/esphome/witness/tiles.txt`) |
 | a PNG, a GIF or a JPEG decoded, at the size asked, whole or its centred square (remote icons, cover art); a JPEG gives libjpeg-turbo's pixels, reduced in its DCT when it is large, the same when it is decoded as it downloads (`ByteReader` over a `ByteStream`) | `image_decoder.h` | `tests/image-decoding/vectors.txt` natively and in WebAssembly, made by `tests/image-decoding/make_vectors.py` (a JPEG's pixels are Pillow's decoding); `tests/image_decoder_test.cpp` |
