@@ -155,16 +155,16 @@ The full files are commented: most settings say there why they are there.
 |---|---|
 | ![The clock](/media/megazillo/views/clock.webp) | ![The weather](/media/megazillo/views/weather.webp) |
 
-| What plays |
-|---|
-| ![What Home Assistant's players play](/media/megazillo/views/media.webp) |
+| What plays | The aircraft around the home |
+|---|---|
+| ![What Home Assistant's players play](/media/megazillo/views/media.webp) | ![The radar and the cards of the aircraft](/media/megazillo/views/flights.webp) |
 
 | Start-up | An update |
 |---|---|
 | ![The title falling at start-up](/media/megazillo/screens/splash.webp) | ![The update over the network](/media/megazillo/screens/ota.webp) |
 
 Megazillo’s modes are the clock (`clock`, at start-up), the weather (`weather`), the effects (`effects`), drawing
-(`paint`), Home Assistant's values (`tiles`) and what its media players play (`media`). The modes shared by every display are described in [Modes](/user/customize/modes).
+(`paint`), Home Assistant's values (`tiles`), what its media players play (`media`) and the aircraft around the home (`flights`). The modes shared by every display are described in [Modes](/user/customize/modes).
 
 ## Its effects
 

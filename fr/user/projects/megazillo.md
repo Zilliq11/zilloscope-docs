@@ -156,16 +156,16 @@ Les fichiers complets sont commentés : la plupart des réglages y disent pourqu
 |---|---|
 | ![L’horloge](/media/megazillo/views/clock.webp) | ![La météo](/media/megazillo/views/weather.webp) |
 
-| Ce qui joue |
-|---|
-| ![Ce que jouent les lecteurs de Home Assistant](/media/megazillo/views/media.webp) |
+| Ce qui joue | Les avions autour de la maison |
+|---|---|
+| ![Ce que jouent les lecteurs de Home Assistant](/media/megazillo/views/media.webp) | ![Le radar et les fiches des avions](/media/megazillo/views/flights.webp) |
 
 | Le démarrage | Une mise à jour |
 |---|---|
 | ![Le titre qui tombe au démarrage](/media/megazillo/screens/splash.webp) | ![La mise à jour par le réseau](/media/megazillo/screens/ota.webp) |
 
 Les modes de Megazillo sont l’horloge (`clock`, au démarrage), la météo (`weather`), les effets (`effects`), le
-dessin (`paint`), les valeurs de Home Assistant (`tiles`) et ce que jouent ses lecteurs multimédias (`media`). Les modes communs à tous les afficheurs sont décrits dans [Les modes](/fr/user/customize/modes).
+dessin (`paint`), les valeurs de Home Assistant (`tiles`), ce que jouent ses lecteurs multimédias (`media`) et les avions autour de la maison (`flights`). Les modes communs à tous les afficheurs sont décrits dans [Les modes](/fr/user/customize/modes).
 
 ## Ses effets
 

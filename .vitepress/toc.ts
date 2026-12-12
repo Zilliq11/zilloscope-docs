@@ -398,8 +398,8 @@ export const TOC: TocSection[] = [
     pages: [
       {
         ...page('user/customize/modes', 'Modes', 'Les modes',
-          'Choosing the modes, their order, the default mode; the clock’s and the weather’s options; the paint mode and its extension.',
-          'Choisir les modes, leur ordre, le mode par défaut ; les options de l’horloge et de la météo ; le mode paint et son extension.'),
+          'Choosing the modes, their order, the default mode; the clock’s and the weather’s options; tiles, media, the aircraft around the home (flights); the paint mode and its extension.',
+          'Choisir les modes, leur ordre, le mode par défaut ; les options de l’horloge et de la météo ; les tuiles, les médias, les avions autour de la maison (flights) ; le mode paint et son extension.'),
         planned: {
           en: [
             'Choosing the modes, their order and the default mode, in the project’s YAML.',

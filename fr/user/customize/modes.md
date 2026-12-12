@@ -162,6 +162,50 @@ après le changement de morceau, et chaque écran (l’afficheur, une carte) la 
 
 Toutes les options : [la référence YAML](/fr/dev/reference/yaml#le-mode-media).
 
+## Les avions
+
+Le mode `zilloscope_mode_flights` montre les avions qui volent autour de la maison, lus par
+[l’intégration Zilloscope Flights](../home-assistant/flights-integration) de Home Assistant. Chaque avion avance sur
+sa route entre deux lectures, dans la couleur de son altitude : vert sous 3 000 ft, vert-jaune sous 10 000, orange
+sous 25 000, rouge au-dessus, gris au sol ; une urgence est toujours en rouge. Les fiches passent à tour de rôle :
+l’avion que suit l’intégration d’abord, puis les plus proches.
+
+Megazillo l’a (vue `megazillo_flights`), en trois mises en page choisies par deux options, `radar` et `card` :
+
+| Mise en page | Ce qu’elle montre |
+|---|---|
+| les deux (par défaut) | le radar à gauche, à droite les fiches : indicatif, type, compagnie, route, altitude avec une flèche quand l’avion monte ou descend, vitesse, distance et direction ; « OVERHEAD IN 40 S » clignote quand l’avion passera à moins de 2 km dans les 3 minutes. L’avion de la fiche montrée est cerclé sur le radar |
+| `card: false` | le radar seul, sur toute la largeur : le cercle des lectures et d’autres anneaux autour, l’avion suivi nommé, le rayon et le nombre d’avions dans les coins |
+| `radar: false` | la fiche seule, comme un tableau des départs : le bandeau de la compagnie, la route en grand, puis l’indicatif, l’altitude, la vitesse et la distance |
+
+| Radar et fiches | Le radar seul | Le tableau des départs |
+|---|---|---|
+| ![Le radar et les fiches](/media/megazillo/views/flights.webp) | ![Le radar seul](/media/megazillo/views/flights-radar.webp) | ![Le tableau des départs](/media/megazillo/views/flights-board.webp) |
+
+```yaml
+  - platform: zilloscope_mode_flights
+    name: flights
+    view: megazillo_flights                       # le radar et les fiches
+    # view: { type: megazillo_flights, card: false }   le radar seul
+    # view: { type: megazillo_flights, radar: false }  le tableau des départs
+```
+
+| Réglage | Rôle |
+|---|---|
+| `entity_id` | le capteur Display Feed de l’intégration (`sensor.zilloscope_flights_display_feed`, par défaut) |
+| `cards` | les avions qui ont une fiche (`3`) : l’avion suivi, puis les plus proches |
+| `dwell`, `transition` | le temps de chaque fiche à l’écran (`6s`), et la façon dont arrive la suivante (`slide_up`) |
+| `blend` | le temps que met un avion à glisser de là où il était à là où le met une nouvelle lecture (`1s` ; `0s` : il saute) |
+| `view: { type: megazillo_flights, radar: …, card: … }` | Megazillo : la mise en page (les deux à `true` par défaut ; pas les deux à `false`) |
+
+Sans rien à montrer, l’écran dit pourquoi : pas encore de lecture, aucun avion dans le rayon, la source injoignable
+ou en pause jusqu’à une heure donnée (sa limite), l’interrupteur **Reading** de l’intégration coupé, ou une lecture
+trop vieille (plus de 2 minutes 30). Quand la source a un problème, les derniers avions lus restent à l’écran et
+continuent d’avancer, avec un mot dans un coin. La position de la maison ne va ni à l’afficheur ni à ses cartes :
+l’intégration envoie la position des avions par rapport à la maison.
+
+Toutes les options : [la référence YAML](/fr/dev/reference/yaml#le-mode-flights).
+
 ## Les effets
 
 Le mode `zilloscope_mode_effects` montre la liste des effets : voir [Les effets](./effects).

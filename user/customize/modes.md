@@ -159,6 +159,50 @@ each screen (the display, a card) shows it from when it has it.
 
 Every option: [the YAML reference](/dev/reference/yaml#the-media-mode).
 
+## Flights
+
+The `zilloscope_mode_flights` mode shows the aircraft flying around the home, read by the
+[Zilloscope Flights integration](../home-assistant/flights-integration) of Home Assistant. Each aircraft moves along
+its track between two readings, in the colour of its altitude: green under 3 000 ft, yellow-green under 10 000,
+orange under 25 000, red above, grey on the ground; an emergency is always red. The cards take turns: the aircraft
+the integration follows first, then the closest ones.
+
+Megazillo has it (view `megazillo_flights`), in three layouts chosen by two options, `radar` and `card`:
+
+| Layout | What it shows |
+|---|---|
+| both (the default) | the radar on the left, on the right the cards: callsign, type, airline, route, altitude with an arrow when climbing or descending, speed, distance and direction; "OVERHEAD IN 40 S" blinks when the aircraft will pass within 2 km in the next 3 minutes. The aircraft of the card shown is ringed on the radar |
+| `card: false` | the radar alone, on the whole width: the readings' circle and more rings around it, the followed aircraft named, the radius and the number of aircraft in the corners |
+| `radar: false` | the card alone, as a departure board: the airline's band, the route in large letters, then the callsign, altitude, speed and distance |
+
+| Radar and cards | The radar alone | The departure board |
+|---|---|---|
+| ![The radar and the cards](/media/megazillo/views/flights.webp) | ![The radar alone](/media/megazillo/views/flights-radar.webp) | ![The departure board](/media/megazillo/views/flights-board.webp) |
+
+```yaml
+  - platform: zilloscope_mode_flights
+    name: flights
+    view: megazillo_flights                       # the radar and the cards
+    # view: { type: megazillo_flights, card: false }   the radar alone
+    # view: { type: megazillo_flights, radar: false }  the departure board
+```
+
+| Setting | Role |
+|---|---|
+| `entity_id` | the integration's Display Feed sensor (`sensor.zilloscope_flights_display_feed`, the default) |
+| `cards` | the aircraft that get a card (`3`): the followed one, then the closest |
+| `dwell`, `transition` | each card's time on screen (`6s`), and how the next one comes (`slide_up`) |
+| `blend` | how long an aircraft takes to glide from where it was to where a new reading puts it (`1s`; `0s`: it jumps) |
+| `view: { type: megazillo_flights, radar: …, card: … }` | Megazillo: the layout (both `true` by default; not both `false`) |
+
+With nothing to show, the screen says why: no reading yet, no aircraft within the radius, the source unreachable or
+pausing until a given time (its limit), the integration's **Reading** switch off, or a reading too old (over
+2 minutes 30). While the source is in trouble, the last aircraft read stay on screen, moving on, with a word in a
+corner. The home's position goes neither to the display nor to its cards: the integration sends the aircraft's
+positions relative to the home.
+
+Every option: [the YAML reference](/dev/reference/yaml#the-flights-mode).
+
 ## Effects
 
 The `zilloscope_mode_effects` mode shows the list of effects: see [Effects](./effects).

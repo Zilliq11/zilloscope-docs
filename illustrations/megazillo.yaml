@@ -44,6 +44,10 @@ illustrations:
   views/weather: { view: weather }
   # The media mode's view, with the players of the simulator.json's inputs (a track, a radio)
   views/media: { view: media }
+  # The flights mode's view in its three layouts, with the simulator.json's sky (Paris, recorded on 2026-12-11)
+  views/flights: { view: flights, seconds: 8 }
+  views/flights-radar: { view: flights, options: { card: "false" }, seconds: 6 }
+  views/flights-board: { view: flights, options: { radar: "false" }, seconds: 8 }
   # Backgrounds of the home page: long seamless loops (`loop`: seconds faded into the start)
   home/aurora: { effect_type: aurora, seconds: 12, loop: 2 }
   home/matrix: { effect_type: matrix, seconds: 12, loop: 2 }

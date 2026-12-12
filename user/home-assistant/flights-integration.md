@@ -3,7 +3,7 @@
 Zilloscope Flights is a Home Assistant integration that follows the aircraft flying around the home. It reads them
 from public ADS-B networks, or from your own receiver. It is useful without a display: it gives the number of
 aircraft, the closest one, the ten closest and a tracker per aircraft. For the displays, it also publishes everything
-their `flights` mode needs, in a single text.
+their [`flights` mode](/user/customize/modes#flights) needs, in a single text.
 
 It lives in the repository, in `integrations/zilloscope-flights/`. It is a fork of
 [ADSB Nearby Aircraft](https://github.com/matthewgall/homeassistant-nearbyaircraft) by Matthew Gall (MIT).
