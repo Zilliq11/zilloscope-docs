@@ -26,7 +26,7 @@ avec `default=` passe quand même, en texte.
 
 ## Ce que le banc en comprend
 
-`registry.describe_options` lit le schéma et décrit chaque option pour le banc (`config.json`, `catalog`) :
+`describe_options` de `components/zilloscope/catalog.py` lit le schéma et décrit chaque option pour le banc (`config.json`, `catalog`) :
 
 | Validateur | Genre | Ce que le banc propose |
 |---|---|---|

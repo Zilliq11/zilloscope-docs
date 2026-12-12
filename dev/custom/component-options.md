@@ -25,7 +25,7 @@ Options are **optional** (`cv.Optional`), preferably without a default in the sc
 
 ## What the bench understands of it
 
-`registry.describe_options` reads the schema and describes each option for the bench (`config.json`, `catalog`):
+`describe_options` of `components/zilloscope/catalog.py` reads the schema and describes each option for the bench (`config.json`, `catalog`):
 
 | Validator | Kind | What the bench offers |
 |---|---|---|
