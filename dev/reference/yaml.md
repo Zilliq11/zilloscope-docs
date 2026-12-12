@@ -271,7 +271,7 @@ zilloscope_mode:
 Without state, in integer arithmetic: the device, the simulator and the mirrors draw the same aircraft at the same
 step. Megazillo's view is `megazillo_flights`, with two options that combine, `radar` and `card` (both `true` by
 default, not both `false`): both, the radar 64 x 64 and the cards; `card: false`, the radar alone on the whole width;
-`radar: false`, the card alone as a departure board. The Zillominee's is being written; the test display
+`radar: false`, the card alone as a departure board. The Zillominee's is `zillominee_flights`: the card (the default) or the radar (`radar: true`), not both; the test display
 (`tests/esphome/devices/testbed.yaml`) has `test_flights`.
 
 ## `zilloscope_effects:`

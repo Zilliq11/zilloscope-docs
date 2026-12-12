@@ -111,7 +111,7 @@ edge; `scroller: false` removes it.
 At start-up, ZILLO then MINEE drop in letter by letter, for 5 seconds.
 
 The Zillominee’s modes are the time (`time`, at start-up), the weather (`meteo`), the effects (`effects`),
-painting (`paint`) and what the TVs play (`media`). The modes shared by every display are described in [Modes](/user/customize/modes).
+painting (`paint`), what the TVs play (`media`) and the aircraft around the home (`flights`: the radar, and an aircraft passing over the home crossing the screen). The modes shared by every display are described in [Modes](/user/customize/modes).
 
 ## Its effects
 

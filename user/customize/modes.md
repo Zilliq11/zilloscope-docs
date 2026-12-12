@@ -201,6 +201,19 @@ pausing until a given time (its limit), the integration's **Reading** switch off
 corner. The home's position goes neither to the display nor to its cards: the integration sends the aircraft's
 positions relative to the home.
 
+The Zillominee has it too (view `zillominee_flights`), with too little room for both: the card or the radar.
+
+| Layout | What it shows |
+|---|---|
+| the card (the default) | a small departure board: the airline's band with the origin, the destination in large letters, the callsign below; without a route, the callsign in large letters and the altitude |
+| `radar: true` | the radar on the whole width, without text: one ring, the aircraft as small crosses in the colour of their altitude, each lit when the arm passes over it and fading until the next turn, where the arm saw it, as on a real radar screen; the followed aircraft with gold corners. When an aircraft passes within 2 km of the home, it takes the screen: a large aircraft seen from the side (a light aircraft with its high wing), its fin in the airline's colour, crosses it in time with the real passage, over the home in the middle; its callsign, route and level scroll below |
+
+```yaml
+  - platform: zilloscope_mode_flights
+    name: flights
+    view: { type: zillominee_flights, radar: true }   # without radar: true, the card
+```
+
 Every option: [the YAML reference](/dev/reference/yaml#the-flights-mode).
 
 ## Effects

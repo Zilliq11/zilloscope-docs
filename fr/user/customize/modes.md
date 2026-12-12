@@ -204,6 +204,19 @@ trop vieille (plus de 2 minutes 30). Quand la source a un problème, les dernier
 continuent d’avancer, avec un mot dans un coin. La position de la maison ne va ni à l’afficheur ni à ses cartes :
 l’intégration envoie la position des avions par rapport à la maison.
 
+La Zillominee l’a aussi (vue `zillominee_flights`), avec trop peu de place pour les deux : la fiche ou le radar.
+
+| Mise en page | Ce qu’elle montre |
+|---|---|
+| la fiche (par défaut) | un petit tableau des départs : le bandeau de la compagnie avec l’origine, la destination en grand, l’indicatif dessous ; sans route, l’indicatif en grand et l’altitude |
+| `radar: true` | le radar sur toute la largeur, sans texte : un seul anneau, les avions en petites croix dans la couleur de leur altitude, chacun allumé au passage du bras et qui pâlit jusqu’au tour suivant, là où le bras l’a vu, comme sur un vrai écran radar ; l’avion suivi avec des coins dorés. Quand un avion passe à moins de 2 km de la maison, il prend l’écran : un grand avion vu de côté (un avion léger avec son aile haute), la dérive à la couleur de la compagnie, le traverse au rythme du passage réel, au-dessus de la maison au milieu ; son indicatif, sa route et son niveau défilent dessous |
+
+```yaml
+  - platform: zilloscope_mode_flights
+    name: flights
+    view: { type: zillominee_flights, radar: true }   # sans radar: true, la fiche
+```
+
 Toutes les options : [la référence YAML](/fr/dev/reference/yaml#le-mode-flights).
 
 ## Les effets

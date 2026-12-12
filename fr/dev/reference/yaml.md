@@ -275,8 +275,8 @@ zilloscope_mode:
 Sans état, en arithmétique entière : l’appareil, le simulateur et les miroirs dessinent les mêmes avions au même pas.
 La vue de Megazillo est `megazillo_flights`, avec deux options qui se combinent, `radar` et `card` (toutes deux à
 `true` par défaut, pas toutes deux à `false`) : les deux, le radar 64 × 64 et les fiches ; `card: false`, le radar
-seul sur toute la largeur ; `radar: false`, la fiche seule en tableau des départs. Celle de la Zillominee est en
-cours d’écriture ; l’afficheur d’essai (`tests/esphome/devices/testbed.yaml`) a `test_flights`.
+seul sur toute la largeur ; `radar: false`, la fiche seule en tableau des départs. Celle de la Zillominee est
+`zillominee_flights` : la fiche (par défaut) ou le radar (`radar: true`), pas les deux ; l’afficheur d’essai (`tests/esphome/devices/testbed.yaml`) a `test_flights`.
 
 ## `zilloscope_effects:`
 
