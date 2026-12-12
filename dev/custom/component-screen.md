@@ -68,11 +68,9 @@ In C++, a function of the component adds all its screens:
 ```cpp
 void megazillo_screens_register(Registry &registry) {
   auto &screens = registry.screens();
-  screens.add("megazillo_splash", [](const Params &, Registry &) { return owned<Screen>(new SplashScreen()); });
+  screens.add<SplashScreen>("megazillo_splash");
   // waiting, ota, stream_waiting, stream_remote, offline...
-  registry.notifications().add("megazillo_notification", [](const Params &, Registry &) {
-    return owned<zilloscope::NotificationScreen>(new NotificationScreen());
-  });
+  registry.notifications().add<NotificationScreen>("megazillo_notification");
 }
 ```
 

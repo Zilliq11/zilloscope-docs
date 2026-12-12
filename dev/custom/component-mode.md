@@ -150,9 +150,7 @@ void WeatherView::render(Canvas &canvas, const WeatherData &weather, const ViewC
 It is registered twice, like an effect:
 
 ```cpp
-registry.views<zilloscope::WeatherView>().add("megazillo_weather", [](const Params &, Registry &) {
-  return owned<zilloscope::WeatherView>(new WeatherView());
-});
+registry.views<zilloscope::WeatherView>().add<WeatherView>("megazillo_weather");
 ```
 
 ```python

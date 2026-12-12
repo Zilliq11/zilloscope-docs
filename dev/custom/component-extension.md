@@ -225,9 +225,7 @@ The registration function enters the extension under its name. The controller cr
 
 ```cpp
 void presence_extension_register(Registry &registry) {
-  registry.extensions().add("presence", [](const Params &params, Registry &) -> std::unique_ptr<Extension> {
-    return std::make_unique<PresenceExtension>(params);
-  });
+  registry.extensions().add<PresenceExtension>("presence");
 }
 ```
 

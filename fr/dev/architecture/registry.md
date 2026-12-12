@@ -52,8 +52,10 @@ Un composant qui apporte des types **ne se déclare pas dans le YAML** :
 `components/zilloscope/registry.h` : le registre tient une fabrique par sorte de type.
 
 ```cpp
+registry.effects().add<PlasmaEffect>("plasma");  // PlasmaEffect(params), or PlasmaEffect() without options
 registry.effects().add("fire", [](const Params &params, Registry &) -> std::unique_ptr<Effect> {
-  return std::make_unique<FireEffect>(params);
+  // a lambda when the factory does more than build the type
+  return std::unique_ptr<Effect>(new FireEffect(int(param_int(params, "block", 2)), fx::Pace(params)));
 });
 ```
 

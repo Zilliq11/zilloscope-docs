@@ -53,8 +53,10 @@ A component that brings types **is not declared in the YAML**:
 `components/zilloscope/registry.h`: the registry holds one factory per kind of type.
 
 ```cpp
+registry.effects().add<PlasmaEffect>("plasma");  // PlasmaEffect(params), or PlasmaEffect() without options
 registry.effects().add("fire", [](const Params &params, Registry &) -> std::unique_ptr<Effect> {
-  return std::make_unique<FireEffect>(params);
+  // a lambda when the factory does more than build the type
+  return std::unique_ptr<Effect>(new FireEffect(int(param_int(params, "block", 2)), fx::Pace(params)));
 });
 ```
 

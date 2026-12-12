@@ -236,11 +236,7 @@ The type is registered twice, under the same name.
 **In C++**, a `register_<type>` function adds the factory to the registry, at the end of `sweep.cpp`:
 
 ```cpp
-void register_sweep(Registry &registry) {
-  registry.effects().add("sweep", [](const Params &params, Registry &) {
-    return std::unique_ptr<Effect>(new SweepEffect(params));
-  });
-}
+void register_sweep(Registry &registry) { registry.effects().add<SweepEffect>("sweep"); }
 ```
 
 **In Python**, a line in the component’s `__init__.py` declares the type, its size, its options and its files:
@@ -251,7 +247,8 @@ void register_sweep(Registry &registry) {
 _effect("sweep", cv.Schema({cv.Optional("speed"): registry.SPEED}))
 ```
 
-`_effect` calls `registry.register_effect` with the project’s size (`registry.exactly(192, 64)`: ESPHome refuses the
+`_effect`, made once by `registry.effects_of("megazillo", _SIZE, __name__)`, calls `registry.register_effect` with
+the type’s function `megazillo::register_sweep` and the project’s size (`registry.exactly(192, 64)`: ESPHome refuses the
 effect on a display of another size) and the files `sweep.cpp` and `sweep.h`. The schema validates the YAML’s options
 and gives its fields to the simulator’s test bench (see [Options](/dev/custom/component-options)).
 An effect that uses a **capability** (an optional hardware function of the display: SD card, motion, presence or

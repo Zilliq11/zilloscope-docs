@@ -225,9 +225,7 @@ La fonction d’enregistrement inscrit l’extension sous son nom. Le contrôleu
 
 ```cpp
 void presence_extension_register(Registry &registry) {
-  registry.extensions().add("presence", [](const Params &params, Registry &) -> std::unique_ptr<Extension> {
-    return std::make_unique<PresenceExtension>(params);
-  });
+  registry.extensions().add<PresenceExtension>("presence");
 }
 ```
 
