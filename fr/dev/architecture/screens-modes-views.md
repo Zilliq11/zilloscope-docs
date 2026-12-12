@@ -106,6 +106,8 @@ direction et sa plus courte approche, l’avion suivi, et les fiches à tour de 
 rotation que les éléments (`ItemRotation`), dessinée par la vue dans son propre cadre par les `TransitionCanvases` du
 socle (`item_rotation.h`) ; ses dessins viennent du kit radar du socle (`zilloscope_gfx/radar.h` : anneaux,
 balayage et sa traînée, rémanence, avion en huit caps et sa traînée ; `zilloscope_gfx/angle.h` : sinus et directions
-en entiers).
+en entiers). Ce qu’un avion montre est aussi au mode, le même sur tous les afficheurs (`flights::display_name`,
+`altitude_band`, `airline_band`, `light_aircraft`, `FlightsSky::live`) : une vue ne choisit que ses couleurs et sa mise
+en page.
 
 Les écrire : [Un mode et sa vue](/fr/dev/custom/component-mode), [Un écran](/fr/dev/custom/component-screen).
