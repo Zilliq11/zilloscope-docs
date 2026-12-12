@@ -41,6 +41,7 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | an effect (`E/<effect>.cpp`) or its options in `megazillo.yaml` | its `megazillo/effects/…`, and `megazillo/home/…` for aurora, matrix, sunset | the social cards, if `home/sunset` changed |
 | a screen (`S/<screen>.cpp`, `S/style.cpp`) | its `megazillo/screens/…`, the scenarios that show it | the dashboard screenshots, if the card shows it |
 | the notification screen (`S/notification.cpp`), its speed or its font | `megazillo/notifications/…` | `DOORBELL` frame times in `ZsHome.vue`; the figures of `user/home-assistant/notifications` (11 characters, 64 px/s, 4 s) |
+| an effect of the Zillominee (`projects/zillominee/esphome/components/zillominee_effects/`) or its options in `zillominee.yaml` | its `zillominee/effects/…` (`npm run illustrate -- zillominee`) | — |
 | a view (`S/clock_view.cpp`, `S/weather_view.cpp`, `S/weather_icons.cpp`, `S/media_view.cpp`, `S/flights_view.cpp`) | `megazillo/views/…`, `zillominee/cover` for the Zillominee's | — |
 | the lifecycle or the stream (`components/zilloscope/controller.cpp`) | `megazillo/scenarios/…` | — |
 | the LED look (`web/common/display.ts`, `megazillo.simulator.json`) | every recording (`npm run illustrate` does it alone) | the social cards |
@@ -59,17 +60,31 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | Image | Shows | Used in | Depends on |
 |---|---|---|---|
 | `megazillo/effects/fire` | the fire effect | `user/projects/megazillo` | `E/fire.cpp` |
-| `megazillo/effects/fire-fine` | fire, 1 × 1 cells (`fire_fine`) | — | `E/fire.cpp` |
-| `megazillo/effects/fire-coarse` | fire, 4 × 4 cells (`fire_coarse`) | — | `E/fire.cpp` |
-| `megazillo/effects/bubbles` | the bubbles effect | — | `E/bubbles.cpp` |
+| `megazillo/effects/fire-fine` | fire, 1 × 1 cells (`fire_fine`) | `user/projects/megazillo` | `E/fire.cpp` |
+| `megazillo/effects/fire-coarse` | fire, 4 × 4 cells (`fire_coarse`) | `user/projects/megazillo` | `E/fire.cpp` |
+| `megazillo/effects/bubbles` | the bubbles effect | `user/projects/megazillo` | `E/bubbles.cpp` |
 | `megazillo/effects/snow` | the snow effect | `user/projects/megazillo` | `E/snow.cpp` |
 | `megazillo/effects/matrix` | the matrix effect | `user/projects/megazillo` | `E/matrix.cpp` |
-| `megazillo/effects/trees` | the trees effect | — | `E/trees.cpp` |
-| `megazillo/effects/aliens` | the aliens effect | `user/start/everyday-use`, `index` | `E/aliens.cpp` |
+| `megazillo/effects/trees` | the trees effect | `user/projects/megazillo` | `E/trees.cpp` |
+| `megazillo/effects/aliens` | the aliens effect | `user/start/everyday-use`, `index`, `user/projects/megazillo` | `E/aliens.cpp` |
 | `megazillo/effects/aurora` | the aurora effect | `index`, `user/projects/megazillo` | `E/aurora.cpp` |
 | `megazillo/effects/warp` | the warp effect | `user/projects/megazillo` | `E/warp.cpp` |
 | `megazillo/effects/sunset` | the sunset effect | `user/home-assistant/automations`, `user/projects/megazillo` | `E/sunset.cpp` |
 | `megazillo/effects/plasma` | the plasma effect | `index`, `user/projects/megazillo` | `E/plasma.cpp` |
+| `megazillo/effects/aquarium` | the aquarium effect | `user/projects/megazillo` | `E/aquarium.cpp` |
+| `megazillo/effects/aquarium-full` | the aquarium_full effect (a variant of `aquarium`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/aquarium.cpp` |
+| `megazillo/effects/crystals` | the crystals effect | `user/projects/megazillo` | `E/crystals.cpp` |
+| `megazillo/effects/matrix-origin` | the matrix_origin effect (a variant of `matrix`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/matrix.cpp` |
+| `megazillo/effects/hyperspace` | the hyperspace effect (a variant of `warp`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/warp.cpp` |
+| `megazillo/effects/warp-tunnel` | the warp_tunnel effect (a variant of `warp`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/warp.cpp` |
+| `megazillo/effects/warp-rainbow` | the warp_rainbow effect (a variant of `warp`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/warp.cpp` |
+| `megazillo/effects/sunset-cycle` | the sunset_cycle effect (a variant of `sunset`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/sunset.cpp` |
+| `megazillo/effects/sunset-city` | the sunset_city effect (a variant of `sunset`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/sunset.cpp` |
+| `megazillo/effects/sunset-sea` | the sunset_sea effect (a variant of `sunset`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/sunset.cpp` |
+| `megazillo/effects/sunset-all` | the sunset_all effect (a variant of `sunset`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/sunset.cpp` |
+| `megazillo/effects/plasma-lava` | the plasma_lava effect (a variant of `plasma`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/plasma.cpp` |
+| `megazillo/effects/plasma-neon` | the plasma_neon effect (a variant of `plasma`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/plasma.cpp` |
+| `megazillo/effects/marbles` | the marbles effect, the display moved (record.ts `motion`: tilted, laid flat, tapped) | `user/projects/megazillo` | `E/marbles.cpp` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |
@@ -100,6 +115,27 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | Image | Shows | Used in | Depends on |
 |---|---|---|---|
 | `zillominee/cover` | the Zillominee's time view, 35 × 25 | `index`, `user/projects/index`, `user/projects/zillominee` | `projects/zillominee/esphome/`, `illustrations/zillominee.yaml` |
+| `zillominee/effects/feu` | the feu effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/fire.cpp`, `zillominee.yaml` |
+| `zillominee/effects/aquarium` | the aquarium effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/aquarium.cpp`, `zillominee.yaml` |
+| `zillominee/effects/sapin` | the sapin effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/sapin.cpp`, `zillominee.yaml` |
+| `zillominee/effects/neige` | the neige effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/snow.cpp`, `zillominee.yaml` |
+| `zillominee/effects/aliens` | the aliens effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/aliens.cpp`, `zillominee.yaml` |
+| `zillominee/effects/aurora` | the aurora effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/aurora.cpp`, `zillominee.yaml` |
+| `zillominee/effects/matrice` | the matrice effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/matrix.cpp`, `zillominee.yaml` |
+| `zillominee/effects/matrice-glyphes` | the matrice_glyphes effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/matrix.cpp`, `zillominee.yaml` |
+| `zillominee/effects/matrice-origine` | the matrice_origine effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/matrix.cpp`, `zillominee.yaml` |
+| `zillominee/effects/plasma` | the plasma effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/plasma.cpp`, `zillominee.yaml` |
+| `zillominee/effects/plasma-arc-en-ciel` | the plasma_arc_en_ciel effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/plasma.cpp`, `zillominee.yaml` |
+| `zillominee/effects/plasma-lave` | the plasma_lave effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/plasma.cpp`, `zillominee.yaml` |
+| `zillominee/effects/plasma-neon` | the plasma_neon effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/plasma.cpp`, `zillominee.yaml` |
+| `zillominee/effects/warp` | the warp effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/warp.cpp`, `zillominee.yaml` |
+| `zillominee/effects/hyperespace` | the hyperespace effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/warp.cpp`, `zillominee.yaml` |
+| `zillominee/effects/warp-tunnel` | the warp_tunnel effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/warp.cpp`, `zillominee.yaml` |
+| `zillominee/effects/warp-arc-en-ciel` | the warp_arc_en_ciel effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/warp.cpp`, `zillominee.yaml` |
+| `zillominee/effects/sunset` | the sunset effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/sunset.cpp`, `zillominee.yaml` |
+| `zillominee/effects/sunset-coucher` | the sunset_coucher effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/sunset.cpp`, `zillominee.yaml` |
+| `zillominee/effects/sunset-ville` | the sunset_ville effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/sunset.cpp`, `zillominee.yaml` |
+| `zillominee/effects/sunset-mer` | the sunset_mer effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/sunset.cpp`, `zillominee.yaml` |
 
 ## Home Assistant screenshots
 

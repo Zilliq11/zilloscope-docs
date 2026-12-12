@@ -173,13 +173,43 @@ Megazillo a 26 effets, tirés de 13 types d’effets. Un même type donne plusie
 différentes : `sunset` donne par exemple un coucher de soleil derrière une ville, au-dessus de la mer, ou un soleil
 qui se couche et se lève en boucle.
 
-| Feu | Aurore | Distorsion |
+| `fire` | `fire_fine` | `fire_coarse` |
 |---|---|---|
-| ![Feu](/media/megazillo/effects/fire.webp) | ![Aurore](/media/megazillo/effects/aurora.webp) | ![Distorsion](/media/megazillo/effects/warp.webp) |
+| ![L’effet fire](/media/megazillo/effects/fire.webp) | ![L’effet fire_fine](/media/megazillo/effects/fire-fine.webp) | ![L’effet fire_coarse](/media/megazillo/effects/fire-coarse.webp) |
 
-| Plasma | Matrice | Neige |
+| `bubbles` | `aquarium` | `aquarium_full` |
 |---|---|---|
-| ![Plasma](/media/megazillo/effects/plasma.webp) | ![Matrice](/media/megazillo/effects/matrix.webp) | ![Neige](/media/megazillo/effects/snow.webp) |
+| ![L’effet bubbles](/media/megazillo/effects/bubbles.webp) | ![L’effet aquarium](/media/megazillo/effects/aquarium.webp) | ![L’effet aquarium_full](/media/megazillo/effects/aquarium-full.webp) |
+
+| `snow` | `crystals` | `matrix` |
+|---|---|---|
+| ![L’effet snow](/media/megazillo/effects/snow.webp) | ![L’effet crystals](/media/megazillo/effects/crystals.webp) | ![L’effet matrix](/media/megazillo/effects/matrix.webp) |
+
+| `matrix_origin` | `trees` | `aliens` |
+|---|---|---|
+| ![L’effet matrix_origin](/media/megazillo/effects/matrix-origin.webp) | ![L’effet trees](/media/megazillo/effects/trees.webp) | ![L’effet aliens](/media/megazillo/effects/aliens.webp) |
+
+| `aurora` | `warp` | `hyperspace` |
+|---|---|---|
+| ![L’effet aurora](/media/megazillo/effects/aurora.webp) | ![L’effet warp](/media/megazillo/effects/warp.webp) | ![L’effet hyperspace](/media/megazillo/effects/hyperspace.webp) |
+
+| `warp_tunnel` | `warp_rainbow` | `sunset` |
+|---|---|---|
+| ![L’effet warp_tunnel](/media/megazillo/effects/warp-tunnel.webp) | ![L’effet warp_rainbow](/media/megazillo/effects/warp-rainbow.webp) | ![L’effet sunset](/media/megazillo/effects/sunset.webp) |
+
+| `sunset_cycle` | `sunset_city` | `sunset_sea` |
+|---|---|---|
+| ![L’effet sunset_cycle](/media/megazillo/effects/sunset-cycle.webp) | ![L’effet sunset_city](/media/megazillo/effects/sunset-city.webp) | ![L’effet sunset_sea](/media/megazillo/effects/sunset-sea.webp) |
+
+| `sunset_all` | `plasma` | `plasma_lava` |
+|---|---|---|
+| ![L’effet sunset_all](/media/megazillo/effects/sunset-all.webp) | ![L’effet plasma](/media/megazillo/effects/plasma.webp) | ![L’effet plasma_lava](/media/megazillo/effects/plasma-lava.webp) |
+
+| `plasma_neon` | `marbles` |  |
+|---|---|---|
+| ![L’effet plasma_neon](/media/megazillo/effects/plasma-neon.webp) | ![L’effet marbles](/media/megazillo/effects/marbles.webp) |  |
+
+L’effet `marbles` demande la capability motion : ici l’afficheur est penché à droite, puis à gauche, couché à plat et tourné en rond, redressé, puis tapoté.
 
 | Type | Effets |
 |---|---|

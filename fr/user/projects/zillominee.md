@@ -133,6 +133,34 @@ redessinés pour 35 × 25.
 | `warp` | `warp`, `hyperespace`, `warp_tunnel`, `warp_arc_en_ciel` |
 | `sunset` | `sunset`, `sunset_coucher`, `sunset_ville`, `sunset_mer` |
 
+| `feu` | `aquarium` | `sapin` |
+|---|---|---|
+| ![L’effet feu](/media/zillominee/effects/feu.webp) | ![L’effet aquarium](/media/zillominee/effects/aquarium.webp) | ![L’effet sapin](/media/zillominee/effects/sapin.webp) |
+
+| `neige` | `aliens` | `aurora` |
+|---|---|---|
+| ![L’effet neige](/media/zillominee/effects/neige.webp) | ![L’effet aliens](/media/zillominee/effects/aliens.webp) | ![L’effet aurora](/media/zillominee/effects/aurora.webp) |
+
+| `matrice` | `matrice_glyphes` | `matrice_origine` |
+|---|---|---|
+| ![L’effet matrice](/media/zillominee/effects/matrice.webp) | ![L’effet matrice_glyphes](/media/zillominee/effects/matrice-glyphes.webp) | ![L’effet matrice_origine](/media/zillominee/effects/matrice-origine.webp) |
+
+| `plasma` | `plasma_arc_en_ciel` | `plasma_lave` |
+|---|---|---|
+| ![L’effet plasma](/media/zillominee/effects/plasma.webp) | ![L’effet plasma_arc_en_ciel](/media/zillominee/effects/plasma-arc-en-ciel.webp) | ![L’effet plasma_lave](/media/zillominee/effects/plasma-lave.webp) |
+
+| `plasma_neon` | `warp` | `hyperespace` |
+|---|---|---|
+| ![L’effet plasma_neon](/media/zillominee/effects/plasma-neon.webp) | ![L’effet warp](/media/zillominee/effects/warp.webp) | ![L’effet hyperespace](/media/zillominee/effects/hyperespace.webp) |
+
+| `warp_tunnel` | `warp_arc_en_ciel` | `sunset` |
+|---|---|---|
+| ![L’effet warp_tunnel](/media/zillominee/effects/warp-tunnel.webp) | ![L’effet warp_arc_en_ciel](/media/zillominee/effects/warp-arc-en-ciel.webp) | ![L’effet sunset](/media/zillominee/effects/sunset.webp) |
+
+| `sunset_coucher` | `sunset_ville` | `sunset_mer` |
+|---|---|---|
+| ![L’effet sunset_coucher](/media/zillominee/effects/sunset-coucher.webp) | ![L’effet sunset_ville](/media/zillominee/effects/sunset-ville.webp) | ![L’effet sunset_mer](/media/zillominee/effects/sunset-mer.webp) |
+
 Le sapin est propre à la Zillominee : un sapin illuminé dans la neige, que le traîneau du père Noël traverse toutes
 les 18 secondes, avec les sprites du firmware d’origine.
 

@@ -1,5 +1,5 @@
-# Illustrations of the Zillominee: only its cover (projects page, home page's "any size" tile); the documentation is
-# illustrated by Megazillo, the reference display (megazillo.yaml). Drawn by web/simulator/tools/illustrate.ts.
+# Illustrations of the Zillominee: its cover (projects page, home page's "any size" tile) and its effects (its page);
+# the rest of the documentation is illustrated by Megazillo, the reference display (megazillo.yaml). Drawn by web/simulator/tools/illustrate.ts.
 defaults:
   fps: 15
   cell: 8          # pixels per LED
@@ -7,3 +7,25 @@ defaults:
   max_mb: 2
 illustrations:
   cover: { view: time }
+  # Its effects, by their name in the YAML
+  effects/feu: { effect: feu }
+  effects/aquarium: { effect: aquarium }
+  effects/sapin: { effect: sapin }
+  effects/neige: { effect: neige }
+  effects/aliens: { effect: aliens }
+  effects/aurora: { effect: aurora }
+  effects/matrice: { effect: matrice }
+  effects/matrice-glyphes: { effect: matrice_glyphes }
+  effects/matrice-origine: { effect: matrice_origine }
+  effects/plasma: { effect: plasma }
+  effects/plasma-arc-en-ciel: { effect: plasma_arc_en_ciel }
+  effects/plasma-lave: { effect: plasma_lave }
+  effects/plasma-neon: { effect: plasma_neon }
+  effects/warp: { effect: warp, seconds: 13, still: 9.8 }
+  effects/hyperespace: { effect: hyperespace, seconds: 13, still: 9.8 }
+  effects/warp-tunnel: { effect: warp_tunnel, seconds: 13, still: 9.8 }
+  effects/warp-arc-en-ciel: { effect: warp_arc_en_ciel, seconds: 13, still: 9.8 }
+  effects/sunset: { effect: sunset }
+  effects/sunset-coucher: { effect: sunset_coucher }
+  effects/sunset-ville: { effect: sunset_ville }
+  effects/sunset-mer: { effect: sunset_mer }

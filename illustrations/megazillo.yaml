@@ -20,9 +20,73 @@ illustrations:
   effects/trees: { effect_type: trees }
   effects/aliens: { effect_type: aliens }
   effects/aurora: { effect_type: aurora }
-  effects/warp: { effect_type: warp }
+  # warp: 13 s, the jump (7 to 12.6 s of its 14 s cycle) included, the still in it
+  effects/warp: { effect_type: warp, seconds: 13, still: 9.8 }
   effects/sunset: { effect_type: sunset }
   effects/plasma: { effect_type: plasma }
+  # The other effects of the YAML, by their name (the variants of a type: their options there)
+  effects/aquarium: { effect: aquarium }
+  effects/aquarium-full: { effect: aquarium_full }
+  effects/crystals: { effect: crystals }
+  effects/matrix-origin: { effect: matrix_origin }
+  effects/hyperspace: { effect: hyperspace, seconds: 13, still: 9.8 }
+  effects/warp-tunnel: { effect: warp_tunnel, seconds: 13, still: 9.8 }
+  effects/warp-rainbow: { effect: warp_rainbow, seconds: 13, still: 9.8 }
+  effects/sunset-cycle: { effect: sunset_cycle }
+  effects/sunset-city: { effect: sunset_city }
+  effects/sunset-sea: { effect: sunset_sea }
+  effects/sunset-all: { effect: sunset_all }
+  effects/plasma-lava: { effect: plasma_lava }
+  effects/plasma-neon: { effect: plasma_neon }
+  # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
+  # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
+  effects/marbles:
+    effect: marbles
+    seconds: 22
+    still: 12
+    motion:
+      - { at: 0, roll: 0, lean: 0 }
+      - { at: 1.5, roll: 0, lean: 0 }
+      - { at: 3, roll: 35, lean: 0 }
+      - { at: 5, roll: 35, lean: 0 }
+      - { at: 6.5, roll: -35, lean: 0 }
+      - { at: 8.5, roll: -35, lean: 0 }
+      - { at: 10, roll: 0, lean: 50 }
+      - { at: 10.2, roll: 8.8, lean: 50.8 }
+      - { at: 10.4, roll: 17.2, lean: 53.0 }
+      - { at: 10.6, roll: 25.0, lean: 56.7 }
+      - { at: 10.8, roll: 31.8, lean: 61.7 }
+      - { at: 11.0, roll: 37.4, lean: 67.8 }
+      - { at: 11.2, roll: 41.6, lean: 74.7 }
+      - { at: 11.4, roll: 44.1, lean: 82.2 }
+      - { at: 11.6, roll: 45.0, lean: 90.0 }
+      - { at: 11.8, roll: 44.1, lean: 97.8 }
+      - { at: 12.0, roll: 41.6, lean: 105.3 }
+      - { at: 12.2, roll: 37.4, lean: 112.2 }
+      - { at: 12.4, roll: 31.8, lean: 118.3 }
+      - { at: 12.6, roll: 25.0, lean: 123.3 }
+      - { at: 12.8, roll: 17.2, lean: 127.0 }
+      - { at: 13.0, roll: 8.8, lean: 129.2 }
+      - { at: 13.2, roll: 0.0, lean: 130.0 }
+      - { at: 13.4, roll: -8.8, lean: 129.2 }
+      - { at: 13.6, roll: -17.2, lean: 127.0 }
+      - { at: 13.8, roll: -25.0, lean: 123.3 }
+      - { at: 14.0, roll: -31.8, lean: 118.3 }
+      - { at: 14.2, roll: -37.4, lean: 112.2 }
+      - { at: 14.4, roll: -41.6, lean: 105.3 }
+      - { at: 14.6, roll: -44.1, lean: 97.8 }
+      - { at: 14.8, roll: -45.0, lean: 90.0 }
+      - { at: 15.0, roll: -44.1, lean: 82.2 }
+      - { at: 15.2, roll: -41.6, lean: 74.7 }
+      - { at: 15.4, roll: -37.4, lean: 67.8 }
+      - { at: 15.6, roll: -31.8, lean: 61.7 }
+      - { at: 15.8, roll: -25.0, lean: 56.7 }
+      - { at: 16.0, roll: -17.2, lean: 53.0 }
+      - { at: 16.2, roll: -8.8, lean: 50.8 }
+      - { at: 16.4, roll: -0.0, lean: 50.0 }
+      - { at: 17.5, roll: 0, lean: 0 }
+      - { at: 19, roll: 0, lean: 0, tap: true }
+      - { at: 22, roll: 0, lean: 0 }
   # Screens, by slot
   screens/splash: { screen: splash }
   screens/waiting: { screen: waiting }

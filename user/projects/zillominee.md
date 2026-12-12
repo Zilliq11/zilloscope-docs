@@ -131,6 +131,34 @@ The Zillominee has 21 effects, drawn from 10 effect types made for its size. Two
 | `warp` | `warp`, `hyperespace`, `warp_tunnel`, `warp_arc_en_ciel` |
 | `sunset` | `sunset`, `sunset_coucher`, `sunset_ville`, `sunset_mer` |
 
+| `feu` | `aquarium` | `sapin` |
+|---|---|---|
+| ![The feu effect](/media/zillominee/effects/feu.webp) | ![The aquarium effect](/media/zillominee/effects/aquarium.webp) | ![The sapin effect](/media/zillominee/effects/sapin.webp) |
+
+| `neige` | `aliens` | `aurora` |
+|---|---|---|
+| ![The neige effect](/media/zillominee/effects/neige.webp) | ![The aliens effect](/media/zillominee/effects/aliens.webp) | ![The aurora effect](/media/zillominee/effects/aurora.webp) |
+
+| `matrice` | `matrice_glyphes` | `matrice_origine` |
+|---|---|---|
+| ![The matrice effect](/media/zillominee/effects/matrice.webp) | ![The matrice_glyphes effect](/media/zillominee/effects/matrice-glyphes.webp) | ![The matrice_origine effect](/media/zillominee/effects/matrice-origine.webp) |
+
+| `plasma` | `plasma_arc_en_ciel` | `plasma_lave` |
+|---|---|---|
+| ![The plasma effect](/media/zillominee/effects/plasma.webp) | ![The plasma_arc_en_ciel effect](/media/zillominee/effects/plasma-arc-en-ciel.webp) | ![The plasma_lave effect](/media/zillominee/effects/plasma-lave.webp) |
+
+| `plasma_neon` | `warp` | `hyperespace` |
+|---|---|---|
+| ![The plasma_neon effect](/media/zillominee/effects/plasma-neon.webp) | ![The warp effect](/media/zillominee/effects/warp.webp) | ![The hyperespace effect](/media/zillominee/effects/hyperespace.webp) |
+
+| `warp_tunnel` | `warp_arc_en_ciel` | `sunset` |
+|---|---|---|
+| ![The warp_tunnel effect](/media/zillominee/effects/warp-tunnel.webp) | ![The warp_arc_en_ciel effect](/media/zillominee/effects/warp-arc-en-ciel.webp) | ![The sunset effect](/media/zillominee/effects/sunset.webp) |
+
+| `sunset_coucher` | `sunset_ville` | `sunset_mer` |
+|---|---|---|
+| ![The sunset_coucher effect](/media/zillominee/effects/sunset-coucher.webp) | ![The sunset_ville effect](/media/zillominee/effects/sunset-ville.webp) | ![The sunset_mer effect](/media/zillominee/effects/sunset-mer.webp) |
+
 The Christmas tree (`sapin`) is the Zillominee’s own: a lit fir in the snow, crossed every 18 seconds by Santa’s
 sleigh, with the sprites of the original firmware.
 
