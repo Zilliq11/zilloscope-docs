@@ -46,7 +46,7 @@ vue de Megazillo n’a pas d’option non plus. Celle de la Zillominee en a :
 | Option de `zillominee_clock` | Rôle |
 |---|---|
 | `style` | `digital` (par défaut) ou `analog` |
-| `hour_color`, `min_color`, `date_color`, `second_color` | les couleurs, en `0xRRGGBB` ; `date_color` pour le style `digital` |
+| `hour_color`, `min_color`, `date_color`, `second_color` | les couleurs, en `"#RRGGBB"` (entre guillemets : `#` commence un commentaire en YAML) ; `date_color` pour le style `digital` |
 | `scroller` | la ligne de couleurs en bas de l’écran (oui par défaut) |
 
 ## La météo

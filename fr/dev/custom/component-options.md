@@ -36,16 +36,11 @@ avec `default=` passe quand même, en texte.
 | `cv.one_of(...)` | `choice` | une liste |
 | autre chose | `text` | un champ de texte |
 
-Un validateur maison se décrit par `@registry.option_kind` : son genre, et une aide pour le champ.
+Un validateur maison se décrit par `@registry.option_kind` : son genre, et une aide pour le champ. Une couleur a son
+validateur dans le socle, `registry.color`, déjà marqué : la seule forme d’une couleur dans un YAML, `"#RRGGBB"` entre
+guillemets (`#` commence un commentaire en YAML), donnée au C++ en `#rrggbb`.
 
 ```python
-@registry.option_kind("color")
-def _color(value):
-    """A colour as 0xRRGGBB (a number in YAML) or "#RRGGBB", given to the C++ as "#RRGGBB"."""
-    ...
-    return f"#{value:06x}"
-
-
 @registry.option_kind("text", hint="below:#rrggbb;...;:#rrggbb (ascending, the last one without below)")
 def _temp_colors(value):
     ...
@@ -96,7 +91,7 @@ l’appareil et la configuration du simulateur passent le même texte, lu de la 
 | `param_int` | un entier décimal, ou hexadécimal après `0x` | le défaut |
 | `param_float` | un flottant ; `nan` et `inf` sont refusés | le défaut |
 | `param_bool` | `true`, `1`, `yes`, `on` et leurs contraires | le défaut |
-| `param_color` | `0xRRGGBB`, `#RRGGBB` ou un nombre décimal | le défaut |
+| `param_color` | `#RRGGBB` (comme le YAML le donne), `0xRRGGBB` ou un nombre décimal (le banc d’essai) | le défaut |
 
 Le banc envoie du texte libre : chaque lecture **retombe sur le défaut** plutôt que d’accepter une valeur que le
 schéma n’aurait pas laissée passer. Un constructeur borne aussi ce qu’il lit quand une valeur hors bornes casserait

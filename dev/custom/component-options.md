@@ -35,16 +35,11 @@ Options are **optional** (`cv.Optional`), preferably without a default in the sc
 | `cv.one_of(...)` | `choice` | a list |
 | anything else | `text` | a text field |
 
-A custom validator describes itself with `@registry.option_kind`: its kind, and a hint for the field.
+A custom validator describes itself with `@registry.option_kind`: its kind, and a hint for the field. A colour has
+its validator in the core, `registry.color`, already marked: the one form of a colour in a YAML, `"#RRGGBB"` in quotes
+(`#` starts a comment in YAML), given to the C++ as `#rrggbb`.
 
 ```python
-@registry.option_kind("color")
-def _color(value):
-    """A colour as 0xRRGGBB (a number in YAML) or "#RRGGBB", given to the C++ as "#RRGGBB"."""
-    ...
-    return f"#{value:06x}"
-
-
 @registry.option_kind("text", hint="below:#rrggbb;...;:#rrggbb (ascending, the last one without below)")
 def _temp_colors(value):
     ...
@@ -95,7 +90,7 @@ the device and the simulator’s configuration pass the same text, read the same
 | `param_int` | a decimal integer, or hexadecimal after `0x` | the default |
 | `param_float` | a float; `nan` and `inf` are refused | the default |
 | `param_bool` | `true`, `1`, `yes`, `on` and their opposites | the default |
-| `param_color` | `0xRRGGBB`, `#RRGGBB` or a decimal number | the default |
+| `param_color` | `#RRGGBB` (as the YAML gives it), `0xRRGGBB` or a decimal number (the test bench) | the default |
 
 The bench sends free text: each read **falls back on the default** rather than accept a value the schema would not
 have let through. A constructor also bounds what it reads when an out-of-range value would break the drawing

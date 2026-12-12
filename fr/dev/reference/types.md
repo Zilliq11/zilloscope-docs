@@ -66,7 +66,7 @@ Toutes les options sont facultatives. `speed` règle l’allure (1 : celle d’o
 | `zillominee_splash`, `_waiting`, `_ota`, `_stream_waiting`, `_stream_remote` | le leur | |
 | `zillominee_offline` | `offline` | `style` (`mast`, `unplugged`, `no_signal`), `scroller` (booléen) |
 | `zillominee_notification` | `notification` | `style` (`banner`, `icon`, `big`), `scroller` |
-| `zillominee_clock` | vue du mode `clock` | `style` (`digital`, `analog`) ; `hour_color`, `min_color`, `date_color`, `second_color` (couleurs, `0xRRGGBB` ou `"#RRGGBB"`) ; `scroller` |
+| `zillominee_clock` | vue du mode `clock` | `style` (`digital`, `analog`) ; `hour_color`, `min_color`, `date_color`, `second_color` (couleurs, `"#RRGGBB"`) ; `scroller` |
 | `zillominee_meteo` | vue du mode `weather` | `speed` ; `temp_colors` (les couleurs de la température par paliers : une liste de `{below: °C, color}` croissante, la dernière sans `below`) |
 
 ## testbed (192 × 64)
