@@ -104,7 +104,7 @@ puis composés. Le mode `flights` donne à sa vue tout le ciel d’un coup (`Fli
 `zilloscope_mode_flights/flights_mode.h`) : l’état de la source, chaque avion à l’heure du pas avec sa distance, sa
 direction et sa plus courte approche, l’avion suivi, et les fiches à tour de rôle avec leur transition : la même
 rotation que les éléments (`ItemRotation`), dessinée par la vue dans son propre cadre par les `TransitionCanvases` du
-socle (`item_rotation.h`) ; ses dessins viennent du kit radar du socle (`zilloscope_gfx/radar.h` : anneaux,
+socle (`item_rotation.h`) ; ses dessins viennent du kit radar du mode (`zilloscope_mode_flights/radar.h`, compilé seulement avec un mode flights : anneaux,
 balayage et sa traînée, rémanence, avion en huit caps et sa traînée ; `zilloscope_gfx/angle.h` : sinus et directions
 en entiers). Ce qu’un avion montre est aussi au mode, le même sur tous les afficheurs (`flights::display_name`,
 `altitude_band`, `airline_band`, `light_aircraft`, `FlightsSky::live`) : une vue ne choisit que ses couleurs et sa mise

@@ -101,7 +101,7 @@ canvases, then composed. The `flights` mode gives its view the whole sky at once
 `zilloscope_mode_flights/flights_mode.h`): the source's state, each aircraft at the step's time with its distance,
 bearing and closest approach, the tracked one, and the cards in turn with their transition: the same rotation as the
 items (`ItemRotation`), drawn by the view into its own box through the core's `TransitionCanvases`
-(`item_rotation.h`); its drawings come from the core's radar kit (`zilloscope_gfx/radar.h`: rings, the sweep and its trail,
+(`item_rotation.h`); its drawings come from the mode's radar kit (`zilloscope_mode_flights/radar.h`, compiled only with a flights mode: rings, the sweep and its trail,
 the afterglow, an aircraft in eight headings and its wake; `zilloscope_gfx/angle.h`: sines and bearings in integers).
 What an aircraft shows is the mode's too, the same on every display (`flights::display_name`, `altitude_band`,
 `airline_band`, `light_aircraft`, `FlightsSky::live`): a view chooses only its colours and its layout.
