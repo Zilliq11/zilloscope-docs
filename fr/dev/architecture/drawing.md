@@ -59,6 +59,8 @@ partout.
 | `fx::wave(a)` | la table lue entre ses pas |
 | `fx::sin_phase(phase, période)`, `cos_phase` | le sinus d’une fraction de tour, exact quelle que soit la durée écoulée |
 | `fx::tmul`, `fx::round_js`, `fx::below`, `fx::rangef` | les calculs du laboratoire, à l’identique |
+| `fx::turn(now, period)`, `fx::units(radians)`, `fx::wrapf(x, n)` | un angle sur la table qui fait un tour par période ; des radians en pas de la table ; une position dans un monde qui boucle |
+| `fx::channel(v)` | une composante de couleur arrondie une fois et bornée à 0..255 |
 | `fx::smoothstep(t)`, `smoothstep(a, b, v)` | le pas lissé 3t² − 2t³, de t ou de v entre a et b |
 | `fx::table_phase(now, rate)` | un angle sur la table tournant de `rate` millièmes de pas par seconde, exact quelle que soit la durée |
 | `fx::gradient` | une table de couleurs depuis des arrêts |

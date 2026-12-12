@@ -57,6 +57,8 @@ Hashes, for what is drawn from a number rather than from a generator (a particle
 | `fx::wave(a)` | the table read between its steps |
 | `fx::sin_phase(phase, period)`, `cos_phase` | the sine of a fraction of a turn, exact however long the time elapsed |
 | `fx::tmul`, `fx::round_js`, `fx::below`, `fx::rangef` | the lab’s computations, identical |
+| `fx::turn(now, period)`, `fx::units(radians)`, `fx::wrapf(x, n)` | an angle on the table turning once a period; radians as table steps; a position in a looping world |
+| `fx::channel(v)` | a colour channel rounded once and bounded to 0..255 |
 | `fx::smoothstep(t)`, `smoothstep(a, b, v)` | the smooth step 3t² − 2t³, of t or of v between a and b |
 | `fx::table_phase(now, rate)` | an angle on the table turning at `rate` thousandths of a step per second, exact however long the time |
 | `fx::gradient` | a colour table from stops |
