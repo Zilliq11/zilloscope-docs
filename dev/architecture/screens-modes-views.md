@@ -92,8 +92,9 @@ the "nothing playing" screen), its progress computed at each step (`zilloscope_m
 with `cover: true` each player's cover at the size the view asks (`cover_size()`), given to it in `MediaItem::cover`
 (a `Picture`, `zilloscope_gfx/picture.h`, drawn by `draw_picture`). A mode asks for such pictures at each step
 (`Mode::pictures`, their addresses from its inputs); the core downloads them as it does the icons
-(`zilloscope/remote_icons.h`), on the device and in each mirror, and the mode finds them in `ModeContext::images`. What every mode shown item by item shares is the core's (`zilloscope/item_rotation.h`, its YAML
-options in `item_rotation.py`): the rotation (each item for its dwell, in turn, from the epoch, among those the mode can
+(`zilloscope/remote_icons.h`), on the device and in each mirror, and the mode finds them in `ModeContext::images`. What every mode shown item by item shares is the core's (the base `RotatedMode`, `zilloscope/rotated_mode.h`, on
+`zilloscope/item_rotation.h`, its YAML options in `item_rotation.py`; the mode only says which items it can show and
+draws one): the rotation (each item for its dwell, in turn, from the epoch, among those the mode can
 show), Home Assistant's choice (the item service, Current Item, next and previous, Item Rotation) and the transition
 from one item to the next (`zilloscope_gfx/transition.h`), the same for every project: both items drawn on their
 canvases, then composed. The `flights` mode gives its view the whole sky at once (`FlightsView::render` with a `FlightsSky`,

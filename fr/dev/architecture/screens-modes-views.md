@@ -95,7 +95,8 @@ la vue (`cover_size()`), donnée dans `MediaItem::cover` (une `Picture`, `zillos
 `draw_picture`). Un mode demande ces images à chaque pas (`Mode::pictures`, leurs adresses tirées de ses entrées) ; le
 socle les télécharge comme les icônes (`zilloscope/remote_icons.h`), sur l’appareil et dans chaque miroir, et le mode
 les trouve dans `ModeContext::images`. Ce que partagent tous les modes montrés élément par élément est au
-socle (`zilloscope/item_rotation.h`, ses options YAML dans `item_rotation.py`) : la rotation (chaque élément pendant
+socle (la base `RotatedMode`, `zilloscope/rotated_mode.h`, sur `zilloscope/item_rotation.h`, ses options YAML dans
+`item_rotation.py` ; le mode ne dit que les éléments qu’il peut montrer et en dessine un) : la rotation (chaque élément pendant
 sa durée, à tour de rôle, depuis l’époque, parmi ceux que le mode peut montrer), le choix de Home Assistant (le
 service item, Current Item, suivant et précédent, Item Rotation) et la transition d’un élément au suivant
 (`zilloscope_gfx/transition.h`), la même pour tous les projets : les deux éléments dessinés chacun sur son canevas,
