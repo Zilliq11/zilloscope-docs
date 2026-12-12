@@ -106,6 +106,24 @@ Home Assistant can show one item and stop the rotation: the **Current Item** sen
 `item` service with the item's `label` (or its `name:`, when two items share a label)
 ([Services](../home-assistant/services#items)).
 
+The Zillominee has it too (view `zillominee_tiles`), one value at a time: the 8 × 8 icon centred on top, the value
+under it (in the 3 × 5 font when it is too wide, scrolled beyond), its label and detail at the bottom; an item of two
+rows shows them in turn. Its icons are the `_8.gif` files. An item shown only while something is wrong, here the pellet
+stove's alarm, with a text for each of its states:
+
+```yaml
+      - label: Stove
+        icon: stove_alarm_8.gif
+        show_if:
+          entity_id: sensor.poele_salon_alarmes
+          states: [failed_ignition, no_pellets, open_pellet_compartment, thermal_safety]
+        rows:
+          - label: Stove
+            entity_id: sensor.poele_salon_alarmes
+            color: "#ff2020"
+            states: { failed_ignition: IGNITION, no_pellets: NO PELLETS, open_pellet_compartment: HATCH OPEN, thermal_safety: OVERHEAT }
+```
+
 Every option: [the YAML reference](/dev/reference/yaml#the-tiles-mode). New icons are drawn in the set's style
 (`tools/icons/`).
 

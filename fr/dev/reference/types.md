@@ -67,6 +67,7 @@ Toutes les options sont facultatives. `speed` règle l’allure (1 : celle d’o
 | `zillominee_offline` | `offline` | `style` (`mast`, `unplugged`, `no_signal`), `scroller` (booléen) |
 | `zillominee_notification` | `notification` | `style` (`banner`, `icon`, `big`), `scroller` |
 | `zillominee_clock` | vue du mode `clock` | `style` (`digital`, `analog`) ; `hour_color`, `min_color`, `date_color`, `second_color` (couleurs, `"#RRGGBB"`) ; `scroller` |
+| `zillominee_tiles` | vue du mode `tiles` | icônes de 8 × 8, 2 lignes (montrées à tour de rôle), les styles `value` et `gauge`, les animations `none`, `roll`, `count` et `flash`, `change_ms` 900 |
 | `zillominee_meteo` | vue du mode `weather` | `speed` ; `temp_colors` (les couleurs de la température par paliers : une liste de `{below: °C, color}` croissante, la dernière sans `below`) |
 
 ## testbed (192 × 64)

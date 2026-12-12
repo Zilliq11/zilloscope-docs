@@ -75,5 +75,6 @@ Megazillo. Une aide voulue par deux projets va dans `zilloscope_fx`.
 
 ## Les polices
 
-`zilloscope_fonts` : trois polices bitmap, `hud_5`, `pixelmix_8` et `press_start_8`, à passer à `Canvas::text`. Une
-autre police se convertit d’un fichier TTF par `tools/make_font.py` ([Les polices](/fr/dev/tools/fonts)).
+`zilloscope_fonts` : quatre polices bitmap, `hud_5`, `pixelmix_8`, `press_start_8` et `tiny_5` (3 × 5), à passer à
+`Canvas::text`. Une autre police se convertit d’un fichier TTF, ou d’une police dessinée à la main, par
+`tools/make_font.py` ([Les polices](/fr/dev/tools/fonts)).

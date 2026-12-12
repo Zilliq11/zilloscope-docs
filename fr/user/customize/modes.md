@@ -107,6 +107,24 @@ Home Assistant peut montrer un élément et arrêter la rotation : le capteur **
 **Item Rotation**, le service `item` avec le `label` de l’élément (ou son `name:`, quand deux éléments ont le même
 `label`) ([Les services](../home-assistant/services#les-elements)).
 
+La Zillominee l’a aussi (vue `zillominee_tiles`), une valeur à la fois : l’icône 8 × 8 centrée en haut, la valeur
+dessous (dans la police 3 × 5 quand elle est trop large, défilante au-delà), son libellé et son détail en bas ; un
+élément de deux lignes les montre à tour de rôle. Ses icônes sont les fichiers `_8.gif`. Un élément montré seulement
+quand quelque chose ne va pas, ici l’alarme du poêle à granulés, avec un texte pour chacun de ses états :
+
+```yaml
+      - label: Stove
+        icon: stove_alarm_8.gif
+        show_if:
+          entity_id: sensor.poele_salon_alarmes
+          states: [failed_ignition, no_pellets, open_pellet_compartment, thermal_safety]
+        rows:
+          - label: Stove
+            entity_id: sensor.poele_salon_alarmes
+            color: "#ff2020"
+            states: { failed_ignition: IGNITION, no_pellets: NO PELLETS, open_pellet_compartment: HATCH OPEN, thermal_safety: OVERHEAT }
+```
+
 Toutes les options : [la référence du YAML](/fr/dev/reference/yaml#le-mode-tiles). Les nouvelles icônes se dessinent
 dans le style de la série (`tools/icons/`).
 

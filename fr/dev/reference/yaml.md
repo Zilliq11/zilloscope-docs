@@ -124,7 +124,8 @@ Une vue avec des options s’écrit `view: { type: zillominee_clock, style: anal
 Une liste de valeurs de Home Assistant montrées à tour de rôle, chaque élément pendant son `dwell`, une transition de
 l’un au suivant. Un élément dont toutes les valeurs sont indisponibles, ou dont le `show_if` est faux, est sauté. Avec
 `show_on_change: true`, une valeur qui change amène son élément à l’écran pendant l’animation de son changement. Un `countdown` compte sur l’horloge de
-l’afficheur, et ne montre rien tant que l’afficheur n’a pas l’heure.
+l’afficheur, et ne montre rien tant que l’afficheur n’a pas l’heure. Les vues : `megazillo_tiles` pour Megazillo et
+`zillominee_tiles` pour la Zillominee (une valeur à la fois, les lignes d’un élément à tour de rôle).
 
 ```yaml
 zilloscope_mode:

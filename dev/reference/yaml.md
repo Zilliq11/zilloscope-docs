@@ -124,7 +124,8 @@ A view with options is written `view: { type: zillominee_clock, style: analog }`
 A list of Home Assistant values shown in turn, each item for its `dwell`, a transition from one to the next. An item
 whose values are all unavailable, or whose `show_if` is false, is skipped. With `show_on_change: true`, a value that
 changes brings its item on screen while its change animates. A `countdown` counts on the display's clock, and shows
-nothing until the display has the time.
+nothing until the display has the time. The views: Megazillo's `megazillo_tiles` and the Zillominee's `zillominee_tiles`
+(one value at a time, an item's rows in turn).
 
 ```yaml
 zilloscope_mode:

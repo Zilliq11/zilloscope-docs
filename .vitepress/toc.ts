@@ -1271,8 +1271,8 @@ export const TOC: TocSection[] = [
         'new_display.py: the skeleton it writes, and the steps that follow.',
         'new_display.py : le squelette qu’il écrit, et les étapes qui suivent.'),
       page('dev/tools/fonts', 'Fonts', 'Les polices',
-        'make_font.py: converting a TTF font into a bitmap font.',
-        'make_font.py : convertir une police TTF en police bitmap.'),
+        'make_font.py: converting a TTF font, or one drawn by hand, into a bitmap font.',
+        'make_font.py : convertir une police TTF, ou dessinée à la main, en police bitmap.'),
       {
         ...page('dev/tools/recording', 'Recordings', 'Les enregistrements',
           'Recordings and illustrations in the project’s LED look.',

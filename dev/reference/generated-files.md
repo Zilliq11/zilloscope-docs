@@ -11,7 +11,7 @@ and the relay never drift apart. **Change the source, then generate again.**
 | `web/common/protocol.ts` | `protocol.json` | `tools/gen_protocol.py` | yes |
 | `addon/relay/src/protocol.rs` | `protocol.json` | `tools/gen_protocol.py` | yes |
 | `components/zilloscope_web/page.html` | `web/embed/` | `npm run embed` | yes |
-| `components/zilloscope_fonts/font_*.h` | a TTF font | `tools/make_font.py` | yes |
+| `components/zilloscope_fonts/font_*.h` | a TTF font, or one drawn by hand (`assets/fonts/*.txt`) | `tools/make_font.py` | yes |
 
 ## From the YAML
 

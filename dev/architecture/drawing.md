@@ -74,5 +74,6 @@ Each project also has its kit, which stays in the project: the Zillominee’s `k
 
 ## The fonts
 
-`zilloscope_fonts`: three bitmap fonts, `hud_5`, `pixelmix_8` and `press_start_8`, to pass to `Canvas::text`. Another
-font is converted from a TTF file by `tools/make_font.py` ([Fonts](/dev/tools/fonts)).
+`zilloscope_fonts`: four bitmap fonts, `hud_5`, `pixelmix_8`, `press_start_8` and `tiny_5` (3 × 5), to pass to
+`Canvas::text`. Another font is converted from a TTF file, or from one drawn by hand, by `tools/make_font.py`
+([Fonts](/dev/tools/fonts)).
