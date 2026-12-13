@@ -22,10 +22,10 @@ Docker.
 
 ```sh
 python3 tools/toolchain.py build-image          # construit l’image du tag attendu (long la première fois)
-python3 tools/toolchain.py tag [--published]    # le tag attendu ; --published, sa copie sur ghcr.io
+python3 tools/toolchain.py tag [--published|--named]  # le tag attendu ; sa copie sur ghcr.io ; ses noms lisibles
 python3 tools/toolchain.py run <commande>       # lance une commande avec les outils de construction
 python3 tools/toolchain.py shell                # un shell dans l’image
-python3 tools/toolchain.py version              # les outils de l’image et leurs versions
+python3 tools/toolchain.py version              # la version de l’image (et la plus récente publiée), ses outils
 python3 tools/toolchain.py prune [--volumes]    # retire les anciens tags ; --volumes, aussi les caches
 ```
 
@@ -49,6 +49,14 @@ quand un push sur `main` change l’un de ses fichiers. En mode `docker`, un pos
 (plusieurs Go, une fois), puis ne construit rien ; un tag pas encore publié (votre propre changement du `Dockerfile`,
 un fork) se construit sur le poste avec `build-image`. Un push sur une branche `ci/` construit et vérifie l’image sans
 la publier.
+
+**Sa version.** Chaque publication porte aussi un nom lisible : sa version, `IMAGE_VERSION` de
+`tools/toolchain.versions` (`ghcr.io/docteurzoidberg/zilloscope-toolchain:1.0-amd64`), et `latest-amd64` (ou
+`latest-arm64`) pour la plus récente. L’image l’indique dans son étiquette `org.opencontainers.image.version`.
+`toolchain.py version` et `doctor.py` affichent la version que veut cette copie du dépôt ; `version` lit aussi la plus
+récente publiée, et dit quand la vôtre est plus ancienne (alors `git pull`). Montez `IMAGE_VERSION` à chaque changement
+des fichiers de l’image : la publication refuse une version déjà publiée pour un autre contenu. Après chaque
+publication, les anciennes images sont effacées de ghcr.io ; les deux dernières de chaque architecture restent.
 
 ## Les versions
 

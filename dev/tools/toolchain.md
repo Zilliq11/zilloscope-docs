@@ -21,10 +21,10 @@ The launcher only uses Python’s standard library: it starts on a machine that 
 
 ```sh
 python3 tools/toolchain.py build-image          # builds the image of the expected tag (long the first time)
-python3 tools/toolchain.py tag [--published]    # the expected tag; --published, its copy on ghcr.io
+python3 tools/toolchain.py tag [--published|--named]  # the expected tag; its copy on ghcr.io; its readable names
 python3 tools/toolchain.py run <command>        # runs a command with the build tools
 python3 tools/toolchain.py shell                # a shell in the image
-python3 tools/toolchain.py version              # the image's tools and their versions
+python3 tools/toolchain.py version              # the image's version (and the newest published), its tools
 python3 tools/toolchain.py prune [--volumes]    # removes the older tags; --volumes, the caches too
 ```
 
@@ -46,6 +46,14 @@ or `-arm64`. When one of them changes, the tools want the new image instead of b
 when a push to `main` changes one of its files. In `docker` mode, a machine without the image downloads it from there
 (several GB, once), then builds nothing; a tag not published yet (your own change of the `Dockerfile`, a fork) is
 built here with `build-image`. A push to a `ci/` branch builds and checks the image without publishing it.
+
+**Its version.** Each publication also carries a name people read: its version, `IMAGE_VERSION` of
+`tools/toolchain.versions` (`ghcr.io/docteurzoidberg/zilloscope-toolchain:1.0-amd64`), and `latest-amd64` (or
+`latest-arm64`) for the newest. The image says it in its label `org.opencontainers.image.version`. `toolchain.py
+version` and `doctor.py` show the version this copy of the repository wants; `version` also reads the newest published
+one, and says when yours is older (then `git pull`). Raise `IMAGE_VERSION` with any change of the image's files: the
+publication refuses a version already published for other contents. After each publication, the older images are
+deleted from ghcr.io; the last two of each architecture stay.
 
 ## The versions
 
