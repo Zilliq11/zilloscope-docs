@@ -40,11 +40,48 @@ display:
 simulator and the mirrors draw the frame as it is. It is the only lambda allowed, in the hardware YAML, which the
 simulator does not read.
 
+The recommended board: the Waveshare ESP32-S3-RS485-WLED ([The board](#the-board)).
+
 ## HUB75 panels
 
 HUB75 panels in a chain, driven by ESPHome’s `hub75` component: see [The HUB75 output](/dev/build/hub75).
+The recommended board: the Waveshare ESP32-S3-RGB-Matrix ([The board](#the-board)).
 
 ## The board
+
+### The recommended boards
+
+One board per kind of display, both ESP32-S3 with octal PSRAM:
+
+| Display | Board | Why |
+|---|---|---|
+| HUB75 panels | [Waveshare ESP32-S3-RGB-Matrix](https://www.waveshare.com/esp32-s3-rgb-matrix.htm) | Megazillo’s: it plugs onto the panel and carries a clock with a battery, an IMU, a microSD reader, a speaker and microphones; 32 MB of flash, 16 MB of PSRAM |
+| addressable LED strips or matrices (WS2812, WS2815…) | [Waveshare ESP32-S3-RS485-WLED](https://www.waveshare.com/esp32-s3-rs485-wled.htm) | ready to mount: 5–24 V screw terminal, two data outputs at 5 V, fuse, DIN-rail case (82 × 54 × 32 mm); 16 MB of flash, 8 MB of PSRAM |
+| a small addressable LED display | compact variant: [Seeed XIAO ESP32S3 Sense](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/) on its [LED Driver Board](https://www.seeedstudio.com/LED-Driver-Board-for-Seeed-Studio-XIAO-p-6451.html) | 63 × 30 mm, 12 V input, but 2 A at most at 12 V; microSD reader and microphone on the Sense; 8 MB of PSRAM |
+
+The common WLED controllers (Gledopto, Athom, QuinLED) are classic ESP32 or ESP32-C3: they suit a small display (see
+the chip, below).
+
+### The Waveshare ESP32-S3-RS485-WLED
+
+Waveshare publishes no schematic of this board: its pins come from its documentation and its example code.
+
+| Pin | Role |
+|---|---|
+| GPIO2, GPIO16 | the two data outputs, shifted to 5 V (`GPIO2'`, `GPIO16'` on the terminal): the `pin:` of `esp32_rmt_led_strip` |
+| GPIO6 | the strips’ power (`VOUT−`): **high**, or they stay dark; a `switch` tied to the light, like the Zillominee’s relay |
+| GPIO14, GPIO15 | the board’s I²C bus (SCL, SDA): ES8389 codec (0x10), ES7210 microphones (0x40) |
+| IO3, IO4 | free, on a 3.3 V SH1.0 connector: a second I²C bus, for a clock or a sensor; IO3 is a strapping pin |
+| GPIO7, 9, 45, 8, 10 | the audio’s I²S (MCLK, BCLK, WS, output to the ES8389, input from the ES7210); GPIO46 turns the amplifier on. GPIO45 and 46 are strapping pins |
+
+- **8 A at most** go through the `VOUT+` and `VOUT−` terminals: beyond that, see Power, below.
+- Its capabilities are **to be confirmed on the board**:
+  - `mic`: the ES7210’s microphones, through ESPHome’s `es7210` component;
+  - `speaker`: it waits for an ESPHome component for the ES8389, which does not exist yet;
+  - `rtc`, `light`, `motion`, `presence`: an I²C module on IO3 and IO4;
+  - no microSD reader.
+
+### The chip
 
 | Chip | For |
 |---|---|
@@ -72,5 +109,10 @@ The `zilloscope:` block estimates the power each frame draws, and bounds the bri
 Each frame’s estimate (`power_w` in the simulator) helps choose the power supply and `max_brightness` before wiring.
 Then measure the real consumption: Megazillo keeps `max_brightness: 60%` while waiting for its own. On the ESPHome
 side, a current limit of the driver (the Zillominee’s `power_estimation`) adds to the core’s.
+
+**The LEDs’ current does not go through the board.** A WS2815 draws about 15 mA at 12 V in full white: 875 LEDs, about
+13 A. The RS485-WLED lets 8 through; beyond that, the power supply goes straight to the LEDs (at both ends of a long
+strip), and only the data and the ground go through the board, grounds joined. HUB75 panels are likewise wired to the
+power supply, not to the RGB-Matrix.
 
 A display’s hardware YAML: [The YAML files](/dev/build/yaml-layout).

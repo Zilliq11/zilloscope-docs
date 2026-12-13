@@ -9,8 +9,8 @@ et ses effets, dessinés pour sa taille. Le skill `new-display` mène sa créati
 Crée un afficheur de 64 × 32 appelé hallway.
 ```
 
-Dites ce que vous savez déjà : la taille, les LED (WS2812, dalles HUB75), la carte (ESP32, ESP32-S3), et si l’appareil
-existe ou si vous commencez par le simulateur. Le nom (minuscules, chiffres, `_`) est aussi le nom ESPHome, l’espace de
+Dites ce que vous savez déjà : la taille, les LED (WS2812, dalles HUB75), la carte (ESP32, ESP32-S3 ; pas encore de carte : [les cartes
+conseillées](/fr/dev/build/hardware#les-cartes-conseillees)), et si l’appareil existe ou si vous commencez par le simulateur. Le nom (minuscules, chiffres, `_`) est aussi le nom ESPHome, l’espace de
 noms C++ et le préfixe des types.
 
 ## Les étapes

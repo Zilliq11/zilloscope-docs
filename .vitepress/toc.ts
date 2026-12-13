@@ -1311,16 +1311,18 @@ export const TOC: TocSection[] = [
     pages: [
       {
         ...page('dev/build/hardware', 'Hardware', 'Le matériel',
-          'Choosing the LEDs, the board and the power supply.',
-          'Choisir les LED, la carte et l’alimentation.'),
+          'Choosing the LEDs, the board (the recommended ones: one for HUB75 panels, one for addressable LEDs) and the power supply.',
+          'Choisir les LED, la carte (les cartes conseillées : une pour les dalles HUB75, une pour les LED adressables) et l’alimentation.'),
         planned: {
           en: [
             'Serpentine WS2812 strips and their rotation; HUB75 panels (see The HUB75 output).',
+            'The recommended boards: the Waveshare ESP32-S3-RGB-Matrix for HUB75 panels, the Waveshare ESP32-S3-RS485-WLED for addressable LEDs (its pins, GPIO6, 8 A), the XIAO ESP32S3 Sense as a compact variant.',
             'ESP32 with or without PSRAM: with psram:, the core puts its frames and the larger effects there by itself (blocks of 16 KB and more).',
             'Power: max_brightness, full_white_watts, power_gamma, max_watts, and the estimate of the power drawn.',
           ],
           fr: [
             'Les bandes WS2812 en serpentin et leur rotation ; les dalles HUB75 (voir La sortie HUB75).',
+            'Les cartes conseillées : la Waveshare ESP32-S3-RGB-Matrix pour les dalles HUB75, la Waveshare ESP32-S3-RS485-WLED pour les LED adressables (ses broches, GPIO6, 8 A), la XIAO ESP32S3 Sense en variante compacte.',
             'ESP32 avec ou sans PSRAM : avec psram:, le socle y place de lui-même ses images et les gros effets (les blocs de 16 Ko et plus).',
             'L’alimentation : max_brightness, full_white_watts, power_gamma, max_watts, et l’estimation de la consommation.',
           ],

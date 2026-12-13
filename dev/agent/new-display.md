@@ -10,8 +10,8 @@ Assistant.
 Create a 64 × 32 display called hallway.
 ```
 
-Say what you already know: the size, the LEDs (WS2812, HUB75 panels), the board (ESP32, ESP32-S3), and whether the
-device exists or you start with the simulator. The name (lower case, digits, `_`) is also the ESPHome name, the C++
+Say what you already know: the size, the LEDs (WS2812, HUB75 panels), the board (ESP32, ESP32-S3; no board yet: [the recommended
+boards](/dev/build/hardware#the-recommended-boards)), and whether the device exists or you start with the simulator. The name (lower case, digits, `_`) is also the ESPHome name, the C++
 namespace and the types’ prefix.
 
 ## The steps

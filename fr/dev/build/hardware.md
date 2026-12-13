@@ -41,11 +41,48 @@ display:
 simulateur et les miroirs dessinent l’image telle quelle. C’est la seule lambda admise, dans le YAML du matériel, que
 le simulateur ne lit pas.
 
+La carte conseillée : la Waveshare ESP32-S3-RS485-WLED ([La carte](#la-carte)).
+
 ## Des dalles HUB75
 
 Des dalles HUB75 en chaîne, pilotées par le composant `hub75` d’ESPHome : voir [La sortie HUB75](/fr/dev/build/hub75).
+La carte conseillée : la Waveshare ESP32-S3-RGB-Matrix ([La carte](#la-carte)).
 
 ## La carte
+
+### Les cartes conseillées
+
+Une carte par sorte d’afficheur, toutes deux en ESP32-S3 avec de la PSRAM octale :
+
+| Afficheur | Carte | Pourquoi |
+|---|---|---|
+| des dalles HUB75 | [Waveshare ESP32-S3-RGB-Matrix](https://www.waveshare.com/esp32-s3-rgb-matrix.htm) | celle de Megazillo : elle s’enfiche sur la dalle et porte une horloge sur pile, une IMU, un lecteur microSD, un haut-parleur et des micros ; 32 Mo de flash, 16 Mo de PSRAM |
+| des bandes ou des matrices de LED adressables (WS2812, WS2815…) | [Waveshare ESP32-S3-RS485-WLED](https://www.waveshare.com/esp32-s3-rs485-wled.htm) | prête à monter : bornier 5–24 V, deux sorties de données en 5 V, fusible, boîtier pour rail (82 × 54 × 32 mm) ; 16 Mo de flash, 8 Mo de PSRAM |
+| un petit afficheur à LED adressables | variante compacte : [Seeed XIAO ESP32S3 Sense](https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/) sur sa [LED Driver Board](https://www.seeedstudio.com/LED-Driver-Board-for-Seeed-Studio-XIAO-p-6451.html) | 63 × 30 mm, entrée 12 V, mais 2 A au plus en 12 V ; lecteur microSD et micro sur la Sense ; 8 Mo de PSRAM |
+
+Les contrôleurs WLED courants (Gledopto, Athom, QuinLED) sont en ESP32 classique ou en ESP32-C3 : ils conviennent à
+un petit afficheur (voir la puce, plus bas).
+
+### La Waveshare ESP32-S3-RS485-WLED
+
+Waveshare ne publie pas de schéma de cette carte : ses broches viennent de sa documentation et de son code d’exemple.
+
+| Broche | Rôle |
+|---|---|
+| GPIO2, GPIO16 | les deux sorties de données, décalées à 5 V (`GPIO2'`, `GPIO16'` sur le bornier) : le `pin:` de `esp32_rmt_led_strip` |
+| GPIO6 | l’alimentation des bandes (`VOUT−`) : **à 1**, sinon elles restent éteintes ; un `switch` lié à la lumière, comme le relais de la Zillominee |
+| GPIO14, GPIO15 | le bus I²C de la carte (SCL, SDA) : codec ES8389 (0x10), micros ES7210 (0x40) |
+| IO3, IO4 | libres, sur un connecteur SH1.0 en 3,3 V : un second bus I²C, pour une horloge ou un capteur ; IO3 est une broche de démarrage |
+| GPIO7, 9, 45, 8, 10 | l’I²S de l’audio (MCLK, BCLK, WS, sortie vers l’ES8389, entrée depuis l’ES7210) ; GPIO46 allume l’ampli. GPIO45 et 46 sont des broches de démarrage |
+
+- **8 A au plus** passent par les bornes `VOUT+` et `VOUT−` : au-delà, voir L’alimentation, plus bas.
+- Ses capabilities sont **à confirmer sur la carte** :
+  - `mic` : les micros de l’ES7210, par le composant `es7210` d’ESPHome ;
+  - `speaker` : il attend un composant ESPHome pour l’ES8389, qui n’existe pas encore ;
+  - `rtc`, `light`, `motion`, `presence` : un module I²C sur IO3 et IO4 ;
+  - pas de lecteur microSD.
+
+### La puce
 
 | Puce | Pour |
 |---|---|
@@ -73,5 +110,10 @@ Le bloc `zilloscope:` estime la puissance tirée par chaque image, et borne la l
 L’estimation de chaque image (`power_w` dans le simulateur) aide à choisir l’alimentation et `max_brightness` avant de
 câbler. Mesurez ensuite la consommation réelle : Megazillo garde `max_brightness: 60%` en attendant la sienne. Côté
 ESPHome, une limite de courant du pilote (`power_estimation` de la Zillominee) s’ajoute à celle du socle.
+
+**Le courant des LED ne passe pas par la carte.** Une WS2815 tire environ 15 mA en 12 V en blanc plein : 875 LED, environ
+13 A. La RS485-WLED en laisse passer 8 ; au-delà, l’alimentation va directement aux LED (aux deux bouts d’une longue
+bande), et seules la donnée et la masse passent par la carte, masses reliées. Les dalles HUB75 se branchent de même sur
+l’alimentation, pas sur la RGB-Matrix.
 
 Le YAML du matériel d’un afficheur : [Les fichiers YAML](/fr/dev/build/yaml-layout).
