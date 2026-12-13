@@ -21,6 +21,7 @@ build_addon.py ──► build/addon/zilloscope_cast/ ──► deploy_addon.py 
 | Command | What it does | Page |
 |---|---|---|
 | `tools/doctor.py [--json] [--offline]` | what the machine has, and what is missing | [The build tools](/dev/tools/toolchain) |
+| `tools/parity.py [--mirror] [--no-addon]` | the same files built on the machine and in the image | [The build tools](/dev/tools/toolchain) |
 | `tools/toolchain.py build-image \| run \| shell \| version \| prune` | the build tools, on the machine or in the Docker image | [The build tools](/dev/tools/toolchain) |
 | `tools/simulator.py <project> build \| run \| stop \| status \| logs \| test` | the simulators | [The simulator](/dev/tools/simulator) |
 | `tools/gen_config.py <yaml> [--check]` | the configuration of the simulator and the mirrors | [Configuration and WebAssembly](/dev/tools/config-and-wasm) |

@@ -13,7 +13,7 @@ Construire demande ESPHome (et son Python), Emscripten, Node, Rust et CMake. Ils
 | Sorte | Scripts | En mode `docker` |
 |---|---|---|
 | les outils | `build_wasm.py`, `run_tests.py`, `build_card.py`, `build_addon.py`, `gen_config.py` | le script entier se relance dans l’image, et rend son code de sortie |
-| ceux du poste | `doctor.py`, `deploy_card.py`, `deploy_addon.py`, `ha_api.py`, `simulator.py`, `new_display.py`, `toolchain.py` | ils restent sur le poste (ils copient vers Home Assistant, gardent des instances, lisent le poste) et lancent un outil dans l’image quand il le faut |
+| ceux du poste | `doctor.py`, `deploy_card.py`, `deploy_addon.py`, `ha_api.py`, `simulator.py`, `new_display.py`, `parity.py`, `toolchain.py` | ils restent sur le poste (ils copient vers Home Assistant, gardent des instances, lisent le poste) et lancent un outil dans l’image quand il le faut |
 
 Le lanceur n’utilise que la bibliothèque standard de Python : il démarre sur un poste qui n’a que Python, Git et
 Docker.
@@ -52,6 +52,23 @@ construire avec une ancienne.
 | les paquets des tests des intégrations | `integrations/zilloscope-flights/requirements_test.txt`, figés dans `requirements_test.lock` à côté |
 
 Les mêmes versions valent pour le poste et pour l’image : `doctor.py` compare celles du poste.
+
+## Les mêmes fichiers dans les deux modes
+
+Les outils du poste et l’image construisent les mêmes fichiers, à l’octet près : la configuration et le WebAssembly
+de chaque afficheur, le dossier de la carte, les programmes de l’add-on (une garantie de `SPECS.md`). La date de
+construction est celle du dernier commit (`SOURCE_DATE_EPOCH`), et les chemins de l’add-on sont réécrits : ni le
+moment ni le dossier ne se voient dans un fichier.
+
+```sh
+python3 tools/parity.py              # construit dans l'image, puis sur le poste, et compare
+python3 tools/parity.py --mirror     # et test mirror dans les deux modes
+python3 tools/parity.py --no-addon   # sans les programmes de l'add-on, le plus long
+```
+
+Il lui faut l’image et les outils du poste, et il construit tout deux fois : quelques minutes. À lancer après un
+changement de l’image (son `Dockerfile`, les fichiers de son tag) ou d’une option de compilation. Une différence
+nomme le fichier ; `--keep` laisse les deux copies dans `build/parity/`.
 
 ## `doctor.py`
 

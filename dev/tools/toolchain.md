@@ -13,7 +13,7 @@ repository’s Docker image**, as you choose: `ZS_TOOLCHAIN`, which `/setup` wri
 | Kind | Scripts | In `docker` mode |
 |---|---|---|
 | the tools | `build_wasm.py`, `run_tests.py`, `build_card.py`, `build_addon.py`, `gen_config.py` | the whole script runs again in the image, and returns its exit code |
-| the machine’s | `doctor.py`, `deploy_card.py`, `deploy_addon.py`, `ha_api.py`, `simulator.py`, `new_display.py`, `toolchain.py` | they stay on the machine (they copy to Home Assistant, keep instances, read the machine) and run a tool in the image when needed |
+| the machine’s | `doctor.py`, `deploy_card.py`, `deploy_addon.py`, `ha_api.py`, `simulator.py`, `new_display.py`, `parity.py`, `toolchain.py` | they stay on the machine (they copy to Home Assistant, keep instances, read the machine) and run a tool in the image when needed |
 
 The launcher only uses Python’s standard library: it starts on a machine that has only Python, Git and Docker.
 
@@ -51,6 +51,23 @@ building with an old one.
 | the integrations’ tests’ packages | `integrations/zilloscope-flights/requirements_test.txt`, pinned in `requirements_test.lock` next to it |
 
 The same versions hold for the machine and the image: `doctor.py` compares the machine’s.
+
+## The same files in both modes
+
+The machine’s tools and the image build the same files, byte for byte: each display’s configuration and
+WebAssembly, the card’s folder, the add-on’s programs (a guarantee of `SPECS.md`). The build date is the last
+commit’s (`SOURCE_DATE_EPOCH`), and the add-on’s paths are rewritten, so that neither the moment nor the folder
+shows in a file.
+
+```sh
+python3 tools/parity.py              # builds in the image, then on the machine, and compares
+python3 tools/parity.py --mirror     # and test mirror in both modes
+python3 tools/parity.py --no-addon   # without the add-on's programs, the longest part
+```
+
+It needs the image and the machine’s tools, and builds everything twice: a few minutes. Run it after a change of
+the image (its `Dockerfile`, the files of its tag) or of a build flag. A difference names the file; `--keep` leaves
+both copies in `build/parity/`.
 
 ## `doctor.py`
 
