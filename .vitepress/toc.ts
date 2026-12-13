@@ -705,14 +705,16 @@ export const TOC: TocSection[] = [
           'Chaque skill du dépôt, quand il se charge et ce qu’il fait.'),
         planned: {
           en: [
-            'In git: setup, new-effect, zilloscope-review.',
+            'In git: setup, new-effect, new-icon, zilloscope-review.',
             'Written by /setup for the machine, from .claude/setup/templates/: simulator, card-deploy, cast-addon, integration-deploy, new-display.',
             'When each one loads (its description), and asking for one by name.',
+            'Adding a template: SKILL.md (values, if blocks) and manifest.json (requires, questions).',
           ],
           fr: [
-            'Dans git : setup, new-effect, zilloscope-review.',
+            'Dans git : setup, new-effect, new-icon, zilloscope-review.',
             'Écrits par /setup pour la machine, depuis .claude/setup/templates/ : simulator, card-deploy, cast-addon, integration-deploy, new-display.',
             'Quand chacun se charge (sa description), et en demander un par son nom.',
+            'Ajouter un gabarit : SKILL.md (valeurs, blocs if) et manifest.json (requires, questions).',
           ],
         },
       },

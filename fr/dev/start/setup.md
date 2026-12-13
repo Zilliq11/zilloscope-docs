@@ -62,7 +62,7 @@ Il écrit alors :
 |---|---|
 | `.env` | vos réglages (hors de git) |
 | `CLAUDE.local.md` | un bloc géré : vos réponses, pour l’agent (le reste du fichier n’est jamais touché) |
-| `.claude/skills/<skill>/` | les skills qui conviennent à votre machine, produits depuis `.claude/setup/templates/` : `simulator`, `card-deploy`, `cast-addon`, `new-display` |
+| `.claude/skills/<skill>/` | les skills qui conviennent à votre machine, produits depuis `.claude/setup/templates/` : `simulator`, `card-deploy`, `cast-addon`, `integration-deploy`, `new-display` |
 | `.claude/setup/profile.json` | le relevé et vos réponses, pour la prochaine fois |
 
 Un skill que vous avez écrit ou modifié à la main n’est pas remplacé sans votre accord. Ce que fait chaque skill :

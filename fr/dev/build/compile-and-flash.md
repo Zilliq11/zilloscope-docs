@@ -39,6 +39,12 @@ python3 tools/toolchain.py run esphome upload projects/megazillo/esphome/devices
 Sous WSL, la carte passe par `usbipd` (`usbipd bind`, une fois, dans un PowerShell administrateur, puis `usbipd attach
 --wsl --busid <id>`). L’USB de l’ESP32-S3 disparaît à chaque reset : `--auto-attach` le rattache seul.
 
+**En mode Docker** (`ZS_TOOLCHAIN=docker`), le conteneur n’a pas de port USB (`tools/toolchain.py` n’en passe aucun,
+et Docker Desktop n’a pas d’USB sous Windows et macOS) : compilez dans l’image, puis faites le premier flash depuis un
+navigateur, sur [web.esphome.io](https://web.esphome.io), avec le firmware qu’elle a écrit,
+`build/esphome/build/<nom>/build/firmware.factory.bin` (ou depuis l’hôte avec `esptool`). Les mises à jour passent
+ensuite par le réseau, comme ci-dessous.
+
 **Un nouveau flash USB** est nécessaire quand la **table des partitions** change : la première fois que
 `zilloscope_web: storage:` est ajouté (la partition des images est prise sur les deux partitions d’application). Une
 OTA n’écrit que le firmware : il tournerait alors sans sa partition.

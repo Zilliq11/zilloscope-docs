@@ -59,7 +59,7 @@ It then writes:
 |---|---|
 | `.env` | your settings (out of git) |
 | `CLAUDE.local.md` | a managed block: your answers, for the agent (the rest of the file is never touched) |
-| `.claude/skills/<skill>/` | the skills that fit your machine, produced from `.claude/setup/templates/`: `simulator`, `card-deploy`, `cast-addon`, `new-display` |
+| `.claude/skills/<skill>/` | the skills that fit your machine, produced from `.claude/setup/templates/`: `simulator`, `card-deploy`, `cast-addon`, `integration-deploy`, `new-display` |
 | `.claude/setup/profile.json` | the survey and your answers, for next time |
 
 A skill you wrote or changed by hand is not replaced without your agreement. What each skill does:
