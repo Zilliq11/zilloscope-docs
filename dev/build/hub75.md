@@ -86,4 +86,21 @@ components about 1.5 ms (the inertial unit’s reading among them, 0.64 ms). Abo
 **under 12 ms** ([Fast on the ESP32](/dev/custom/component-performance)). The loop runs continuously, without ESPHome’s
 pause ([Steps and determinism](/dev/architecture/steps-and-determinism)).
 
+## How many panels
+
+On the Waveshare ESP32-S3-RGB-Matrix, in 8 bits at 16 MHz, with 64 × 32 panels at 1/16 scan, two limits fall at the
+same place: **about 16,000 pixels, that is 8 panels** (256 × 64). Megazillo, with its 6, keeps a margin. These are
+estimates, drawn from Megazillo’s measurements:
+
+- **The refresh.** The DMA continuously sends a fixed number of pixels a second, for a given clock, depth and scan:
+  77 refreshes a second for 12,288 pixels at 16 MHz, 96 at 20 MHz. Each extra panel lowers them in proportion. Around
+  15,800 pixels at 16 MHz, or 19,700 at 20 MHz, they drop under 60 Hz, and the panels start to flicker (8 panels:
+  58 Hz; 12 panels: 38 Hz). What the DMA reads from PSRAM depends on the clock, not on the number of panels.
+- **The processor, at each 33 ms step.** The HUB75 output costs about 1.1 µs a pixel (13.7 ms for 12,288): the
+  frame’s copy and its conversion into bit planes. The effect adds 0.04 to 0.6 µs a pixel, and the core’s tick and
+  the other components about 4.5 ms. Every effect therefore holds up to about 16,000 pixels, and the lightest up to
+  21,000 to 25,000. To be measured: the core’s tick may grow with the frame.
+
+Beyond that: `bit_depth: 6` or `7` raises the refresh a lot, at the cost of coarser gradients.
+
 The fork and the pull request to esp-hub75: [Upstream](/dev/appendix/upstream).

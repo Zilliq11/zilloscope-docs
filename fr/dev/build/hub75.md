@@ -86,4 +86,22 @@ autres composants environ 1,5 ms (dont la lecture de la centrale inertielle, 0,6
 effet : visez **moins de 12 ms** ([Rapide sur l’ESP32](/fr/dev/custom/component-performance)). La boucle tourne en
 continu, sans la pause d’ESPHome ([Pas et déterminisme](/fr/dev/architecture/steps-and-determinism)).
 
+## Combien de dalles
+
+Sur la Waveshare ESP32-S3-RGB-Matrix, en 8 bits à 16 MHz, avec des dalles 64 × 32 en balayage 1/16, deux limites
+tombent au même endroit : **environ 16 000 pixels, soit 8 dalles** (256 × 64). Megazillo, avec ses 6, garde de la
+marge. Ce sont des estimations, tirées des mesures de Megazillo :
+
+- **Le rafraîchissement.** Le DMA envoie en continu un nombre fixe de pixels par seconde, à horloge, profondeur et
+  balayage donnés : 77 rafraîchissements par seconde pour 12 288 pixels à 16 MHz, 96 à 20 MHz. Chaque dalle de plus
+  les fait baisser d’autant. Vers 15 800 pixels à 16 MHz, ou 19 700 à 20 MHz, on passe sous 60 Hz, et les dalles
+  commencent à scintiller (8 dalles : 58 Hz ; 12 dalles : 38 Hz). Ce que le DMA lit en PSRAM dépend de l’horloge, pas
+  du nombre de dalles.
+- **Le processeur, à chaque pas de 33 ms.** La sortie HUB75 coûte environ 1,1 µs par pixel (13,7 ms pour 12 288) :
+  c’est la copie de l’image et sa conversion en plans de bits. S’y ajoutent l’effet (de 0,04 à 0,6 µs par pixel), le
+  tick du socle et les autres composants (environ 4,5 ms). Tous les effets tiennent donc jusqu’à environ 16 000
+  pixels, et les plus légers jusqu’à 21 000 à 25 000. C’est à mesurer : le tick du socle peut grandir avec l’image.
+
+Au-delà : `bit_depth: 6` ou `7` fait remonter fortement le rafraîchissement, au prix de dégradés moins fins.
+
 Le fork et la demande de fusion vers esp-hub75 : [Ce qui vient d’ailleurs](/fr/dev/appendix/upstream).
