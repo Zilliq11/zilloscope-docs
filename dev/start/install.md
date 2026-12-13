@@ -79,6 +79,7 @@ first time):
 python3 tools/toolchain.py build-image
 ```
 
+When GitHub Actions has published the image of your tag, the tools download it instead, the first time they need it.
 The image’s versions are those of the table; [The build tools](/dev/tools/toolchain) says the rest.
 
 ### `.env`

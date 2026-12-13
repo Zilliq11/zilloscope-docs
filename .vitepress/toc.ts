@@ -1169,8 +1169,8 @@ export const TOC: TocSection[] = [
           'The build tools on the machine or in the repository’s Docker image.',
           'Les outils de construction sur le poste ou dans l’image Docker du dépôt.'),
         planned: {
-          en: ['ZS_TOOLCHAIN, local or docker.', 'toolchain.py: build-image, run, shell, version, prune; the image’s tag from its files; ESPHome building in build/esphome/.', 'doctor.py: what the machine has.', 'parity.py: the same files built on the machine and in the image.'],
-          fr: ['ZS_TOOLCHAIN, local ou docker.', 'toolchain.py : build-image, run, shell, version, prune ; l’étiquette de l’image tirée de ses fichiers ; ESPHome qui construit dans build/esphome/.', 'doctor.py : ce qu’a la machine.', 'parity.py : les mêmes fichiers construits sur le poste et dans l’image.'],
+          en: ['ZS_TOOLCHAIN, local or docker.', 'toolchain.py: build-image, tag, run, shell, version, prune; the image’s tag from its files and the architecture; the image published on ghcr.io by GitHub Actions, downloaded when missing; ESPHome building in build/esphome/.', 'doctor.py: what the machine has.', 'parity.py: the same files built on the machine and in the image.'],
+          fr: ['ZS_TOOLCHAIN, local ou docker.', 'toolchain.py : build-image, tag, run, shell, version, prune ; l’étiquette de l’image tirée de ses fichiers et de l’architecture ; l’image publiée sur ghcr.io par GitHub Actions, téléchargée quand elle manque ; ESPHome qui construit dans build/esphome/.', 'doctor.py : ce qu’a la machine.', 'parity.py : les mêmes fichiers construits sur le poste et dans l’image.'],
         },
       },
       {

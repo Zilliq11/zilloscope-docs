@@ -23,7 +23,7 @@ build_addon.py ──► build/addon/zilloscope_cast/ ──► deploy_addon.py 
 |---|---|---|
 | `tools/doctor.py [--json] [--offline]` | ce que le poste a, et ce qui manque | [Les outils de construction](/fr/dev/tools/toolchain) |
 | `tools/parity.py [--mirror] [--no-addon]` | les mêmes fichiers construits sur le poste et dans l’image | [Les outils de construction](/fr/dev/tools/toolchain) |
-| `tools/toolchain.py build-image \| run \| shell \| version \| prune` | les outils de construction, sur le poste ou dans l’image Docker | [Les outils de construction](/fr/dev/tools/toolchain) |
+| `tools/toolchain.py build-image \| tag \| run \| shell \| version \| prune` | les outils de construction, sur le poste ou dans l’image Docker | [Les outils de construction](/fr/dev/tools/toolchain) |
 | `tools/simulator.py <projet> build \| run \| stop \| status \| logs \| test` | les simulateurs | [Le simulateur](/fr/dev/tools/simulator) |
 | `tools/gen_config.py <yaml> [--check]` | la configuration du simulateur et des miroirs | [Configuration et WebAssembly](/fr/dev/tools/config-and-wasm) |
 | `tools/build_wasm.py [projet…] [sim\|web]` | le WebAssembly de l’appareil simulé et du miroir | [Configuration et WebAssembly](/fr/dev/tools/config-and-wasm) |

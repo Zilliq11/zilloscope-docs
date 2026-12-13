@@ -22,6 +22,7 @@ Docker.
 
 ```sh
 python3 tools/toolchain.py build-image          # construit l’image du tag attendu (long la première fois)
+python3 tools/toolchain.py tag [--published]    # le tag attendu ; --published, sa copie sur ghcr.io
 python3 tools/toolchain.py run <commande>       # lance une commande avec les outils de construction
 python3 tools/toolchain.py shell                # un shell dans l’image
 python3 tools/toolchain.py version              # les outils de l’image et leurs versions
@@ -38,8 +39,16 @@ python3 tools/toolchain.py run esphome compile projects/megazillo/esphome/device
 
 **Le tag de l’image** est un condensé des fichiers dont elle est faite : `docker/toolchain/Dockerfile`,
 `tools/toolchain.versions`, `tools/requirements.lock`, `integrations/zilloscope-flights/requirements_test.lock` et
-`addon/rust-toolchain.toml`. Quand l’un d’eux change, les outils demandent la nouvelle image (`build-image`) au lieu de
-construire avec une ancienne.
+`addon/rust-toolchain.toml`, puis l’architecture pour laquelle elle est construite, celle du poste :
+`zilloscope-toolchain:<condensé>-amd64` ou `-arm64`. Quand l’un d’eux change, les outils veulent la nouvelle image au
+lieu de construire avec une ancienne.
+
+**L’image publiée.** GitHub Actions construit l’image et la publie sur ghcr.io, sous le même tag
+(`ghcr.io/docteurzoidberg/zilloscope-toolchain:<condensé>-<arch>`, workflow `.github/workflows/toolchain-image.yml`),
+quand un push sur `main` change l’un de ses fichiers. En mode `docker`, un poste sans l’image la télécharge de là
+(plusieurs Go, une fois), puis ne construit rien ; un tag pas encore publié (votre propre changement du `Dockerfile`,
+un fork) se construit sur le poste avec `build-image`. Un push sur une branche `ci/` construit et vérifie l’image sans
+la publier.
 
 ## Les versions
 

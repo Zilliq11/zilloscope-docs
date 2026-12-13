@@ -21,6 +21,7 @@ The launcher only uses Python’s standard library: it starts on a machine that 
 
 ```sh
 python3 tools/toolchain.py build-image          # builds the image of the expected tag (long the first time)
+python3 tools/toolchain.py tag [--published]    # the expected tag; --published, its copy on ghcr.io
 python3 tools/toolchain.py run <command>        # runs a command with the build tools
 python3 tools/toolchain.py shell                # a shell in the image
 python3 tools/toolchain.py version              # the image's tools and their versions
@@ -37,8 +38,14 @@ python3 tools/toolchain.py run esphome compile projects/megazillo/esphome/device
 
 **The image’s tag** is a digest of the files it is made from: `docker/toolchain/Dockerfile`,
 `tools/toolchain.versions`, `tools/requirements.lock`, `integrations/zilloscope-flights/requirements_test.lock` and
-`addon/rust-toolchain.toml`. When one of them changes, the tools ask for the new image (`build-image`) instead of
-building with an old one.
+`addon/rust-toolchain.toml`, then the architecture it is built for, the machine's: `zilloscope-toolchain:<digest>-amd64`
+or `-arm64`. When one of them changes, the tools want the new image instead of building with an old one.
+
+**The published image.** GitHub Actions builds the image and publishes it on ghcr.io, under the same tag
+(`ghcr.io/docteurzoidberg/zilloscope-toolchain:<digest>-<arch>`, workflow `.github/workflows/toolchain-image.yml`),
+when a push to `main` changes one of its files. In `docker` mode, a machine without the image downloads it from there
+(several GB, once), then builds nothing; a tag not published yet (your own change of the `Dockerfile`, a fork) is
+built here with `build-image`. A push to a `ci/` branch builds and checks the image without publishing it.
 
 ## The versions
 

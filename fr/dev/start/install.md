@@ -79,7 +79,8 @@ long la première fois) :
 python3 tools/toolchain.py build-image
 ```
 
-Les versions de l’image sont celles du tableau ; [Les outils de construction](/fr/dev/tools/toolchain) dit le reste.
+Quand GitHub Actions a publié l’image de votre tag, les outils la téléchargent à la place, la première fois qu’ils en ont
+besoin. Les versions de l’image sont celles du tableau ; [Les outils de construction](/fr/dev/tools/toolchain) dit le reste.
 
 ### `.env`
 
