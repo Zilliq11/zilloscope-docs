@@ -136,7 +136,7 @@ zilloscope:
   default_mode: clock
   max_brightness: 60%
   capabilities:
-    clock: {}                     # the backed-up clock
+    rtc: {}                       # the backed-up clock
     motion:
       on_tap: next_effect         # a tap: the next effect
     sd: {}                        # the microSD card

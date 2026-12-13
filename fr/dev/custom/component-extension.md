@@ -2,7 +2,7 @@
 
 Une **extension** est ce qu’un composant apporte au socle en plus des types (effets, modes, vues, écrans) : des
 entités et des services pour Home Assistant, des réglages, des règles appliquées à chaque pas, un onglet de la page
-de l’afficheur. Les **capabilities** (`clock`, `light`, `mic`, `motion`, `presence`, `sd`, `speaker`) sont des
+de l’afficheur. Les **capabilities** (`light`, `mic`, `motion`, `presence`, `rtc`, `sd`, `speaker`) sont des
 extensions liées à un matériel. Cette page suit l’écriture d’une extension avec des exemples réels :
 
 - `presence`, une capability : `components/zilloscope_presence/` ;
@@ -309,7 +309,7 @@ l’étape en donne une), puis « Cancel » et « Next », « Apply » à la der
 condition de l’étape remplie. Hors session, une carte par assistant dit d’où vient le résultat, et donne la ligne
 `calibration:` à recopier dans la liaison pour le garder après un effacement de la flash. Un assistant sans clé de
 résultat est une **vérification** : rien n’est gardé, sa carte le dit (« a check, nothing kept », sans « Reset ») et
-son dernier bouton est « Done » ; celui de `clock` (`components/zilloscope_clock/clock_setup.h`) en est l’exemple, qui
+son dernier bouton est « Done » ; celui de `rtc` (`components/zilloscope_rtc/rtc_setup.h`) en est l’exemple, qui
 fait lire et écrire la puce par la liaison, dans sa boucle.
 
 Un résultat agit dans l’extension, avant les valeurs que reçoivent les effets (`correct`), ou par ce que le

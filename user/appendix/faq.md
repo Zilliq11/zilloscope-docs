@@ -4,7 +4,7 @@
 
 Almost always. The display takes its time from Home Assistant: without it, it stays on its waiting screen. Home
 Assistant also brings the weather, the automations' notifications and the card. Only a display with a
-[backed-up clock](../capabilities/clock) starts at the right time without it; its [web page](../web/overview) then
+[backed-up clock](../capabilities/rtc) starts at the right time without it; its [web page](../web/overview) then
 drives it: modes, effects, brightness, drawing, a notification sent by hand. See
 [Adding the device](../home-assistant/device).
 

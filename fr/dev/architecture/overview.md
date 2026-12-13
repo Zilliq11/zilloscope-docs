@@ -77,4 +77,4 @@ et ce que vérifient [Les garanties](/fr/dev/architecture/guarantees).
 
 Les autres composants du socle : les modes (`zilloscope_mode_*`), le mode effets (`zilloscope_effects`), le dessin
 (`zilloscope_gfx`, `zilloscope_fx`, `zilloscope_fonts`), la page web (`zilloscope_web`), `paint` et les capabilities
-(`zilloscope_clock`, `_light`, `_mic`, `_motion`, `_presence`, `_sd`, `_speaker`).
+(`zilloscope_light`, `_mic`, `_motion`, `_presence`, `_rtc`, `_sd`, `_speaker`).

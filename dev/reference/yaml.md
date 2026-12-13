@@ -60,7 +60,7 @@ In `zilloscope: capabilities:`, each enabled capability, with its options:
 ```yaml
 zilloscope:
   capabilities:
-    clock: {}
+    rtc: {}
     motion:
       on_tap: next_effect
     speaker:
@@ -70,7 +70,7 @@ zilloscope:
 
 | Capability | Option | Default | Role |
 |---|---|---|---|
-| `clock`, `mic`, `sd` | | | no option |
+| `mic`, `rtc`, `sd` | | | no option |
 | `light` | `curve` | | the automatic brightness curve: 1 to 8 points `{lux, brightness}`, by increasing lux; Home Assistant’s brightness number becomes its ceiling |
 | | `smoothing` | `10s` | the measurement’s smoothing |
 | | `hysteresis` | `5%` | the gap before changing |
@@ -94,7 +94,7 @@ of them have:
 
 | Block | Options | `calibration` |
 |---|---|---|
-| `zilloscope_clock` | `time_id` (required): an ESPHome clock; an RTC that can `write_time` lets the assistant set it | |
+| `zilloscope_rtc` | `time_id` (required): an ESPHome clock; an RTC that can `write_time` lets the assistant set it | |
 | `zilloscope_light` | `sensor_id` (required): a lux sensor | `points`: `"lux:percent,…"`, 2 to 8 points |
 | `zilloscope_mic` | `sensor_id` (required): a sound level in dBFS (`sound_level`) | `floor`, `ceiling`: in dBFS |
 | `zilloscope_motion` | `motion_id` (required): an inertial unit; `tap_threshold` (`0.5g`, 0.05 to 8 g) | `rotation` (nine numbers), `tap_threshold` |

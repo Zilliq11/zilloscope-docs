@@ -45,7 +45,7 @@ mise à jour). Toutes les pages ouvertes sur l’afficheur suivent le même assi
 
 | Assistant | Ce qu’il fait | Ce qu’il garde |
 |---|---|---|
-| **CLOCK** | compare l’heure de la puce d’horloge à celle du système, et montre leur écart | rien : une vérification |
+| **RTC** | compare l’heure de la puce d’horloge à celle du système, et montre leur écart | rien : une vérification |
 | **LIGHT** | à la lumière de la pièce, vous réglez la luminosité qui vous plaît ; à refaire à d’autres moments de la journée | les points de la courbe lumière → luminosité |
 | **MOTION** | debout et immobile, penché un peu à droite, puis trois tapes sur le cadre | le sens de l’afficheur, et la force d’une tape |
 | **PRESENCE** | sortez de la pièce, revenez : l’assistant dit quand il a vu les deux | le délai après lequel l’écran s’éteint sans personne |

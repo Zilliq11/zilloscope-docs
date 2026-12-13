@@ -1,6 +1,6 @@
 # Backed-up clock
 
-The `clock` capability gives the display a battery-backed clock chip, which keeps the time even unplugged.
+The `rtc` capability gives the display a battery-backed clock chip, which keeps the time even unplugged.
 
 ## Day to day
 
@@ -17,7 +17,7 @@ In the shared YAML, it is enabled without options:
 ```yaml
 zilloscope:
   capabilities:
-    clock: {}
+    rtc: {}
 ```
 
 In the hardware YAML, its binding takes `time_id`: an ESPHome time source of a chip (PCF85063, PCF8563, DS1307…).
@@ -31,7 +31,7 @@ time:
     timezone: Europe/Paris
     update_interval: never
 
-zilloscope_clock:
+zilloscope_rtc:
   time_id: rtc_time
   present:
     name: RTC
@@ -39,7 +39,7 @@ zilloscope_clock:
 
 ## The assistant
 
-The **CLOCK** assistant, in the [Setup](../web/setup) tab of the display's page, checks the chip, keeping nothing:
+The **RTC** assistant, in the [Setup](../web/setup) tab of the display's page, checks the chip, keeping nothing:
 
 - running, or stopped (its battery?);
 - its time, and its offset from the system's time at the last reading (to the second: the chip counts whole

@@ -60,7 +60,7 @@ Dans `zilloscope: capabilities:`, chaque capability activée, avec ses options :
 ```yaml
 zilloscope:
   capabilities:
-    clock: {}
+    rtc: {}
     motion:
       on_tap: next_effect
     speaker:
@@ -70,7 +70,7 @@ zilloscope:
 
 | Capability | Option | Défaut | Rôle |
 |---|---|---|---|
-| `clock`, `mic`, `sd` | | | aucune option |
+| `mic`, `rtc`, `sd` | | | aucune option |
 | `light` | `curve` | | la courbe de luminosité automatique : 1 à 8 points `{lux, brightness}`, par lux croissant ; le nombre de luminosité de Home Assistant en devient le plafond |
 | | `smoothing` | `10s` | le lissage de la mesure |
 | | `hysteresis` | `5%` | l’écart avant de changer |
@@ -94,7 +94,7 @@ Toutes ont :
 
 | Bloc | Options | `calibration` |
 |---|---|---|
-| `zilloscope_clock` | `time_id` (requis) : une horloge ESPHome ; une RTC qui sait `write_time` laisse l’assistant la régler | |
+| `zilloscope_rtc` | `time_id` (requis) : une horloge ESPHome ; une RTC qui sait `write_time` laisse l’assistant la régler | |
 | `zilloscope_light` | `sensor_id` (requis) : un capteur de lux | `points` : `"lux:pourcent,…"`, 2 à 8 points |
 | `zilloscope_mic` | `sensor_id` (requis) : un niveau sonore en dBFS (`sound_level`) | `floor`, `ceiling` : en dBFS |
 | `zilloscope_motion` | `motion_id` (requis) : une centrale inertielle ; `tap_threshold` (`0.5g`, 0,05 à 8 g) | `rotation` (neuf nombres), `tap_threshold` |

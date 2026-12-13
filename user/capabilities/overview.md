@@ -6,7 +6,7 @@ something to everyday use.
 
 | Capability | Page | What it does day to day |
 |---|---|---|
-| `clock` | [Backed-up clock](./clock) | the right time from start-up, without waiting for the network |
+| `rtc` | [Backed-up clock](./rtc) | the right time from start-up, without waiting for the network |
 | `light` | [Automatic brightness](./light) | the brightness follows the room's light |
 | `motion` | [Tilt and taps](./motion) | effects that follow the tilt; a tap on the frame to change effect |
 | `presence` | [Presence](./presence) | the screen goes off when nobody is there, and back on when someone returns |
@@ -43,7 +43,7 @@ does not enable.
 
 ## Present or absent
 
-An enabled capability is **present** while its hardware answers: a valid time for `clock`, a value for a sensor, a
+An enabled capability is **present** while its hardware answers: a valid time for `rtc`, a value for a sensor, a
 card in for `sd`. Otherwise it is **absent**, and the display carries on without it. The binding's `present` entity
 says so in Home Assistant.
 
@@ -70,7 +70,7 @@ zilloscope_motion:
 
 | Display | Capabilities |
 |---|---|
-| Megazillo | `clock`, `motion`, `sd`, `speaker`, `mic`: everything its board has (PCF85063 clock, QMI8658 IMU, microSD slot, ES8311 sound, ES7210 microphones) |
+| Megazillo | `rtc`, `motion`, `sd`, `speaker`, `mic`: everything its board has (PCF85063 clock, QMI8658 IMU, microSD slot, ES8311 sound, ES7210 microphones) |
 | Zillominee | none |
 
 Megazillo has neither a light sensor nor a presence sensor: `light` and `presence` wait for a sensor added to another

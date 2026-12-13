@@ -4,7 +4,7 @@
 
 Presque toujours. L’afficheur prend son heure dans Home Assistant : sans elle, il reste sur son écran d’attente.
 Home Assistant apporte aussi la météo, les notifications des automatisations et la carte. Seul un afficheur qui a une
-[horloge sauvegardée](../capabilities/clock) démarre à l’heure sans lui ; sa [page web](../web/overview) le pilote
+[horloge sauvegardée](../capabilities/rtc) démarre à l’heure sans lui ; sa [page web](../web/overview) le pilote
 alors : modes, effets, luminosité, dessin, notification envoyée à la main. Voir
 [Ajouter l’appareil](../home-assistant/device).
 

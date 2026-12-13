@@ -97,7 +97,7 @@ Megazillo publishes the `present` of its five capabilities, but no `setup_state`
 
 | Entity | Capability |
 |---|---|
-| `binary_sensor.megazillo_rtc` | `clock` |
+| `binary_sensor.megazillo_rtc` | `rtc` |
 | `binary_sensor.megazillo_imu` | `motion` |
 | `binary_sensor.megazillo_sd_card` | `sd` |
 | `binary_sensor.megazillo_sound` | `speaker` |

@@ -140,7 +140,7 @@ the **Setup** tab of its page; then it works on its own.
 
 | Capability | What it does | On Megazillo |
 |---|---|---|
-| `clock` | a battery-backed clock: the right time from start-up, before the network | yes, when its battery is in |
+| `rtc` | a battery-backed clock: the right time from start-up, before the network | yes, when its battery is in |
 | `light` | the brightness follows the room's light | no |
 | `motion` | effects that follow the tilt; a tap on the frame changes the effect | yes: `marbles`, and a tap moves to the next effect |
 | `presence` | the screen goes off when nobody is there | no |

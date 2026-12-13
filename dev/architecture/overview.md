@@ -78,4 +78,4 @@ text (the mode, the effect, the step they started at…), and computes the rest.
 
 The core’s other components: the modes (`zilloscope_mode_*`), the effects mode (`zilloscope_effects`), drawing
 (`zilloscope_gfx`, `zilloscope_fx`, `zilloscope_fonts`), the web page (`zilloscope_web`), `paint` and the
-capabilities (`zilloscope_clock`, `_light`, `_mic`, `_motion`, `_presence`, `_sd`, `_speaker`).
+capabilities (`zilloscope_light`, `_mic`, `_motion`, `_presence`, `_rtc`, `_sd`, `_speaker`).

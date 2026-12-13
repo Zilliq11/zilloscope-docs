@@ -45,7 +45,7 @@ page open on the display follows the same assistant.
 
 | Assistant | What it does | What it keeps |
 |---|---|---|
-| **CLOCK** | compares the clock chip's time with the system's, and shows their offset | nothing: a check |
+| **RTC** | compares the RTC chip's time with the system's, and shows their offset | nothing: a check |
 | **LIGHT** | in the room's light, you set the brightness you like; to do again at other times of the day | the points of the light → brightness curve |
 | **MOTION** | upright and still, tilted a little to the right, then three taps on the frame | which way up the display is, and the strength of a tap |
 | **PRESENCE** | walk out of the room, come back: the assistant says when it saw both | the delay after which the screen goes dark with nobody there |

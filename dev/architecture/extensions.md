@@ -63,7 +63,7 @@ A **capability** is an extension bound to hardware. There are seven of them (`ca
 
 | Capability | Hardware | What it senses |
 |---|---|---|
-| `clock` | a battery-backed clock | the time without Home Assistant |
+| `rtc` | a battery-backed clock | the time without Home Assistant |
 | `light` | a light sensor | `lux` |
 | `mic` | a microphone | `sound_level` (dBFS), `loudness` (0 to 1) |
 | `motion` | an inertial unit | `acceleration` (in g), `taps` |

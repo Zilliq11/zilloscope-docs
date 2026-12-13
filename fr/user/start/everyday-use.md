@@ -144,7 +144,7 @@ fois, depuis l’onglet **Setup** de sa page ; ensuite, elle travaille seule.
 
 | Capability | Ce qu’elle fait | Sur Megazillo |
 |---|---|---|
-| `clock` | une horloge sur pile : l’heure juste dès le démarrage, avant le réseau | oui, quand sa pile est en place |
+| `rtc` | une horloge sur pile : l’heure juste dès le démarrage, avant le réseau | oui, quand sa pile est en place |
 | `light` | la luminosité suit la lumière de la pièce | non |
 | `motion` | des effets qui suivent l’inclinaison ; une tape sur le cadre change d’effet | oui : `marbles`, et la tape passe à l’effet suivant |
 | `presence` | l’écran s’éteint quand personne n’est là | non |

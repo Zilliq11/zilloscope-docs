@@ -68,8 +68,8 @@
     "fr": "23162467731c48b9"
   },
   "dev/architecture/extensions.md": {
-    "en": "26ea3b7ba79e6ca0",
-    "fr": "d914972566eeb9e7"
+    "en": "767cb1d011863a62",
+    "fr": "9e2f763ece6f59c8"
   },
   "dev/architecture/guarantees.md": {
     "en": "d78081768f274fc8",
@@ -84,8 +84,8 @@
     "fr": "e442179d04e9f365"
   },
   "dev/architecture/overview.md": {
-    "en": "4c9b7101baa80c4d",
-    "fr": "ff11e6280dd22def"
+    "en": "96ca9f61d811e3e8",
+    "fr": "1939fb84cb3a7edf"
   },
   "dev/architecture/registry.md": {
     "en": "b7e945e1554319fb",
@@ -124,16 +124,16 @@
     "fr": "5355c110e90c006a"
   },
   "dev/build/yaml-layout.md": {
-    "en": "2b88302dfd05a402",
-    "fr": "4ce910dd41005b6e"
+    "en": "10b04640c40a5801",
+    "fr": "012837dbff7c43f8"
   },
   "dev/custom/component-effect.md": {
     "en": "ece5c7726fbc43f6",
     "fr": "25b753d2aaa28378"
   },
   "dev/custom/component-extension.md": {
-    "en": "21ff01154d578eb5",
-    "fr": "ff17b304d0668fba"
+    "en": "2fc076e3578c4e0a",
+    "fr": "292d728fc6ccc91b"
   },
   "dev/custom/component-mode.md": {
     "en": "d30e51e935a368a7",
@@ -176,8 +176,8 @@
     "fr": "87d040cd61f21965"
   },
   "dev/reference/yaml.md": {
-    "en": "c2801e7909f5c18f",
-    "fr": "08a418bd250b9cf2"
+    "en": "c89af3ac5b2591af",
+    "fr": "3cedeb9fb41804b5"
   },
   "dev/start/first-simulator.md": {
     "en": "359cb5b2b1475ed0",
@@ -272,8 +272,8 @@
     "fr": "7260abc3396aff87"
   },
   "user/appendix/faq.md": {
-    "en": "cd84e60785b4941b",
-    "fr": "d52a0619a1aca3df"
+    "en": "4be26b5d4fd3f9e8",
+    "fr": "f89aca7298f6b322"
   },
   "user/appendix/glossary.md": {
     "en": "da5a5ad2199751f0",
@@ -282,10 +282,6 @@
   "user/appendix/troubleshooting.md": {
     "en": "4859fe2a8affc1c9",
     "fr": "a56b6b0c8e67811c"
-  },
-  "user/capabilities/clock.md": {
-    "en": "c989ca0ebae0e2aa",
-    "fr": "236d8997ab567ce9"
   },
   "user/capabilities/light.md": {
     "en": "95b21078edbf948f",
@@ -300,12 +296,16 @@
     "fr": "90159f2d464f8fa2"
   },
   "user/capabilities/overview.md": {
-    "en": "2207529550f7ca2b",
-    "fr": "9a8b2fef63e056e1"
+    "en": "d3aefbf9b867d4b3",
+    "fr": "b0e99824ccb994eb"
   },
   "user/capabilities/presence.md": {
     "en": "0f3c26be56cb2d58",
     "fr": "1246ade85aa28954"
+  },
+  "user/capabilities/rtc.md": {
+    "en": "867dd1c246540d64",
+    "fr": "c609a17c98f91bcc"
   },
   "user/capabilities/sd.md": {
     "en": "07151db075cf2085",
@@ -360,8 +360,8 @@
     "fr": "a9a3d0111c0cb98c"
   },
   "user/home-assistant/entities.md": {
-    "en": "bd01c5b3c86c0aa2",
-    "fr": "fc0aa37ea885737a"
+    "en": "de1876e46356b10c",
+    "fr": "439bd1b5bbab3aa0"
   },
   "user/home-assistant/flights-integration.md": {
     "en": "1150265744db56ca",
@@ -388,16 +388,16 @@
     "fr": "55a144df51df65ca"
   },
   "user/projects/megazillo.md": {
-    "en": "1f13065a16ce5830",
-    "fr": "ada083fc324e46e5"
+    "en": "531a3f66e56fbcac",
+    "fr": "5b0f36dbd6e88215"
   },
   "user/projects/zillominee.md": {
     "en": "3304e3b735f314dc",
     "fr": "cc478e720fe597c9"
   },
   "user/start/everyday-use.md": {
-    "en": "686a9c8b0d67c89e",
-    "fr": "9584ec0d9e5e521e"
+    "en": "03f852b9147b83e6",
+    "fr": "47c21d54f3718e0a"
   },
   "user/start/requirements.md": {
     "en": "8ca255340d461fb4",
@@ -428,7 +428,7 @@
     "fr": "8ebb651823aa4f7e"
   },
   "user/web/setup.md": {
-    "en": "70779fe02487db53",
-    "fr": "5408b5c97c3283d8"
+    "en": "1088c0a87ca1a269",
+    "fr": "937e29b3136b2175"
   }
 }

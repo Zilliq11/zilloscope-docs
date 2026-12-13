@@ -214,7 +214,7 @@ export const TOC: TocSection[] = [
         planned: {
           en: [
             'What a setup assistant is: a capability set up from the page, step by step; the display shows some steps too.',
-            'The seven assistants in a few words, each detailed on its capability’s page: clock (check the chip), light (learn the brightness curve), motion (rotation and tap threshold), presence (check the sensor, the delay), sd (check the card, eject it), speaker (try the sounds, the chimes’ volume), mic (the room’s quiet and a loud noise).',
+            'The seven assistants in a few words, each detailed on its capability’s page: rtc (check the chip), light (learn the brightness curve), motion (rotation and tap threshold), presence (check the sensor, the delay), sd (check the card, eject it), speaker (try the sounds, the chimes’ volume), mic (the room’s quiet and a loud noise).',
             'Running one: the steps, the live values, Next and Cancel; the result kept by the display (its NVS).',
             'The state of each capability: set on a date, from YAML or not set; the setup_state entity in Home Assistant; starting again, resetting.',
             'Keeping a result after an erase of the flash: the calibration line the page gives, to copy into the binding.',
@@ -222,7 +222,7 @@ export const TOC: TocSection[] = [
           ],
           fr: [
             'Ce qu’est un assistant de mise en place : une capability réglée depuis la page, étape par étape ; l’afficheur montre aussi certaines étapes.',
-            'Les sept assistants en quelques mots, chacun détaillé dans la page de sa capability : clock (vérifier la puce), light (apprendre la courbe de luminosité), motion (rotation et seuil des tapes), presence (vérifier le capteur, le délai), sd (vérifier la carte, l’éjecter), speaker (essayer les sons, le volume des carillons), mic (le calme de la pièce et un bruit fort).',
+            'Les sept assistants en quelques mots, chacun détaillé dans la page de sa capability : rtc (vérifier la puce), light (apprendre la courbe de luminosité), motion (rotation et seuil des tapes), presence (vérifier le capteur, le délai), sd (vérifier la carte, l’éjecter), speaker (essayer les sons, le volume des carillons), mic (le calme de la pièce et un bruit fort).',
             'En dérouler un : les étapes, les valeurs en direct, Next et Cancel ; le résultat gardé par l’afficheur (sa NVS).',
             'L’état de chaque capability : réglée à une date, venue du YAML ou pas réglée ; l’entité setup_state dans Home Assistant ; recommencer, effacer.',
             'Garder un résultat après un effacement de la flash : la ligne de calibration que donne la page, à recopier dans la liaison.',
@@ -244,37 +244,37 @@ export const TOC: TocSection[] = [
         planned: {
           en: [
             'What a capability is: an optional hardware function, enabled in the shared YAML (zilloscope: capabilities:), bound in the hardware YAML by any matching ESPHome component.',
-            'The seven: clock, light, motion, presence, sd, speaker, mic, with what each one does in everyday use.',
+            'The seven: rtc, light, motion, presence, sd, speaker, mic, with what each one does in everyday use.',
             'Present or absent while the display runs; the present entity; an effect that needs an absent capability shows its "NO …" screen; a binding without its capability refused.',
             'Their setup assistants, in the Setup tab, and their setup_state entity.',
-            'Which display has which: Megazillo’s board (clock, motion, sd, speaker, mic); the Zillominee, none.',
+            'Which display has which: Megazillo’s board (rtc, motion, sd, speaker, mic); the Zillominee, none.',
             'In the simulator: the Capabilities card of its page.',
           ],
           fr: [
             'Ce qu’est une capability : une fonction matérielle facultative, activée dans le YAML partagé (zilloscope: capabilities:), liée dans le YAML du matériel par n’importe quel composant ESPHome qui convient.',
-            'Les sept : clock, light, motion, presence, sd, speaker, mic, avec ce que chacune fait au quotidien.',
+            'Les sept : rtc, light, motion, presence, sd, speaker, mic, avec ce que chacune fait au quotidien.',
             'Présente ou absente pendant que l’afficheur tourne ; l’entité present ; un effet qui exige une capability absente montre son écran « NO … » ; une liaison sans sa capability refusée.',
             'Leurs assistants de mise en place, dans l’onglet Setup, et leur entité setup_state.',
-            'Quel afficheur a laquelle : la carte de Megazillo (clock, motion, sd, speaker, mic) ; la Zillominee, aucune.',
+            'Quel afficheur a laquelle : la carte de Megazillo (rtc, motion, sd, speaker, mic) ; la Zillominee, aucune.',
             'Dans le simulateur : la carte Capabilities de sa page.',
           ],
         },
       },
       {
-        ...page('user/capabilities/clock', 'Backed-up clock', 'L’horloge sauvegardée',
-          'clock: the right time at start-up from a battery-backed clock chip, before the network.',
-          'clock : l’heure juste dès le démarrage, par une puce d’horloge sur pile, avant le réseau.'),
+        ...page('user/capabilities/rtc', 'Backed-up clock', 'L’horloge sauvegardée',
+          'rtc: the right time at start-up from a battery-backed clock chip, before the network.',
+          'rtc : l’heure juste dès le démarrage, par une puce d’horloge sur pile, avant le réseau.'),
         planned: {
           en: [
             'In everyday use: the display starts on time without Wi-Fi or Home Assistant; when Home Assistant’s time comes, the scenes carry on where they were.',
             'Present once the chip gives a valid time: not with a stopped oscillator (no battery, or a dead one).',
-            'The binding, zilloscope_clock: time_id, an ESPHome time source of a chip (PCF85063, PCF8563, DS1307…); read at boot (read_time), written at each sync (write_time).',
+            'The binding, zilloscope_rtc: time_id, an ESPHome time source of a chip (PCF85063, PCF8563, DS1307…); read at boot (read_time), written at each sync (write_time).',
             'The setup assistant: the chip running or stopped, its time and drift; Read it again, Write the time now; the chips it can write.',
           ],
           fr: [
             'Au quotidien : l’afficheur démarre à l’heure sans le Wi-Fi ni Home Assistant ; quand l’heure de Home Assistant arrive, les scènes continuent où elles en étaient.',
             'Présente une fois que la puce donne une heure valide : pas avec un oscillateur arrêté (pas de pile, ou une pile morte).',
-            'La liaison, zilloscope_clock : time_id, une source d’heure ESPHome d’une puce (PCF85063, PCF8563, DS1307…) ; lue au démarrage (read_time), écrite à chaque synchronisation (write_time).',
+            'La liaison, zilloscope_rtc : time_id, une source d’heure ESPHome d’une puce (PCF85063, PCF8563, DS1307…) ; lue au démarrage (read_time), écrite à chaque synchronisation (write_time).',
             'L’assistant de mise en place : la puce en marche ou arrêtée, son heure et son écart ; Read it again, Write the time now ; les puces qu’il sait écrire.',
           ],
         },

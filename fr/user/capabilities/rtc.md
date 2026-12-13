@@ -1,6 +1,6 @@
 # L’horloge sauvegardée
 
-La capability `clock` donne à l’afficheur une puce d’horloge sur pile, qui garde l’heure même débranché.
+La capability `rtc` donne à l’afficheur une puce d’horloge sur pile, qui garde l’heure même débranché.
 
 ## Au quotidien
 
@@ -17,7 +17,7 @@ Dans le YAML partagé, elle s’active sans option :
 ```yaml
 zilloscope:
   capabilities:
-    clock: {}
+    rtc: {}
 ```
 
 Dans le YAML du matériel, sa liaison prend `time_id` : une source d’heure ESPHome d’une puce (PCF85063, PCF8563,
@@ -32,7 +32,7 @@ time:
     timezone: Europe/Paris
     update_interval: never
 
-zilloscope_clock:
+zilloscope_rtc:
   time_id: rtc_time
   present:
     name: RTC
@@ -40,7 +40,7 @@ zilloscope_clock:
 
 ## L’assistant
 
-L’assistant **CLOCK**, dans l’onglet [Setup](../web/setup) de la page de l’afficheur, vérifie la puce, sans rien
+L’assistant **RTC**, dans l’onglet [Setup](../web/setup) de la page de l’afficheur, vérifie la puce, sans rien
 garder :
 
 - en marche, ou arrêtée (sa pile ?) ;

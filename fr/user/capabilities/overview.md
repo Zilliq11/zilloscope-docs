@@ -6,7 +6,7 @@ fonctionne sans aucune ; chacune ajoute quelque chose au quotidien.
 
 | Capability | Page | Ce qu’elle fait au quotidien |
 |---|---|---|
-| `clock` | [L’horloge sauvegardée](./clock) | l’heure juste dès le démarrage, sans attendre le réseau |
+| `rtc` | [L’horloge sauvegardée](./rtc) | l’heure juste dès le démarrage, sans attendre le réseau |
 | `light` | [La luminosité automatique](./light) | la luminosité suit la lumière de la pièce |
 | `motion` | [Inclinaison et tapes](./motion) | des effets qui suivent l’inclinaison ; une tape sur le cadre pour changer d’effet |
 | `presence` | [La présence](./presence) | l’écran s’éteint quand personne n’est là, et se rallume au retour |
@@ -44,7 +44,7 @@ l’afficheur n’active pas.
 
 ## Présente ou absente
 
-Une capability activée est **présente** tant que son matériel répond : une heure valide pour `clock`, une valeur pour
+Une capability activée est **présente** tant que son matériel répond : une heure valide pour `rtc`, une valeur pour
 un capteur, une carte insérée pour `sd`. Sinon elle est **absente**, et l’afficheur continue sans elle. L’entité
 `present` de sa liaison le dit dans Home Assistant.
 
@@ -71,7 +71,7 @@ zilloscope_motion:
 
 | Afficheur | Capabilities |
 |---|---|
-| Megazillo | `clock`, `motion`, `sd`, `speaker`, `mic` : tout ce qu’a sa carte (horloge PCF85063, IMU QMI8658, lecteur microSD, son ES8311, micros ES7210) |
+| Megazillo | `rtc`, `motion`, `sd`, `speaker`, `mic` : tout ce qu’a sa carte (horloge PCF85063, IMU QMI8658, lecteur microSD, son ES8311, micros ES7210) |
 | Zillominee | aucune |
 
 Megazillo n’a ni capteur de lumière ni détecteur de présence : `light` et `presence` attendent un capteur ajouté à

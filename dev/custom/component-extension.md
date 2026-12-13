@@ -2,7 +2,7 @@
 
 An **extension** is what a component brings to the core besides types (effects, modes, views, screens): entities and
 services for Home Assistant, settings, rules applied at each step, a tab of the display’s page. The **capabilities**
-(`clock`, `light`, `mic`, `motion`, `presence`, `sd`, `speaker`) are extensions bound to hardware. This page follows
+(`light`, `mic`, `motion`, `presence`, `rtc`, `sd`, `speaker`) are extensions bound to hardware. This page follows
 the writing of an extension with real examples:
 
 - `presence`, a capability: `components/zilloscope_presence/`;
@@ -306,8 +306,8 @@ live values (about four times a second: a change of step or of the step’s cond
 buttons and sliders (a slider starts at the live value of the same key, when the step gives one), then “Cancel” and “Next”, “Apply” at the last step, available only once the step’s condition is met. Outside a
 session, a card per assistant tells where the result comes from, and gives the `calibration:` line to copy into the
 binding to keep it after an erase of the flash. An assistant without result keys is a **check**: nothing is kept,
-its card says so (“a check, nothing kept”, no “Reset”) and its last button is “Done”; `clock`’s
-(`components/zilloscope_clock/clock_setup.h`) is the example, which has the binding read and write the chip, in its
+its card says so (“a check, nothing kept”, no “Reset”) and its last button is “Done”; `rtc`’s
+(`components/zilloscope_rtc/rtc_setup.h`) is the example, which has the binding read and write the chip, in its
 loop.
 
 A result acts in the extension, before the values the effects get (`correct`), or through what the controller

@@ -64,7 +64,7 @@ Une **capability** est une extension liée à un matériel. Il y en a sept (`cap
 
 | Capability | Matériel | Ce qu’elle capte |
 |---|---|---|
-| `clock` | une horloge sur pile | l’heure sans Home Assistant |
+| `rtc` | une horloge sur pile | l’heure sans Home Assistant |
 | `light` | un capteur de luminosité | `lux` |
 | `mic` | un micro | `sound_level` (dBFS), `loudness` (0 à 1) |
 | `motion` | une centrale inertielle | `acceleration` (en g), `taps` |

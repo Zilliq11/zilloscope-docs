@@ -7,7 +7,7 @@ simulateur et la carte, et le **YAML du matériel**, que lit l’appareil seul.
 megazillo-waveshare.yaml (matériel)            megazillo.yaml (partagé)
   esphome, esp32, psram, wifi, api, ota          zilloscope: (taille, écrans, capabilities…)
   display: hub75                                 zilloscope_mode:
-  capabilities liées (zilloscope_clock…)         zilloscope_effects:
+  capabilities liées (zilloscope_rtc…)           zilloscope_effects:
   zilloscope_web: (mirror, storage)              zilloscope_paint:, zilloscope_web:
   packages:                                              ▲
     megazillo: !include megazillo.yaml ──────────────────┘

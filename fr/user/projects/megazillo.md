@@ -137,7 +137,7 @@ zilloscope:
   default_mode: clock
   max_brightness: 60%
   capabilities:
-    clock: {}                     # l’horloge sauvegardée
+    rtc: {}                       # l’horloge sauvegardée
     motion:
       on_tap: next_effect         # une tape : l’effet suivant
     sd: {}                        # la carte microSD
