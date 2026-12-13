@@ -51,7 +51,10 @@ Outside the states, two screens come from the mirrors: `offline` when the device
 At each step (`tick(step)`), in this order:
 
 1. the missed steps are run one by one, up to a minute; beyond, the scenes are shifted (a time jump);
-2. the capabilities present and their values, given by the platform, are taken at the start of the step;
+2. Home Assistant's connection (`set_api_connected`) and the capabilities present and their values, given by the
+   platform, are taken at the start of the step; without Home Assistant for `ha_grace`, every value it gave becomes
+   `unavailable` at that step (those set by hand, `InputOrigin::LOCAL`, the simulator page's, stay; a mirror ignores
+   it);
 3. each extension says what it wants of this step (`on_step`);
 4. the controller applies their requests in a fixed order: the brightness limits, the darkness, the events, the
    actions;

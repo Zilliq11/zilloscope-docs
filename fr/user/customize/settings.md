@@ -1,6 +1,6 @@
 # Noms et réglages
 
-Le reste de ce qui se règle sans code : les noms vus par Home Assistant, la luminosité, le démarrage, l’E1.31. Les
+Le reste de ce qui se règle sans code : les noms vus par Home Assistant, la luminosité, le démarrage, l’E1.31, l’absence de Home Assistant. Les
 réglages sont dans la section `zilloscope:` du YAML partagé du projet, sauf le nom de l’appareil, dans son YAML
 matériel.
 
@@ -63,6 +63,30 @@ automatisations qui s’en servent.
 | Clé | Rôle |
 |---|---|
 | `e131_universe` | le premier univers des flux de pixels (1 par défaut) : voir [Envoyer des pixels](../streaming/e131) |
+
+## Quand Home Assistant disparaît
+
+| Clé | Rôle |
+|---|---|
+| `ha_grace` | combien de temps l’afficheur garde les valeurs de Home Assistant une fois Home Assistant parti (`5min` par défaut ; `0s` : toujours) |
+
+Quand Home Assistant s’arrête ou redémarre, l’afficheur continue de montrer les dernières valeurs reçues. Une fois
+Home Assistant absent depuis `ha_grace`, elles passent toutes à « unavailable », et chaque mode montre ce qu’il montre
+sans ses données :
+
+- la météo : pas de données météo ;
+- les tuiles : `--` pour une valeur, et un élément dont toutes les valeurs manquent est sauté ;
+- les médias : rien en lecture ;
+- les vols : aucun avion (leur relevé est déjà trop vieux au bout de 150 s).
+
+Un redémarrage de Home Assistant prend en général moins que ce délai : l’afficheur ne change alors rien. Au retour de
+Home Assistant, il renvoie ses valeurs et chaque mode les montre aussitôt, sans l’animation d’un changement (pas de
+chiffres qui défilent, pas de palier). L’horloge continue : l’afficheur garde l’heure.
+
+```yaml
+zilloscope:
+  ha_grace: 10min
+```
 
 ## Les capabilities
 

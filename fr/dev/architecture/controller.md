@@ -51,7 +51,10 @@ Hors des états, deux écrans viennent des miroirs : `offline` quand l’apparei
 À chaque pas (`tick(step)`), dans cet ordre :
 
 1. les pas manqués sont rejoués un par un, jusqu’à une minute ; au-delà, les scènes sont décalées (un saut de temps) ;
-2. les capabilities présentes et leurs valeurs, données par la plateforme, sont prises au début du pas ;
+2. la connexion de Home Assistant (`set_api_connected`), les capabilities présentes et leurs valeurs, données par la
+   plateforme, sont prises au début du pas ; sans Home Assistant depuis `ha_grace`, toutes les valeurs qu’il a données
+   passent à `unavailable` à ce pas (celles posées à la main, `InputOrigin::LOCAL`, de la page du simulateur, restent ;
+   un miroir l’ignore) ;
 3. chaque extension dit ce qu’elle veut de ce pas (`on_step`) ;
 4. le contrôleur applique leurs demandes dans un ordre fixe : les limites de luminosité, l’extinction, les événements,
    les actions ;

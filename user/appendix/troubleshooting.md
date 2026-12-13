@@ -59,6 +59,12 @@ unknown mode or effect name, or one written in uppercase (`Fire` instead of `fir
 The weather entity set in the firmware does not exist in your Home Assistant (`weather.home` on Megazillo). The
 entity's name is changed in the firmware: the display must be flashed again.
 
+### Every mode lost its data at once
+
+Home Assistant has been gone for longer than `ha_grace` (5 minutes by default): stopped, restarting, or out of the
+network. The display shows its modes without their data until Home Assistant connects again, then shows its values at
+once. See [When Home Assistant is gone](../customize/settings#when-home-assistant-is-gone).
+
 ### A notification does not show
 
 - The screen is off, or the brightness at 0 %: the notification goes by unseen.

@@ -60,6 +60,12 @@ du mode `effects`, une notification sans texte. Voir [Les services](../home-assi
 L’entité météo réglée dans le firmware n’existe pas dans votre Home Assistant (`weather.home` sur Megazillo). Le
 nom de l’entité se change dans le firmware : il faut reflasher l’afficheur.
 
+### Tous les modes ont perdu leurs données d’un coup
+
+Home Assistant est absent depuis plus de `ha_grace` (5 minutes par défaut) : arrêté, en train de redémarrer, ou hors
+du réseau. L’afficheur montre ses modes sans leurs données jusqu’à ce que Home Assistant se reconnecte, puis montre ses
+valeurs aussitôt. Voir [Quand Home Assistant disparaît](../customize/settings#quand-home-assistant-disparait).
+
 ### Une notification ne s’affiche pas
 
 - L’écran est éteint, ou la luminosité à 0 % : la notification passe sans être vue.

@@ -1,6 +1,6 @@
 # Names and settings
 
-The rest of what can be set without code: the names seen by Home Assistant, the brightness, the start, E1.31. The
+The rest of what can be set without code: the names seen by Home Assistant, the brightness, the start, E1.31, Home Assistant's absence. The
 settings are in the `zilloscope:` section of the project's shared YAML, except the device's name, in its hardware
 YAML.
 
@@ -63,6 +63,29 @@ use it.
 | Key | Role |
 |---|---|
 | `e131_universe` | the first universe of pixel streams (1 by default): see [Sending pixels](../streaming/e131) |
+
+## When Home Assistant is gone
+
+| Key | Role |
+|---|---|
+| `ha_grace` | how long the display keeps Home Assistant's values once Home Assistant is gone (`5min` by default; `0s`: always) |
+
+When Home Assistant stops or restarts, the display keeps showing the last values it received. Once Home Assistant has
+been gone for `ha_grace`, every one of them becomes "unavailable", and each mode shows what it shows without its data:
+
+- the weather: no weather data;
+- the tiles: `--` for a value, and an item whose values are all unavailable is skipped;
+- the media: nothing playing;
+- the flights: no aircraft (their reading is already too old after 150 s).
+
+A restart of Home Assistant usually takes less than the delay: the display then changes nothing. Once Home Assistant
+is back, it sends its values again and every mode shows them at once, without the animation of a change (no digits
+rolling, no milestone). The clock goes on: the display keeps the time.
+
+```yaml
+zilloscope:
+  ha_grace: 10min
+```
 
 ## Capabilities
 

@@ -24,6 +24,7 @@ Le bloc du socle, dans le YAML partagé.
 | `waiting_min_ms` | 3000 | sans démarrage, la durée la plus courte de l’écran d’attente |
 | `seed` | `0x4D5A4C4F` | la graine de tout le hasard, partagée avec les miroirs |
 | `e131_universe` | 1 | le premier univers E1.31 du mode stream (1 à 63 999) |
+| `ha_grace` | `5min` | sans Home Assistant pendant ce temps, ses valeurs passent à `unavailable` ; `0s` : jamais |
 | `max_brightness` | `100%` | la luminosité des dalles à 100 % dans Home Assistant |
 | `full_white_watts` | 0 | la puissance estimée d’une image blanche à pleine luminosité ; 0 : pas d’estimation |
 | `power_gamma` | 1,0 | le gamma du pilote des LED, pour l’estimation (0,1 à 5) |

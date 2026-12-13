@@ -24,6 +24,7 @@ The core’s block, in the shared YAML.
 | `waiting_min_ms` | 3000 | without a start screen, the waiting screen’s shortest time |
 | `seed` | `0x4D5A4C4F` | the seed of all randomness, shared with the mirrors |
 | `e131_universe` | 1 | the stream mode’s first E1.31 universe (1 to 63,999) |
+| `ha_grace` | `5min` | without Home Assistant for this long, its values become `unavailable`; `0s`: never |
 | `max_brightness` | `100%` | the panels’ brightness at 100 % in Home Assistant |
 | `full_white_watts` | 0 | the estimated power of a white frame at full brightness; 0: no estimate |
 | `power_gamma` | 1.0 | the LED driver’s gamma, for the estimate (0.1 to 5) |
