@@ -125,7 +125,7 @@ stove's alarm, with a text for each of its states:
 ```
 
 Every option: [the YAML reference](/dev/reference/yaml#the-tiles-mode). New icons are drawn in the set's style
-(`tools/icons/`).
+(`tools/icons/`); the Wi-Fi icon to send from the page is `projects/megazillo/assets/icons/wifi_signal_48.gif`.
 
 ## Media
 

@@ -126,7 +126,7 @@ quand quelque chose ne va pas, ici l’alarme du poêle à granulés, avec un te
 ```
 
 Toutes les options : [la référence du YAML](/fr/dev/reference/yaml#le-mode-tiles). Les nouvelles icônes se dessinent
-dans le style de la série (`tools/icons/`).
+dans le style de la série (`tools/icons/`) ; l’icône Wi-Fi à envoyer depuis la page est `projects/megazillo/assets/icons/wifi_signal_48.gif`.
 
 ## Les médias
 
