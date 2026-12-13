@@ -41,6 +41,18 @@ display:
 simulateur et les miroirs dessinent l’image telle quelle. C’est la seule lambda admise, dans le YAML du matériel, que
 le simulateur ne lit pas.
 
+**Combien de LED par sortie.** Une sortie envoie une LED en 30 µs (24 bits à 800 kbit/s), et termine l’image par un
+reset de 0,28 ms. Le pas du socle dure 33 ms (30 images par seconde), et une image ne part qu’une fois la précédente
+sortie : une sortie porte donc **environ 900 LED avec de la marge**. La Zillominee, 875 LED, soit 26,5 ms sur le fil,
+tient ses 30 images. Le plafond est d’environ 1 090 LED, mais sans marge : un pas en retard fait attendre l’image.
+
+Le fil et le processeur travaillent en même temps : ESPHome copie l’image, le RMT l’envoie en arrière-plan, et le
+processeur dessine déjà la suivante. À cette taille, le dessin compte peu : de 0,04 à 0,6 µs par pixel pour les effets
+de Megazillo sur l’ESP32-S3 ([Rapide sur l’ESP32](/fr/dev/custom/component-performance)). Pour plus de LED, l’image
+se partage entre plusieurs sorties, qui envoient en même temps (un canal RMT chacune) et qu’une lumière `partition`
+d’ESPHome réunit en une seule. ESPHome accepte au plus 65 535 LED par sortie, mais une image prendrait alors 1,97 s
+sur le fil, et son dessin plusieurs dizaines de millisecondes : c’est une limite du logiciel, pas une taille utilisable.
+
 La carte conseillée : la Waveshare ESP32-S3-RS485-WLED ([La carte](#la-carte)).
 
 ## Des dalles HUB75
@@ -75,6 +87,7 @@ Waveshare ne publie pas de schéma de cette carte : ses broches viennent de sa d
 | IO3, IO4 | libres, sur un connecteur SH1.0 en 3,3 V : un second bus I²C, pour une horloge ou un capteur ; IO3 est une broche de démarrage |
 | GPIO7, 9, 45, 8, 10 | l’I²S de l’audio (MCLK, BCLK, WS, sortie vers l’ES8389, entrée depuis l’ES7210) ; GPIO46 allume l’ampli. GPIO45 et 46 sont des broches de démarrage |
 
+- **Deux sorties** : environ 1 800 LED à 30 images par seconde avec de la marge (2 180 au plus).
 - **8 A au plus** passent par les bornes `VOUT+` et `VOUT−` : au-delà, voir L’alimentation, plus bas.
 - Ses capabilities sont **à confirmer sur la carte** :
   - `mic` : les micros de l’ES7210, par le composant `es7210` d’ESPHome ;

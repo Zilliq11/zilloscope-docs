@@ -40,6 +40,18 @@ display:
 simulator and the mirrors draw the frame as it is. It is the only lambda allowed, in the hardware YAML, which the
 simulator does not read.
 
+**How many LEDs per output.** An output sends one LED in 30 µs (24 bits at 800 kbit/s), and ends the frame with a
+0.28 ms reset. The core’s step lasts 33 ms (30 frames a second), and a frame only goes out once the previous one is
+out: an output therefore carries **about 900 LEDs with a margin**. The Zillominee, 875 LEDs or 26.5 ms on the wire,
+holds its 30 frames. The ceiling is about 1,090 LEDs, but with no margin: a late step makes the frame wait.
+
+The wire and the processor work at the same time: ESPHome copies the frame, the RMT sends it in the background, and
+the processor already draws the next one. At this size, drawing counts little: 0.04 to 0.6 µs a pixel for Megazillo’s
+effects on the ESP32-S3 ([Fast on the ESP32](/dev/custom/component-performance)). For more LEDs, the frame is shared
+between several outputs, which send at the same time (one RMT channel each) and which an ESPHome `partition` light
+joins into one. ESPHome accepts 65,535 LEDs per output at most, but a frame would then take 1.97 s on the wire, and
+its drawing tens of milliseconds: a limit of the software, not a usable size.
+
 The recommended board: the Waveshare ESP32-S3-RS485-WLED ([The board](#the-board)).
 
 ## HUB75 panels
@@ -74,6 +86,7 @@ Waveshare publishes no schematic of this board: its pins come from its documenta
 | IO3, IO4 | free, on a 3.3 V SH1.0 connector: a second I²C bus, for a clock or a sensor; IO3 is a strapping pin |
 | GPIO7, 9, 45, 8, 10 | the audio’s I²S (MCLK, BCLK, WS, output to the ES8389, input from the ES7210); GPIO46 turns the amplifier on. GPIO45 and 46 are strapping pins |
 
+- **Two outputs**: about 1,800 LEDs at 30 frames a second with a margin (2,180 at most).
 - **8 A at most** go through the `VOUT+` and `VOUT−` terminals: beyond that, see Power, below.
 - Its capabilities are **to be confirmed on the board**:
   - `mic`: the ES7210’s microphones, through ESPHome’s `es7210` component;
