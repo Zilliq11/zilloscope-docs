@@ -44,7 +44,7 @@ de bord, appareils déjà ajoutés…).
 ## 3. `.env`
 
 L’agent écrit les clés qui suivent vos réponses (`ZS_TOOLCHAIN`, `ZS_HA_HOST`, `ZS_HA_COPY` et celles de la méthode,
-`ZS_LANG`, `ZS_PC_HOST`…) par `tools/setup/settings.py`. Pour un secret, il ajoute la ligne vide, et vous collez la
+`ZS_HA_ARCH` lue dans Home Assistant, `ZS_LANG`, `ZS_PC_HOST`…) par `tools/setup/settings.py`. Pour un secret, il ajoute la ligne vide, et vous collez la
 valeur après le `=`.
 
 Il vous propose aussi, et lance seulement sur votre accord : le venv des outils Python (quelques minutes : ESPHome est

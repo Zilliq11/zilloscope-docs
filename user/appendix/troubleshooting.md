@@ -142,7 +142,7 @@ See [Sending pixels](../streaming/e131) and [Several sources](../streaming/prior
 
 - The folder must be `addons/zilloscope_cast/`, with its `config.yaml` at the root.
 - After the copy, **Settings → Apps → Install app → ⋮ → Check for updates**.
-- The add-on only exists for amd64 processors: on a Raspberry Pi, it is not offered.
+- The add-on exists for amd64 and aarch64 processors only: on a 32-bit system, it is not offered.
 
 ### It does not start
 

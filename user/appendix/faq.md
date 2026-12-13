@@ -15,8 +15,10 @@ live effects, and keeps an image gallery for the display's page. A display works
 
 ## Does the add-on run on a Raspberry Pi?
 
-Not yet: it only exists for amd64 processors (a PC, a virtual machine). The display, the card and the automations
-work with any Home Assistant.
+Yes, on a 64-bit one: the add-on exists for **amd64** processors (a PC, a virtual machine) and **aarch64** ones (a
+Raspberry Pi 4 or 5 with Home Assistant OS, Home Assistant Green or Yellow). The aarch64 version is built and tested
+on ARM machines, but not tried yet on a real Raspberry Pi. 32-bit systems are not supported. The display, the card and
+the automations work with any Home Assistant.
 
 ## Do the frames go over the network for the card?
 

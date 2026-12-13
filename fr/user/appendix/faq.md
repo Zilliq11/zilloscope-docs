@@ -16,8 +16,10 @@ lui. Voir [L’add-on Cast](../home-assistant/cast-addon).
 
 ## L’add-on marche-t-il sur un Raspberry Pi ?
 
-Pas encore : il n’existe que pour les processeurs amd64 (un PC, une machine virtuelle). L’afficheur, la carte et
-les automatisations marchent avec n’importe quel Home Assistant.
+Oui, en 64 bits : l’add-on existe pour les processeurs **amd64** (un PC, une machine virtuelle) et **aarch64** (un
+Raspberry Pi 4 ou 5 avec Home Assistant OS, Home Assistant Green ou Yellow). La version aarch64 est construite et
+testée sur des machines ARM, mais pas encore essayée sur un vrai Raspberry Pi. Les systèmes 32 bits ne sont pas pris
+en charge. L’afficheur, la carte et les automatisations marchent avec n’importe quel Home Assistant.
 
 ## Les images passent-elles par le réseau pour la carte ?
 

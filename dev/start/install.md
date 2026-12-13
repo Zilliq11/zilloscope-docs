@@ -79,6 +79,9 @@ first time):
 python3 tools/toolchain.py build-image
 ```
 
+The image exists for **amd64** (a PC) and **arm64** (a Mac with an Apple processor, an ARM Linux machine): each
+machine takes the one of its own processor, never an emulated one (`doctor.py` warns when Docker runs another).
+
 When GitHub Actions has published the image of your tag, the tools download it instead, the first time they need it.
 The image’s versions are those of the table; [The build tools](/dev/tools/toolchain) says the rest.
 
@@ -93,6 +96,7 @@ explained in `.env.example`; the main ones:
 | `ZS_HA_URL`, `ZS_HA_CA` | its full address if it runs over https, and the authority of its certificate if it is a local one |
 | `ZS_HA_TOKEN` | a long-lived access token, for the tools that act in Home Assistant; only if you accept a token in `.env` (over http, it passes in clear on the network) |
 | `ZS_HA_COPY` | how the card and the add-on are copied to Home Assistant (`unc`, `mount`, `smb`, `ssh`, or `manual`) |
+| `ZS_HA_ARCH` | the processor of Home Assistant, for the add-on's programs: `amd64` (default) or `aarch64` |
 | `ZS_PC_HOST` | your PC’s address on the network, for the cards’ test bench; the one in `.env.example` is only an example, which the tools refuse |
 | `ZS_TOOLCHAIN` | `local` or `docker` |
 | `ZS_LANG` | `en` or `fr`: the language of the generated dashboards |

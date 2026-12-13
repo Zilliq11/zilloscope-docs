@@ -8,7 +8,9 @@ L’add-on Zilloscope Cast est facultatif. Un afficheur marche sans lui ; il ajo
   l’afficheur et passe ses images aux [cartes](./card).
 
 Un seul add-on sert tous les afficheurs de la maison. Il tourne sur Home Assistant OS ou Supervised, sur un
-processeur **amd64** (PC, machine virtuelle) : il n’existe pas encore pour Raspberry Pi.
+processeur **amd64** (PC, machine virtuelle) ou **aarch64** (Raspberry Pi 4 ou 5, Home Assistant Green ou Yellow ;
+pas encore essayé sur un vrai), pas sur un système 32 bits. Ses programmes sont construits pour le seul processeur de
+votre Home Assistant : indiquez-le dans `ZS_HA_ARCH` (`/setup` le lit dans Home Assistant).
 
 Dans Home Assistant 2026, les add-ons s’appellent des **applications** : **Paramètres → Applications**.
 

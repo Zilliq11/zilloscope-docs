@@ -8,7 +8,9 @@ The Zilloscope Cast add-on is optional. A display works without it; for each dis
   and passes its frames to the [cards](./card).
 
 A single add-on serves every display of the house. It runs on Home Assistant OS or Supervised, on an **amd64**
-processor (PC, virtual machine): it does not exist for Raspberry Pi yet.
+processor (PC, virtual machine) or an **aarch64** one (Raspberry Pi 4 or 5, Home Assistant Green or Yellow; not tried
+yet on a real one), not on a 32-bit system. Its programs are built for your Home Assistant's processor only: say
+which one in `ZS_HA_ARCH` (`/setup` reads it from Home Assistant).
 
 In Home Assistant 2026, add-ons are called **apps**: **Settings → Apps**.
 

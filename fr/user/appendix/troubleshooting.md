@@ -145,7 +145,7 @@ Voir [Envoyer des pixels](../streaming/e131) et [Plusieurs sources](../streaming
 
 - Le dossier doit être `addons/zilloscope_cast/`, avec son `config.yaml` à la racine.
 - Après la copie, **Paramètres → Applications → Installer une application → ⋮ → Rechercher des mises à jour**.
-- L’add-on n’existe que pour les processeurs amd64 : sur un Raspberry Pi, il n’est pas proposé.
+- L’add-on n’existe que pour les processeurs amd64 et aarch64 : sur un système 32 bits, il n’est pas proposé.
 
 ### Il ne démarre pas
 

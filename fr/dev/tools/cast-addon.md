@@ -6,12 +6,21 @@ fait : [L’add-on Cast](/fr/dev/architecture/addon) ; son usage : [L’add-on C
 ## Construire
 
 ```sh
-python3 tools/build_addon.py [--quick] [--bump]
+python3 tools/build_addon.py [--quick] [--bump] [--arch amd64|aarch64]
 ```
 
 Il construit les deux programmes, le relais E1.31 et le cast (l’espace de travail Cargo de `addon/`, construit dans
-`build/rust/`), en binaires statiques (musl, x86_64), puis rassemble l’add-on tel que Home Assistant le lit dans
-`build/addon/zilloscope_cast/` : les fichiers de `addon/zilloscope_cast/` et les binaires dans `bin/`.
+`build/rust/`), en binaires statiques (musl) pour le processeur de votre Home Assistant, puis rassemble l’add-on tel
+que Home Assistant le lit dans `build/addon/zilloscope_cast/` : les fichiers de `addon/zilloscope_cast/` et les
+binaires dans `bin/<arch>/`. Le `Dockerfile` de l’add-on installe ceux de sa machine (le `BUILD_ARCH` du Supervisor),
+et dit comment les construire quand ils manquent.
+
+**L’architecture** est `--arch`, sinon `ZS_HA_ARCH` dans `.env`, sinon `amd64` : `amd64` pour un PC ou une machine
+virtuelle, `aarch64` pour un Raspberry Pi 4 ou 5 ou un Home Assistant Green ou Yellow (pas de 32 bits). Seule celle-là
+est construite, et aarch64 se compile en croisé sur votre poste, sans émulation : la première fois, `build_addon.py`
+installe la cible Rust `aarch64-unknown-linux-musl` (`rustup target add` ; l’image Docker a déjà les deux cibles). Les
+exécuteurs ARM de GitHub construisent les deux et lancent les programmes aarch64
+(`.github/workflows/toolchain-parity.yml`).
 
 | Option | Effet |
 |---|---|
@@ -28,7 +37,9 @@ python3 tools/deploy_addon.py
 Il copie `build/addon/zilloscope_cast/` dans `/addons/zilloscope_cast/` de Home Assistant, jamais les sources Rust.
 Seuls les fichiers qui ont changé partent, dans un ordre fixé : **les binaires d’abord, `config.yaml` en dernier**.
 C’est la version de `config.yaml` qui fait reconstruire l’add-on : une copie coupée en route laisse l’ancienne version
-entière. La copie passe par `ZS_HA_COPY`, comme pour la carte.
+entière. Seuls les programmes de `ZS_HA_ARCH` partent ; avec le jeton, le Supervisor de Home Assistant est d’abord
+interrogé sur son processeur, et des programmes construits pour un autre sont refusés. La copie passe par
+`ZS_HA_COPY`, comme pour la carte.
 
 Ensuite, dans Home Assistant : l’installer la première fois, ou le mettre à jour. `ha_api.py` le fait aussi, avec le
 jeton de `ZS_HA_TOKEN` :
