@@ -56,7 +56,7 @@ replays the following steps with the sensed values. Without that, the mirrors sh
 ## The rules
 
 - the time given, never a clock of its own;
-- randomness from the `Rng` received, only;
+- randomness from the `Rng` received, only, one draw per statement (the order of a call's arguments is open);
 - a memory shorter than a minute;
 - the kit’s sines, not the library’s.
 

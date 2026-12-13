@@ -16,7 +16,9 @@ L’appareil, le simulateur et les miroirs doivent dessiner les mêmes pixels au
 ([Pas et déterminisme](/fr/dev/architecture/steps-and-determinism)) :
 
 - **le temps donné** (`now_ms`, `ctx.now_ms`, `elapsed_ms`), jamais `millis()` ni une horloge ;
-- **le hasard du `Rng` reçu**, jamais `rand()` ;
+- **le hasard du `Rng` reçu**, jamais `rand()` ; un tirage par instruction, jamais deux parmi les arguments d’un même
+  appel (`canvas.set(rng.below(w), rng.below(h), …)`) : C++ laisse leur ordre libre, et GCC les prend de droite à
+  gauche sur x86-64, de gauche à droite sur ARM ;
 - **une mémoire courte** : rien qui dépende de plus d’une minute de passé ; un état qui s’accumule se renouvelle ;
 - **les mêmes flottants partout** : pas de `std::sin`, `cos`, `exp`, `pow` ni de `double` ; la table de sinus de
   `fx.h`, `fx::floor` ;

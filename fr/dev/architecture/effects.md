@@ -56,7 +56,7 @@ Le détail : [Les effets live dans les miroirs](/fr/dev/architecture/live-effect
 ## Les règles
 
 - le temps donné, jamais une horloge à soi ;
-- le hasard du `Rng` reçu, seulement ;
+- le hasard du `Rng` reçu, seulement, un tirage par instruction (l’ordre des arguments d’un appel est libre) ;
 - une mémoire de moins d’une minute ;
 - les sinus du kit, pas ceux de la bibliothèque.
 

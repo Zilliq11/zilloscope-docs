@@ -15,7 +15,9 @@ The device, the simulator and the mirrors must draw the same pixels at the same 
 ([Steps and determinism](/dev/architecture/steps-and-determinism)):
 
 - **the time given** (`now_ms`, `ctx.now_ms`, `elapsed_ms`), never `millis()` or a clock;
-- **randomness from the `Rng` received**, never `rand()`;
+- **randomness from the `Rng` received**, never `rand()`; one draw per statement, never two among the arguments of
+  one call (`canvas.set(rng.below(w), rng.below(h), …)`): C++ leaves their order open, and GCC takes them right to left
+  on x86-64, left to right on ARM;
 - **a short memory**: nothing that depends on more than a minute of the past; a state that accumulates renews itself;
 - **the same floats everywhere**: no `std::sin`, `cos`, `exp`, `pow` nor `double`; the sine table of `fx.h`,
   `fx::floor`;
