@@ -13,6 +13,18 @@ megazillo-waveshare.yaml (matériel)            megazillo.yaml (partagé)
     megazillo: !include megazillo.yaml ──────────────────┘
 ```
 
+## Avec l’agent
+
+```text
+Crée un afficheur de 64 × 32 appelé hallway.
+Ajoute un capteur de luminosité BH1750 à la Zillominee.
+```
+
+Le skill `new-display` écrit les deux YAML d’un nouveau projet : le YAML partagé avec le squelette, puis le YAML du
+matériel ([Créer un afficheur](/fr/dev/agent/new-display)). Une capability se lie dans le YAML du matériel
+([Une capability ou une extension](/fr/dev/agent/extensions)). L’agent valide ensuite la configuration, sans compiler
+([Compiler et flasher](/fr/dev/build/compile-and-flash)).
+
 ## Le YAML partagé
 
 `<projet>.yaml` : ce que voient le simulateur et la carte. Il ne contient **aucun matériel**.

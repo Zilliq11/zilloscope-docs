@@ -24,6 +24,15 @@ writes to the canvas), the sine table, and each display’s budget. On Megazillo
 per frame.
 :::
 
+## With the agent
+
+```text
+A snow effect for Megazillo, with wind.
+```
+
+The `new-effect` skill follows these steps, after animated mock-ups you choose from:
+[Writing an effect](/dev/agent/new-effect). This page says what it writes, to review it or to write it yourself.
+
 ## 1. The class and its drawing
 
 A project’s effects are in its component `projects/<project>/esphome/components/<project>_effects/`: a pair

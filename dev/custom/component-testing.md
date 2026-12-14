@@ -11,6 +11,16 @@ commands run at the root of `zilloscope-sdk`.
 | the configuration | `tools/simulator.py <project> test config` | the simulator configured like the device |
 | the illustration | `npm run illustrate -- <project>` in `web/` | the documentation site’s images |
 
+## With the agent
+
+```text
+Run the tests.
+Rebuild the Megazillo simulator and run the mirror tests.
+```
+
+The `new-effect` skill goes through these tests at the end of its steps, and the `simulator` skill builds, starts and
+tests the simulators. The bench itself is for looking at: the agent gives you the address of the simulator’s page.
+
 ## The simulator’s test bench
 
 The simulator compiles **all** the types of the project’s components, even those the YAML does not use: a new type

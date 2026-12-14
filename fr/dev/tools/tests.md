@@ -3,6 +3,18 @@
 Tous les tests du dépôt, ce que chacun garantit, et comment lire un échec. Les garanties elles-mêmes :
 [Les garanties](/fr/dev/architecture/guarantees) ; tester un composant pas à pas : [Tester](/fr/dev/custom/component-testing).
 
+## Avec l’agent
+
+```text
+Lance les tests.
+Lance les tests du miroir de Megazillo.
+```
+
+Les skills qui changent du code (`new-effect`, `new-icon`, `integration-deploy`) lancent `run_tests.py` dans leurs
+étapes, et le skill `simulator` lance les tests du miroir. Un témoin de pixels ne se réenregistre
+(`--record-witness`) que pour un changement de pixels voulu, dit dans le commit ; pour une optimisation qui change
+des pixels, le skill `new-effect` demande d’abord votre accord.
+
 ## `run_tests.py`
 
 ```sh

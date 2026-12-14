@@ -13,6 +13,18 @@ megazillo-waveshare.yaml (hardware)            megazillo.yaml (shared)
     megazillo: !include megazillo.yaml ──────────────────┘
 ```
 
+## With the agent
+
+```text
+Create a 64 × 32 display called hallway.
+Add a BH1750 light sensor to the Zillominee.
+```
+
+The `new-display` skill writes both YAML files of a new project: the shared YAML with the skeleton, then the hardware
+YAML ([Creating a display](/dev/agent/new-display)). A capability is bound in the hardware YAML
+([A capability or an extension](/dev/agent/extensions)). The agent then checks the configuration, without compiling
+([Compile and flash](/dev/build/compile-and-flash)).
+
 ## The shared YAML
 
 `<project>.yaml`: what the simulator and the card see. It holds **no hardware**.

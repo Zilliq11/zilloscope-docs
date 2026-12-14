@@ -24,6 +24,15 @@ leur portée, écriture directe du canevas), la table de sinus, et le budget de 
 par pixel fait déjà 12 ms par image.
 :::
 
+## Avec l’agent
+
+```text
+Un effet de neige pour Megazillo, avec du vent.
+```
+
+Le skill `new-effect` suit ces étapes, après des maquettes animées parmi lesquelles vous choisissez :
+[Écrire un effet](/fr/dev/agent/new-effect). Cette page dit ce qu’il écrit, pour le relire ou l’écrire vous-même.
+
 ## 1. La classe et son dessin
 
 Les effets d’un projet sont dans son composant `projects/<projet>/esphome/components/<projet>_effects/` : une paire

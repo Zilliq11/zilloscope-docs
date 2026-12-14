@@ -21,6 +21,16 @@ extensions liées à un matériel. Cette page suit l’écriture d’une extensi
 
 Les commandes de cette page se lancent à la racine du dépôt `zilloscope-sdk`.
 
+## Avec l’agent
+
+```text
+Ajoute un capteur de luminosité BH1750 à la Zillominee.
+Une extension qui compte les notifications du jour.
+```
+
+Pour du matériel nouveau, l’agent propose d’abord une étude, puis écrit ce que décrit cette page, en suivant la règle
+des extensions du `CLAUDE.md` : [Une capability ou une extension](/fr/dev/agent/extensions).
+
 ## Ce qu’une extension apporte
 
 Une extension est **déclarée une fois, en Python**, dans le composant qui l’apporte. Le code généré la donne au C++ de

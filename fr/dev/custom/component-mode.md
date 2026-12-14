@@ -13,6 +13,17 @@ Assistant. Dans chaque **projet**, une **vue** les dessine pour la taille de l�
 
 Un nouveau type de mode est donc un composant du socle et une vue dans **chaque** projet qui s’en sert.
 
+## Avec l’agent
+
+```text
+Refais la vue de la météo de Megazillo, avec la prévision sur trois jours.
+Un mode compte à rebours, réglé depuis Home Assistant.
+```
+
+Pour un nouveau mode, l’agent propose d’abord une étude, puis écrit ce que décrit cette page :
+[Un mode, une vue, un écran](/fr/dev/agent/modes-and-screens). Cette page sert à relire son travail, ou à l’écrire
+vous-même.
+
 ## 1. Les données et l’interface de la vue
 
 Le mode définit ce qu’il passe à la vue, et l’interface que chaque projet implémente :

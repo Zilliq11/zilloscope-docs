@@ -9,6 +9,16 @@ A project’s screens live in its `<project>_screens` component. Megazillo’s
 (`projects/megazillo/esphome/components/megazillo_screens/`) serve as the example; `tools/new_display.py` writes
 temporary ones for a new project.
 
+## With the agent
+
+```text
+An animated start screen for the Zillominee.
+A scrolling notification for hallway.
+```
+
+The agent writes what this page describes: [A mode, a view, a screen](/dev/agent/modes-and-screens). For a new
+project, the `new-display` skill replaces the placeholder screens ([Creating a display](/dev/agent/new-display)).
+
 ## A slot screen
 
 The class derives from `zilloscope::Screen` (`components/zilloscope/screen.h`):

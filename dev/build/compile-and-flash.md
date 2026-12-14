@@ -4,10 +4,26 @@ A firmware is compiled with ESPHome, through the repository’s build tools ([Th
 The first flash goes over USB; the following ones, over the network. The user guide:
 [Flashing the display](/user/firmware/flash).
 
-::: warning Decide before flashing
-With the agent, a firmware is neither compiled nor flashed without asking for it. Check the configuration first,
-without compiling.
-:::
+## With the agent
+
+```text
+Check the Megazillo configuration.
+Compile the Megazillo firmware.
+Flash Megazillo over the air.
+Flash Megazillo over USB, the board is on /dev/ttyACM0.
+```
+
+The agent checks a configuration on its own, after a change of the YAML (`esphome config`, without compiling). It
+compiles and flashes a firmware **only when you explicitly ask** (`CLAUDE.md`). No skill handles it: it goes through
+the commands of this page, on your machine or in the image, according to your answer to `/setup`.
+
+- **Over USB**, plug the board in yourself and, under WSL, attach it (`usbipd attach`): the agent does not touch the
+  hardware.
+- **After a trial flash**, ask it to flash the usual firmware again: it builds it from the last commit, in a
+  `git worktree` of `HEAD` if the tree has changes.
+- **After the flash**, “Deploy the card.”: the `card-deploy` skill copies the mirror module to Home Assistant again.
+
+The same steps, by hand:
 
 ## Check, then compile
 

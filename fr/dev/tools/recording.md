@@ -9,6 +9,15 @@ record.ts ──► images RGB brutes (.bin) ──► make_gif.py ──► GIF
 illustrate.ts : la liste des illustrations du site, seulement ce qui a changé
 ```
 
+## Avec l’agent
+
+```text
+Refais les illustrations de Megazillo.
+```
+
+Après un changement des pixels de Megazillo, l’agent refait de lui-même les illustrations du site, par
+`illustrate.ts` ([Tenir la documentation à jour](/fr/dev/agent/docs)).
+
 ## `record.ts`
 
 ```sh

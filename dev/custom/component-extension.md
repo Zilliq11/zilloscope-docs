@@ -21,6 +21,16 @@ the writing of an extension with real examples:
 
 The commands on this page run at the root of the `zilloscope-sdk` repository.
 
+## With the agent
+
+```text
+Add a BH1750 light sensor to the Zillominee.
+An extension that counts the day's notifications.
+```
+
+For new hardware, the agent first offers a study, then writes what this page describes, following the extensions
+rule of `CLAUDE.md`: [A capability or an extension](/dev/agent/extensions).
+
 ## What an extension brings
 
 An extension is **declared once, in Python**, in the component that brings it. The generated code gives it to the

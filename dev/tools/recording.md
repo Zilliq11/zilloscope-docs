@@ -9,6 +9,15 @@ record.ts ──► raw RGB frames (.bin) ──► make_gif.py ──► GIF, a
 illustrate.ts: the site's list of illustrations, only what changed
 ```
 
+## With the agent
+
+```text
+Redo the Megazillo illustrations.
+```
+
+After a change of Megazillo’s pixels, the agent redoes the site’s illustrations on its own, with `illustrate.ts`
+([Keeping the documentation up to date](/dev/agent/docs)).
+
 ## `record.ts`
 
 ```sh

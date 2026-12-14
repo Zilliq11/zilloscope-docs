@@ -112,8 +112,8 @@
     "fr": "8ad1f847dff71250"
   },
   "dev/build/compile-and-flash.md": {
-    "en": "25419380376a0f22",
-    "fr": "ebd2ee9f6986bd14"
+    "en": "16e821e9a9ee269f",
+    "fr": "f3967b8060bb5d23"
   },
   "dev/build/hardware.md": {
     "en": "a724165496895791",
@@ -124,20 +124,20 @@
     "fr": "f3b9f7ac0a67763d"
   },
   "dev/build/yaml-layout.md": {
-    "en": "10b04640c40a5801",
-    "fr": "012837dbff7c43f8"
+    "en": "1e2ddb95d6148411",
+    "fr": "ed47b0bc85e16a50"
   },
   "dev/custom/component-effect.md": {
-    "en": "ece5c7726fbc43f6",
-    "fr": "25b753d2aaa28378"
+    "en": "c9e4a62b818c96e4",
+    "fr": "4c47d4e31d6952e1"
   },
   "dev/custom/component-extension.md": {
-    "en": "2fc076e3578c4e0a",
-    "fr": "292d728fc6ccc91b"
+    "en": "0a3b632ae21dfd4c",
+    "fr": "9c2d0575446af651"
   },
   "dev/custom/component-mode.md": {
-    "en": "d30e51e935a368a7",
-    "fr": "ba2c5331f8f6ea70"
+    "en": "6cd01230fdb61a42",
+    "fr": "811f7cfc9257e28e"
   },
   "dev/custom/component-options.md": {
     "en": "e3f1ff6206ef6f8c",
@@ -152,12 +152,12 @@
     "fr": "f2f4cd7b1aeb706d"
   },
   "dev/custom/component-screen.md": {
-    "en": "8174c03e4263542d",
-    "fr": "d64554209787c26d"
+    "en": "3faf421382f460df",
+    "fr": "41dad1a0dcbb6c34"
   },
   "dev/custom/component-testing.md": {
-    "en": "b16a6f4849c5b8e5",
-    "fr": "0e7a2e3573eb72c1"
+    "en": "ea14e08503093320",
+    "fr": "c1147e24c304db28"
   },
   "dev/reference/display-state.md": {
     "en": "df0ee7485e3cd979",
@@ -204,12 +204,12 @@
     "fr": "ad3cf67779cd2e4d"
   },
   "dev/tools/card.md": {
-    "en": "f980d2a3fca48a4e",
-    "fr": "e14850ba80affffb"
+    "en": "3d93097514ca9183",
+    "fr": "b72b58466685e051"
   },
   "dev/tools/cast-addon.md": {
-    "en": "d913c900cc8a7d20",
-    "fr": "357232d31ce9af0e"
+    "en": "dd58c9dc99c7e7f1",
+    "fr": "43755f9986d8ccb8"
   },
   "dev/tools/config-and-wasm.md": {
     "en": "41c26f524b212c33",
@@ -236,24 +236,24 @@
     "fr": "24536eb605ce9bb0"
   },
   "dev/tools/recording.md": {
-    "en": "8dc6f0e768230900",
-    "fr": "891842621aca97c6"
+    "en": "51c48f6820c8b90a",
+    "fr": "a54f6f5191f8f3c8"
   },
   "dev/tools/simulator-page.md": {
     "en": "527143a435c775ba",
     "fr": "5ce7ed40996f2f54"
   },
   "dev/tools/simulator.md": {
-    "en": "1365da67b8338004",
-    "fr": "7737d6c1e2cf489c"
+    "en": "9e14045ed8f0b664",
+    "fr": "57becd311dfa6ee8"
   },
   "dev/tools/stream-and-api.md": {
     "en": "975e6cb4b8f04ebb",
     "fr": "6b4a4eb3efd3fafd"
   },
   "dev/tools/tests.md": {
-    "en": "ed121306cc132cad",
-    "fr": "baa418d65a75e97e"
+    "en": "b66abfde8d9674ef",
+    "fr": "c78d978ca5fcbfc3"
   },
   "dev/tools/toolchain.md": {
     "en": "33e4c440f84a4b6e",

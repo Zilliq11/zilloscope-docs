@@ -4,6 +4,18 @@
 process that runs the simulated device, serves its page and answers ESPHome’s native API. What it is:
 [Simulator and mirror](/dev/architecture/simulator-and-mirror); its page: [The simulator page](/dev/tools/simulator-page).
 
+## With the agent
+
+```text
+Start the Megazillo simulator.
+How are the simulators doing?
+Rebuild the Zillominee simulator and run the mirror tests.
+Stop all the simulators.
+```
+
+The `simulator` skill goes through the commands of this page. Step by step: [Your first
+simulator](/dev/start/first-simulator).
+
 ## The commands
 
 ```sh

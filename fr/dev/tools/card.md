@@ -8,6 +8,18 @@ La carte Home Assistant `custom:zilloscope-card` et les modules miroirs des proj
 | `zilloscope-card.js` | la carte, une ressource du tableau de bord | le code de `web/card/` change |
 | `<projet>.js` | le module miroir d’un projet, son WebAssembly inclus | le YAML ou le code qui dessine change |
 
+## Avec l’agent
+
+```text
+Déploie la carte.
+Recopie le module miroir de Megazillo.
+```
+
+Le skill `card-deploy` mène tout ce qui suit : construire, copier dans Home Assistant les seuls fichiers changés, par
+la méthode choisie à `/setup`, monter la version de la ressource quand la carte elle-même a changé, puis vérifier la
+carte dans le navigateur. `/setup` ne l’écrit que si vous avez un Home Assistant
+([Les skills du dépôt](/fr/dev/agent/skills)).
+
 ## Construire
 
 ```sh
@@ -46,5 +58,3 @@ le script le dit, et sa version doit monter dans Home Assistant, sinon les navig
 ```sh
 python3 tools/ha_api.py card-resource --bump
 ```
-
-Le skill `card-deploy` mène tout cela, puis vérifie la carte dans le navigateur.

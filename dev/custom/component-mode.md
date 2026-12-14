@@ -13,6 +13,17 @@ Megazillo’s `megazillo_weather` view. The principle: [Screens, modes and views
 
 A new mode type is therefore a component of the core and a view in **every** project that uses it.
 
+## With the agent
+
+```text
+Redo Megazillo’s weather view, with a three-day forecast.
+A countdown mode, set from Home Assistant.
+```
+
+For a new mode, the agent first offers a study, then writes what this page describes:
+[A mode, a view, a screen](/dev/agent/modes-and-screens). This page serves to review its work, or to write it
+yourself.
+
 ## 1. The data and the view’s interface
 
 The mode defines what it passes to the view, and the interface each project implements:

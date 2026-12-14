@@ -8,6 +8,17 @@ The Home Assistant card `custom:zilloscope-card` and the projects’ mirror modu
 | `zilloscope-card.js` | the card, a dashboard resource | the code of `web/card/` changes |
 | `<project>.js` | a project’s mirror module, its WebAssembly included | the YAML or the drawing code changes |
 
+## With the agent
+
+```text
+Deploy the card.
+Copy Megazillo’s mirror module again.
+```
+
+The `card-deploy` skill runs everything below: building, copying to Home Assistant only the files that changed, by
+the method chosen at `/setup`, bumping the resource’s version when the card itself changed, then checking the card in
+the browser. `/setup` writes it only if you have a Home Assistant ([The repository’s skills](/dev/agent/skills)).
+
 ## Building
 
 ```sh
@@ -46,5 +57,3 @@ so, and its version must go up in Home Assistant, otherwise browsers keep the ol
 ```sh
 python3 tools/ha_api.py card-resource --bump
 ```
-
-The `card-deploy` skill runs all this, then checks the card in the browser.

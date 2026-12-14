@@ -3,6 +3,17 @@
 L’add-on Zilloscope Cast se construit sur le PC, puis se copie dans Home Assistant, qui construit son image. Ce qu’il
 fait : [L’add-on Cast](/fr/dev/architecture/addon) ; son usage : [L’add-on Cast](/fr/user/home-assistant/cast-addon).
 
+## Avec l’agent
+
+```text
+Mets à jour l’add-on Cast.
+Ajoute la Zillominee aux afficheurs de l’add-on.
+```
+
+Le skill `cast-addon` mène tout ce qui suit : reconstruire les deux programmes en montant la version, les copier dans
+Home Assistant, installer la mise à jour, régler l’option `displays` et vérifier le relais. `/setup` ne l’écrit que
+pour un Home Assistant qui a un Supervisor ([Les skills du dépôt](/fr/dev/agent/skills)).
+
 ## Construire
 
 ```sh
@@ -70,5 +81,3 @@ python3 tools/addon_options.py check [projet…]    # compare avec les options d
 
 Les entrées se nomment `<projet>` et `<projet>_sim` : les adresses qu’ouvrent les cartes (`ws://<ha>:8771/ws/<nom>`).
 `check` lit seulement ; pour remplacer les options : `ha_api.py addon options --write FICHIER`.
-
-Le skill `cast-addon` mène tout cela.

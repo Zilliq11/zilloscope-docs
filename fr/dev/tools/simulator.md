@@ -4,6 +4,18 @@
 : un processus Node qui fait tourner l’appareil simulé, sert sa page et répond à l’API native d’ESPHome. Ce qu’il est :
 [Simulateur et miroir](/fr/dev/architecture/simulator-and-mirror) ; sa page : [La page du simulateur](/fr/dev/tools/simulator-page).
 
+## Avec l’agent
+
+```text
+Lance le simulateur de Megazillo.
+Où en sont les simulateurs ?
+Reconstruis le simulateur de la Zillominee et lance les tests du miroir.
+Arrête tous les simulateurs.
+```
+
+Le skill `simulator` passe par les commandes de cette page. Pas à pas : [Votre premier
+simulateur](/fr/dev/start/first-simulator).
+
 ## Les commandes
 
 ```sh

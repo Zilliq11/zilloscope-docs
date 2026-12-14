@@ -4,10 +4,26 @@ Un firmware se compile avec ESPHome, à travers les outils de construction du d�
 ([Les outils de construction](/fr/dev/tools/toolchain)). Le premier flash passe par l’USB ; les suivants, par le
 réseau. Le guide de l’utilisateur : [Flasher l’afficheur](/fr/user/firmware/flash).
 
-::: warning Décider avant de flasher
-Avec l’agent, on ne compile ni ne flashe un firmware sans le lui demander. Vérifiez d’abord la configuration, sans
-compiler.
-:::
+## Avec l’agent
+
+```text
+Vérifie la configuration de Megazillo.
+Compile le firmware de Megazillo.
+Flashe Megazillo par OTA.
+Flashe Megazillo par USB, la carte est sur /dev/ttyACM0.
+```
+
+L’agent vérifie une configuration de lui-même, après un changement du YAML (`esphome config`, sans compiler). Il ne
+compile et ne flashe un firmware que **sur votre demande explicite** (`CLAUDE.md`). Aucun skill ne s’en charge : il
+passe par les commandes de cette page, sur votre machine ou dans l’image, selon votre réponse à `/setup`.
+
+- **Par USB**, branchez la carte vous-même et, sous WSL, rattachez-la (`usbipd attach`) : l’agent ne touche pas au
+  matériel.
+- **Après un flash d’essai**, demandez-lui de reflasher le firmware habituel : il le construit depuis le dernier
+  commit, dans un `git worktree` du `HEAD` si l’arbre a des changements.
+- **Après le flash**, « Déploie la carte. » : le skill `card-deploy` recopie le module miroir dans Home Assistant.
+
+Les mêmes étapes, à la main :
 
 ## Vérifier, puis compiler
 

@@ -11,6 +11,16 @@ commandes se lancent à la racine de `zilloscope-sdk`.
 | la configuration | `tools/simulator.py <projet> test config` | le simulateur configuré comme l’appareil |
 | l’illustration | `npm run illustrate -- <projet>` dans `web/` | les images du site de documentation |
 
+## Avec l’agent
+
+```text
+Lance les tests.
+Reconstruis le simulateur de Megazillo et lance les tests du miroir.
+```
+
+Le skill `new-effect` passe par ces tests à la fin de ses étapes, et le skill `simulator` construit, lance et teste
+les simulateurs. Le banc, lui, se regarde : l’agent vous donne l’adresse de la page du simulateur.
+
 ## Le banc du simulateur
 
 Le simulateur compile **tous** les types des composants du projet, même ceux que le YAML n’utilise pas : un nouveau

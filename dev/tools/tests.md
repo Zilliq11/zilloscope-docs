@@ -3,6 +3,18 @@
 Every test of the repository, what each one guarantees, and how to read a failure. The guarantees themselves:
 [Guarantees](/dev/architecture/guarantees); testing a component step by step: [Testing](/dev/custom/component-testing).
 
+## With the agent
+
+```text
+Run the tests.
+Run the mirror tests of Megazillo.
+```
+
+The skills that change code (`new-effect`, `new-icon`, `integration-deploy`) run `run_tests.py` among their steps,
+and the `simulator` skill runs the mirror tests. A pixel witness is recorded again (`--record-witness`) only for a
+deliberate change of pixels, stated in the commit; for an optimisation that changes pixels, the `new-effect` skill
+asks for your agreement first.
+
 ## `run_tests.py`
 
 ```sh

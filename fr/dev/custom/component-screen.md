@@ -9,6 +9,16 @@ Les écrans d’un projet vivent dans son composant `<projet>_screens`. Ceux de 
 (`projects/megazillo/esphome/components/megazillo_screens/`) servent d’exemple ; `tools/new_display.py` en écrit des
 provisoires pour un nouveau projet.
 
+## Avec l’agent
+
+```text
+Un écran de démarrage animé pour la Zillominee.
+Une notification qui défile pour hallway.
+```
+
+L’agent écrit ce que décrit cette page : [Un mode, une vue, un écran](/fr/dev/agent/modes-and-screens). Pour un
+nouveau projet, le skill `new-display` remplace les écrans provisoires ([Créer un afficheur](/fr/dev/agent/new-display)).
+
 ## Un écran d’emplacement
 
 La classe dérive de `zilloscope::Screen` (`components/zilloscope/screen.h`) :
