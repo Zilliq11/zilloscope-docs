@@ -519,7 +519,7 @@ export const TOC: TocSection[] = [
           en: [
             'Its creator, DrZoid, and the story of the display.',
             'The hardware: six 64 × 32 HUB75 panels with a 2.5 mm pitch (192 × 64 pixels, 480 × 160 mm), a Waveshare ESP32-S3-RGB-Matrix board; panels with green and blue swapped (RBG order), chained in a serpentine with the bottom row upside down, for short ribbons.',
-            'The panels at 30 frames a second: esp-hub75 0.4.0 from Megazillo’s fork (github.com/docteurzoidberg/esp-hub75, tag v0.4.0-fastdraw.1), whose whole-frame drawing sends a frame in 13.7 ms instead of 29; the YAML takes it by git, nothing to install. The HUB75 clock at 16 MHz (77 refreshes a second; 11.6 ms a frame at 20 MHz): at 20 MHz, the DMA reading the frames from PSRAM ran short under the heaviest effects and the panels went dark until a restart.',
+            'The panels at 30 frames a second: esp-hub75 0.4.2, whose whole-frame drawing (from Megazillo’s fork, merged upstream) sends a frame in 13.7 ms instead of 29; the YAML takes it by git, nothing to install. The HUB75 clock at 16 MHz (77 refreshes a second; 11.6 ms a frame at 20 MHz): at 20 MHz, the DMA reading the frames from PSRAM ran short under the heaviest effects and the panels went dark until a restart.',
             'The enclosure: 3D printed on a Snapmaker U1, retro military style, khaki frame, smoked acrylic front without a grid.',
             'Its YAML on the Zilloscope base; the reference display of this site, shown by its simulator.',
             'Its screens and its 26 effects, as animated images.',
@@ -528,7 +528,7 @@ export const TOC: TocSection[] = [
           fr: [
             'Son créateur, DrZoid, et l’histoire de l’afficheur.',
             'Le matériel : six panneaux HUB75 de 64 × 32 au pas de 2,5 mm (192 × 64 pixels, 480 × 160 mm), une carte Waveshare ESP32-S3-RGB-Matrix ; des dalles au vert et au bleu échangés (ordre RBG), chaînées en serpentin avec la rangée du bas à l’envers, pour des nappes courtes.',
-            'Les dalles à 30 images par seconde : esp-hub75 0.4.0 pris dans le fork de Megazillo (github.com/docteurzoidberg/esp-hub75, tag v0.4.0-fastdraw.1), dont le dessin d’une image entière l’envoie en 13,7 ms au lieu de 29 ; le YAML le prend par git, rien à installer. L’horloge HUB75 à 16 MHz (77 rafraîchissements par seconde ; 11,6 ms par image à 20 MHz) : à 20 MHz, le DMA qui lit les images en PSRAM manquait de débit sous les effets les plus lourds, et les dalles restaient noires jusqu’au redémarrage.',
+            'Les dalles à 30 images par seconde : esp-hub75 0.4.2, dont le dessin d’une image entière (venu du fork de Megazillo, fusionné en amont) l’envoie en 13,7 ms au lieu de 29 ; le YAML le prend par git, rien à installer. L’horloge HUB75 à 16 MHz (77 rafraîchissements par seconde ; 11,6 ms par image à 20 MHz) : à 20 MHz, le DMA qui lit les images en PSRAM manquait de débit sous les effets les plus lourds, et les dalles restaient noires jusqu’au redémarrage.',
             'Le boîtier : imprimé en 3D sur une Snapmaker U1, style rétro militaire, cadre kaki, façade en acrylique fumé sans grille.',
             'Son YAML sur le socle Zilloscope ; l’afficheur de référence de ce site, montré par son simulateur.',
             'Ses écrans et ses 26 effets, en images animées.',
@@ -1334,13 +1334,13 @@ export const TOC: TocSection[] = [
           'Piloter des dalles HUB75 à 30 images par seconde, comme Megazillo.'),
         planned: {
           en: [
-            'ESPHome’s hub75 and esp-hub75 0.4.0, its framebuffers in octal PSRAM at 80 MHz.',
-            'Megazillo’s fork of esp-hub75 (tag v0.4.0-fastdraw.1): a whole frame drawn in 13.7 ms at the 16 MHz HUB75 clock.',
+            'ESPHome’s hub75 and esp-hub75 0.4.2, its framebuffers in octal PSRAM at 80 MHz.',
+            'The whole-frame drawing of esp-hub75 0.4.2 (from Megazillo’s fork, merged upstream): a whole frame drawn in 13.7 ms at the 16 MHz HUB75 clock.',
             'The clock and its limits; the chain of panels in a serpentine; the effect budget left.',
           ],
           fr: [
-            'Le hub75 d’ESPHome et esp-hub75 0.4.0, ses tampons d’image en PSRAM octale à 80 MHz.',
-            'Le fork d’esp-hub75 de Megazillo (étiquette v0.4.0-fastdraw.1) : une image entière dessinée en 13,7 ms à l’horloge HUB75 de 16 MHz.',
+            'Le hub75 d’ESPHome et esp-hub75 0.4.2, ses tampons d’image en PSRAM octale à 80 MHz.',
+            'Le dessin des images entières d’esp-hub75 0.4.2 (venu du fork de Megazillo, fusionné en amont) : une image entière dessinée en 13,7 ms à l’horloge HUB75 de 16 MHz.',
             'L’horloge et ses limites ; la chaîne de dalles en serpentin ; le budget laissé aux effets.',
           ],
         },

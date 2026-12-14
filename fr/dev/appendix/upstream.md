@@ -32,14 +32,13 @@ l’appareil, le simulateur et le relais de l’add-on choisissent la même sour
 
 ### esp-hub75 : le dessin rapide d’une image entière
 
-Pour tenir 30 images par seconde sur Megazillo, son fork d’esp-hub75
-([docteurzoidberg/esp-hub75](https://github.com/docteurzoidberg/esp-hub75), tag `v0.4.0-fastdraw.1`) ajoute un chemin
-pour les images entières : les tampons du DMA sont parcourus dans leur propre ordre, chaque mot lu et écrit une fois
+Pour tenir 30 images par seconde sur Megazillo, une demande de fusion vers esp-hub75 ([#201](https://github.com/esphome-libs/esp-hub75/pull/201)), fusionnée le
+2026-12-14 et publiée dans la 0.4.2, ajoute un chemin pour les images entières : les tampons du DMA sont parcourus dans leur propre ordre, chaque mot lu et écrit une fois
 par plan de bits. Une image passe aux dalles en 13,7 ms au lieu de 29, à 16 MHz, sans rien changer d’autre
 ([La sortie HUB75](/fr/dev/build/hub75)).
 
-Une **demande de fusion** vers esp-hub75 est préparée, pas encore envoyée. Megazillo le
-prend en attendant par son fork, dans son YAML.
+Elle vient du fork de Megazillo (tag `v0.4.0-fastdraw.1`), où elle a d’abord été mesurée. Megazillo prend désormais la
+0.4.2 dans son YAML, jusqu’à ce qu’ESPHome la fournisse lui-même.
 
 ## Les règles
 

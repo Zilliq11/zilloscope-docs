@@ -14,7 +14,7 @@ outils ; `tools/doctor.py` compare celles du poste.
 | Debian (image) | trixie, par son condensé | `tools/toolchain.versions` |
 | Python des tests des intégrations | 3.14.11 dans l’image (python-build-standalone 20261211) ; 3.14.2 au moins sur le poste | `tools/toolchain.versions` |
 | Home Assistant (tests des intégrations) | 2026.12.2 (`pytest-homeassistant`) | `integrations/zilloscope-flights/requirements_test.txt`, figé dans `requirements_test.lock` |
-| esp-hub75 (Megazillo) | 0.4.0, fork `v0.4.0-fastdraw.1` | `megazillo-waveshare.yaml` |
+| esp-hub75 (Megazillo) | 0.4.2 | `megazillo-waveshare.yaml` |
 
 Une version qui change passe par ces fichiers, et le tag de l’image Docker change avec eux
 ([Les outils de construction](/fr/dev/tools/toolchain)).

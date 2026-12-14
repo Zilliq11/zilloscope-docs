@@ -9,8 +9,9 @@ Le composant `hub75` d’ESPHome s’appuie sur la bibliothèque **esp-hub75**. 
 dont les images ne peuvent vivre qu’en mémoire interne. La 0.4.0 peut les mettre en **PSRAM** (deux images de 96 Ko en
 8 bits, double tampon), à condition d’une PSRAM octale à 80 MHz.
 
-Megazillo prend la 0.4.0 de **son fork** (tag `v0.4.0-fastdraw.1`), qui ajoute un dessin rapide des images entières :
-une image passe aux dalles en **13,7 ms** au lieu de 29 à l’horloge de 16 MHz.
+Megazillo prend la **0.4.2**, qui dessine les images entières dans l’ordre des tampons du DMA (un changement venu du
+fork de Megazillo, fusionné en amont : [esp-hub75 #201](https://github.com/esphome-libs/esp-hub75/pull/201)) : une image passe aux dalles en **13,7 ms** au lieu de 29
+à l’horloge de 16 MHz.
 
 ```yaml
 esp32:
@@ -20,9 +21,9 @@ esp32:
     type: esp-idf
     components:
       - name: esphome/esp-hub75
-        source: https://github.com/docteurzoidberg/esp-hub75.git
+        source: https://github.com/esphome-libs/esp-hub75.git
         path: components/hub75
-        ref: v0.4.0-fastdraw.1
+        ref: v0.4.2
     sdkconfig_options:
       CONFIG_HUB75_EXTERNAL_FRAMEBUFFERS: y
 
@@ -31,7 +32,7 @@ psram:
   speed: 80MHz
 ```
 
-ESPHome signale un conflit de version : il est attendu.
+ESPHome signale un conflit de version : il est attendu, jusqu’à ce qu’ESPHome fournisse lui-même la 0.4.2.
 
 ## L’affichage
 

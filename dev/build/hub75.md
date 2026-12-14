@@ -9,8 +9,8 @@ ESPHome’s `hub75` component builds on the **esp-hub75** library. ESPHome 2026.
 frames can only live in internal RAM. Version 0.4.0 can put them in **PSRAM** (two 96 KB frames in 8 bits, double
 buffered), provided the PSRAM is octal at 80 MHz.
 
-Megazillo takes 0.4.0 from **its fork** (tag `v0.4.0-fastdraw.1`), which adds a fast drawing of whole frames: a frame
-goes to the panels in **13.7 ms** instead of 29 at the 16 MHz clock.
+Megazillo takes **0.4.2**, which draws whole frames in the order of the DMA buffers (a change from Megazillo’s fork,
+merged upstream: [esp-hub75 #201](https://github.com/esphome-libs/esp-hub75/pull/201)): a frame goes to the panels in **13.7 ms** instead of 29 at the 16 MHz clock.
 
 ```yaml
 esp32:
@@ -20,9 +20,9 @@ esp32:
     type: esp-idf
     components:
       - name: esphome/esp-hub75
-        source: https://github.com/docteurzoidberg/esp-hub75.git
+        source: https://github.com/esphome-libs/esp-hub75.git
         path: components/hub75
-        ref: v0.4.0-fastdraw.1
+        ref: v0.4.2
     sdkconfig_options:
       CONFIG_HUB75_EXTERNAL_FRAMEBUFFERS: y
 
@@ -31,7 +31,7 @@ psram:
   speed: 80MHz
 ```
 
-ESPHome reports a version conflict: it is expected.
+ESPHome reports a version conflict: it is expected, until ESPHome provides 0.4.2 itself.
 
 ## The display
 
