@@ -47,7 +47,7 @@ Un skill écrit par `/setup` est un dossier de `.claude/setup/templates/<skill>/
 `tools/setup/render.py` l’écrit depuis vos réponses, les mêmes réponses donnant toujours le même fichier.
 
 - **`SKILL.md`**, le texte du skill, avec des valeurs et des blocs (sans boucle) :
-  - `{{ha.url}}` : une valeur du contexte (`context()` dans `render.py` : le système, le mode des outils de
+  - <code v-pre>{{ha.url}}</code> : une valeur du contexte (`context()` dans `render.py` : le système, le mode des outils de
     construction, l’adresse et la méthode de copie de Home Assistant, les outils trouvés, les serveurs MCP…) ;
   - `<!-- if ha.copy == "smb" -->`, puis `<!-- elif ... -->`, `<!-- else -->`, `<!-- end -->` : un bloc gardé quand sa
     condition est vraie. Une condition joint des termes par `and` et `or` (`and` d’abord, sans parenthèses) ; un terme
