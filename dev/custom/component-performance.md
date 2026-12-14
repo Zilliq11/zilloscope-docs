@@ -11,7 +11,7 @@ which keeps all the measurements; the agent reads it before writing an effect (`
 | Display | Chip | Pixels | Aim | Why |
 |---|---|---|---|---|
 | Zillominee | ESP32 at 240 MHz | 875 | **under 8 ms** | at 8 ms, no step missed; at 14 ms, 3 %; at 24 ms, all of them |
-| Megazillo | ESP32-S3 at 240 MHz | 12,288 | **under 12 ms** | the panels take 13.7 ms a frame (15.4 at worst), the core’s tick about 3 ms, the rest 1.5 ms: about 14 ms are left |
+| Megazillo | ESP32-S3 at 240 MHz | 12,288 | **under 12 ms** | the panels take 13.7 ms a frame (16.4 at worst), the core’s tick about 3 ms, the rest 1.5 ms: about 14 ms are left |
 
 The Zillominee’s measurements date from before the continuous loop (2026-12-06): it leaves more room for an effect,
 to measure again. On Megazillo, all 26 effects hold 30 frames a second without a late step; the heaviest (the full
