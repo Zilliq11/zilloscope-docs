@@ -47,7 +47,7 @@ mise à jour). Toutes les pages ouvertes sur l’afficheur suivent le même assi
 |---|---|---|
 | **RTC** | compare l’heure de la puce d’horloge à celle du système, et montre leur écart | rien : une vérification |
 | **LIGHT** | à la lumière de la pièce, vous réglez la luminosité qui vous plaît ; à refaire à d’autres moments de la journée | les points de la courbe lumière → luminosité |
-| **MOTION** | debout et immobile, penché un peu à droite, puis trois tapes sur le cadre | le sens de l’afficheur, et la force d’une tape |
+| **MOTION** | debout et immobile, penché un peu à droite, reposé, puis trois tapes sur le cadre | le sens de l’afficheur, et la force d’une tape |
 | **PRESENCE** | sortez de la pièce, revenez : l’assistant dit quand il a vu les deux | le délai après lequel l’écran s’éteint sans personne |
 | **SD** | vérifie la carte mémoire : présente, son système de fichiers, sa taille, la place libre, un fichier témoin | rien : une vérification |
 | **MIC** | le silence (5 s), puis un bruit fort : des mains, une voix | le niveau du silence et celui du bruit fort, en dBFS |

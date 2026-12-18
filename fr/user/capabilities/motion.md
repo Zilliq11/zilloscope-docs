@@ -41,6 +41,7 @@ motion:
 zilloscope_motion:
   motion_id: imu
   tap_threshold: 0.5g
+  speaker_id: board_speaker
   present:
     name: IMU
 ```
@@ -51,15 +52,21 @@ zilloscope_motion:
   le garder à un pas d’affichage (33 ms) ou presque.
 - `tap_threshold` est la secousse qui fait une tape (0,5 g par défaut), un écart à la gravité moyenne. Montez-le si
   l’afficheur change d’effet tout seul (une porte qui claque, des pas), baissez-le si un coup n’est pas vu.
+- `speaker_id` (facultatif) désigne le haut-parleur de l’afficheur : tant qu’il joue, et 300 ms après, aucune tape
+  n’est comptée. Un haut-parleur dans le même cadre le secoue aussi fort qu’un coup : sans cette option, une annonce
+  change l’effet.
 
 ## L’assistant
 
 Plus simple : l’assistant **MOTION**, dans l’onglet [Setup](../web/setup) de la page de l’afficheur. Il règle tout
-d’un coup, en trois étapes que l’afficheur montre aussi :
+d’un coup, en quatre étapes que l’afficheur montre aussi :
 
 1. l’afficheur droit et immobile pendant 2 s : la petite pente du meuble devient le zéro ;
 2. l’afficheur penché un peu vers la droite, immobile : le sens de son axe x (une pente de moins de 5° ne compte pas) ;
-3. trois tapes sur le cadre : le seuil, à mi-chemin entre le bruit au repos et la plus faible des tapes.
+3. l’afficheur reposé et immobile pendant 1 s, puis **Next** : le reposer le secoue comme des tapes, aucune n’est donc
+   comptée avant ;
+4. trois tapes sur le cadre : le seuil, à mi-chemin entre le bruit au repos et la plus faible des tapes (une petite
+   secousse sous 40 % de la plus forte tape n’en est pas une).
 
 Il en tire une rotation, qui corrige une carte montée de travers ou à l’envers, par-dessus l’`axis_map`, et le seuil
 des tapes, qui remplace `tap_threshold`. L’afficheur les garde ; pour les garder aussi après un effacement de la

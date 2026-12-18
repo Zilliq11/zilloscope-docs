@@ -40,6 +40,7 @@ motion:
 zilloscope_motion:
   motion_id: imu
   tap_threshold: 0.5g
+  speaker_id: board_speaker
   present:
     name: IMU
 ```
@@ -50,15 +51,20 @@ zilloscope_motion:
   display step (33 ms) or close.
 - `tap_threshold` is the jolt that makes a tap (default 0.5 g), off the mean gravity. Raise it if the display changes
   effect on its own (a door closing, steps), lower it if a knock is not seen.
+- `speaker_id` (optional) names the display's speaker: while it plays, and 300 ms after, no tap is counted. A speaker
+  in the same frame shakes it as hard as a knock: without it, an announcement changes the effect.
 
 ## The assistant
 
 Simpler: the **MOTION** assistant, in the [Setup](../web/setup) tab of the display's page. It sets everything at
-once, in three steps the display shows too:
+once, in four steps the display shows too:
 
 1. the display upright and still for 2 s: the furniture's small slope becomes the zero;
 2. the display tilted a little to the right, still: the direction of its x axis (a tilt under 5° does not count);
-3. three taps on the frame: the threshold, halfway between the noise at rest and the weakest of the taps.
+3. the display set down and still for 1 s, then **Next**: setting it down jolts it like taps, so none is counted
+   before;
+4. three taps on the frame: the threshold, halfway between the noise at rest and the weakest of the taps (a small
+   shake under 40 % of the strongest tap is not one).
 
 It draws from them a rotation, which corrects a board mounted askew or upside down, on top of the `axis_map`, and the
 tap threshold, which takes the place of `tap_threshold`. The display keeps them; to keep them after an erase of the
