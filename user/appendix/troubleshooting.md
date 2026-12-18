@@ -143,8 +143,8 @@ The card computes by itself everything the display shows, except pixel streams, 
 ### A stream shows stripes, or parts of the screen lag behind
 
 A large display (Megazillo: 73 universes) on Wi-Fi loses part of the packets that a sender sends in one burst for
-each frame; the parts of the screen whose packets are lost keep the previous image. Send through the relay: it
-spreads each frame's packets over the frame's time. The display's log tells, every 10 s during a stream, the
+each frame; the parts of the screen whose packets are lost keep the previous image. Send through the relay, which
+spreads each frame's packets over the frame's time, or have the sender spread them (pixel-cast: `--spread 0.8`). The display's log tells, every 10 s during a stream, the
 datagrams received and the universes lost (`E1.31: … lost …`).
 
 See [Sending pixels](../streaming/e131) and [Several sources](../streaming/priorities).
