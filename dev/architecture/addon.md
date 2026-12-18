@@ -29,7 +29,10 @@ E1.31 senders  ──► relay ──► device (and its simulator)
   ignored.
 - It **arbitrates** per display, as the display would (same rules, same test vectors), so that only one stream goes
   to each.
-- It **forwards** the winning source’s packets to the device, renumbered from its own universe.
+- It **forwards** the winning source’s packets to the device, renumbered from its own universe, **spread over each
+  frame’s time**: a sender sends a frame in one burst (73 packets for 192 × 64), and a display on Wi-Fi drops part
+  of a burst. At most `max_fps` frames of all the display’s universes a second; the excess is dropped, counted as
+  `overflow` in `/status`.
 - It **assembles the frames** of each display and serves them to the Home Assistant cards, which cannot receive UDP:
   a hello message, then each frame as raw RGB, at most `max_fps` a second.
 - `GET /status`: what it receives and serves, per display.

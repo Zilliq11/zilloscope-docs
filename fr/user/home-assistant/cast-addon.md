@@ -89,7 +89,7 @@ fichiers (avec le `ZS_HA_TOKEN` du `.env`), et dit ce qui diffère.
 | `listen_port` | 5568 | le port UDP où le relais reçoit les flux E1.31 (le port standard) |
 | `multicast` | non | le relais reçoit aussi la multidiffusion des univers |
 | `ws_port` | 8771 | le port des cartes (`ws://…:8771/ws/<nom>`) et de l’état du relais (`/status`) ; un autre se met aussi dans le `.env` de `zilloscope-sdk` (`ZS_RELAY_PORT`), pour les tableaux de bord générés, et `addon_options.py check` les compare |
-| `max_fps` | 30 | les images par seconde envoyées aux cartes, au plus |
+| `max_fps` | 30 | les images par seconde envoyées aux cartes, et à chaque afficheur, au plus (le relais étale les paquets d’une image sur son temps) |
 | `allowed_sources` | vide | les machines qui peuvent envoyer des flux et changer quelque chose (voir Sécurité) ; vide, tout le réseau |
 | `host_names` | vide | d’autres noms de la machine de Home Assistant par lesquels vos cartes ou vos pages joignent l’add-on (`ha.lan`) ; ses adresses, `localhost` et les noms en `.local` sont toujours connus |
 | `cast` | oui | les lecteurs DLNA ; coupé, l’add-on n’est que le relais |

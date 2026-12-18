@@ -89,7 +89,7 @@ its simulator. `python3 tools/addon_options.py check` compares the add-on's entr
 | `listen_port` | 5568 | the UDP port where the relay receives E1.31 streams (the standard port) |
 | `multicast` | no | the relay also receives the universes' multicast |
 | `ws_port` | 8771 | the port of the cards (`ws://…:8771/ws/<name>`) and of the relay's state (`/status`); another one goes in the `.env` of `zilloscope-sdk` too (`ZS_RELAY_PORT`), for the generated dashboards, and `addon_options.py check` compares them |
-| `max_fps` | 30 | the frames per second sent to the cards, at most |
+| `max_fps` | 30 | the frames per second sent to the cards, and to each display, at most (the relay spreads a frame's packets over its time) |
 | `allowed_sources` | empty | the machines that may send streams and change things (see Security); empty, the whole network |
 | `host_names` | empty | other names of Home Assistant's machine your cards or pages use to reach the add-on (`ha.lan`); its addresses, `localhost` and the `.local` names are always known |
 | `cast` | yes | the DLNA players; off, the add-on is only the relay |

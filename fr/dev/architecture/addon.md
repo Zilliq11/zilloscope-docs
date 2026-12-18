@@ -29,7 +29,10 @@ un simulateur ou un afficheur.
   est ignoré.
 - Il **arbitre** par afficheur, comme l’afficheur le ferait (mêmes règles, mêmes vecteurs de test), pour qu’un seul
   flux aille à chacun.
-- Il **renvoie** les paquets de la source gagnante à l’appareil, renumérotés depuis son propre univers.
+- Il **renvoie** les paquets de la source gagnante à l’appareil, renumérotés depuis son propre univers, **étalés sur
+  le temps de chaque image** : un émetteur envoie une image d’un coup (73 paquets pour 192 × 64), et un afficheur en
+  Wi-Fi perd une partie d’une rafale. Au plus `max_fps` images de tous les univers de l’afficheur par seconde ; le
+  surplus est jeté, compté dans `overflow` de `/status`.
 - Il **assemble les images** de chaque afficheur et les sert aux cartes Home Assistant, qui ne reçoivent pas d’UDP :
   un message d’accueil, puis chaque image en RGB brut, au plus `max_fps` par seconde.
 - `GET /status` : ce qu’il reçoit et sert, par afficheur.

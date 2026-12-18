@@ -143,6 +143,13 @@ La carte calcule elle-même tout ce que l’afficheur montre, sauf les flux de p
 | la priorité dépasse 200 | une priorité de 0 à 200 |
 | `stop_stream`, ou un autre mode choisi pendant le flux | le flux en cours est ignoré jusqu’à sa fin : arrêtez l’émetteur, puis relancez-le |
 
+### Un flux montre des bandes, ou des parties de l’écran en retard
+
+Un grand afficheur (Megazillo : 73 univers) en Wi-Fi perd une partie des paquets qu’un émetteur envoie d’un coup pour
+chaque image ; les parties de l’écran dont les paquets sont perdus gardent l’image précédente. Passez par le relais :
+il étale les paquets de chaque image sur le temps de l’image. Le journal de l’afficheur donne, toutes les 10 s
+pendant un flux, les datagrammes reçus et les univers perdus (`E1.31: … lost …`).
+
 Voir [Envoyer des pixels](../streaming/e131) et [Plusieurs sources](../streaming/priorities).
 
 ## L’add-on Cast
