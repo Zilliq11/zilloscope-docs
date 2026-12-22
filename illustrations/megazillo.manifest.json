@@ -19,6 +19,21 @@
     "frames": "3fac78d03e3f3f37",
     "render": "c13cde8930c47965"
   },
+  "effects/bricks": {
+    "recording": "dabb6b0430e77417",
+    "frames": "9804ffb6b3a0a2f3",
+    "render": "34b7e52a1824cfcc"
+  },
+  "effects/bricks-duel": {
+    "recording": "dec55730d72b4592",
+    "frames": "8d66974cbc94bd22",
+    "render": "34b7e52a1824cfcc"
+  },
+  "effects/bricks-pictures": {
+    "recording": "2eb2e2793da20432",
+    "frames": "5e931c70cd487224",
+    "render": "2a2c97d6ea264a9e"
+  },
   "effects/bubbles": {
     "recording": "b88a8e255de9958f",
     "frames": "ef36838ace5d81c7",

@@ -169,7 +169,7 @@ dessin (`paint`), les valeurs de Home Assistant (`tiles`), ce que jouent ses lec
 
 ## Ses effets
 
-Megazillo a 26 effets, tirés de 13 types d’effets. Un même type donne plusieurs effets avec des options
+Megazillo a 29 effets, tirés de 14 types d’effets. Un même type donne plusieurs effets avec des options
 différentes : `sunset` donne par exemple un coucher de soleil derrière une ville, au-dessus de la mer, ou un soleil
 qui se couche et se lève en boucle.
 
@@ -227,9 +227,17 @@ qui se couche et se lève en boucle.
 
 ![L’effet marbles](/media/megazillo/effects/marbles.webp) `marbles`
 
+![L’effet bricks](/media/megazillo/effects/bricks.webp) `bricks`
+
+![L’effet bricks_duel](/media/megazillo/effects/bricks-duel.webp) `bricks_duel`
+
+![L’effet bricks_pictures](/media/megazillo/effects/bricks-pictures.webp) `bricks_pictures`
+
 </div>
 
 L’effet `marbles` demande la capability motion : ici l’afficheur est penché à droite, puis à gauche, couché à plat et tourné en rond, redressé, puis tapoté.
+
+Les trois effets `bricks` sont un casse-brique qui joue tout seul : un nouveau mur toutes les 45 secondes, toujours fini à temps.
 
 | Type | Effets |
 |---|---|
@@ -246,5 +254,6 @@ L’effet `marbles` demande la capability motion : ici l’afficheur est penché
 | `sunset` | `sunset`, `sunset_cycle`, `sunset_city`, `sunset_sea`, `sunset_all` |
 | `plasma` | `plasma`, `plasma_lava`, `plasma_neon` |
 | `marbles` | `marbles` |
+| `bricks` | `bricks`, `bricks_duel`, `bricks_pictures` |
 
 Choisir, ajouter ou régler un effet : [Les effets](/fr/user/customize/effects).

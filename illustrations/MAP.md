@@ -85,6 +85,9 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/plasma-lava` | the plasma_lava effect (a variant of `plasma`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/plasma.cpp` |
 | `megazillo/effects/plasma-neon` | the plasma_neon effect (a variant of `plasma`, its options in `megazillo.yaml`) | `user/projects/megazillo` | `E/plasma.cpp` |
 | `megazillo/effects/marbles` | the marbles effect, the display moved (record.ts `motion`: tilted, laid flat, tapped) | `user/projects/megazillo` | `E/marbles.cpp` |
+| `megazillo/effects/bricks` | the bricks effect (a brick breaker, 12 s from the start of a level) | `user/projects/megazillo` | `E/bricks.cpp`, `components/zilloscope_fx/brick_game.cpp` |
+| `megazillo/effects/bricks-duel` | the bricks_duel effect (style `duel`) | `user/projects/megazillo` | `E/bricks.cpp`, `components/zilloscope_fx/brick_game.cpp` |
+| `megazillo/effects/bricks-pictures` | the bricks_pictures effect (style `pictures`) | `user/projects/megazillo` | `E/bricks.cpp`, `components/zilloscope_fx/brick_game.cpp` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

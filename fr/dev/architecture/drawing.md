@@ -70,6 +70,10 @@ partout.
 `zilloscope_fx/hot.h`, inclus en tête d’un fichier d’effet, le fait compiler en `-O2` dans un firmware ESPHome compilé
 en `-Os`, sans changer ses pixels. `zilloscope_fx/PERFORMANCE.md` dit ce qui coûte sur l’ESP32 et comment l’éviter.
 
+`zilloscope_fx/brick_game.h` (`fx::BrickGame`) est un casse-brique qui joue tout seul, les règles seulement, pour toute
+taille : un projet donne ses raquettes et ses murs, le fait avancer pas à pas et le dessine (`bricks` de Megazillo).
+Un niveau dure 45 s et ne dépend que de sa graine : un miroir qui arrive en retard le rejoue depuis son premier pas.
+
 Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee, `cycles.h` et `palette.h` de
 Megazillo. Une aide voulue par deux projets va dans `zilloscope_fx`.
 

@@ -13,7 +13,7 @@ Il tient en une vue à sections :
 | en haut, sur toute la largeur | la carte de l’afficheur, centrée |
 | Megazillo | l’interrupteur de l’afficheur, la luminosité ; le type et le texte d’une notification, le bouton d’envoi |
 | Modes | le mode courant, le précédent et le suivant, un bouton par mode ; le flux E1.31 : le garder ou le quitter |
-| Effets | l’effet courant, le précédent et le suivant, un bouton pour chacun des 26 effets |
+| Effets | l’effet courant, le précédent et le suivant, un bouton pour chacun des 29 effets |
 
 ![Le tableau de bord de Megazillo dans Home Assistant](/media/home-assistant/dashboard-fr.webp)
 
@@ -600,6 +600,30 @@ views:
               perform_action: esphome.megazillo_start_effect
               data:
                 name: marbles
+          - type: button
+            icon: mdi:wall
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: bricks
+          - type: button
+            icon: mdi:table-tennis
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: bricks_duel
+          - type: button
+            icon: mdi:puzzle
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: bricks_pictures
             hold_action:
               action: none
             grid_options:

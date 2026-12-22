@@ -33,6 +33,7 @@ display only compiles the effects of its list: a removed effect frees room in me
 | `matrix` | `style`: `megazillo` (Megazillo's glyph rain, the default) or `origin` (the Zillominee's original effect, lines falling over a dark green background); `speed`: `0.25` to `4` (`1` by default) |
 | `snow`, `crystals` | `speed`: `0.25` to `4` (`1` by default) |
 | `aquarium` | `depth`: a near plane passing in front, soft light shafts, the fish beating their tails; `inhabitants`: a wreck, an anglerfish, garden eels, sponges and urchins; `life`: a second clownfish, a silver shoal, a sea turtle (all `false` by default, they combine freely); `speed`: `0.25` to `4` (`1` by default) |
+| `bricks` | `style`: `classic` (a paddle at the bottom, the default), `duel` (two paddles at the sides, the wall between them, each one's bricks counted) or `pictures` (the wall is a picture in small bricks); `speed`: `0.25` to `4` (`1` by default: a new wall every 45 s) |
 | `bubbles`, `trees`, `aliens`, `aurora` | `speed`: `0.25` to `4` (`1` by default) |
 
 The pictures of each effect are in [Everyday use](../start/everyday-use#effects).

@@ -69,6 +69,10 @@ Hashes, for what is drawn from a number rather than from a generator (a particle
 with `-Os`, without changing its pixels. `zilloscope_fx/PERFORMANCE.md` says what costs on the ESP32 and how to avoid
 it.
 
+`zilloscope_fx/brick_game.h` (`fx::BrickGame`) is a brick breaker that plays by itself, the rules only, for any size:
+a project gives its paddles and its walls, steps it, and draws it (Megazillo's `bricks`). A level lasts 45 s and is
+played from its seed alone, so a mirror that joins late replays it from its first step.
+
 Each project also has its kit, which stays in the project: the Zillominee’s `kit.h`, Megazillo’s `cycles.h` and
 `palette.h`. A helper wanted by two projects goes into `zilloscope_fx`.
 

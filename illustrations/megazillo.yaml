@@ -38,6 +38,10 @@ illustrations:
   effects/sunset-all: { effect: sunset_all }
   effects/plasma-lava: { effect: plasma_lava }
   effects/plasma-neon: { effect: plasma_neon }
+  # bricks: the wall falls into place, the balls are served at 1.6 s, the still once the game is on
+  effects/bricks: { effect: bricks, seconds: 12, still: 9 }
+  effects/bricks-duel: { effect: bricks_duel, seconds: 12, still: 9 }
+  effects/bricks-pictures: { effect: bricks_pictures, seconds: 12, still: 5 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

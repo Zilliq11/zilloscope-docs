@@ -65,7 +65,7 @@ L’horloge HUB75 règle la vitesse de rafraîchissement des dalles, et ce que l
 | Horloge | Rafraîchissements par seconde | Image vers les dalles | Résultat |
 |---|---|---|---|
 | 20 MHz | 96 | 11,6 ms | un effet qui travaille beaucoup la PSRAM (plasmas, bulles) affamait le DMA : la sortie s’arrêtait, les dalles restaient noires jusqu’au redémarrage |
-| **16 MHz** | 77 | 13,7 ms | les 26 effets tiennent |
+| **16 MHz** | 77 | 13,7 ms | les 29 effets tiennent |
 
 Megazillo tourne à 16 MHz. Un effet qui déplace beaucoup de mémoire se regarde sur les dalles, pas seulement au
 chronomètre : la boucle ne voit rien quand la sortie s’arrête.

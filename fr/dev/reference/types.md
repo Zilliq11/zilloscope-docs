@@ -15,6 +15,7 @@ Toutes les options sont facultatives. `speed` règle l’allure (1 : celle d’o
 | `aliens` | `speed` (0,25 à 4) |
 | `aquarium` | `depth`, `inhabitants`, `life` (booléens) ; `speed` |
 | `aurora` | `speed` |
+| `bricks` | `style` (`classic`, `duel`, `pictures`) ; `speed` |
 | `bubbles` | `speed` |
 | `crystals` | `speed` |
 | `fire` | `block` (`1`, `2` ou `4` : la taille des cellules) ; `speed` (0,25 à 2) |

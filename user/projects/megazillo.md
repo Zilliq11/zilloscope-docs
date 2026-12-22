@@ -168,7 +168,7 @@ Megazillo’s modes are the clock (`clock`, at start-up), the weather (`weather`
 
 ## Its effects
 
-Megazillo has 26 effects, made from 13 effect types. One type gives several effects with different options:
+Megazillo has 29 effects, made from 14 effect types. One type gives several effects with different options:
 `sunset`, for instance, gives a sunset behind a city, above the sea, or a sun that sets and rises in a loop.
 
 <div class="zs-effects">
@@ -225,9 +225,17 @@ Megazillo has 26 effects, made from 13 effect types. One type gives several effe
 
 ![The marbles effect](/media/megazillo/effects/marbles.webp) `marbles`
 
+![The bricks effect](/media/megazillo/effects/bricks.webp) `bricks`
+
+![The bricks_duel effect](/media/megazillo/effects/bricks-duel.webp) `bricks_duel`
+
+![The bricks_pictures effect](/media/megazillo/effects/bricks-pictures.webp) `bricks_pictures`
+
 </div>
 
 The `marbles` effect needs the motion capability: here the display is tilted to the right, then to the left, laid flat and turned in a circle, stood up again, then tapped.
+
+The three `bricks` effects are a brick breaker that plays by itself: a new wall every 45 seconds, always cleared in time.
 
 | Type | Effects |
 |---|---|
@@ -244,5 +252,6 @@ The `marbles` effect needs the motion capability: here the display is tilted to 
 | `sunset` | `sunset`, `sunset_cycle`, `sunset_city`, `sunset_sea`, `sunset_all` |
 | `plasma` | `plasma`, `plasma_lava`, `plasma_neon` |
 | `marbles` | `marbles` |
+| `bricks` | `bricks`, `bricks_duel`, `bricks_pictures` |
 
 Choosing, adding or setting an effect: [Effects](/user/customize/effects).
