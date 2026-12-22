@@ -12,7 +12,7 @@ It fits in one sections view:
 | at the top, full width | the display's card, centered |
 | Megazillo | the display switch, the brightness; the type and the text of a notification, the send button |
 | Modes | the current mode, the previous and the next one, one button per mode; the E1.31 stream: keep it or leave it |
-| Effects | the current effect, the previous and the next one, one button for each of the 32 effects |
+| Effects | the current effect, the previous and the next one, one button for each of the 33 effects |
 
 ![Megazillo's dashboard in Home Assistant](/media/home-assistant/dashboard-en.webp)
 
@@ -689,6 +689,20 @@ views:
               columns: 3
               rows: 2
             name: life_machines
+          - type: button
+            icon: mdi:gamepad-variant
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: plumber
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: plumber
 ```
 
 :::

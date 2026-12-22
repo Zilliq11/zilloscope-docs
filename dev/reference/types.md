@@ -17,6 +17,7 @@ All options are optional. `speed` sets the pace (1: the original one).
 | `aurora` | `speed` |
 | `bricks` | `style` (`classic`, `duel`, `pictures`); `speed` |
 | `life` | `style` (`colonies`, `mandala`, `machines`); `speed` |
+| `plumber` | `hud`; `speed` |
 | `bubbles` | `speed` |
 | `crystals` | `speed` |
 | `fire` | `block` (`1`, `2` or `4`: the cells’ size); `speed` (0.25 to 2) |

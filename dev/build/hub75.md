@@ -64,7 +64,7 @@ The HUB75 clock sets the panels’ refresh rate, and what the DMA reads from PSR
 | Clock | Refreshes per second | Frame to the panels | Result |
 |---|---|---|---|
 | 20 MHz | 96 | 11.6 ms | an effect that worked the PSRAM hard (plasmas, bubbles) starved the DMA: the output stopped, the panels stayed dark until a restart |
-| **16 MHz** | 77 | 13.7 ms | all 32 effects hold |
+| **16 MHz** | 77 | 13.7 ms | all 33 effects hold |
 
 Megazillo runs at 16 MHz. An effect that moves a lot of memory is watched on the panels, not only timed: the loop sees
 nothing when the output stops.

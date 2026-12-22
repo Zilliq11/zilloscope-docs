@@ -522,7 +522,7 @@ export const TOC: TocSection[] = [
             'The panels at 30 frames a second: esp-hub75 0.4.2, whose whole-frame drawing (from Megazillo’s fork, merged upstream) sends a frame in 13.7 ms instead of 29; the YAML takes it by git, nothing to install. The HUB75 clock at 16 MHz (77 refreshes a second; 11.6 ms a frame at 20 MHz): at 20 MHz, the DMA reading the frames from PSRAM ran short under the heaviest effects and the panels went dark until a restart.',
             'The enclosure: 3D printed on a Snapmaker U1, retro military style, khaki frame, smoked acrylic front without a grid.',
             'Its YAML on the Zilloscope base; the reference display of this site, shown by its simulator.',
-            'Its screens and its 32 effects, as animated images.',
+            'Its screens and its 33 effects, as animated images.',
             'Links to its repositories: its firmware in zilloscope-sdk, and its hardware in github.com/docteurzoidberg/megazillo (studies, datasheets, the enclosure designed in Fusion, printing); and to the 3D mockup of the enclosure, assembled or exploded (docteurzoidberg.github.io/megazillo/?lang=en).',
           ],
           fr: [
@@ -531,7 +531,7 @@ export const TOC: TocSection[] = [
             'Les dalles à 30 images par seconde : esp-hub75 0.4.2, dont le dessin d’une image entière (venu du fork de Megazillo, fusionné en amont) l’envoie en 13,7 ms au lieu de 29 ; le YAML le prend par git, rien à installer. L’horloge HUB75 à 16 MHz (77 rafraîchissements par seconde ; 11,6 ms par image à 20 MHz) : à 20 MHz, le DMA qui lit les images en PSRAM manquait de débit sous les effets les plus lourds, et les dalles restaient noires jusqu’au redémarrage.',
             'Le boîtier : imprimé en 3D sur une Snapmaker U1, style rétro militaire, cadre kaki, façade en acrylique fumé sans grille.',
             'Son YAML sur le socle Zilloscope ; l’afficheur de référence de ce site, montré par son simulateur.',
-            'Ses écrans et ses 32 effets, en images animées.',
+            'Ses écrans et ses 33 effets, en images animées.',
             'Les liens vers ses dépôts : son firmware dans zilloscope-sdk, et son matériel dans github.com/docteurzoidberg/megazillo (études, fiches, boîtier conçu dans Fusion, impression) ; et vers la maquette 3D du boîtier, assemblé ou éclaté (docteurzoidberg.github.io/megazillo/?lang=fr).',
           ],
         },

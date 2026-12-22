@@ -32,13 +32,14 @@ display: `mode` with the mode's name, or `mode_next` and `mode_prev` to go to th
 
 ## Effects
 
-The `effects` mode plays one effect at a time. Megazillo has thirty-two: `fire`, `bubbles`, `aquarium`, `aquarium_full`, `snow`, `crystals`, `matrix`, `matrix_origin`, `trees`,
+The `effects` mode plays one effect at a time. Megazillo has thirty-three: `fire`, `bubbles`, `aquarium`, `aquarium_full`, `snow`, `crystals`, `matrix`, `matrix_origin`, `trees`,
 `aliens`, `aurora`, `warp`, `sunset`, `plasma`, two variants of the fire, `fire_fine` and `fire_coarse`, three of the
 warp, `hyperspace`, `warp_tunnel` and `warp_rainbow`, four of the sunset, `sunset_cycle`, `sunset_city`, `sunset_sea`
 and `sunset_all`, two styles of the plasma, `plasma_lava` and `plasma_neon`, `marbles`, glass marbles that roll
 with the display's tilt and jump when the frame is knocked (it needs the board's motion sensor, the motion capability),
 a brick breaker that plays by itself, `bricks`, with two paddles in `bricks_duel` and walls that are pictures in
-`bricks_pictures`, and the Game of Life in three styles, `life`, `life_mandala` and `life_machines`.
+`bricks_pictures`, the Game of Life in three styles, `life`, `life_mandala` and `life_machines`, and a platform game
+that plays by itself, `plumber`.
 
 ![The aliens effect on Megazillo](/media/megazillo/effects/aliens.webp)
 

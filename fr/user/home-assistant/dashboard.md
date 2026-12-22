@@ -13,7 +13,7 @@ Il tient en une vue à sections :
 | en haut, sur toute la largeur | la carte de l’afficheur, centrée |
 | Megazillo | l’interrupteur de l’afficheur, la luminosité ; le type et le texte d’une notification, le bouton d’envoi |
 | Modes | le mode courant, le précédent et le suivant, un bouton par mode ; le flux E1.31 : le garder ou le quitter |
-| Effets | l’effet courant, le précédent et le suivant, un bouton pour chacun des 32 effets |
+| Effets | l’effet courant, le précédent et le suivant, un bouton pour chacun des 33 effets |
 
 ![Le tableau de bord de Megazillo dans Home Assistant](/media/home-assistant/dashboard-fr.webp)
 
@@ -690,6 +690,20 @@ views:
               columns: 3
               rows: 2
             name: life_machines
+          - type: button
+            icon: mdi:gamepad-variant
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: plumber
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: plumber
 ```
 
 :::

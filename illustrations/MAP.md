@@ -91,6 +91,7 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/life` | the life effect (the Game of Life, 12 s from the start of a board) | `user/projects/megazillo` | `E/life.cpp`, `components/zilloscope_fx/life.cpp` |
 | `megazillo/effects/life-mandala` | the life_mandala effect (style `mandala`) | `user/projects/megazillo` | `E/life.cpp`, `components/zilloscope_fx/life.cpp` |
 | `megazillo/effects/life-machines` | the life_machines effect (style `machines`) | `user/projects/megazillo` | `E/life.cpp`, `components/zilloscope_fx/life.cpp` |
+| `megazillo/effects/plumber` | the plumber effect (a platform game, 12 s from the start of a level) | `user/projects/megazillo` | `E/plumber.cpp` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |
