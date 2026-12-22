@@ -52,6 +52,7 @@ All options are optional. `speed` sets the pace (1: the original one).
 | `aliens` | `speed` (0.25 to 4) |
 | `aquarium` | `speed` |
 | `aurora` | `speed` |
+| `bricks` | `style` (`classic`, `duel`, `pictures`); `speed` |
 | `fire` | `speed` (1 to 100) |
 | `matrix` | `style` (`rain`, `glyphs`, `origin`); `speed` |
 | `plasma` | `style` (`megazillo`, `rainbow`, `lava`, `neon`); `speed` |

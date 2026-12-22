@@ -43,7 +43,7 @@ The Zillominee is described by two YAML files, in the zilloscope-sdk repository:
 
 | File | What it holds |
 |---|---|
-| [`zillominee.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/zillominee/esphome/devices/zillominee.yaml) | what the device and its simulator share: the screens and their styles, the modes, the 21 effects, painting, the names seen by Home Assistant |
+| [`zillominee.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/zillominee/esphome/devices/zillominee.yaml) | what the device and its simulator share: the screens and their styles, the modes, the 24 effects, painting, the names seen by Home Assistant |
 | [`zillominee-esp32.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/zillominee/esphome/devices/zillominee-esp32.yaml) | the hardware: the ESP32, the LED strip, the relay, Wi-Fi, the API, updates over the network; it includes the first file |
 
 The second one is compiled and flashed: see [Flashing the display](/user/firmware/flash).
@@ -115,7 +115,7 @@ painting (`paint`), what the TVs play (`media`) and the aircraft around the home
 
 ## Its effects
 
-The Zillominee has 21 effects, drawn from 10 effect types made for its size. Two come from the original display:
+The Zillominee has 24 effects, drawn from 11 effect types made for its size. Two come from the original display:
 `feu` and `matrice_origine`. The others are new, often taken from Megazillo and redrawn for 35 × 25.
 
 | Type | Effects |
@@ -130,6 +130,7 @@ The Zillominee has 21 effects, drawn from 10 effect types made for its size. Two
 | `plasma` | `plasma`, `plasma_arc_en_ciel`, `plasma_lave`, `plasma_neon` |
 | `warp` | `warp`, `hyperespace`, `warp_tunnel`, `warp_arc_en_ciel` |
 | `sunset` | `sunset`, `sunset_coucher`, `sunset_ville`, `sunset_mer` |
+| `bricks` | `briques`, `briques_duel`, `briques_images` |
 
 <div class="zs-effects">
 
@@ -174,6 +175,12 @@ The Zillominee has 21 effects, drawn from 10 effect types made for its size. Two
 ![The sunset_ville effect](/media/zillominee/effects/sunset-ville.webp) `sunset_ville`
 
 ![The sunset_mer effect](/media/zillominee/effects/sunset-mer.webp) `sunset_mer`
+
+![The briques effect](/media/zillominee/effects/briques.webp) `briques`
+
+![The briques_duel effect](/media/zillominee/effects/briques-duel.webp) `briques_duel`
+
+![The briques_images effect](/media/zillominee/effects/briques-images.webp) `briques_images`
 
 </div>
 

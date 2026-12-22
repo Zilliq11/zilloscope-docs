@@ -29,3 +29,7 @@ illustrations:
   effects/sunset-coucher: { effect: sunset_coucher }
   effects/sunset-ville: { effect: sunset_ville }
   effects/sunset-mer: { effect: sunset_mer }
+  # bricks: the wall falls into place, the balls are served at 1.6 s
+  effects/briques: { effect: briques, seconds: 12, still: 6 }
+  effects/briques-duel: { effect: briques_duel, seconds: 12, still: 6 }
+  effects/briques-images: { effect: briques_images, seconds: 12, still: 6 }

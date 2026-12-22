@@ -52,6 +52,7 @@ Toutes les options sont facultatives. `speed` règle l’allure (1 : celle d’o
 | `aliens` | `speed` (0,25 à 4) |
 | `aquarium` | `speed` |
 | `aurora` | `speed` |
+| `bricks` | `style` (`classic`, `duel`, `pictures`) ; `speed` |
 | `fire` | `speed` (1 à 100) |
 | `matrix` | `style` (`rain`, `glyphs`, `origin`) ; `speed` |
 | `plasma` | `style` (`megazillo`, `rainbow`, `lava`, `neon`) ; `speed` |

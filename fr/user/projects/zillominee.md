@@ -44,7 +44,7 @@ La Zillominee est décrite par deux fichiers YAML, dans le dépôt zilloscope-sd
 
 | Fichier | Ce qu’il contient |
 |---|---|
-| [`zillominee.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/zillominee/esphome/devices/zillominee.yaml) | ce que l’appareil et son simulateur partagent : les écrans et leurs styles, les modes, les 21 effets, le dessin, les noms vus par Home Assistant |
+| [`zillominee.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/zillominee/esphome/devices/zillominee.yaml) | ce que l’appareil et son simulateur partagent : les écrans et leurs styles, les modes, les 24 effets, le dessin, les noms vus par Home Assistant |
 | [`zillominee-esp32.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/zillominee/esphome/devices/zillominee-esp32.yaml) | le matériel : l’ESP32, la bande de LED, le relais, le Wi-Fi, l’API, la mise à jour par le réseau ; il inclut le premier fichier |
 
 On compile et on flashe le second : voir [Flasher l’afficheur](/fr/user/firmware/flash).
@@ -116,7 +116,7 @@ dessin (`paint`), ce que jouent les télévisions (`media`) et les avions autour
 
 ## Ses effets
 
-La Zillominee a 21 effets, tirés de 10 types d’effets dessinés pour sa taille. Deux viennent de l’afficheur
+La Zillominee a 24 effets, tirés de 11 types d’effets dessinés pour sa taille. Deux viennent de l’afficheur
 d’origine : `feu` et `matrice_origine`. Les autres sont nouveaux, souvent repris de Megazillo et
 redessinés pour 35 × 25.
 
@@ -132,6 +132,7 @@ redessinés pour 35 × 25.
 | `plasma` | `plasma`, `plasma_arc_en_ciel`, `plasma_lave`, `plasma_neon` |
 | `warp` | `warp`, `hyperespace`, `warp_tunnel`, `warp_arc_en_ciel` |
 | `sunset` | `sunset`, `sunset_coucher`, `sunset_ville`, `sunset_mer` |
+| `bricks` | `briques`, `briques_duel`, `briques_images` |
 
 <div class="zs-effects">
 
@@ -176,6 +177,12 @@ redessinés pour 35 × 25.
 ![L’effet sunset_ville](/media/zillominee/effects/sunset-ville.webp) `sunset_ville`
 
 ![L’effet sunset_mer](/media/zillominee/effects/sunset-mer.webp) `sunset_mer`
+
+![L’effet briques](/media/zillominee/effects/briques.webp) `briques`
+
+![L’effet briques_duel](/media/zillominee/effects/briques-duel.webp) `briques_duel`
+
+![L’effet briques_images](/media/zillominee/effects/briques-images.webp) `briques_images`
 
 </div>
 

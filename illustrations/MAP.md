@@ -139,6 +139,9 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `zillominee/effects/sunset-coucher` | the sunset_coucher effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/sunset.cpp`, `zillominee.yaml` |
 | `zillominee/effects/sunset-ville` | the sunset_ville effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/sunset.cpp`, `zillominee.yaml` |
 | `zillominee/effects/sunset-mer` | the sunset_mer effect, 35 × 25 | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/sunset.cpp`, `zillominee.yaml` |
+| `zillominee/effects/briques` | the briques effect, 35 × 25, 12 s from the start of a level | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/bricks.cpp`, `zillominee.yaml` |
+| `zillominee/effects/briques-duel` | the briques_duel effect, 35 × 25, 12 s from the start of a level | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/bricks.cpp`, `zillominee.yaml` |
+| `zillominee/effects/briques-images` | the briques_images effect, 35 × 25, 12 s from the start of a level | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/bricks.cpp`, `zillominee.yaml` |
 
 ## Home Assistant screenshots
 
