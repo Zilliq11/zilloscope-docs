@@ -55,6 +55,7 @@ Toutes les options sont facultatives. `speed` règle l’allure (1 : celle d’o
 | `aurora` | `speed` |
 | `bricks` | `style` (`classic`, `duel`, `pictures`) ; `speed` |
 | `fire` | `speed` (1 à 100) |
+| `life` | `style` (`colonies`, `mandala`, `machines`) ; `speed` |
 | `matrix` | `style` (`rain`, `glyphs`, `origin`) ; `speed` |
 | `plasma` | `style` (`megazillo`, `rainbow`, `lava`, `neon`) ; `speed` |
 | `sapin` | `speed` |

@@ -145,6 +145,9 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `zillominee/effects/briques` | the briques effect, 35 × 25, 12 s from the start of a level | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/bricks.cpp`, `zillominee.yaml` |
 | `zillominee/effects/briques-duel` | the briques_duel effect, 35 × 25, 12 s from the start of a level | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/bricks.cpp`, `zillominee.yaml` |
 | `zillominee/effects/briques-images` | the briques_images effect, 35 × 25, 12 s from the start of a level | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/bricks.cpp`, `zillominee.yaml` |
+| `zillominee/effects/vie` | the vie effect (the Game of Life), 35 × 25, 12 s from the start of a board | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/life.cpp`, `components/zilloscope_fx/life.cpp`, `zillominee.yaml` |
+| `zillominee/effects/vie-mandala` | the vie_mandala effect (the Game of Life), 35 × 25, 12 s from the start of a board | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/life.cpp`, `components/zilloscope_fx/life.cpp`, `zillominee.yaml` |
+| `zillominee/effects/vie-machines` | the vie_machines effect (the Game of Life), 35 × 25, 12 s from the start of a board | `user/projects/zillominee` | `projects/zillominee/esphome/components/zillominee_effects/life.cpp`, `components/zilloscope_fx/life.cpp`, `zillominee.yaml` |
 
 ## Home Assistant screenshots
 

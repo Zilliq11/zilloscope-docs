@@ -33,3 +33,7 @@ illustrations:
   effects/briques: { effect: briques, seconds: 12, still: 6 }
   effects/briques-duel: { effect: briques_duel, seconds: 12, still: 6 }
   effects/briques-images: { effect: briques_images, seconds: 12, still: 6 }
+  # life: from the start of a board
+  effects/vie: { effect: vie, seconds: 12, still: 4 }
+  effects/vie-mandala: { effect: vie_mandala, seconds: 12, still: 4 }
+  effects/vie-machines: { effect: vie_machines, seconds: 12, still: 4 }

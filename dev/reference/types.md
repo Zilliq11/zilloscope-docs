@@ -55,6 +55,7 @@ All options are optional. `speed` sets the pace (1: the original one).
 | `aurora` | `speed` |
 | `bricks` | `style` (`classic`, `duel`, `pictures`); `speed` |
 | `fire` | `speed` (1 to 100) |
+| `life` | `style` (`colonies`, `mandala`, `machines`); `speed` |
 | `matrix` | `style` (`rain`, `glyphs`, `origin`); `speed` |
 | `plasma` | `style` (`megazillo`, `rainbow`, `lava`, `neon`); `speed` |
 | `sapin` | `speed` |

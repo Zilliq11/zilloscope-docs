@@ -115,7 +115,7 @@ painting (`paint`), what the TVs play (`media`) and the aircraft around the home
 
 ## Its effects
 
-The Zillominee has 24 effects, drawn from 11 effect types made for its size. Two come from the original display:
+The Zillominee has 27 effects, drawn from 12 effect types made for its size. Two come from the original display:
 `feu` and `matrice_origine`. The others are new, often taken from Megazillo and redrawn for 35 × 25.
 
 | Type | Effects |
@@ -131,6 +131,7 @@ The Zillominee has 24 effects, drawn from 11 effect types made for its size. Two
 | `warp` | `warp`, `hyperespace`, `warp_tunnel`, `warp_arc_en_ciel` |
 | `sunset` | `sunset`, `sunset_coucher`, `sunset_ville`, `sunset_mer` |
 | `bricks` | `briques`, `briques_duel`, `briques_images` |
+| `life` | `vie`, `vie_mandala`, `vie_machines` |
 
 <div class="zs-effects">
 
@@ -182,9 +183,18 @@ The Zillominee has 24 effects, drawn from 11 effect types made for its size. Two
 
 ![The briques_images effect](/media/zillominee/effects/briques-images.webp) `briques_images`
 
+![The vie effect](/media/zillominee/effects/vie.webp) `vie`
+
+![The vie_mandala effect](/media/zillominee/effects/vie-mandala.webp) `vie_mandala`
+
+![The vie_machines effect](/media/zillominee/effects/vie-machines.webp) `vie_machines`
+
 </div>
 
 The Christmas tree (`sapin`) is the Zillominee’s own: a lit fir in the snow, crossed every 18 seconds by Santa’s
 sleigh, with the sprites of the original firmware.
+
+The three `vie` effects are Conway's Game of Life, a new board every 15 seconds: three colonies that take land from each
+other, a rosette, and the famous patterns (a glider gun, spaceships, a pulsar).
 
 Choosing, adding or tuning an effect: [Effects](/user/customize/effects).

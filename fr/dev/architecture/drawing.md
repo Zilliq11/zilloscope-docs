@@ -77,10 +77,14 @@ Un niveau dure 45 s et ne dépend que de sa graine : un miroir qui arrive en ret
 `zilloscope_fx/life.h` est le jeu de la vie de Conway, pour toute taille : `fx::Life` est le plateau (bords qui se
 touchent ou fermés, motifs à y poser, jusqu’à 16 sortes de cellules, une naissance prenant celle de la plupart de ses
 parents), `fx::LifeLight` la lumière de ses cellules (les naissances éclatent, les mortes laissent une traînée, un
-halo). Un projet donne les graines et les couleurs (`life` de Megazillo).
+halo), et `life_patterns.h` contient les motifs célèbres. Un projet donne les graines et les couleurs (les `life` des
+deux projets).
 
-Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee, `cycles.h` et `palette.h` de
-Megazillo. Une aide voulue par deux projets va dans `zilloscope_fx`.
+`zilloscope_fx/cycles.h` tire au hasard à partir du temps seul (`hash32`, `rng_of`, `cycle_at`) : un miroir qui arrive
+en retard retrouve les mêmes tirages.
+
+Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee, `palette.h` de Megazillo.
+Une aide voulue par deux projets va dans `zilloscope_fx`.
 
 ## Les polices
 

@@ -107,8 +107,8 @@ Home Assistant peut montrer un élément et arrêter la rotation : le capteur **
 **Item Rotation**, le service `item` avec le `label` de l’élément (ou son `name:`, quand deux éléments ont le même
 `label`) ([Les services](../home-assistant/services#les-elements)).
 
-La Zillominee l’a aussi (vue `zillominee_tiles`), une valeur à la fois : l’icône 8 × 8 centrée en haut, la valeur
-dessous (dans la police 3 × 5 quand elle est trop large, défilante au-delà), son libellé et son détail en bas ; un
+La Zillominee a aussi une vue pour lui (`zillominee_tiles`), absente de sa propre configuration pour ménager la flash
+de l’ESP32. Elle montre une valeur à la fois : l’icône 8 × 8 centrée en haut, la valeur dessous (dans la police 3 × 5 quand elle est trop large, défilante au-delà), son libellé et son détail en bas ; un
 élément de deux lignes les montre à tour de rôle. Ses icônes sont les fichiers `_8.gif`. Un élément montré seulement
 quand quelque chose ne va pas, ici l’alarme du poêle à granulés, avec un texte pour chacun de ses états :
 

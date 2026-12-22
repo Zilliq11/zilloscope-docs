@@ -116,7 +116,7 @@ dessin (`paint`), ce que jouent les télévisions (`media`) et les avions autour
 
 ## Ses effets
 
-La Zillominee a 24 effets, tirés de 11 types d’effets dessinés pour sa taille. Deux viennent de l’afficheur
+La Zillominee a 27 effets, tirés de 12 types d’effets dessinés pour sa taille. Deux viennent de l’afficheur
 d’origine : `feu` et `matrice_origine`. Les autres sont nouveaux, souvent repris de Megazillo et
 redessinés pour 35 × 25.
 
@@ -133,6 +133,7 @@ redessinés pour 35 × 25.
 | `warp` | `warp`, `hyperespace`, `warp_tunnel`, `warp_arc_en_ciel` |
 | `sunset` | `sunset`, `sunset_coucher`, `sunset_ville`, `sunset_mer` |
 | `bricks` | `briques`, `briques_duel`, `briques_images` |
+| `life` | `vie`, `vie_mandala`, `vie_machines` |
 
 <div class="zs-effects">
 
@@ -184,9 +185,18 @@ redessinés pour 35 × 25.
 
 ![L’effet briques_images](/media/zillominee/effects/briques-images.webp) `briques_images`
 
+![L’effet vie](/media/zillominee/effects/vie.webp) `vie`
+
+![L’effet vie_mandala](/media/zillominee/effects/vie-mandala.webp) `vie_mandala`
+
+![L’effet vie_machines](/media/zillominee/effects/vie-machines.webp) `vie_machines`
+
 </div>
 
 Le sapin est propre à la Zillominee : un sapin illuminé dans la neige, que le traîneau du père Noël traverse toutes
 les 18 secondes, avec les sprites du firmware d’origine.
+
+Les trois effets `vie` sont le jeu de la vie de Conway, un nouveau plateau toutes les 15 secondes : trois colonies qui
+se prennent du terrain, une rosace, et les motifs célèbres (un canon à planeurs, des vaisseaux, un pulsar).
 
 Choisir, ajouter ou régler un effet : [Les effets](/fr/user/customize/effects).

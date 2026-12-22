@@ -130,8 +130,8 @@ Ce que cet exemple respecte, et que tout effet doit respecter (le détail est da
   `fx::max` acceptent deux types d’entiers.
 
 Les kits de dessin évitent de tout réécrire : `zilloscope_gfx` (le canevas, ses formes, ses couleurs), `zilloscope_fx`
-(`fx.h` : table de sinus, `Fb`, sprites, dégradés), et ceux des projets (`kit.h` de la Zillominee, `cycles.h` et
-`palette.h` de Megazillo). Les effets existants du projet sont les meilleurs modèles.
+(`fx.h` : table de sinus, `Fb`, sprites, dégradés ; `cycles.h` : tirages à partir du temps seul), et ceux des projets
+(`kit.h` de la Zillominee, `palette.h` de Megazillo). Les effets existants du projet sont les meilleurs modèles.
 
 ### Un effet qui se sert de capabilities
 

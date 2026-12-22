@@ -75,11 +75,13 @@ played from its seed alone, so a mirror that joins late replays it from its firs
 
 `zilloscope_fx/life.h` is Conway's Game of Life, for any size: `fx::Life` is the board (its edges touching or closed,
 patterns to stamp on it, up to 16 kinds of cells, a birth taking the kind of most of its parents), `fx::LifeLight` the
-light of its cells (births flash, the dead leave trails, a halo). A project gives the seeds and the colours
-(Megazillo's `life`).
+light of its cells (births flash, the dead leave trails, a halo), and `life_patterns.h` has the famous patterns. A
+project gives the seeds and the colours (the `life` of both projects).
 
-Each project also has its kit, which stays in the project: the Zillominee’s `kit.h`, Megazillo’s `cycles.h` and
-`palette.h`. A helper wanted by two projects goes into `zilloscope_fx`.
+`zilloscope_fx/cycles.h` draws at random from the time only (`hash32`, `rng_of`, `cycle_at`): a mirror that joins late
+finds the same draws.
+
+Each project also has its kit, which stays in the project: the Zillominee’s `kit.h`, Megazillo’s `palette.h`. A helper wanted by two projects goes into `zilloscope_fx`.
 
 ## The fonts
 

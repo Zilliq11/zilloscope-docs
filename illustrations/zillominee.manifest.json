@@ -1,126 +1,141 @@
 {
   "cover": {
-    "recording": "3b1ff23de4f79d16",
-    "frames": "870f1fdc987ec6a4",
+    "recording": "4bbd93f9a52cd70b",
+    "frames": "8119599a3c27a600",
     "render": "8e0b3b7439c5043f"
   },
   "effects/aliens": {
-    "recording": "56aa2ad7ac4594fb",
+    "recording": "326affadd1ea8105",
     "frames": "1f60a0f94f9aec1a",
     "render": "8e0b3b7439c5043f"
   },
   "effects/aquarium": {
-    "recording": "7c0c5008e38390a4",
+    "recording": "77f5bd6de248f6fc",
     "frames": "2ac9a0ae5317fc3b",
     "render": "8e0b3b7439c5043f"
   },
   "effects/aurora": {
-    "recording": "56e2b9fda1c92298",
+    "recording": "da2b7d78e89a5d60",
     "frames": "eff5c315ce46e0e2",
     "render": "8e0b3b7439c5043f"
   },
   "effects/briques": {
-    "recording": "fb3ffb7a0a32f323",
+    "recording": "91bf7298a42aff26",
     "frames": "9a923ca5073d96fe",
     "render": "22cab9fbf804a1ba"
   },
   "effects/briques-duel": {
-    "recording": "44fb2e69e433d85f",
+    "recording": "6c815e75885a02d4",
     "frames": "1edddea081370a99",
     "render": "22cab9fbf804a1ba"
   },
   "effects/briques-images": {
-    "recording": "10b602f2497f4511",
+    "recording": "3645698344ea21ff",
     "frames": "c18b26283e5745ff",
     "render": "22cab9fbf804a1ba"
   },
   "effects/feu": {
-    "recording": "5f6b8492547b0805",
+    "recording": "a85a226e26e153e2",
     "frames": "71f6fb8a21364c7d",
     "render": "8e0b3b7439c5043f"
   },
   "effects/hyperespace": {
-    "recording": "1584d09e511b44e8",
+    "recording": "076f8e3cea6189e5",
     "frames": "62207da654424873",
     "render": "e9011162a13fe282"
   },
   "effects/matrice": {
-    "recording": "fcb06e7024180864",
+    "recording": "8e13eccc12a8f2a5",
     "frames": "46c687c71615d76f",
     "render": "8e0b3b7439c5043f"
   },
   "effects/matrice-glyphes": {
-    "recording": "3ea43121e84d8f08",
+    "recording": "d2174a705636002f",
     "frames": "55b34546f85d7a5b",
     "render": "8e0b3b7439c5043f"
   },
   "effects/matrice-origine": {
-    "recording": "fa21d58eb4d2cdd2",
+    "recording": "c99afc052902841f",
     "frames": "86eeeea81855eb1b",
     "render": "8e0b3b7439c5043f"
   },
   "effects/neige": {
-    "recording": "f05c498aff1e8e72",
+    "recording": "5d789a9581f954b6",
     "frames": "08fb235758a61dcb",
     "render": "8e0b3b7439c5043f"
   },
   "effects/plasma": {
-    "recording": "3026f0967c2e4476",
+    "recording": "3c1e98025c699f70",
     "frames": "f4cf8aa38e11a641",
     "render": "8e0b3b7439c5043f"
   },
   "effects/plasma-arc-en-ciel": {
-    "recording": "6b2455b87a58e893",
+    "recording": "760a4204330b6236",
     "frames": "45d7b5e4544fe9d2",
     "render": "8e0b3b7439c5043f"
   },
   "effects/plasma-lave": {
-    "recording": "17ab020c91728c8d",
+    "recording": "9f3d1cbac9d35c8f",
     "frames": "ec77f6dd1e098511",
     "render": "8e0b3b7439c5043f"
   },
   "effects/plasma-neon": {
-    "recording": "cbd8c282ff17a6b9",
+    "recording": "6569593d949ac72f",
     "frames": "bda9979099a2f08a",
     "render": "8e0b3b7439c5043f"
   },
   "effects/sapin": {
-    "recording": "3807a4a857bb0471",
+    "recording": "059dacf6cc47d7d7",
     "frames": "7b7e4433449b0c95",
     "render": "8e0b3b7439c5043f"
   },
   "effects/sunset": {
-    "recording": "35cdbc5b43596bd2",
+    "recording": "3af769d1b3455ad0",
     "frames": "a4af29abe49dd697",
     "render": "8e0b3b7439c5043f"
   },
   "effects/sunset-coucher": {
-    "recording": "75735727fe558992",
+    "recording": "90e723ee7ecd8949",
     "frames": "68fa6235559835c4",
     "render": "8e0b3b7439c5043f"
   },
   "effects/sunset-mer": {
-    "recording": "d8cdd587a3301f66",
+    "recording": "f05c6e1a13415d9b",
     "frames": "251f1a3e40e80e9e",
     "render": "8e0b3b7439c5043f"
   },
   "effects/sunset-ville": {
-    "recording": "f722d760525d205d",
+    "recording": "37e45f1155356651",
     "frames": "a57f2602a05e1343",
     "render": "8e0b3b7439c5043f"
   },
+  "effects/vie": {
+    "recording": "16d7179fd8462528",
+    "frames": "3782039d47227a54",
+    "render": "974b219f86d389db"
+  },
+  "effects/vie-machines": {
+    "recording": "4b2c479c361197be",
+    "frames": "3e7c0686107aa634",
+    "render": "974b219f86d389db"
+  },
+  "effects/vie-mandala": {
+    "recording": "cde9362507e61cf9",
+    "frames": "8bab73a1c92df3f5",
+    "render": "974b219f86d389db"
+  },
   "effects/warp": {
-    "recording": "2f86c07f04e63d6a",
+    "recording": "b577104e548ac7ce",
     "frames": "c6cfcfe81824f85f",
     "render": "e9011162a13fe282"
   },
   "effects/warp-arc-en-ciel": {
-    "recording": "a30c14cbee8051bc",
+    "recording": "3bd6b383ae6895ab",
     "frames": "9dc9d2ce2d405eb6",
     "render": "e9011162a13fe282"
   },
   "effects/warp-tunnel": {
-    "recording": "4b322afaefeff8e2",
+    "recording": "b47efa6da49dba05",
     "frames": "742598a6cae0dc10",
     "render": "e9011162a13fe282"
   }
