@@ -74,6 +74,11 @@ en `-Os`, sans changer ses pixels. `zilloscope_fx/PERFORMANCE.md` dit ce qui co�
 taille : un projet donne ses raquettes et ses murs, le fait avancer pas à pas et le dessine (les `bricks` des deux projets).
 Un niveau dure 45 s et ne dépend que de sa graine : un miroir qui arrive en retard le rejoue depuis son premier pas.
 
+`zilloscope_fx/life.h` est le jeu de la vie de Conway, pour toute taille : `fx::Life` est le plateau (bords qui se
+touchent ou fermés, motifs à y poser, jusqu’à 16 sortes de cellules, une naissance prenant celle de la plupart de ses
+parents), `fx::LifeLight` la lumière de ses cellules (les naissances éclatent, les mortes laissent une traînée, un
+halo). Un projet donne les graines et les couleurs (`life` de Megazillo).
+
 Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee, `cycles.h` et `palette.h` de
 Megazillo. Une aide voulue par deux projets va dans `zilloscope_fx`.
 

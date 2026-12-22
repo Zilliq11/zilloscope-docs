@@ -34,6 +34,7 @@ L’afficheur ne compile que les effets de sa liste : un effet retiré libère d
 | `snow`, `crystals` | `speed` : de `0.25` à `4` (`1` par défaut) |
 | `aquarium` | `depth` : un plan de devant qui passe, des rayons de lumière doux, les poissons qui battent de la queue ; `inhabitants` : une épave, une baudroie, des anguilles de jardin, des éponges et des oursins ; `life` : un deuxième poisson-clown, un banc argenté, une tortue de mer (toutes à `false` par défaut, elles se combinent librement) ; `speed` : de `0.25` à `4` (`1` par défaut) |
 | `bricks` | `style` : `classic` (une raquette en bas, par défaut), `duel` (deux raquettes sur les côtés, le mur entre elles, les briques de chacune comptées) ou `pictures` (le mur est une image en petites briques) ; `speed` : de `0.25` à `4` (`1` par défaut : un nouveau mur toutes les 45 s) |
+| `life` | `style` : `colonies` (cinq couleurs qui grandissent, se rencontrent et se prennent du terrain, par défaut), `mandala` (un kaléidoscope) ou `machines` (les motifs célèbres, quatre scènes à tour de rôle) ; `speed` : de `0.25` à `2` (`1` par défaut : un nouveau plateau toutes les 22 s) |
 | `bubbles`, `trees`, `aliens`, `aurora` | `speed` : de `0.25` à `4` (`1` par défaut) |
 
 Les images de chaque effet sont dans [Au quotidien](../start/everyday-use#les-effets).

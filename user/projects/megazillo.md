@@ -168,7 +168,7 @@ Megazillo’s modes are the clock (`clock`, at start-up), the weather (`weather`
 
 ## Its effects
 
-Megazillo has 29 effects, made from 14 effect types. One type gives several effects with different options:
+Megazillo has 32 effects, made from 15 effect types. One type gives several effects with different options:
 `sunset`, for instance, gives a sunset behind a city, above the sea, or a sun that sets and rises in a loop.
 
 <div class="zs-effects">
@@ -237,6 +237,15 @@ The `marbles` effect needs the motion capability: here the display is tilted to 
 
 The three `bricks` effects are a brick breaker that plays by itself: a new wall every 45 seconds, always cleared in time.
 
+![The life effect](/media/megazillo/effects/life.webp) `life`
+
+![The life_mandala effect](/media/megazillo/effects/life-mandala.webp) `life_mandala`
+
+![The life_machines effect](/media/megazillo/effects/life-machines.webp) `life_machines`
+
+The three `life` effects are Conway's Game of Life, a new board every 22 seconds: colonies that take land from each
+other, a kaleidoscope, and the famous patterns (glider guns, spaceships, pulsars).
+
 | Type | Effects |
 |---|---|
 | `fire` | `fire`, `fire_fine`, `fire_coarse` |
@@ -253,5 +262,6 @@ The three `bricks` effects are a brick breaker that plays by itself: a new wall 
 | `plasma` | `plasma`, `plasma_lava`, `plasma_neon` |
 | `marbles` | `marbles` |
 | `bricks` | `bricks`, `bricks_duel`, `bricks_pictures` |
+| `life` | `life`, `life_mandala`, `life_machines` |
 
 Choosing, adding or setting an effect: [Effects](/user/customize/effects).

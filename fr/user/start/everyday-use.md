@@ -33,13 +33,14 @@ de l’afficheur : `mode` avec le nom du mode, ou `mode_next` et `mode_prev` pou
 
 ## Les effets
 
-Le mode `effects` joue un effet à la fois. Megazillo en a vingt-neuf : `fire`, `bubbles`, `aquarium`, `aquarium_full`, `snow`, `crystals`, `matrix`, `matrix_origin`, `trees`,
+Le mode `effects` joue un effet à la fois. Megazillo en a trente-deux : `fire`, `bubbles`, `aquarium`, `aquarium_full`, `snow`, `crystals`, `matrix`, `matrix_origin`, `trees`,
 `aliens`, `aurora`, `warp`, `sunset`, `plasma`, deux variantes du feu, `fire_fine` et `fire_coarse`, trois du warp,
 `hyperspace`, `warp_tunnel` et `warp_rainbow`, quatre du coucher de soleil, `sunset_cycle`, `sunset_city`,
 `sunset_sea` et `sunset_all`, deux styles du plasma, `plasma_lava` et `plasma_neon`, `marbles`, des billes de verre
 qui roulent quand on incline l’afficheur et sautent quand on tape sur le cadre (il lui faut le capteur de mouvement
-de la carte, la capability motion), et un casse-brique qui joue tout seul, `bricks`, avec deux raquettes dans
-`bricks_duel` et des murs en forme d’images dans `bricks_pictures`.
+de la carte, la capability motion), un casse-brique qui joue tout seul, `bricks`, avec deux raquettes dans
+`bricks_duel` et des murs en forme d’images dans `bricks_pictures`, et le jeu de la vie en
+trois styles, `life`, `life_mandala` et `life_machines`.
 
 ![L’effet aliens sur Megazillo](/media/megazillo/effects/aliens.webp)
 

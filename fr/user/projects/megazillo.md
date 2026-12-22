@@ -169,7 +169,7 @@ dessin (`paint`), les valeurs de Home Assistant (`tiles`), ce que jouent ses lec
 
 ## Ses effets
 
-Megazillo a 29 effets, tirés de 14 types d’effets. Un même type donne plusieurs effets avec des options
+Megazillo a 32 effets, tirés de 15 types d’effets. Un même type donne plusieurs effets avec des options
 différentes : `sunset` donne par exemple un coucher de soleil derrière une ville, au-dessus de la mer, ou un soleil
 qui se couche et se lève en boucle.
 
@@ -239,6 +239,15 @@ L’effet `marbles` demande la capability motion : ici l’afficheur est penché
 
 Les trois effets `bricks` sont un casse-brique qui joue tout seul : un nouveau mur toutes les 45 secondes, toujours fini à temps.
 
+![L’effet life](/media/megazillo/effects/life.webp) `life`
+
+![L’effet life_mandala](/media/megazillo/effects/life-mandala.webp) `life_mandala`
+
+![L’effet life_machines](/media/megazillo/effects/life-machines.webp) `life_machines`
+
+Les trois effets `life` sont le jeu de la vie de Conway, un nouveau plateau toutes les 22 secondes : des colonies qui se
+prennent du terrain, un kaléidoscope, et les motifs célèbres (canons à planeurs, vaisseaux, pulsars).
+
 | Type | Effets |
 |---|---|
 | `fire` | `fire`, `fire_fine`, `fire_coarse` |
@@ -255,5 +264,6 @@ Les trois effets `bricks` sont un casse-brique qui joue tout seul : un nouveau m
 | `plasma` | `plasma`, `plasma_lava`, `plasma_neon` |
 | `marbles` | `marbles` |
 | `bricks` | `bricks`, `bricks_duel`, `bricks_pictures` |
+| `life` | `life`, `life_mandala`, `life_machines` |
 
 Choisir, ajouter ou régler un effet : [Les effets](/fr/user/customize/effects).

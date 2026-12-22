@@ -14,8 +14,8 @@ which keeps all the measurements; the agent reads it before writing an effect (`
 | Megazillo | ESP32-S3 at 240 MHz | 12,288 | **under 12 ms** | the panels take 13.7 ms a frame (16.4 at worst), the core’s tick about 3 ms, the rest 1.5 ms: about 14 ms are left |
 
 The Zillominee’s measurements date from before the continuous loop (2026-12-06): it leaves more room for an effect,
-to measure again. On Megazillo, all 29 effects hold 30 frames a second without a late step; the heaviest (the full
-aquarium) draws in 7.7 ms in the loop.
+to measure again. On Megazillo, all 32 effects hold 30 frames a second without a late step; the heaviest (`life`, the
+Game of Life's colonies) draws in 8.9 ms in the loop.
 
 **A cost per pixel is paid 14 times on Megazillo**: 1 µs per pixel makes 12 ms per frame. An effect ported from a
 small display is redrawn for its size, not scaled up.

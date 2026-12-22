@@ -42,6 +42,10 @@ illustrations:
   effects/bricks: { effect: bricks, seconds: 12, still: 9 }
   effects/bricks-duel: { effect: bricks_duel, seconds: 12, still: 9 }
   effects/bricks-pictures: { effect: bricks_pictures, seconds: 12, still: 5 }
+  # life: from the seeds of a board, the still once it has grown
+  effects/life: { effect: life, seconds: 12, still: 8 }
+  effects/life-mandala: { effect: life_mandala, seconds: 12, still: 8 }
+  effects/life-machines: { effect: life_machines, seconds: 12, still: 6 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:
