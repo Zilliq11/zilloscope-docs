@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 76 effects, made from 33 effect types: one type gives several effects with different options. In
+Megazillo has 77 effects, made from 34 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -547,6 +547,20 @@ make takes the colour of the animal once it is made.
 
 ![The crossing effect](/media/megazillo/effects/crossing.webp)
 
+## The dungeon
+
+Four adventurers in a dungeon, seen through their eyes, who play by themselves (type `dungeon`), another level every 45
+seconds. They walk through a maze by the light of their lamp and of the torches, pick up gold and a potion, wait for a
+door to go up, open a chest, and fight two monsters blow by blow: the sword, the ball of fire, the arrow and the mace
+against the claws. Nobody dies, and every level ends with the stairs that go down to the next one.
+
+**`dungeon`**: four places in turn, each with its walls and its monsters: a crypt, sewers, a temple and a forge. The
+four faces are in the lower corners, with their life under them: one goes up when it strikes and turns red when it is
+hurt. The map, at the top right, fills in on the way, and a line of text says what has just happened. The image below
+goes twice as fast.
+
+![The dungeon effect](/media/megazillo/effects/dungeon.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -565,6 +579,7 @@ faster), `1` by default, unless stated otherwise.
 | `crossing` | `animals`: how many cross, `random` (another number each time, the default) or from `1` to `10`; `place`: `tour` (the four places in turn, the default) or the one to stay in: `country`, `city`, `jungle` or `winter`; `hud`: the dots of the crossings made (`true` by default; without them, the name of the place and the words at the end stay); `speed` (at `1`, a new crossing every 33 s) |
 | `crystals` | `speed` |
 | `demons` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `base` (the moon base), `citadel`, `foundry` or `inferno`; `hud`: the bar under the view (`true` by default; without it, the view takes the whole height, and only the weapon, the name of the place and the score at the end stay); `speed` (at `1`, a new map every 45 s) |
+| `dungeon` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `crypt`, `sewers`, `temple` or `forge`; `hud`: the four faces and their life, the map and the line of text (`true` by default; without them, the name of the place stays, and in a fight the name of the monster, its strength and the figures of the blows); `speed` (at `1`, a new level every 45 s) |
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |
 | `fireworks` | `new_year`: a countdown and wishes made of sparks at the start of each show; `close_up`: no town, shells almost twice as large (both `false` by default, they combine freely); `speed` (at `1`, a new show every 45 s) |
 | `gold_runner` | `style`: `modern` (a painted world for each level, the default) or `retro` (flat colours on black); `close_up`: twice as large, following the runner, in both styles (`false` by default); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `mine`, `temple`, `ice` or `castle`; `hud`: the gold counter and the small name of the level, or the line of score of `retro` (`true` by default); `false` keeps the large words that open and close a level in `modern`; `speed` (at `1`, a new level every 25 s or so) |

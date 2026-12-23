@@ -140,6 +140,7 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/artillery` | the artillery effect (two teams of moles who shoot at each other, the first two shots of a battle in the canyon) | `user/projects/megazillo-effects` | `E/artillery*` |
 | `megazillo/effects/artillery-close-up` | the artillery_close_up effect (`close_up`, the first shot of a battle in the meadow) | `user/projects/megazillo-effects` | `E/artillery*` |
 | `megazillo/effects/crossing` | the crossing effect (animals who cross roads, rails and rivers by themselves, the start of a round in the country) | `user/projects/megazillo-effects` | `E/crossing*` |
+| `megazillo/effects/dungeon` | the dungeon effect (`speed: 2`, four adventurers in a dungeon, seen through their eyes, from the start of a level in the temple to its first fight) | `user/projects/megazillo-effects` | `E/dungeon*`, `E/stones.h` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

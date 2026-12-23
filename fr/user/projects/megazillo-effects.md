@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 76 effets, tirés de 33 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 77 effets, tirés de 34 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -568,6 +568,21 @@ haut à droite, un point par traversée à faire prend la couleur de l’animal 
 
 ![L’effet crossing](/media/megazillo/effects/crossing.webp)
 
+## Le donjon
+
+Quatre aventuriers dans un donjon, vu par leurs yeux, qui jouent tout seuls (type `dungeon`), un nouveau niveau toutes
+les 45 secondes. Ils avancent dans un labyrinthe à la lumière de leur lampe et des torches, ramassent de l’or et une
+potion, attendent qu’une porte se lève, ouvrent un coffre et affrontent deux monstres coup par coup : l’épée, la boule
+de feu, la flèche et la masse contre les griffes. Personne ne meurt, et chaque niveau finit par l’escalier qui descend
+au suivant.
+
+**`dungeon`** : quatre lieux à tour de rôle, chacun avec ses murs et ses monstres : une crypte, des égouts, un temple et
+une forge. Les quatre visages sont dans les coins du bas, leur vie en dessous : l’un d’eux se lève quand il frappe et
+rougit quand il est blessé. La carte, en haut à droite, se remplit en chemin, et une ligne de texte dit ce qui vient de
+se passer. L’image ci-dessous va deux fois plus vite.
+
+![L’effet dungeon](/media/megazillo/effects/dungeon.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -586,6 +601,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `crossing` | `animals` : combien d’animaux traversent, `random` (un autre nombre à chaque fois, par défaut) ou de `1` à `10` ; `place` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester : `country` (la campagne), `city` (la ville), `jungle` (la jungle) ou `winter` (la neige) ; `hud` : les points des traversées faites (`true` par défaut ; sans eux, le nom de l’endroit et les mots de la fin restent) ; `speed` (à `1`, une nouvelle traversée toutes les 33 s) |
 | `crystals` | `speed` |
 | `demons` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `base` (la base lunaire), `citadel` (la citadelle), `foundry` (la fonderie) ou `inferno` (l’enfer) ; `hud` : la barre sous la vue (`true` par défaut ; sans elle, la vue prend toute la hauteur, et seuls restent l’arme, le nom du lieu et le score à la fin) ; `speed` (à `1`, une nouvelle carte toutes les 45 s) |
+| `dungeon` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `crypt` (la crypte), `sewers` (les égouts), `temple` (le temple) ou `forge` (la forge) ; `hud` : les quatre visages et leur vie, la carte et la ligne de texte (`true` par défaut ; sans eux, le nom du lieu reste, et pendant un combat le nom du monstre, sa force et les chiffres des coups) ; `speed` (à `1`, un nouveau niveau toutes les 45 s) |
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
 | `fireworks` | `new_year` : un compte à rebours et des vœux en étincelles au début de chaque feu ; `close_up` : sans la ville, des fusées presque deux fois plus grandes (les deux `false` par défaut, ils se combinent librement) ; `speed` (à `1`, un nouveau feu toutes les 45 s) |
 | `gold_runner` | `style` : `modern` (un monde peint pour chaque niveau, par défaut) ou `retro` (des aplats de couleur sur fond noir) ; `close_up` : deux fois plus grand, en suivant le coureur, dans les deux styles (`false` par défaut) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `mine` (la mine), `temple` (le temple), `ice` (le glacier) ou `castle` (le château) ; `hud` : le compteur d’or et le petit nom du niveau, ou la ligne de score de `retro` (`true` par défaut) ; `false` garde les grands mots qui ouvrent et ferment un niveau en `modern` ; `speed` (à `1`, un nouveau niveau toutes les 25 s environ) |
