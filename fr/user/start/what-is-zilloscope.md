@@ -34,7 +34,7 @@ section [Projets avec Zilloscope](/fr/user/projects/) présente chaque afficheur
 | Fonction | En bref |
 |---|---|
 | **Modes** | l’afficheur montre un mode à la fois : l’horloge, la météo, les effets ou le dessin |
-| **Effets** | des animations propres à chaque afficheur, 26 sur Megazillo et 21 sur la Zillominee : feu, neige, plasma, aurore boréale… |
+| **Effets** | des animations propres à chaque afficheur : feu, neige, plasma, aurore boréale… Voir ceux de [Megazillo](../projects/megazillo-effects) et de [la Zillominee](../projects/zillominee-effects) |
 | **Dessin** | dessiner sur l’afficheur depuis sa page web, garder ses dessins et les remontrer |
 | **Notifications** | un texte qui interrompt le mode, puis le mode revient ; elles attendent leur tour |
 | **Luminosité** | réglable de 0 à 100 %, et un interrupteur pour éteindre l’écran |

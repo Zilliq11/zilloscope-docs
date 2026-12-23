@@ -33,7 +33,7 @@ The pictures in this guide come from Megazillo. The Zillominee does the same thi
 | Feature | In short |
 |---|---|
 | **Modes** | the display shows one mode at a time: the clock, the weather, the effects or the drawing |
-| **Effects** | animations of each display’s own, 26 on Megazillo and 21 on the Zillominee: fire, snow, plasma, northern lights… |
+| **Effects** | animations of each display’s own: fire, snow, plasma, northern lights… See those of [Megazillo](../projects/megazillo-effects) and of [the Zillominee](../projects/zillominee-effects) |
 | **Drawing** | drawing on the display from its web page, keeping the drawings and showing them again |
 | **Notifications** | a text that interrupts the mode, then the mode comes back; they wait their turn |
 | **Brightness** | from 0 to 100 %, and a switch to turn the screen off |

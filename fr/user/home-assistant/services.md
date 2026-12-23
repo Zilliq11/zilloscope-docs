@@ -54,11 +54,12 @@ data:
 | `next_effect`, `previous_effect` | dans le mode `effects` seulement ; après le dernier effet, revient au premier |
 | `stop_effect` | arrête l’effet : l’écran du mode `effects` reste noir jusqu’au prochain effet |
 
-Les noms des effets de Megazillo sont dans [Au quotidien](../start/everyday-use#les-effets).
+Les noms des effets de chaque afficheur : [Megazillo](../projects/megazillo-effects),
+[la Zillominee](../projects/zillominee-effects).
 
 ## Les éléments
 
-Le mode `tiles` montre ses éléments à tour de rôle ([Les modes](../customize/modes#tiles)), le mode `media` ses
+Le mode `tiles` montre ses éléments à tour de rôle ([Les modes](../customize/modes#les-tuiles)), le mode `media` ses
 lecteurs ([Les modes](../customize/modes#les-medias)), par leur `name`. Home Assistant peut en
 choisir un, et arrêter la rotation :
 

@@ -61,8 +61,8 @@ quelques-uns pour un gros gain se propose, mesurée, et ne se fait qu’avec vot
 
 ### Tests, miroir, images
 
-Le simulateur reconstruit, le miroir rejoué sans différence, le banc de test de la page pour les options. Pour
-Megazillo, l’agent tire ensuite l’illustration de l’effet et met à jour la documentation.
+Le simulateur reconstruit, le miroir rejoué sans différence, le banc de test de la page pour les options. L’agent
+tire ensuite l’illustration de l’effet et le décrit sur la page des effets du projet, dans les deux langues.
 
 ## Ce qu’il faut vérifier
 

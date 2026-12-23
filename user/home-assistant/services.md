@@ -53,7 +53,8 @@ data:
 | `next_effect`, `previous_effect` | in the `effects` mode only; after the last effect, comes back to the first |
 | `stop_effect` | stops the effect: the `effects` mode's screen stays black until the next effect |
 
-Megazillo's effect names are in [Everyday use](../start/everyday-use#effects).
+The effect names of each display: [Megazillo](../projects/megazillo-effects),
+[the Zillominee](../projects/zillominee-effects).
 
 ## Items
 

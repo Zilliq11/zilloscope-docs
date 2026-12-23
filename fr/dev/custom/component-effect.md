@@ -418,6 +418,17 @@ recopie dans Home Assistant : son empreinte suit le code et le YAML.
 
 ## Et la documentation
 
-Un effet de Megazillo prend place dans `illustrations/megazillo.yaml` de ce site, et ses images se dessinent depuis
-`zilloscope-sdk` (`npm run illustrate -- megazillo` dans `web/`). La liste des types du projet, dans
-[Les effets](/fr/user/customize/effects), gagne une ligne, avec ses options.
+Un effet de plus se documente sur les pages de son projet, dans les deux langues, et nulle part ailleurs : les autres
+pages y renvoient.
+
+| Où, dans ce site | Quoi |
+|---|---|
+| `illustrations/<projet>.yaml` | une ligne par effet : `effects/<nom>: { effect: <nom> }` |
+| `public/media/<projet>/effects/` | ses images, dessinées depuis `zilloscope-sdk` : `npm run illustrate -- <projet>`, dans `web/` |
+| `user/projects/<projet>-effects.md` | son bloc, dans la section de son type : le nom, les options du YAML, ce qu’on voit, l’image ; le nombre d’effets et de types, en tête de page |
+| la même page, « Les options des types » | pour un nouveau type ou une nouvelle option, sa ligne |
+| `illustrations/MAP.md` | une ligne par image |
+
+Un effet se montre dans la grille de la page du projet seulement s’il y prend la place d’un autre. Modèles :
+[Les effets de Megazillo](/fr/user/projects/megazillo-effects),
+[Les effets de la Zillominee](/fr/user/projects/zillominee-effects).

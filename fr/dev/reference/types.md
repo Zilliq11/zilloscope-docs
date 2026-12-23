@@ -1,79 +1,29 @@
 # Les types
 
-Les types d’effets, d’écrans et de vues, par projet, et leurs options. Le socle n’apporte aucun type dessiné : chaque
-projet apporte les siens, pour sa taille. Cette liste vient du catalogue du banc de test (`config.json`, généré depuis
-les déclarations des types). Les images de chaque effet : [Les effets](/fr/user/customize/effects).
+Un **type** est un dessin que le code d’un projet fournit et que son YAML nomme. Le socle n’en apporte aucun : chaque
+projet a les siens, pour sa taille.
 
-Toutes les options sont facultatives. `speed` règle l’allure (1 : celle d’origine).
-
-## Megazillo (192 × 64)
-
-### Effets
-
-| Type | Options |
-|---|---|
-| `aliens` | `speed` (0,25 à 4) |
-| `aquarium` | `depth`, `inhabitants`, `life` (booléens) ; `speed` |
-| `aurora` | `speed` |
-| `bricks` | `style` (`classic`, `duel`, `pictures`) ; `speed` |
-| `life` | `style` (`colonies`, `mandala`, `machines`) ; `speed` |
-| `plumber` | `hud` ; `speed` |
-| `bubbles` | `speed` |
-| `crystals` | `speed` |
-| `fire` | `block` (`1`, `2` ou `4` : la taille des cellules) ; `speed` (0,25 à 2) |
-| `marbles` | `count` (4 à 80) ; **exige `motion`** |
-| `matrix` | `style` (`megazillo`, `origin`) ; `speed` |
-| `plasma` | `style` (`megazillo`, `lava`, `neon`) ; `speed` |
-| `snow` | `speed` |
-| `sunset` | `cycle` (booléen), `background` (`mountains`, `city`), `foreground` (`grid`, `sea`) ; `speed` |
-| `sweep` | `speed` |
-| `trees` | `speed` |
-| `warp` | `hud`, `tunnel`, `colors` (booléens) ; `speed` |
-
-### Écrans et vues
-
-| Type | Emplacement | Options |
+| Genre | Où le YAML le nomme | Enregistré par |
 |---|---|---|
-| `megazillo_splash` | `splash` | |
-| `megazillo_waiting` | `waiting` | |
-| `megazillo_ota` | `ota` | |
-| `megazillo_stream_waiting` | `stream_waiting` | |
-| `megazillo_stream_remote` | `stream_remote` | |
-| `megazillo_offline` | `offline` | |
-| `megazillo_notification` | `notification` | |
-| `megazillo_clock` | vue du mode `clock` | |
-| `megazillo_weather` | vue du mode `weather` | |
-| `megazillo_tiles` | vue du mode `tiles` | icônes de 48 × 48, 2 lignes, les styles `value` et `gauge`, les animations `none`, `roll`, `count`, `flash`, `bounce` et `celebrate` (des confettis au-delà d’un `milestone`), `change_ms` 1800 |
+| effet | la liste `zilloscope_effects:` | `registry.register_effect` |
+| écran | un emplacement de `screens:`, sous `zilloscope:` | `registry.register_screen` |
+| notification | l’emplacement `notification` de `screens:` | `registry.register_notification` |
+| vue | `view:`, dans un mode | `registry.register_view` |
 
-## Zillominee (35 × 25)
+Écrire un type : [Un effet](/fr/dev/custom/component-effect), [Un écran](/fr/dev/custom/component-screen).
 
-### Effets
+## Par projet
 
-| Type | Options |
-|---|---|
-| `aliens` | `speed` (0,25 à 4) |
-| `aquarium` | `speed` |
-| `aurora` | `speed` |
-| `bricks` | `style` (`classic`, `duel`, `pictures`) ; `speed` |
-| `fire` | `speed` (1 à 100) |
-| `life` | `style` (`colonies`, `mandala`, `machines`) ; `speed` |
-| `matrix` | `style` (`rain`, `glyphs`, `origin`) ; `speed` |
-| `plasma` | `style` (`megazillo`, `rainbow`, `lava`, `neon`) ; `speed` |
-| `sapin` | `speed` |
-| `snow` | `speed` |
-| `sunset` | `cycle`, `background` (`mountains`, `city`), `foreground` (`grid`, `sea`) ; `speed` |
-| `warp` | `hud`, `tunnel`, `colors` ; `speed` |
+Les types de chaque projet et leurs options sont sur ses pages :
 
-### Écrans et vues
-
-| Type | Emplacement | Options |
+| Projet | Taille | Ses types |
 |---|---|---|
-| `zillominee_splash`, `_waiting`, `_ota`, `_stream_waiting`, `_stream_remote` | le leur | |
-| `zillominee_offline` | `offline` | `style` (`mast`, `unplugged`, `no_signal`), `scroller` (booléen) |
-| `zillominee_notification` | `notification` | `style` (`banner`, `icon`, `big`), `scroller` |
-| `zillominee_clock` | vue du mode `clock` | `style` (`digital`, `analog`) ; `hour_color`, `min_color`, `date_color`, `second_color` (couleurs, `"#RRGGBB"`) ; `scroller` |
-| `zillominee_tiles` | vue du mode `tiles` | icônes de 8 × 8, 2 lignes (montrées à tour de rôle), les styles `value` et `gauge`, les animations `none`, `roll`, `count` et `flash`, `change_ms` 900 |
-| `zillominee_meteo` | vue du mode `weather` | `speed` ; `temp_colors` (les couleurs de la température par paliers : une liste de `{below: °C, color}` croissante, la dernière sans `below`) |
+| Megazillo | 192 × 64 | [effets](/fr/user/projects/megazillo-effects#les-options-des-types), [écrans et vues](/fr/user/projects/megazillo#les-types-d-ecrans-et-de-vues) |
+| Zillominee | 35 × 25 | [effets](/fr/user/projects/zillominee-effects#les-options-des-types), [écrans et vues](/fr/user/projects/zillominee#les-types-d-ecrans-et-de-vues) |
+| testbed | 192 × 64 | [plus bas](#testbed-192-×-64) |
+
+La liste tirée du code est celle du banc de test, dans la page du simulateur (`config.json`, généré depuis les
+déclarations des types).
 
 ## testbed (192 × 64)
 
@@ -94,6 +44,5 @@ d’extensions.
 
 ## Les modes
 
-Les plateformes de mode sont celles du socle : `zilloscope_mode_clock`, `zilloscope_mode_weather` (options
-`entity_id`, `low_entity_id`, `high_entity_id`), `zilloscope_mode_effects`, `zilloscope_mode_paint`
-([Les options YAML](/fr/dev/reference/yaml#zilloscope-mode)).
+Les modes, eux, viennent du socle : leurs plateformes et leurs options sont dans
+[Les options YAML](/fr/dev/reference/yaml#zilloscope-mode).

@@ -24,7 +24,8 @@ Elsewhere, give its path with the `ZS_DOCS` key of `.env` (relative to the SDK�
 | the card, the add-on | Home Assistant integration, Streaming images |
 | a tool and its commands | The tools |
 | a display project | its page in Projects |
-| Megazillo’s pixels | its illustrations |
+| a project’s effects, or their options | its effects page, in Projects |
+| the pixels of Megazillo or of the Zillominee | its illustrations |
 
 A page not written yet is updated through its description, in `.vitepress/toc.ts`.
 
@@ -36,7 +37,8 @@ a page changed without the other is reported, until it is translated or the chan
 
 ## The illustrations
 
-Megazillo’s images are drawn from the simulator, in the project’s LED look. After a change of its pixels:
+The images of Megazillo and of the Zillominee are drawn from the simulator, in the look of their LEDs. After a change of
+pixels, with the project’s name:
 
 ```sh
 cd web

@@ -1,79 +1,29 @@
 # Types
 
-The effect, screen and view types, by project, and their options. The core brings no drawn type: each project brings
-its own, for its size. This list comes from the test bench’s catalogue (`config.json`, generated from the types’
-declarations). The pictures of each effect: [Effects](/user/customize/effects).
+A **type** is a drawing that a project’s code provides and that its YAML names. The core brings none: each project has
+its own, for its size.
 
-All options are optional. `speed` sets the pace (1: the original one).
-
-## Megazillo (192 × 64)
-
-### Effects
-
-| Type | Options |
-|---|---|
-| `aliens` | `speed` (0.25 to 4) |
-| `aquarium` | `depth`, `inhabitants`, `life` (booleans); `speed` |
-| `aurora` | `speed` |
-| `bricks` | `style` (`classic`, `duel`, `pictures`); `speed` |
-| `life` | `style` (`colonies`, `mandala`, `machines`); `speed` |
-| `plumber` | `hud`; `speed` |
-| `bubbles` | `speed` |
-| `crystals` | `speed` |
-| `fire` | `block` (`1`, `2` or `4`: the cells’ size); `speed` (0.25 to 2) |
-| `marbles` | `count` (4 to 80); **requires `motion`** |
-| `matrix` | `style` (`megazillo`, `origin`); `speed` |
-| `plasma` | `style` (`megazillo`, `lava`, `neon`); `speed` |
-| `snow` | `speed` |
-| `sunset` | `cycle` (boolean), `background` (`mountains`, `city`), `foreground` (`grid`, `sea`); `speed` |
-| `sweep` | `speed` |
-| `trees` | `speed` |
-| `warp` | `hud`, `tunnel`, `colors` (booleans); `speed` |
-
-### Screens and views
-
-| Type | Slot | Options |
+| Kind | Where the YAML names it | Registered by |
 |---|---|---|
-| `megazillo_splash` | `splash` | |
-| `megazillo_waiting` | `waiting` | |
-| `megazillo_ota` | `ota` | |
-| `megazillo_stream_waiting` | `stream_waiting` | |
-| `megazillo_stream_remote` | `stream_remote` | |
-| `megazillo_offline` | `offline` | |
-| `megazillo_notification` | `notification` | |
-| `megazillo_clock` | view of the `clock` mode | |
-| `megazillo_weather` | view of the `weather` mode | |
-| `megazillo_tiles` | view of the `tiles` mode | icons of 48 × 48, 2 rows, the styles `value` and `gauge`, the animations `none`, `roll`, `count`, `flash`, `bounce` and `celebrate` (confetti past a `milestone`), `change_ms` 1800 |
+| effect | the `zilloscope_effects:` list | `registry.register_effect` |
+| screen | a slot of `screens:`, under `zilloscope:` | `registry.register_screen` |
+| notification | the `notification` slot of `screens:` | `registry.register_notification` |
+| view | `view:`, in a mode | `registry.register_view` |
 
-## Zillominee (35 × 25)
+Writing a type: [An effect](/dev/custom/component-effect), [A screen](/dev/custom/component-screen).
 
-### Effects
+## By project
 
-| Type | Options |
-|---|---|
-| `aliens` | `speed` (0.25 to 4) |
-| `aquarium` | `speed` |
-| `aurora` | `speed` |
-| `bricks` | `style` (`classic`, `duel`, `pictures`); `speed` |
-| `fire` | `speed` (1 to 100) |
-| `life` | `style` (`colonies`, `mandala`, `machines`); `speed` |
-| `matrix` | `style` (`rain`, `glyphs`, `origin`); `speed` |
-| `plasma` | `style` (`megazillo`, `rainbow`, `lava`, `neon`); `speed` |
-| `sapin` | `speed` |
-| `snow` | `speed` |
-| `sunset` | `cycle`, `background` (`mountains`, `city`), `foreground` (`grid`, `sea`); `speed` |
-| `warp` | `hud`, `tunnel`, `colors`; `speed` |
+Each project’s types and their options are on its pages:
 
-### Screens and views
-
-| Type | Slot | Options |
+| Project | Size | Its types |
 |---|---|---|
-| `zillominee_splash`, `_waiting`, `_ota`, `_stream_waiting`, `_stream_remote` | their own | |
-| `zillominee_offline` | `offline` | `style` (`mast`, `unplugged`, `no_signal`), `scroller` (boolean) |
-| `zillominee_notification` | `notification` | `style` (`banner`, `icon`, `big`), `scroller` |
-| `zillominee_clock` | view of the `clock` mode | `style` (`digital`, `analog`); `hour_color`, `min_color`, `date_color`, `second_color` (colours, `"#RRGGBB"`); `scroller` |
-| `zillominee_tiles` | view of the `tiles` mode | icons of 8 × 8, 2 rows (shown in turn), the styles `value` and `gauge`, the animations `none`, `roll`, `count` and `flash`, `change_ms` 900 |
-| `zillominee_meteo` | view of the `weather` mode | `speed`; `temp_colors` (the temperature’s colours by steps: an ascending list of `{below: °C, color}`, the last one without `below`) |
+| Megazillo | 192 × 64 | [effects](/user/projects/megazillo-effects#type-options), [screens and views](/user/projects/megazillo#screen-and-view-types) |
+| Zillominee | 35 × 25 | [effects](/user/projects/zillominee-effects#type-options), [screens and views](/user/projects/zillominee#screen-and-view-types) |
+| testbed | 192 × 64 | [below](#testbed-192-×-64) |
+
+The list taken from the code is the test bench’s, in the simulator’s page (`config.json`, generated from the types’
+declarations).
 
 ## testbed (192 × 64)
 
@@ -93,6 +43,5 @@ The core’s test project (`tests/esphome/devices/testbed.yaml`): simple types f
 
 ## The modes
 
-The mode platforms are the core’s: `zilloscope_mode_clock`, `zilloscope_mode_weather` (options `entity_id`,
-`low_entity_id`, `high_entity_id`), `zilloscope_mode_effects`, `zilloscope_mode_paint`
-([YAML options](/dev/reference/yaml#zilloscope-mode)).
+The modes come from the core: their platforms and their options are in
+[YAML options](/dev/reference/yaml#zilloscope-mode).

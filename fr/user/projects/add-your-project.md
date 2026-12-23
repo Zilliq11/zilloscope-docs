@@ -23,17 +23,17 @@ Tout le reste est le bienvenu : son histoire, son boîtier, son alimentation, se
 Par une **pull request** sur le dépôt de cette documentation,
 [docteurzoidberg/zilloscope-docs](https://github.com/docteurzoidberg/zilloscope-docs) :
 
-1. la page du projet, dans les deux langues : `user/projects/<nom>.md` et `fr/user/projects/<nom>.md`, sur le modèle
-   ci-dessous ;
+1. la page du projet et celle de ses effets, dans les deux langues : `<nom>.md` et `<nom>-effects.md`, dans
+   `user/projects/` et dans `fr/user/projects/`, sur le modèle ci-dessous ;
 2. sa carte dans la liste, dans l’en-tête de `user/projects/index.md` et de `fr/user/projects/index.md` ;
 3. ses images dans `public/media/<nom>/`, chacune notée dans `illustrations/MAP.md` avec les pages qui la montrent.
 
 Le `README.md` du dépôt dit comment lancer le site en local (`npm run dev`) et le vérifier : `npm test` contrôle que
 les deux langues avancent ensemble et que chaque image est notée.
 
-## Sa page
+## Ses pages
 
-Chaque projet a la même page, pour qu’on passe facilement de l’un à l’autre :
+Chaque projet a les mêmes pages, pour qu’on passe facilement de l’un à l’autre. La première le présente :
 
 | Section | Ce qu’elle dit |
 |---|---|
@@ -41,10 +41,18 @@ Chaque projet a la même page, pour qu’on passe facilement de l’un à l’au
 | **Son histoire** | d’où vient l’afficheur |
 | **Le matériel** | les LED, la carte, l’alimentation, le boîtier |
 | **Sa configuration ESPHome** | des extraits de son YAML : ce qui le distingue |
-| **Ses écrans** | ses écrans et la vue de chaque mode |
-| **Ses effets** | ses effets, avec une image de chacun |
+| **Ses écrans** | ses écrans et la vue de chaque mode, puis leurs types et leurs options |
+| **Ses effets** | quelques images, et un lien vers la seconde page |
 
-Voir [Megazillo](./megazillo) et [la Zillominee](./zillominee).
+La seconde page, « Les effets de… », les montre tous :
+
+| Section | Ce qu’elle dit |
+|---|---|
+| **une par type d’effet** | chacun de ses effets : son nom, ses options dans le YAML, ce qu’on voit, son image |
+| **Les options des types** | un tableau : les options de chaque type, leurs valeurs, celle par défaut |
+
+Voir [Megazillo](./megazillo) et [ses effets](./megazillo-effects), [la Zillominee](./zillominee) et
+[ses effets](./zillominee-effects).
 
 ## Dans la liste
 

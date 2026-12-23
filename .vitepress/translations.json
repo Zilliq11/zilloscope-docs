@@ -1,7 +1,7 @@
 {
   "dev/agent/docs.md": {
-    "en": "f95b6a59273b5451",
-    "fr": "032f484cfcb123ec"
+    "en": "866f950b1827e0f4",
+    "fr": "fed0d2864996a9a5"
   },
   "dev/agent/extensions.md": {
     "en": "894af4bdf5aab273",
@@ -16,8 +16,8 @@
     "fr": "e351265d42e928bf"
   },
   "dev/agent/new-effect.md": {
-    "en": "feb65001cddf7d48",
-    "fr": "538fddcdf5c400b1"
+    "en": "6659f37ea8f4d92b",
+    "fr": "9d339613777c3033"
   },
   "dev/agent/review.md": {
     "en": "51c9134eaba55667",
@@ -128,8 +128,8 @@
     "fr": "ed47b0bc85e16a50"
   },
   "dev/custom/component-effect.md": {
-    "en": "ecdc874de0c84a65",
-    "fr": "3411403bfa4ce8be"
+    "en": "4b9b4ca6f482999d",
+    "fr": "3f0dffe14498f807"
   },
   "dev/custom/component-extension.md": {
     "en": "0a3b632ae21dfd4c",
@@ -172,8 +172,8 @@
     "fr": "dd9bce2bf46a5753"
   },
   "dev/reference/types.md": {
-    "en": "07ff4c00bbeb3f92",
-    "fr": "63f56d283a0b44e5"
+    "en": "ecf1e9861aaab54e",
+    "fr": "9e94289972aea376"
   },
   "dev/reference/yaml.md": {
     "en": "399dfd62f4d78cf9",
@@ -316,8 +316,8 @@
     "fr": "72f23cac271019fe"
   },
   "user/customize/effects.md": {
-    "en": "9332580bba2636d9",
-    "fr": "de1e1a6b19675905"
+    "en": "4320e273dd9670f7",
+    "fr": "0847d8deae80da50"
   },
   "user/customize/modes.md": {
     "en": "bb9e08d9c36874aa",
@@ -352,8 +352,8 @@
     "fr": "0eeff954742059bc"
   },
   "user/home-assistant/dashboard.md": {
-    "en": "89c93bbbd323628f",
-    "fr": "7c16e0fb4634cd0d"
+    "en": "901988b00dd5e676",
+    "fr": "7a7fac1c47f72e42"
   },
   "user/home-assistant/device.md": {
     "en": "0050ef5ef0a9a7fa",
@@ -376,36 +376,44 @@
     "fr": "97de8c1902965d89"
   },
   "user/home-assistant/services.md": {
-    "en": "53d8c1a0a0823455",
-    "fr": "d722e47df515003d"
+    "en": "8469d6b4b03ec5b2",
+    "fr": "45e85486932ed157"
   },
   "user/projects/add-your-project.md": {
-    "en": "9d56b3a74b169eb7",
-    "fr": "3d2e9d2d19c93c82"
+    "en": "c2f03c40206e5192",
+    "fr": "6f909933a83d6b93"
   },
   "user/projects/index.md": {
     "en": "7330affd45bbf538",
     "fr": "55a144df51df65ca"
   },
+  "user/projects/megazillo-effects.md": {
+    "en": "8c6222cfbfd04f4d",
+    "fr": "d8402a068e5d7eba"
+  },
   "user/projects/megazillo.md": {
-    "en": "8469d2999922d592",
-    "fr": "e9c1af666e5e1089"
+    "en": "ad40eee10761a489",
+    "fr": "188e5267e7224f4b"
+  },
+  "user/projects/zillominee-effects.md": {
+    "en": "5a09ea0e29056864",
+    "fr": "77ecddb6df65b637"
   },
   "user/projects/zillominee.md": {
-    "en": "5a4d791dd3d9a486",
-    "fr": "4a9d5e2b7443210f"
+    "en": "84e193b472568c57",
+    "fr": "e9154e51e3857c5a"
   },
   "user/start/everyday-use.md": {
-    "en": "23745cd1add48c36",
-    "fr": "d1619f2fc27acbce"
+    "en": "7952f54663d548e4",
+    "fr": "ab6ecbb3e7d7e612"
   },
   "user/start/requirements.md": {
     "en": "8ca255340d461fb4",
     "fr": "ff0a204a990e228f"
   },
   "user/start/what-is-zilloscope.md": {
-    "en": "d48f8ee5956a5fd2",
-    "fr": "259895cf12543c3f"
+    "en": "65372391d4c5901a",
+    "fr": "fadb3143a2428421"
   },
   "user/streaming/e131.md": {
     "en": "5f086d78db07fb47",

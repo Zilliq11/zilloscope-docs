@@ -1,0 +1,241 @@
+# Les effets de Megazillo
+
+Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
+règle.
+
+Megazillo a 33 effets, tirés de 16 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Entre parenthèses, les options de chacun dans le YAML.
+
+## Le feu
+
+Des flammes poussées par le vent, avec des étincelles (type `fire`). Les trois effets diffèrent par la taille des
+carrés qui dessinent le feu.
+
+**`fire`** : des carrés de 2 × 2 pixels.
+
+![L’effet fire](/media/megazillo/effects/fire.webp)
+
+**`fire_fine`** (`block: 1`) : un carré par pixel, pour des flammes plus fines.
+
+![L’effet fire_fine](/media/megazillo/effects/fire-fine.webp)
+
+**`fire_coarse`** (`block: 4`) : de gros carrés de 4 × 4 pixels.
+
+![L’effet fire_coarse](/media/megazillo/effects/fire-coarse.webp)
+
+## Les bulles
+
+**`bubbles`** : des bulles de cinq tailles montent d’un fond de sable, entre des algues, et éclatent à la surface,
+d’où descendent des rayons de lumière.
+
+![L’effet bubbles](/media/megazillo/effects/bubbles.webp)
+
+## L’aquarium
+
+Une promenade sous l’eau (type `aquarium`). La caméra glisse le long d’un monde qui boucle en 85 secondes : un récif
+éclairé, avec ses coraux, ses poissons jaunes, son anémone et son poisson-clown ; une pente d’algues ; puis les
+abysses, avec leurs méduses, un crabe et un coffre d’où sortent des bulles.
+
+**`aquarium`** : la promenade seule.
+
+![L’effet aquarium](/media/megazillo/effects/aquarium.webp)
+
+**`aquarium_full`** (`depth: true`, `inhabitants: true`, `life: true`) : un premier plan sombre passe devant, avec des
+rayons de lumière ; une épave, une baudroie, des anguilles de jardin et un banc de poissons argentés s’ajoutent, et
+une tortue de mer passe toutes les 45 secondes.
+
+![L’effet aquarium_full](/media/megazillo/effects/aquarium-full.webp)
+
+## Le village sous la neige
+
+**`snow`** : un village d’hiver au clair de lune, sous des flocons poussés par un vent lent. Le traîneau du père Noël
+traverse le ciel toutes les 26 secondes environ.
+
+![L’effet snow](/media/megazillo/effects/snow.webp)
+
+## Les cristaux de neige
+
+**`crystals`** : vingt-deux cristaux à six branches tournent et se balancent en tombant, devant une neige fine, sur un
+ciel bleu nuit. Un éclat s’allume parfois en leur cœur.
+
+![L’effet crystals](/media/megazillo/effects/crystals.webp)
+
+## La pluie de caractères
+
+Des colonnes vertes qui tombent, chacune à sa vitesse (type `matrix`).
+
+**`matrix`** : des caractères à tête blanche, dont la traînée verte s’éteint peu à peu.
+
+![L’effet matrix](/media/megazillo/effects/matrix.webp)
+
+**`matrix_origin`** (`style: origin`) : l’effet d’origine de la Zillominee, agrandi : des traits qui tombent sur un
+fond vert sombre, les plus longs plus vite que les autres.
+
+![L’effet matrix_origin](/media/megazillo/effects/matrix-origin.webp)
+
+## Les sapins de Noël
+
+**`trees`** : cinq sapins dans la neige, la nuit, avec leurs cadeaux et une étoile qui brille sur le plus grand. Leurs
+ampoules changent d’animation toutes les 8 secondes : elles scintillent, se poursuivent, ou passent d’une couleur à
+l’autre par vagues.
+
+![L’effet trees](/media/megazillo/effects/trees.webp)
+
+## Les extraterrestres
+
+**`aliens`** : sur une planète violette, sous une géante à anneaux, des créatures bondissent, marchent ou flottent.
+Toutes les 26 secondes environ, une soucoupe passe et balaie le sol de son rayon.
+
+![L’effet aliens](/media/megazillo/effects/aliens.webp)
+
+## L’aurore boréale
+
+**`aurora`** : un rideau vert dont les rayons finissent en violet, et un autre plus pâle au-dessus, sur des montagnes
+enneigées et des pins. Le tout se reflète dans un lac qui ondule.
+
+![L’effet aurora](/media/megazillo/effects/aurora.webp)
+
+## L’hyperespace
+
+Un vol à travers les étoiles (type `warp`). Toutes les 14 secondes, un saut dans l’hyperespace les étire en traînées
+et teinte la vue de bleu.
+
+**`warp`** : avec un tableau de bord : un viseur, la vitesse et le cap.
+
+![L’effet warp](/media/megazillo/effects/warp.webp)
+
+**`hyperspace`** (`hud: false`) : les étoiles seules, un peu plus nombreuses.
+
+![L’effet hyperspace](/media/megazillo/effects/hyperspace.webp)
+
+**`warp_tunnel`** (`hud: false`, `tunnel: true`) : pendant le saut, des anneaux défilent autour des étoiles.
+
+![L’effet warp_tunnel](/media/megazillo/effects/warp-tunnel.webp)
+
+**`warp_rainbow`** (`hud: false`, `colors: true`) : pendant le saut, chaque traînée prend la couleur de sa direction.
+
+![L’effet warp_rainbow](/media/megazillo/effects/warp-rainbow.webp)
+
+## Le coucher de soleil
+
+Un soleil rayé, dans le style des années 80, sous un ciel qui va du violet à l’orange (type `sunset`).
+
+**`sunset`** : le soleil derrière deux chaînes de montagnes, et une grille magenta qui avance vers vous.
+
+![L’effet sunset](/media/megazillo/effects/sunset.webp)
+
+**`sunset_cycle`** (`cycle: true`) : le soleil descend derrière l’horizon et se relève, en 90 secondes ; entre les
+deux, il fait nuit.
+
+![L’effet sunset_cycle](/media/megazillo/effects/sunset-cycle.webp)
+
+**`sunset_city`** (`background: city`) : une ville à la place des montagnes, avec des fenêtres qui s’allument et
+s’éteignent.
+
+![L’effet sunset_city](/media/megazillo/effects/sunset-city.webp)
+
+**`sunset_sea`** (`foreground: sea`) : la mer à la place de la grille, avec le reflet du soleil.
+
+![L’effet sunset_sea](/media/megazillo/effects/sunset-sea.webp)
+
+**`sunset_all`** (`cycle: true`, `background: city`, `foreground: sea`) : les trois à la fois : la ville, la mer, et
+le soleil qui se couche et se relève.
+
+![L’effet sunset_all](/media/megazillo/effects/sunset-all.webp)
+
+## Le plasma
+
+Des formes de couleur qui se déforment lentement (type `plasma`).
+
+**`plasma`** : le plasma classique, des vagues aux couleurs de l’arc-en-ciel.
+
+![L’effet plasma](/media/megazillo/effects/plasma.webp)
+
+**`plasma_lava`** (`style: lava`) : une lampe à lave : treize gouttes de cire montent, descendent et se rejoignent.
+
+![L’effet plasma_lava](/media/megazillo/effects/plasma-lava.webp)
+
+**`plasma_neon`** (`style: neon`) : seulement les contours, en lignes de néon du magenta au bleu.
+
+![L’effet plasma_neon](/media/megazillo/effects/plasma-neon.webp)
+
+## Les billes
+
+**`marbles`** : des billes de verre roulent sur un feutre vert quand on penche l’afficheur, se cognent et rebondissent
+sur les bords. Une tape sur le cadre les fait sauter. Il faut la capability [motion](/fr/user/capabilities/motion).
+Sur l’image, l’afficheur est penché à droite, puis à gauche, couché à plat et tourné en rond, redressé, puis tapoté.
+
+![L’effet marbles](/media/megazillo/effects/marbles.webp){width=768 height=256}
+
+## Le casse-brique
+
+Un casse-brique qui joue tout seul (type `bricks`). Un nouveau mur tombe en place toutes les 45 secondes ; il est
+toujours fini à temps, avec l’aide de balles en plus, d’une raquette plus large, d’une balle de feu ou de lasers.
+
+**`bricks`** : une raquette en bas, et quatre murs à tour de rôle.
+
+![L’effet bricks](/media/megazillo/effects/bricks.webp)
+
+**`bricks_duel`** (`style: duel`) : deux raquettes sur les côtés, le mur entre elles ; le score de chacune s’affiche
+derrière le jeu.
+
+![L’effet bricks_duel](/media/megazillo/effects/bricks-duel.webp)
+
+**`bricks_pictures`** (`style: pictures`) : le mur est une image en petites briques, des cœurs ou des chats par
+exemple.
+
+![L’effet bricks_pictures](/media/megazillo/effects/bricks-pictures.webp)
+
+## Le jeu de la vie
+
+Le jeu de la vie de Conway : des cellules naissent et meurent selon le nombre de leurs voisines (type `life`). Toutes
+les 22 secondes, un anneau de lumière efface le plateau et un autre commence.
+
+**`life`** : des colonies de cinq couleurs grandissent, se rencontrent et se prennent du terrain.
+
+![L’effet life](/media/megazillo/effects/life.webp)
+
+**`life_mandala`** (`style: mandala`) : un kaléidoscope, dont les couleurs partent du centre.
+
+![L’effet life_mandala](/media/megazillo/effects/life-mandala.webp)
+
+**`life_machines`** (`style: machines`) : les motifs célèbres, en quatre scènes à tour de rôle : deux canons à
+planeurs, le mot ZILLO qui se dissout, une flotte de vaisseaux, des pulsars percutés par des planeurs.
+
+![L’effet life_machines](/media/megazillo/effects/life-machines.webp)
+
+## Le jeu de plateforme
+
+**`plumber`** : un jeu de plateforme qui joue tout seul : un nouveau niveau toutes les 48 secondes, toujours gagné,
+dans quatre mondes à tour de rôle (jour, grotte, forêt et château).
+
+![L’effet plumber](/media/megazillo/effects/plumber.webp)
+
+## Les options des types
+
+Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
+(quatre fois plus rapide), `1` par défaut, sauf mention contraire.
+
+| Type | Options |
+|---|---|
+| `aliens` | `speed` |
+| `aquarium` | `depth` : un plan de devant qui passe, des rayons de lumière doux, les poissons qui battent de la queue ; `inhabitants` : une épave, une baudroie, des anguilles de jardin, des éponges et des oursins ; `life` : un deuxième poisson-clown, un banc argenté, une tortue de mer (toutes à `false` par défaut, elles se combinent librement) ; `speed` |
+| `aurora` | `speed` |
+| `bricks` | `style` : `classic` (une raquette en bas, par défaut), `duel` (deux raquettes sur les côtés, le mur entre elles, les briques de chacune comptées) ou `pictures` (le mur est une image en petites briques) ; `speed` (à `1`, un nouveau mur toutes les 45 s) |
+| `bubbles` | `speed` |
+| `crystals` | `speed` |
+| `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
+| `life` | `style` : `colonies` (cinq couleurs qui grandissent, se rencontrent et se prennent du terrain, par défaut), `mandala` (un kaléidoscope) ou `machines` (les motifs célèbres, quatre scènes à tour de rôle) ; `speed` : `2` au plus (à `1`, un nouveau plateau toutes les 22 s) |
+| `marbles` | `count` : le nombre de billes, de `4` à `80` (`34` par défaut) ; pas de `speed` ; exige la capability [motion](/fr/user/capabilities/motion) |
+| `matrix` | `style` : `megazillo` (la pluie de glyphes de Megazillo, par défaut) ou `origin` (l’effet d’origine de la Zillominee, des traits qui tombent sur un fond vert sombre) ; `speed` |
+| `plasma` | `style` : `megazillo` (le plasma propre à Megazillo, par défaut), `lava` (une lampe à lave dans une grande cuve) ou `neon` (les lignes de niveau d’un plasma, en néon) ; `speed` |
+| `plumber` | `hud` : les pièces et le temps restant en haut (`true` par défaut) ; `speed` (à `1`, un nouveau niveau toutes les 48 s) |
+| `snow` | `speed` |
+| `sunset` | `cycle` : le soleil se couche et se relève en 90 s (`false` par défaut) ; `background` : `mountains` (par défaut) ou `city` ; `foreground` : `grid` (par défaut) ou `sea` (elles se combinent librement) ; `speed` |
+| `sweep` | `speed` ; une barre de lumière, l’exemple du [guide développeur](/fr/dev/custom/component-effect) : dans le code, pas dans la liste des effets |
+| `trees` | `speed` |
+| `warp` | `hud` : le HUD de Megazillo (`true` par défaut) ; `tunnel` : des anneaux qui défilent pendant le saut ; `colors` : des traînées arc-en-ciel pendant le saut (`false` par défaut ; elles se combinent librement) ; `speed` |
+
+## Les choisir
+
+Choisir les effets de l’afficheur, leur nom et leur ordre : [Les effets](/fr/user/customize/effects).

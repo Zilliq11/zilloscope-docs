@@ -43,7 +43,7 @@ The Zillominee is described by two YAML files, in the zilloscope-sdk repository:
 
 | File | What it holds |
 |---|---|
-| [`zillominee.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/zillominee/esphome/devices/zillominee.yaml) | what the device and its simulator share: the screens and their styles, the modes, the 24 effects, painting, the names seen by Home Assistant |
+| [`zillominee.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/zillominee/esphome/devices/zillominee.yaml) | what the device and its simulator share: the screens and their styles, the modes, the effects, painting, the names seen by Home Assistant |
 | [`zillominee-esp32.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/zillominee/esphome/devices/zillominee-esp32.yaml) | the hardware: the ESP32, the LED strip, the relay, Wi-Fi, the API, updates over the network; it includes the first file |
 
 The second one is compiled and flashed: see [Flashing the display](/user/firmware/flash).
@@ -113,88 +113,44 @@ At start-up, ZILLO then MINEE drop in letter by letter, for 5 seconds.
 The Zillominee’s modes are the time (`time`, at start-up), the weather (`meteo`), the effects (`effects`),
 painting (`paint`), what the TVs play (`media`) and the aircraft around the home (`flights`: the radar, and an aircraft passing over the home crossing the screen). The modes shared by every display are described in [Modes](/user/customize/modes).
 
+### Screen and view types
+
+Their names and their options in the YAML. A type without options has a single drawing.
+
+| Type | Slot | Options |
+|---|---|---|
+| `zillominee_splash` | `splash` | |
+| `zillominee_waiting` | `waiting` | |
+| `zillominee_ota` | `ota` | |
+| `zillominee_stream_waiting` | `stream_waiting` | |
+| `zillominee_stream_remote` | `stream_remote` | |
+| `zillominee_offline` | `offline` | `style` (`mast`, `unplugged`, `no_signal`), `scroller` |
+| `zillominee_notification` | `notification` | `style` (`banner`, `icon`, `big`), `scroller` |
+| `zillominee_clock` | view of the `clock` mode | `style` (`digital`, `analog`); `hour_color`, `min_color`, `date_color`, `second_color` (colours, `"#RRGGBB"`); `scroller` |
+| `zillominee_meteo` | view of the `weather` mode | `speed`; `temp_colors`: the temperature’s colours by steps, an ascending list of `{below: °C, color}`, the last one without `below` |
+| `zillominee_tiles` | view of the `tiles` mode | icons of 8 × 8, 2 rows (shown in turn), the styles `value` and `gauge`, the animations `none`, `roll`, `count` and `flash`, `change_ms` 900 |
+| `zillominee_media` | view of the `media` mode | `clock`: the time when nothing plays (`false` by default) |
+| `zillominee_flights` | view of the `flights` mode | `card`: the aircraft’s cards (default), or `radar`; never both |
+
 ## Its effects
 
-The Zillominee has 27 effects, drawn from 12 effect types made for its size. Two come from the original display:
-`feu` and `matrice_origine`. The others are new, often taken from Megazillo and redrawn for 35 × 25.
-
-| Type | Effects |
-|---|---|
-| `fire` | `feu` |
-| `aquarium` | `aquarium` |
-| `sapin` | `sapin` |
-| `snow` | `neige` |
-| `aliens` | `aliens` |
-| `aurora` | `aurora` |
-| `matrix` | `matrice`, `matrice_glyphes`, `matrice_origine` |
-| `plasma` | `plasma`, `plasma_arc_en_ciel`, `plasma_lave`, `plasma_neon` |
-| `warp` | `warp`, `hyperespace`, `warp_tunnel`, `warp_arc_en_ciel` |
-| `sunset` | `sunset`, `sunset_coucher`, `sunset_ville`, `sunset_mer` |
-| `bricks` | `briques`, `briques_duel`, `briques_images` |
-| `life` | `vie`, `vie_mandala`, `vie_machines` |
+The Zillominee has its own effects, drawn for its 35 × 25 LEDs: the original display’s fire, a Christmas tree, an
+aquarium, a rain of characters… Here are a few of them.
 
 <div class="zs-effects">
-
-![The feu effect](/media/zillominee/effects/feu.webp) `feu`
 
 ![The aquarium effect](/media/zillominee/effects/aquarium.webp) `aquarium`
 
 ![The sapin effect](/media/zillominee/effects/sapin.webp) `sapin`
 
-![The neige effect](/media/zillominee/effects/neige.webp) `neige`
-
-![The aliens effect](/media/zillominee/effects/aliens.webp) `aliens`
-
 ![The aurora effect](/media/zillominee/effects/aurora.webp) `aurora`
-
-![The matrice effect](/media/zillominee/effects/matrice.webp) `matrice`
 
 ![The matrice_glyphes effect](/media/zillominee/effects/matrice-glyphes.webp) `matrice_glyphes`
 
-![The matrice_origine effect](/media/zillominee/effects/matrice-origine.webp) `matrice_origine`
-
-![The plasma effect](/media/zillominee/effects/plasma.webp) `plasma`
-
-![The plasma_arc_en_ciel effect](/media/zillominee/effects/plasma-arc-en-ciel.webp) `plasma_arc_en_ciel`
+![The sunset effect](/media/zillominee/effects/sunset.webp) `sunset`
 
 ![The plasma_lave effect](/media/zillominee/effects/plasma-lave.webp) `plasma_lave`
 
-![The plasma_neon effect](/media/zillominee/effects/plasma-neon.webp) `plasma_neon`
-
-![The warp effect](/media/zillominee/effects/warp.webp) `warp`
-
-![The hyperespace effect](/media/zillominee/effects/hyperespace.webp) `hyperespace`
-
-![The warp_tunnel effect](/media/zillominee/effects/warp-tunnel.webp) `warp_tunnel`
-
-![The warp_arc_en_ciel effect](/media/zillominee/effects/warp-arc-en-ciel.webp) `warp_arc_en_ciel`
-
-![The sunset effect](/media/zillominee/effects/sunset.webp) `sunset`
-
-![The sunset_coucher effect](/media/zillominee/effects/sunset-coucher.webp) `sunset_coucher`
-
-![The sunset_ville effect](/media/zillominee/effects/sunset-ville.webp) `sunset_ville`
-
-![The sunset_mer effect](/media/zillominee/effects/sunset-mer.webp) `sunset_mer`
-
-![The briques effect](/media/zillominee/effects/briques.webp) `briques`
-
-![The briques_duel effect](/media/zillominee/effects/briques-duel.webp) `briques_duel`
-
-![The briques_images effect](/media/zillominee/effects/briques-images.webp) `briques_images`
-
-![The vie effect](/media/zillominee/effects/vie.webp) `vie`
-
-![The vie_mandala effect](/media/zillominee/effects/vie-mandala.webp) `vie_mandala`
-
-![The vie_machines effect](/media/zillominee/effects/vie-machines.webp) `vie_machines`
-
 </div>
 
-The Christmas tree (`sapin`) is the Zillominee’s own: a lit fir in the snow, crossed every 18 seconds by Santa’s
-sleigh, with the sprites of the original firmware.
-
-The three `vie` effects are Conway's Game of Life, a new board every 15 seconds: three colonies that take land from each
-other, a rosette, and the famous patterns (a glider gun, spaceships, a pulsar).
-
-Choosing, adding or tuning an effect: [Effects](/user/customize/effects).
+All its effects, one by one, with their options: [The Zillominee’s effects](/user/projects/zillominee-effects).

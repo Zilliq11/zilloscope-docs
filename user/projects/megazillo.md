@@ -89,7 +89,7 @@ Megazillo is described by two YAML files, in the zilloscope-sdk repository:
 
 | File | What it holds |
 |---|---|
-| [`megazillo.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/megazillo/esphome/devices/megazillo.yaml) | what the device and its simulator share: the screens, the modes, the 26 effects, the board features used, the names seen by Home Assistant |
+| [`megazillo.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/megazillo/esphome/devices/megazillo.yaml) | what the device and its simulator share: the screens, the modes, the effects, the board features used, the names seen by Home Assistant |
 | [`megazillo-waveshare.yaml`](https://github.com/docteurzoidberg/zilloscope-sdk/blob/main/projects/megazillo/esphome/devices/megazillo-waveshare.yaml) | the hardware: the ESP32-S3 and its PSRAM, the HUB75 panels, Wi-Fi, the API, updates over the network, the board’s chips; it includes the first file |
 
 The second one is the file you compile and flash: see [Flashing the display](/user/firmware/flash).
@@ -166,108 +166,44 @@ The full files are commented: most settings say there why they are there.
 Megazillo’s modes are the clock (`clock`, at start-up), the weather (`weather`), the effects (`effects`), drawing
 (`paint`), Home Assistant's values (`tiles`), what its media players play (`media`) and the aircraft around the home (`flights`). The modes shared by every display are described in [Modes](/user/customize/modes).
 
+### Screen and view types
+
+Their names and their options in the YAML. A type without options has a single drawing.
+
+| Type | Slot | Options |
+|---|---|---|
+| `megazillo_splash` | `splash` | |
+| `megazillo_waiting` | `waiting` | |
+| `megazillo_ota` | `ota` | |
+| `megazillo_stream_waiting` | `stream_waiting` | |
+| `megazillo_stream_remote` | `stream_remote` | |
+| `megazillo_offline` | `offline` | |
+| `megazillo_notification` | `notification` | |
+| `megazillo_clock` | view of the `clock` mode | |
+| `megazillo_weather` | view of the `weather` mode | |
+| `megazillo_tiles` | view of the `tiles` mode | icons of 48 × 48, 2 rows, the styles `value` and `gauge`, the animations `none`, `roll`, `count`, `flash`, `bounce` and `celebrate` (confetti past a `milestone`), `change_ms` 1800 |
+| `megazillo_media` | view of the `media` mode | `clock`: the time when nothing plays (`false` by default) |
+| `megazillo_flights` | view of the `flights` mode | `radar`, `card`: the radar, the aircraft’s cards, or both (`true` by default, at least one of the two) |
+
 ## Its effects
 
-Megazillo has 33 effects, made from 16 effect types. One type gives several effects with different options:
-`sunset`, for instance, gives a sunset behind a city, above the sea, or a sun that sets and rises in a loop.
+Megazillo has its own effects, drawn for its 192 × 64 pixels: fire, an aquarium, northern lights, a brick breaker that
+plays by itself… Here are a few of them.
 
 <div class="zs-effects">
 
 ![The fire effect](/media/megazillo/effects/fire.webp) `fire`
 
-![The fire_fine effect](/media/megazillo/effects/fire-fine.webp) `fire_fine`
-
-![The fire_coarse effect](/media/megazillo/effects/fire-coarse.webp) `fire_coarse`
-
-![The bubbles effect](/media/megazillo/effects/bubbles.webp) `bubbles`
-
-![The aquarium effect](/media/megazillo/effects/aquarium.webp) `aquarium`
-
 ![The aquarium_full effect](/media/megazillo/effects/aquarium-full.webp) `aquarium_full`
-
-![The snow effect](/media/megazillo/effects/snow.webp) `snow`
-
-![The crystals effect](/media/megazillo/effects/crystals.webp) `crystals`
-
-![The matrix effect](/media/megazillo/effects/matrix.webp) `matrix`
-
-![The matrix_origin effect](/media/megazillo/effects/matrix-origin.webp) `matrix_origin`
-
-![The trees effect](/media/megazillo/effects/trees.webp) `trees`
-
-![The aliens effect](/media/megazillo/effects/aliens.webp) `aliens`
 
 ![The aurora effect](/media/megazillo/effects/aurora.webp) `aurora`
 
-![The warp effect](/media/megazillo/effects/warp.webp) `warp`
-
-![The hyperspace effect](/media/megazillo/effects/hyperspace.webp) `hyperspace`
-
-![The warp_tunnel effect](/media/megazillo/effects/warp-tunnel.webp) `warp_tunnel`
-
-![The warp_rainbow effect](/media/megazillo/effects/warp-rainbow.webp) `warp_rainbow`
-
-![The sunset effect](/media/megazillo/effects/sunset.webp) `sunset`
-
-![The sunset_cycle effect](/media/megazillo/effects/sunset-cycle.webp) `sunset_cycle`
-
 ![The sunset_city effect](/media/megazillo/effects/sunset-city.webp) `sunset_city`
-
-![The sunset_sea effect](/media/megazillo/effects/sunset-sea.webp) `sunset_sea`
-
-![The sunset_all effect](/media/megazillo/effects/sunset-all.webp) `sunset_all`
-
-![The plasma effect](/media/megazillo/effects/plasma.webp) `plasma`
 
 ![The plasma_lava effect](/media/megazillo/effects/plasma-lava.webp) `plasma_lava`
 
-![The plasma_neon effect](/media/megazillo/effects/plasma-neon.webp) `plasma_neon`
-
-![The marbles effect](/media/megazillo/effects/marbles.webp) `marbles`
-
 ![The bricks effect](/media/megazillo/effects/bricks.webp) `bricks`
-
-![The bricks_duel effect](/media/megazillo/effects/bricks-duel.webp) `bricks_duel`
-
-![The bricks_pictures effect](/media/megazillo/effects/bricks-pictures.webp) `bricks_pictures`
 
 </div>
 
-The `marbles` effect needs the motion capability: here the display is tilted to the right, then to the left, laid flat and turned in a circle, stood up again, then tapped.
-
-The three `bricks` effects are a brick breaker that plays by itself: a new wall every 45 seconds, always cleared in time.
-
-![The life effect](/media/megazillo/effects/life.webp) `life`
-
-![The life_mandala effect](/media/megazillo/effects/life-mandala.webp) `life_mandala`
-
-![The life_machines effect](/media/megazillo/effects/life-machines.webp) `life_machines`
-
-The three `life` effects are Conway's Game of Life, a new board every 22 seconds: colonies that take land from each
-other, a kaleidoscope, and the famous patterns (glider guns, spaceships, pulsars).
-
-![The plumber effect](/media/megazillo/effects/plumber.webp) `plumber`
-
-The `plumber` effect is a platform game that plays by itself: a new level every 48 seconds, always won, in four worlds in
-turn (day, cave, forest and castle).
-
-| Type | Effects |
-|---|---|
-| `fire` | `fire`, `fire_fine`, `fire_coarse` |
-| `bubbles` | `bubbles` |
-| `aquarium` | `aquarium`, `aquarium_full` |
-| `snow` | `snow` |
-| `crystals` | `crystals` |
-| `matrix` | `matrix`, `matrix_origin` |
-| `trees` | `trees` |
-| `aliens` | `aliens` |
-| `aurora` | `aurora` |
-| `warp` | `warp`, `hyperspace`, `warp_tunnel`, `warp_rainbow` |
-| `sunset` | `sunset`, `sunset_cycle`, `sunset_city`, `sunset_sea`, `sunset_all` |
-| `plasma` | `plasma`, `plasma_lava`, `plasma_neon` |
-| `marbles` | `marbles` |
-| `bricks` | `bricks`, `bricks_duel`, `bricks_pictures` |
-| `life` | `life`, `life_mandala`, `life_machines` |
-| `plumber` | `plumber` |
-
-Choosing, adding or setting an effect: [Effects](/user/customize/effects).
+All its effects, one by one, with their options: [Megazillo’s effects](/user/projects/megazillo-effects).

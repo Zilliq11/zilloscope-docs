@@ -62,8 +62,8 @@ large gain is offered, measured, and done only with your agreement.
 
 ### Tests, mirror, images
 
-The simulator rebuilt, the mirror replayed without differences, the page’s test bench for the options. For
-Megazillo, the agent then draws the effect’s illustration and updates the documentation.
+The simulator rebuilt, the mirror replayed without differences, the page’s test bench for the options. The agent
+then draws the effect’s illustration and describes it on the project’s effects page, in both languages.
 
 ## What to check
 

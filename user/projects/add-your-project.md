@@ -23,17 +23,17 @@ Anything else is welcome: its story, its enclosure, its power supply, its own sc
 By a **pull request** on the repository of this documentation,
 [docteurzoidberg/zilloscope-docs](https://github.com/docteurzoidberg/zilloscope-docs):
 
-1. the project's page, in both languages: `user/projects/<name>.md` and `fr/user/projects/<name>.md`, on the model
-   below;
+1. the project's page and the page of its effects, in both languages: `<name>.md` and `<name>-effects.md`, in
+   `user/projects/` and in `fr/user/projects/`, on the model below;
 2. its card in the list, in the header of `user/projects/index.md` and of `fr/user/projects/index.md`;
 3. its images in `public/media/<name>/`, each one noted in `illustrations/MAP.md` with the pages that show it.
 
 The repository's `README.md` says how to run the site locally (`npm run dev`) and check it: `npm test` checks that
 both languages move together and that every image is noted.
 
-## Its page
+## Its pages
 
-Every project has the same page, so that one can move easily from one to another:
+Every project has the same pages, so that one can move easily from one to another. The first one introduces it:
 
 | Section | What it says |
 |---|---|
@@ -41,10 +41,18 @@ Every project has the same page, so that one can move easily from one to another
 | **Its story** | where the display comes from |
 | **The hardware** | the LEDs, the board, the power supply, the enclosure |
 | **Its ESPHome configuration** | extracts of its YAML: what sets it apart |
-| **Its screens** | its screens and the view of each mode |
-| **Its effects** | its effects, with an image of each |
+| **Its screens** | its screens and the view of each mode, then their types and their options |
+| **Its effects** | a few images, and a link to the second page |
 
-See [Megazillo](./megazillo) and [the Zillominee](./zillominee).
+The second page, “…’s effects”, shows them all:
+
+| Section | What it says |
+|---|---|
+| **one per effect type** | each of its effects: its name, its options in the YAML, what it shows, its image |
+| **Type options** | a table: the options of each type, their values, the default one |
+
+See [Megazillo](./megazillo) and [its effects](./megazillo-effects), [the Zillominee](./zillominee) and
+[its effects](./zillominee-effects).
 
 ## In the list
 

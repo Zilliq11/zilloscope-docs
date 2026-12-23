@@ -24,7 +24,8 @@ Ailleurs, donnez son chemin par la clé `ZS_DOCS` de `.env` (relatif à la racin
 | la carte, l’add-on | Intégration à Home Assistant, Diffuser des images |
 | un outil et ses commandes | Les outils |
 | un projet d’afficheur | sa page dans Projets |
-| les pixels de Megazillo | ses illustrations |
+| les effets d’un projet, ou leurs options | sa page d’effets, dans Projets |
+| les pixels de Megazillo ou de la Zillominee | ses illustrations |
 
 Une page pas encore écrite se met à jour par sa description, dans `.vitepress/toc.ts`.
 
@@ -36,7 +37,8 @@ accepté sans traduction (`npm run languages:accept -- <page>`).
 
 ## Les illustrations
 
-Les images de Megazillo sont tirées du simulateur, au rendu LED du projet. Après un changement de ses pixels :
+Les images de Megazillo et de la Zillominee sont tirées du simulateur, au rendu de leurs LEDs. Après un changement de
+pixels, avec le nom du projet :
 
 ```sh
 cd web

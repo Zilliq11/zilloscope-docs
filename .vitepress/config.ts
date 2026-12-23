@@ -6,11 +6,11 @@
    The navigation and the sidebar come from the table of contents (toc.ts); its pages not written yet are served as
    "under construction" pages (stubs.ts). */
 import { execSync } from 'node:child_process';
-import { utimesSync } from 'node:fs';
+import { existsSync, readFileSync, utimesSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Plugin } from 'vite';
-import { defineConfig, type DefaultTheme, type HeadConfig } from 'vitepress';
+import { defineConfig, type DefaultTheme, type HeadConfig, type MarkdownRenderer } from 'vitepress';
 
 import { languageScript, LANGUAGES, pagePath, twinPath, type Language } from './language';
 import { link, STUBS, writeStubs, written } from './stubs';
@@ -140,6 +140,33 @@ function restartOnNewPage(): Plugin {
   };
 }
 
+/* The width and height of an image of public/, in pixels (WebP, PNG); undefined for another file */
+function imageSize(src: string): [number, number] | undefined {
+  const file = join(ROOT, 'public', src);
+  if (!src.startsWith('/') || !existsSync(file)) return undefined;
+  const data = readFileSync(file);
+  const chunk = data.toString('latin1', 12, 16);
+  if (chunk === 'VP8X') return [data.readUIntLE(24, 3) + 1, data.readUIntLE(27, 3) + 1];
+  if (chunk === 'VP8 ') return [data.readUInt16LE(26) & 0x3fff, data.readUInt16LE(28) & 0x3fff];
+  if (chunk === 'IHDR') return [data.readUInt32BE(16), data.readUInt32BE(20)];
+  return undefined;
+}
+
+/* The images load as they come near the screen (markdown.image.lazyLoading). Each one carries its size, so that the
+   page keeps its height until then: a link to a section lands on it. */
+function sizedImages(md: MarkdownRenderer) {
+  const render = md.renderer.rules.image!;
+  md.renderer.rules.image = (tokens, idx, options, env, self) => {
+    const token = tokens[idx];
+    const size = token.attrGet('width') ? undefined : imageSize(token.attrGet('src') ?? '');
+    if (size) {
+      token.attrSet('width', String(size[0]));
+      token.attrSet('height', String(size[1]));
+    }
+    return render(tokens, idx, options, env, self);
+  };
+}
+
 export default defineConfig<DefaultTheme.Config & { version: string }>({
   base,
   cleanUrls: true,
@@ -149,6 +176,7 @@ export default defineConfig<DefaultTheme.Config & { version: string }>({
   // The "under construction" pages at their own address
   rewrites: { [`${STUBS}/:page(.*)`]: ':page' },
   vite: { plugins: [restartOnNewPage()] },
+  markdown: { image: { lazyLoading: true }, config: sizedImages },
   sitemap: siteUrl ? { hostname: `${siteUrl}/` } : undefined,
   head: [
     // The pixel font of the displays' own texts, the text and code fonts (theme/style.css)

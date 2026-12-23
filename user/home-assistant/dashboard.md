@@ -12,7 +12,7 @@ It fits in one sections view:
 | at the top, full width | the display's card, centered |
 | Megazillo | the display switch, the brightness; the type and the text of a notification, the send button |
 | Modes | the current mode, the previous and the next one, one button per mode; the E1.31 stream: keep it or leave it |
-| Effects | the current effect, the previous and the next one, one button for each of the 33 effects |
+| Effects | the current effect, the previous and the next one, one button per effect |
 
 ![Megazillo's dashboard in Home Assistant](/media/home-assistant/dashboard-en.webp)
 
@@ -712,7 +712,7 @@ views:
 | For… | Change… |
 |---|---|
 | another display | the card's `device:`, the prefix of the entities (`megazillo_`) and that of the services (`esphome.megazillo_`): see [Adding the device](./device) |
-| other effects | one button per effect, with its name in `data: name:`; Megazillo's effects are listed in [Everyday use](../start/everyday-use#effects) |
+| other effects | one button per effect, with its name in `data: name:`; Megazillo's: [Megazillo’s effects](../projects/megazillo-effects) |
 | seeing the pixel streams | the card's `relay:` option: see [The card](./card#pixel-streams) |
 | the card's place | its width (`grid_options: columns: 18`, out of 36); the empty card before it centers it |
 | the look of the LEDs | the card's `led:` option |

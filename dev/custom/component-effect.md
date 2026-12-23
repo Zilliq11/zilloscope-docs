@@ -416,6 +416,15 @@ again: its fingerprint follows the code and the YAML.
 
 ## And the documentation
 
-A Megazillo effect takes its place in this site’s `illustrations/megazillo.yaml`, and its images are drawn from
-`zilloscope-sdk` (`npm run illustrate -- megazillo` in `web/`). The list of the project’s types, in
-[Effects](/user/customize/effects), gains a line, with its options.
+One more effect is documented on its project’s pages, in both languages, and nowhere else: the other pages link to them.
+
+| Where, in this site | What |
+|---|---|
+| `illustrations/<project>.yaml` | one line per effect: `effects/<name>: { effect: <name> }` |
+| `public/media/<project>/effects/` | its images, drawn from `zilloscope-sdk`: `npm run illustrate -- <project>`, in `web/` |
+| `user/projects/<project>-effects.md` | its block, in the section of its type: the name, the options of the YAML, what it shows, the image; the number of effects and types, at the top of the page |
+| the same page, “Type options” | for a new type or a new option, its line |
+| `illustrations/MAP.md` | one line per image |
+
+An effect shows in the grid of the project’s page only if it takes another one’s place there. Models:
+[Megazillo’s effects](/user/projects/megazillo-effects), [the Zillominee’s effects](/user/projects/zillominee-effects).
