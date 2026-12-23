@@ -122,6 +122,9 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/racer` | the racer effect (style `coast`: the car, from the start of a stage) | `user/projects/megazillo-effects` | `E/racer.cpp` |
 | `megazillo/effects/racer-motorbike` | the racer_motorbike effect (`vehicle: motorbike`, in the desert) | `user/projects/megazillo-effects` | `E/racer.cpp` |
 | `megazillo/effects/racer-formula` | the racer_formula effect (`vehicle: formula`: the lights, the start, the first cars overtaken) | `user/projects/megazillo-effects` | `E/racer.cpp` |
+| `megazillo/effects/gold-runner` | the gold_runner effect (the glacier, from the start of the level, a guard in a hole) | `user/projects/megazillo-effects` | `E/gold_runner*` |
+| `megazillo/effects/gold-runner-close-up` | the gold_runner_close_up effect (`close_up`, in the mine) | `user/projects/megazillo-effects` | `E/gold_runner*` |
+| `megazillo/effects/gold-runner-retro` | the gold_runner_retro effect (`style: retro`, the level of the mine) | `user/projects/megazillo-effects` | `E/gold_runner*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

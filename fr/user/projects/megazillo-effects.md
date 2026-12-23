@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 58 effets, tirés de 24 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 61 effets, tirés de 25 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -400,6 +400,27 @@ grille, sept voitures à doubler une par une, puis le drapeau à damier.
 
 ![L’effet racer_formula](/media/megazillo/effects/racer-formula.webp)
 
+## Le chercheur d’or
+
+Un jeu d’échelles qui se joue tout seul (type `gold_runner`) : le coureur ramasse tout l’or d’un niveau, grimpe, avance
+suspendu à des barres, et creuse dans les briques des trous où tombent les gardes. Une brique repousse au bout de cinq
+secondes, et un garde encore dans le trou est perdu, puis revient par le haut. Une fois tout l’or ramassé, une
+échelle mène dehors, par le haut. Chaque niveau est gagné, en 25 secondes environ, puis vient le suivant.
+
+**`gold_runner`** : le niveau entier, dans quatre mondes à tour de rôle : une mine, un temple, un glacier et un château.
+Le nom du niveau est en bas à gauche, l’or ramassé en bas à droite.
+
+![L’effet gold_runner](/media/megazillo/effects/gold-runner.webp)
+
+**`gold_runner_close_up`** (`close_up: true`) : les mêmes niveaux deux fois plus grands ; l’image suit le coureur.
+
+![L’effet gold_runner_close_up](/media/megazillo/effects/gold-runner-close-up.webp)
+
+**`gold_runner_retro`** (`style: retro`) : les mêmes niveaux en aplats de couleur sur fond noir, comme sur un ordinateur
+familial des années 80, avec une ligne de score en bas.
+
+![L’effet gold_runner_retro](/media/megazillo/effects/gold-runner-retro.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -416,6 +437,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `crystals` | `speed` |
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
 | `fireworks` | `new_year` : un compte à rebours et des vœux en étincelles au début de chaque feu ; `close_up` : sans la ville, des fusées presque deux fois plus grandes (les deux `false` par défaut, ils se combinent librement) ; `speed` (à `1`, un nouveau feu toutes les 45 s) |
+| `gold_runner` | `style` : `modern` (un monde peint pour chaque niveau, par défaut) ou `retro` (des aplats de couleur sur fond noir) ; `close_up` : deux fois plus grand, en suivant le coureur, dans les deux styles (`false` par défaut) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `mine` (la mine), `temple` (le temple), `ice` (le glacier) ou `castle` (le château) ; `hud` : le compteur d’or et le petit nom du niveau, ou la ligne de score de `retro` (`true` par défaut) ; `false` garde les grands mots qui ouvrent et ferment un niveau en `modern` ; `speed` (à `1`, un nouveau niveau toutes les 25 s environ) |
 | `life` | `style` : `colonies` (cinq couleurs qui grandissent, se rencontrent et se prennent du terrain, par défaut), `mandala` (un kaléidoscope) ou `machines` (les motifs célèbres, quatre scènes à tour de rôle) ; `speed` : `2` au plus (à `1`, un nouveau plateau toutes les 22 s) |
 | `marble_run` | `style` : `workshop` (la machine entière, par défaut) ou `close_up` (deux fois plus grande, en suivant une bille, puis une autre) ; `neon` : des traits de lumière dans le noir et des traînées derrière les billes, dans les deux styles (`false` par défaut) ; `speed` (à `1`, une bille toutes les 1,3 s) |
 | `marbles` | `count` : le nombre de billes, de `4` à `80` (`34` par défaut) ; pas de `speed` ; exige la capability [motion](/fr/user/capabilities/motion) |

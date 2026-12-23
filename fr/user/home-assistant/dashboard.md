@@ -23,7 +23,7 @@ Pour l’installer :
 2. Ouvrez-le, puis **⋮ → Modifier le tableau de bord → ⋮ → Éditeur de configuration**.
 3. Remplacez tout le contenu par ce YAML, puis enregistrez.
 
-::: details Le YAML du tableau (1028 lignes)
+::: details Le YAML du tableau (1070 lignes)
 
 ```yaml
 title: Megazillo
@@ -1054,6 +1054,48 @@ views:
               columns: 3
               rows: 2
             name: racer_formula
+          - type: button
+            icon: mdi:gold
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: gold_runner
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: gold_runner
+          - type: button
+            icon: mdi:run-fast
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: gold_runner_close_up
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: gold_runner_close_up
+          - type: button
+            icon: mdi:controller-classic
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: gold_runner_retro
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: gold_runner_retro
 ```
 
 :::

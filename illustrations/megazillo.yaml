@@ -88,6 +88,10 @@ illustrations:
   effects/racer: { effect_type: racer, options: { style: coast }, seconds: 6, still: 5 }
   effects/racer-motorbike: { effect: racer_motorbike, seconds: 7, still: 4.5 }
   effects/racer-formula: { effect: racer_formula, seconds: 9, still: 8 }
+  # gold_runner: from the start of a level (the glacier, then the mine twice), the stills with a guard in a hole
+  effects/gold-runner: { effect: gold_runner, seconds: 12, still: 8 }
+  effects/gold-runner-close-up: { effect: gold_runner_close_up, seconds: 9, still: 6.4 }
+  effects/gold-runner-retro: { effect: gold_runner_retro, seconds: 12, still: 8 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

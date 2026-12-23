@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 58 effects, made from 24 effect types: one type gives several effects with different options. In
+Megazillo has 61 effects, made from 25 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -388,6 +388,27 @@ grid, seven cars to overtake one by one, then the chequered flag.
 
 ![The racer_formula effect](/media/megazillo/effects/racer-formula.webp)
 
+## The gold runner
+
+A game of ladders that plays by itself (type `gold_runner`): the runner takes all the gold of a level, climbs, goes along
+bars hand over hand, and digs holes in the bricks, where the guards fall. A brick grows back after five seconds, and a
+guard still in the hole is lost, then comes back at the top. Once all the gold is taken, a ladder leads out through the
+top. Every level is won, in about 25 seconds, then comes the next one.
+
+**`gold_runner`**: the whole level, in four worlds in turn: a mine, a temple, a glacier and a castle. The name of the
+level is at the bottom left, the gold taken at the bottom right.
+
+![The gold_runner effect](/media/megazillo/effects/gold-runner.webp)
+
+**`gold_runner_close_up`** (`close_up: true`): the same levels twice as large; the picture goes with the runner.
+
+![The gold_runner_close_up effect](/media/megazillo/effects/gold-runner-close-up.webp)
+
+**`gold_runner_retro`** (`style: retro`): the same levels in flat colours on black, as on a home computer of the
+eighties, with a line of score at the bottom.
+
+![The gold_runner_retro effect](/media/megazillo/effects/gold-runner-retro.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -404,6 +425,7 @@ faster), `1` by default, unless stated otherwise.
 | `crystals` | `speed` |
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |
 | `fireworks` | `new_year`: a countdown and wishes made of sparks at the start of each show; `close_up`: no town, shells almost twice as large (both `false` by default, they combine freely); `speed` (at `1`, a new show every 45 s) |
+| `gold_runner` | `style`: `modern` (a painted world for each level, the default) or `retro` (flat colours on black); `close_up`: twice as large, following the runner, in both styles (`false` by default); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `mine`, `temple`, `ice` or `castle`; `hud`: the gold counter and the small name of the level, or the line of score of `retro` (`true` by default); `false` keeps the large words that open and close a level in `modern`; `speed` (at `1`, a new level every 25 s or so) |
 | `life` | `style`: `colonies` (five colours that grow, meet and take land from each other, the default), `mandala` (a kaleidoscope) or `machines` (the famous patterns, four scenes in turn); `speed`: `2` at most (at `1`, a new board every 22 s) |
 | `marble_run` | `style`: `workshop` (the whole machine, the default) or `close_up` (twice as large, following a marble, then another); `neon`: lines of light in the dark and trails behind the marbles, in both styles (`false` by default); `speed` (at `1`, a marble every 1.3 s) |
 | `marbles` | `count`: the number of marbles, from `4` to `80` (`34` by default); no `speed`; requires the [motion](/user/capabilities/motion) capability |
