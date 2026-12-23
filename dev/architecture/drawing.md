@@ -73,6 +73,10 @@ it.
 a project gives its paddles and its walls, steps it, and draws it (the `bricks` of both projects). A level lasts 45 s and is
 played from its seed alone, so a mirror that joins late replays it from its first step.
 
+`zilloscope_fx/rock_game.h` (`fx::RockGame`) is a field of rocks in the same way: the rules and the autopilot of one or
+two ships, for any size, in a world that can be larger than the screen (Megazillo’s `meteors`). A wave lasts 45 s and is
+played from its seed alone.
+
 `zilloscope_fx/life.h` is Conway's Game of Life, for any size: `fx::Life` is the board (its edges touching or closed,
 patterns to stamp on it, up to 16 kinds of cells, a birth taking the kind of most of its parents), `fx::LifeLight` the
 light of its cells (births flash, the dead leave trails, a halo), and `life_patterns.h` has the famous patterns. A

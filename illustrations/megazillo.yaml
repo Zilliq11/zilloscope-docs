@@ -48,6 +48,11 @@ illustrations:
   effects/life-machines: { effect: life_machines, seconds: 12, still: 6 }
   # plumber: from the card of a level, the still with the shell on its way
   effects/plumber: { effect: plumber, seconds: 12, still: 10.7 }
+  # meteors: from the start of a wave, the still in the thick of it
+  effects/meteors: { effect: meteors, seconds: 14, still: 8 }
+  effects/meteors-neon: { effect: meteors_neon, seconds: 14, still: 8 }
+  effects/meteors-relief: { effect: meteors_relief, seconds: 14, still: 8 }
+  effects/meteors-deep: { effect: meteors_deep, seconds: 14, still: 8 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

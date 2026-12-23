@@ -94,6 +94,26 @@
     "frames": "3f5efc84b25fabc1",
     "render": "c13cde8930c47965"
   },
+  "effects/meteors": {
+    "recording": "4b87d8c190eef1e0",
+    "frames": "4efca53dd2bd2867",
+    "render": "9df7cbd10d463a4f"
+  },
+  "effects/meteors-deep": {
+    "recording": "bc757afa6268a778",
+    "frames": "41611d87f959651d",
+    "render": "9df7cbd10d463a4f"
+  },
+  "effects/meteors-neon": {
+    "recording": "bca12bcb48f2241c",
+    "frames": "b1be73db22b38a95",
+    "render": "9df7cbd10d463a4f"
+  },
+  "effects/meteors-relief": {
+    "recording": "d95f81ab9cbd1837",
+    "frames": "a5b74139062ade1c",
+    "render": "9df7cbd10d463a4f"
+  },
   "effects/plasma": {
     "recording": "c6bbdab0e3fab256",
     "frames": "893ba94a74a701c5",

@@ -74,6 +74,10 @@ en `-Os`, sans changer ses pixels. `zilloscope_fx/PERFORMANCE.md` dit ce qui co�
 taille : un projet donne ses raquettes et ses murs, le fait avancer pas à pas et le dessine (les `bricks` des deux projets).
 Un niveau dure 45 s et ne dépend que de sa graine : un miroir qui arrive en retard le rejoue depuis son premier pas.
 
+`zilloscope_fx/rock_game.h` (`fx::RockGame`) est un champ de roches sur le même principe : les règles et le pilote
+automatique d’un ou deux vaisseaux, pour toute taille, dans un monde qui peut être plus grand que l’écran (`meteors` de
+Megazillo). Une vague dure 45 s et ne dépend que de sa graine.
+
 `zilloscope_fx/life.h` est le jeu de la vie de Conway, pour toute taille : `fx::Life` est le plateau (bords qui se
 touchent ou fermés, motifs à y poser, jusqu’à 16 sortes de cellules, une naissance prenant celle de la plupart de ses
 parents), `fx::LifeLight` la lumière de ses cellules (les naissances éclatent, les mortes laissent une traînée, un

@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 33 effets, tirés de 16 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 37 effets, tirés de 17 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -211,6 +211,30 @@ dans quatre mondes à tour de rôle (jour, grotte, forêt et château).
 
 ![L’effet plumber](/media/megazillo/effects/plumber.webp)
 
+## Le champ de roches
+
+Un vaisseau seul au milieu des roches, qui joue tout seul (type `meteors`) : il vise, esquive, et saute ailleurs quand
+il est coincé. Une roche touchée se casse en plus petites, et deux soucoupes traversent chaque vague. Une nouvelle
+vague arrive toutes les 45 secondes ; un anneau de lumière balaie ce qui reste de la précédente.
+
+**`meteors`** : de simples traits de lumière, comme sur les premiers écrans d’arcade.
+
+![L’effet meteors](/media/megazillo/effects/meteors.webp)
+
+**`meteors_neon`** (`style: neon`) : des tubes de couleur sur une grille, que chaque explosion déforme.
+
+![L’effet meteors_neon](/media/megazillo/effects/meteors-neon.webp)
+
+**`meteors_relief`** (`style: relief`) : des roches à cratères qui tournent dans la lumière, des boules de feu, et une
+planète derrière.
+
+![L’effet meteors_relief](/media/megazillo/effects/meteors-relief.webp)
+
+**`meteors_deep`** (`style: deep`) : le même dessin dans un monde plus grand que l’écran, qui suit le vaisseau ; un
+radar montre le reste.
+
+![L’effet meteors_deep](/media/megazillo/effects/meteors-deep.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -228,6 +252,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `life` | `style` : `colonies` (cinq couleurs qui grandissent, se rencontrent et se prennent du terrain, par défaut), `mandala` (un kaléidoscope) ou `machines` (les motifs célèbres, quatre scènes à tour de rôle) ; `speed` : `2` au plus (à `1`, un nouveau plateau toutes les 22 s) |
 | `marbles` | `count` : le nombre de billes, de `4` à `80` (`34` par défaut) ; pas de `speed` ; exige la capability [motion](/fr/user/capabilities/motion) |
 | `matrix` | `style` : `megazillo` (la pluie de glyphes de Megazillo, par défaut) ou `origin` (l’effet d’origine de la Zillominee, des traits qui tombent sur un fond vert sombre) ; `speed` |
+| `meteors` | `style` : `arcade` (de simples traits de lumière, par défaut), `neon` (des tubes de couleur sur une grille qui se déforme), `relief` (des roches en relief, une planète derrière) ou `deep` (l’écran suit le vaisseau, avec un radar) ; `ships` : `1` (par défaut) ou `2`, chacun avec son score ; `hud` : le score et les vaisseaux restants (`true` par défaut) ; `speed` (à `1`, une nouvelle vague toutes les 45 s) |
 | `plasma` | `style` : `megazillo` (le plasma propre à Megazillo, par défaut), `lava` (une lampe à lave dans une grande cuve) ou `neon` (les lignes de niveau d’un plasma, en néon) ; `speed` |
 | `plumber` | `hud` : les pièces et le temps restant en haut (`true` par défaut) ; `speed` (à `1`, un nouveau niveau toutes les 48 s) |
 | `snow` | `speed` |

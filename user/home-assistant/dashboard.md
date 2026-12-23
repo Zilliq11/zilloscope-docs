@@ -22,7 +22,7 @@ To install it:
 2. Open it, then **⋮ → Edit dashboard → ⋮ → Raw configuration editor**.
 3. Replace all the content with this YAML, then save.
 
-::: details The dashboard's YAML (580 lines)
+::: details The dashboard's YAML (734 lines)
 
 ```yaml
 title: Megazillo
@@ -703,6 +703,62 @@ views:
               columns: 3
               rows: 2
             name: plumber
+          - type: button
+            icon: mdi:rocket-launch
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: meteors
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: meteors
+          - type: button
+            icon: mdi:grid-large
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: meteors_neon
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: meteors_neon
+          - type: button
+            icon: mdi:meteor
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: meteors_relief
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: meteors_relief
+          - type: button
+            icon: mdi:radar
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: meteors_deep
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: meteors_deep
 ```
 
 :::
