@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 72 effets, tirés de 31 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 73 effets, tirés de 31 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -115,6 +115,13 @@ et teinte la vue de bleu.
 **`warp_rainbow`** (`hud: false`, `colors: true`) : pendant le saut, chaque traînée prend la couleur de sa direction.
 
 ![L’effet warp_rainbow](/media/megazillo/effects/warp-rainbow.webp)
+
+**`warp_ludicrous`** (`ludicrous: tour`) : un autre saut, toutes les 23 secondes, qui continue après la vitesse de la
+lumière. À la vitesse ridicule, les traînées prennent des couleurs ; à la vitesse absurde, elles tissent un écossais, et
+le vaisseau file dans un tunnel de tissu. Puis il freine, s’arrête net et repart. Un autre écossais à chaque saut, quatre
+à tour de rôle. L’afficheur montre le nom de chaque vitesse (en anglais), le facteur de vitesse et sa jauge.
+
+![L’effet warp_ludicrous](/media/megazillo/effects/warp-ludicrous.webp)
 
 ## Le coucher de soleil
 
@@ -563,7 +570,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `tiny_racers` | `place` : `tour` (les huit lieux à tour de rôle, par défaut) ou celui où rester : `breakfast` (la table du petit déjeuner), `desk` (le bureau), `workbench` (l’établi), `billiards` (le billard), `bath` (la baignoire), `pond` (la mare), `bedroom` (la chambre) ou `garden` (le jardin) ; `hud` : les points des quatre pilotes, dans le coin (`true` par défaut ; sans eux, le nom du lieu, le point qui vient d’être marqué et l’écran du vainqueur restent) ; `speed` (à `1`, une nouvelle course toutes les 45 s) |
 | `train` | `style` : `tour` (les six trains à tour de rôle, par défaut), `steam` (vapeur), `bullet` (grande vitesse), `freight` (marchandises), `night` (express de nuit), `frontier` (Far West) ou `metro` (métro aérien) ; `landscape` : `own` (celui de chaque train, par défaut), ou celui que tous les trains traversent : `country` (la campagne), `bay` (la baie), `plains` (les plaines), `north` (le Nord), `desert` (le désert) ou `city` (la ville) ; `light` : `cycle` (une journée en 4 minutes, par défaut), `morning` (matin), `day` (jour), `evening` (soir) ou `night` (nuit ; la ville est toujours de nuit) ; `weather` : les pétales, la neige, la pluie et les orages (`true` par défaut) ; `speed` |
 | `trees` | `speed` |
-| `warp` | `hud` : le HUD de Megazillo (`true` par défaut) ; `tunnel` : des anneaux qui défilent pendant le saut ; `colors` : des traînées arc-en-ciel pendant le saut (`false` par défaut ; elles se combinent librement) ; `speed` |
+| `warp` | `hud` : le HUD de Megazillo (`true` par défaut) ; `tunnel` : des anneaux qui défilent pendant le saut ; `colors` : des traînées arc-en-ciel pendant le saut (`false` par défaut ; elles se combinent librement) ; `ludicrous` : un saut plus long, qui finit dans un tunnel de tissu écossais : `tour` (un autre écossais à chaque saut) ou celui à garder : `red` (rouge), `green` (vert), `blue` (bleu) ou `gold` (or) (sans elle, le saut habituel). Avec `ludicrous`, `hud` montre le nom des vitesses, le facteur de vitesse et sa jauge, et la configuration refuse `tunnel: true` et `colors: true` ; `speed` |
 
 ## Les choisir
 

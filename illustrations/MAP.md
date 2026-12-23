@@ -68,16 +68,17 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/trees` | the trees effect | `user/projects/megazillo-effects` | `E/trees.cpp` |
 | `megazillo/effects/aliens` | the aliens effect | `user/start/everyday-use`, `index`, `user/projects/megazillo-effects` | `E/aliens.cpp` |
 | `megazillo/effects/aurora` | the aurora effect | `index`, `user/projects/megazillo`, `user/projects/megazillo-effects` | `E/aurora.cpp` |
-| `megazillo/effects/warp` | the warp effect | `user/projects/megazillo-effects` | `E/warp.cpp` |
+| `megazillo/effects/warp` | the warp effect | `user/projects/megazillo-effects` | `E/warp.cpp`, `E/warp_stars.h` |
 | `megazillo/effects/sunset` | the sunset effect | `user/home-assistant/automations`, `user/projects/megazillo`, `user/projects/megazillo-effects` | `E/sunset.cpp` |
 | `megazillo/effects/plasma` | the plasma effect | `index`, `user/projects/megazillo-effects` | `E/plasma.cpp` |
 | `megazillo/effects/aquarium` | the aquarium effect | `user/projects/megazillo-effects` | `E/aquarium.cpp` |
 | `megazillo/effects/aquarium-full` | the aquarium_full effect (a variant of `aquarium`, its options in `megazillo.yaml`) | `user/projects/megazillo`, `user/projects/megazillo-effects` | `E/aquarium.cpp` |
 | `megazillo/effects/crystals` | the crystals effect | `user/projects/megazillo-effects` | `E/crystals.cpp` |
 | `megazillo/effects/matrix-origin` | the matrix_origin effect (a variant of `matrix`, its options in `megazillo.yaml`) | `user/projects/megazillo-effects` | `E/matrix.cpp` |
-| `megazillo/effects/hyperspace` | the hyperspace effect (a variant of `warp`, its options in `megazillo.yaml`) | `user/projects/megazillo-effects` | `E/warp.cpp` |
-| `megazillo/effects/warp-tunnel` | the warp_tunnel effect (a variant of `warp`, its options in `megazillo.yaml`) | `user/projects/megazillo-effects` | `E/warp.cpp` |
-| `megazillo/effects/warp-rainbow` | the warp_rainbow effect (a variant of `warp`, its options in `megazillo.yaml`) | `user/projects/megazillo-effects` | `E/warp.cpp` |
+| `megazillo/effects/hyperspace` | the hyperspace effect (a variant of `warp`, its options in `megazillo.yaml`) | `user/projects/megazillo-effects` | `E/warp.cpp`, `E/warp_stars.h` |
+| `megazillo/effects/warp-tunnel` | the warp_tunnel effect (a variant of `warp`, its options in `megazillo.yaml`) | `user/projects/megazillo-effects` | `E/warp.cpp`, `E/warp_stars.h` |
+| `megazillo/effects/warp-rainbow` | the warp_rainbow effect (a variant of `warp`, its options in `megazillo.yaml`) | `user/projects/megazillo-effects` | `E/warp.cpp`, `E/warp_stars.h` |
+| `megazillo/effects/warp-ludicrous` | the warp_ludicrous effect (`ludicrous: tour`, its first jump up to the tunnel of tartan) | `user/projects/megazillo-effects` | `E/warp*` |
 | `megazillo/effects/sunset-cycle` | the sunset_cycle effect (a variant of `sunset`, its options in `megazillo.yaml`) | `user/projects/megazillo-effects` | `E/sunset.cpp` |
 | `megazillo/effects/sunset-city` | the sunset_city effect (a variant of `sunset`, its options in `megazillo.yaml`) | `user/projects/megazillo`, `user/projects/megazillo-effects` | `E/sunset.cpp` |
 | `megazillo/effects/sunset-sea` | the sunset_sea effect (a variant of `sunset`, its options in `megazillo.yaml`) | `user/projects/megazillo-effects` | `E/sunset.cpp` |

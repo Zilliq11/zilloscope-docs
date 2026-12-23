@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 72 effects, made from 31 effect types: one type gives several effects with different options. In
+Megazillo has 73 effects, made from 31 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -113,6 +113,13 @@ tints the view blue.
 **`warp_rainbow`** (`hud: false`, `colors: true`): during the jump, each streak takes the colour of its direction.
 
 ![The warp_rainbow effect](/media/megazillo/effects/warp-rainbow.webp)
+
+**`warp_ludicrous`** (`ludicrous: tour`): another jump, every 23 seconds, which goes on after light speed. At ridiculous
+speed the streaks take on colours; at ludicrous speed they weave a tartan, and the ship rushes down a tunnel of cloth.
+Then the brakes, a full stop, and off again. Another tartan at each jump, four of them in turn. The display shows the
+name of each speed, the warp factor and its gauge.
+
+![The warp_ludicrous effect](/media/megazillo/effects/warp-ludicrous.webp)
 
 ## Sunset
 
@@ -544,7 +551,7 @@ faster), `1` by default, unless stated otherwise.
 | `tiny_racers` | `place`: `tour` (the eight places in turn, the default) or the one to stay in: `breakfast` (the breakfast table), `desk`, `workbench`, `billiards`, `bath`, `pond`, `bedroom` or `garden`; `hud`: the points of the four racers, in the corner (`true` by default; without them, the name of the place, the point just scored and the winner’s screen stay); `speed` (at `1`, a new race every 45 s) |
 | `train` | `style`: `tour` (the six trains in turn, the default), `steam`, `bullet`, `freight`, `night`, `frontier` or `metro`; `landscape`: `own` (each train’s own, the default), or the one that every train crosses: `country`, `bay`, `plains`, `north`, `desert` or `city`; `light`: `cycle` (a day in 4 minutes, the default), `morning`, `day`, `evening` or `night` (the city is always at night); `weather`: petals, snow, rain and storms (`true` by default); `speed` |
 | `trees` | `speed` |
-| `warp` | `hud`: Megazillo’s HUD (`true` by default); `tunnel`: rings rushing past during the jump; `colors`: rainbow streaks during the jump (`false` by default; they combine freely); `speed` |
+| `warp` | `hud`: Megazillo’s HUD (`true` by default); `tunnel`: rings rushing past during the jump; `colors`: rainbow streaks during the jump (`false` by default; they combine freely); `ludicrous`: a longer jump, which ends in a tunnel of tartan: `tour` (another tartan at each jump) or the one to keep: `red`, `green`, `blue` or `gold` (without it, the usual jump). With `ludicrous`, `hud` shows the names of the speeds, the warp factor and its gauge, and the configuration refuses `tunnel: true` and `colors: true`; `speed` |
 
 ## Choosing them
 

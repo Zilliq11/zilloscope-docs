@@ -32,6 +32,8 @@ illustrations:
   effects/hyperspace: { effect: hyperspace, seconds: 13, still: 9.8 }
   effects/warp-tunnel: { effect: warp_tunnel, seconds: 13, still: 9.8 }
   effects/warp-rainbow: { effect: warp_rainbow, seconds: 13, still: 9.8 }
+  # warp_ludicrous: its first jump up to the tunnel of tartan, the still in it; 16 s at most (max_mb)
+  effects/warp-ludicrous: { effect: warp_ludicrous, seconds: 16, still: 15.6 }
   effects/sunset-cycle: { effect: sunset_cycle }
   effects/sunset-city: { effect: sunset_city }
   effects/sunset-sea: { effect: sunset_sea }
