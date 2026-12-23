@@ -162,6 +162,11 @@
 
 .vp-doc h3 { font-weight: 600; }
 
+/* A section opened by its address: its title lands below the top bar, where VitePress puts it for a link followed
+   inside the site (scrollOffset, 134 px by default; the h2 has 24 px of padding above its text). */
+.vp-doc :is(h1, h2, h3, h4, h5, h6) { scroll-margin-top: 134px; }
+.vp-doc h2 { scroll-margin-top: 110px; }
+
 .vp-doc table th { color: var(--vp-c-brand-1); border-bottom: 1px solid var(--vp-c-brand-1); }
 
 /* Callouts: a lit frame, the title in pixels */

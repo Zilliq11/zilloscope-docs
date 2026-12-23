@@ -1,4 +1,5 @@
-/* The default theme, with the language choice kept (language.ts) and the banner of the pages not yet translated */
+/* The default theme, with the language choice kept (language.ts), the banner of the pages not yet translated, and the
+   section of the address kept in place while the fonts load */
 import DefaultTheme from 'vitepress/theme';
 import type { Theme } from 'vitepress';
 
@@ -29,6 +30,24 @@ function keepLanguageChoice(base: string): void {
   }, true);
 }
 
+/* The fonts of the text, when they arrive after the page is in place, change the height of what comes before the
+   section of the address: its title is put back in place (scroll-margin-top, style.css), unless the reader has moved. */
+function keepSectionInPlace(): void {
+  if (!location.hash) return;
+  const moved = new AbortController();
+  const stop = () => moved.abort();
+  for (const event of ['wheel', 'touchstart', 'pointerdown', 'keydown', 'popstate'])
+    window.addEventListener(event, stop, { passive: true, signal: moved.signal });
+  setTimeout(stop, 10_000);
+  document.fonts.addEventListener('loadingdone', () => {
+    try {
+      document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+    } catch {
+      // not a valid address of a section
+    }
+  }, { signal: moved.signal });
+}
+
 export default {
   extends: DefaultTheme,
   Layout,
@@ -37,6 +56,8 @@ export default {
     app.component('ZsConstruction', ZsConstruction);
     app.component('ZsGuides', ZsGuides);
     app.component('ZsProjects', ZsProjects);
-    if (typeof window !== 'undefined') keepLanguageChoice(siteData.value.base);
+    if (typeof window === 'undefined') return;
+    keepLanguageChoice(siteData.value.base);
+    keepSectionInPlace();
   },
 } satisfies Theme;
