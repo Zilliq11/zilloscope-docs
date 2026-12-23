@@ -22,7 +22,7 @@ To install it:
 2. Open it, then **⋮ → Edit dashboard → ⋮ → Raw configuration editor**.
 3. Replace all the content with this YAML, then save.
 
-::: details The dashboard's YAML (1112 lines)
+::: details The dashboard's YAML (1154 lines)
 
 ```yaml
 title: Megazillo
@@ -1137,6 +1137,48 @@ views:
               columns: 3
               rows: 2
             name: lightbikes_behind
+          - type: button
+            icon: mdi:rabbit
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: speedster
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: speedster
+          - type: button
+            icon: mdi:rabbit-variant
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: speedster_course
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: speedster_course
+          - type: button
+            icon: mdi:pipe
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: speedster_pipe
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: speedster_pipe
 ```
 
 :::

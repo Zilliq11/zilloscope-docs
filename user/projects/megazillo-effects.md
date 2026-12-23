@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 64 effects, made from 26 effect types: one type gives several effects with different options. In
+Megazillo has 67 effects, made from 27 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -430,6 +430,27 @@ then goes round the winner. The map of the arena is at the top right.
 
 ![The lightbikes_behind effect](/media/megazillo/effects/lightbikes-behind.webp)
 
+## The speedster
+
+A race against the clock that plays by itself (type `speedster`): a turquoise hare with an orange scarf runs very fast
+up and down the hills, round loops and off springs. It takes the golden rings on its way, bounces on machines and sets
+free the bird that each one holds, then goes through the gate. A new run starts every 45 seconds, in four zones in
+turn: a meadow, a canyon, a harbour at night and a glacier.
+
+**`speedster`**: a large hare; the loops are taller than the display, and the camera goes round them with it. At the
+top, the rings and the time.
+
+![The speedster effect](/media/megazillo/effects/speedster.webp)
+
+**`speedster_course`** (`style: course`): a smaller hare, with the whole loops on the display and more of the way ahead.
+
+![The speedster_course effect](/media/megazillo/effects/speedster-course.webp)
+
+**`speedster_pipe`** (`style: pipe`): the hare seen from behind, in a half pipe that winds in the same four zones. It
+goes from one side to the other to take the 144 rings, and keeps away from the bombs.
+
+![The speedster_pipe effect](/media/megazillo/effects/speedster-pipe.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -459,6 +480,7 @@ faster), `1` by default, unless stated otherwise.
 | `screensavers` | `style`: `tour` (the six savers in turn, the default) or the one to stay on: `pipes`, `flying`, `lines`, `logo`, `maze` or `skyline`; `pipes`, `flying`, `lines`, `logo`, `maze`, `skyline`: `false` leaves that one out of the tour (`true` by default; at least one must stay); `shuffle`: a new order each round (`true` by default), or always the order above; `duration`: the seconds of each one, from `20` to `55` (`45` by default); `tube`: the old tube that shuts and opens again between two savers (`true` by default), or a plain cut; `speed` |
 | `shooter` | `style`: `console` (shaded sprites in painted worlds, the default) or `shadows` (dark shapes against a bright sky); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `belt`, `hive`, `clouds` or `foundry`; `hud`: the score, the charge of the big shot and the boss’s strength (`true` by default); `speed` (at `1`, a new raid every 48 s) |
 | `snow` | `speed` |
+| `speedster` | `style`: `run` (a large hare, the default), `course` (a small one, the whole loops on the display) or `pipe` (seen from behind in a half pipe); `zone`: `tour` (the four zones in turn, the default) or the one to stay in, in the three styles: `meadow`, `canyon`, `neon` (the harbour at night) or `glacier`; `hud`: the rings and the time, or the rings alone in `pipe` (`true` by default); `false` keeps the large words that open and close a run; `speed` (at `1`, a new run every 45 s) |
 | `sunset` | `cycle`: the sun sets and rises again over 90 s (`false` by default); `background`: `mountains` (default) or `city`; `foreground`: `grid` (default) or `sea` (they combine freely); `speed` |
 | `sweep` | `speed`; a bar of light, the example of the [developer guide](/dev/custom/component-effect): in the code, not in the list of effects |
 | `train` | `style`: `tour` (the six trains in turn, the default), `steam`, `bullet`, `freight`, `night`, `frontier` or `metro`; `landscape`: `own` (each train’s own, the default), or the one that every train crosses: `country`, `bay`, `plains`, `north`, `desert` or `city`; `light`: `cycle` (a day in 4 minutes, the default), `morning`, `day`, `evening` or `night` (the city is always at night); `weather`: petals, snow, rain and storms (`true` by default); `speed` |

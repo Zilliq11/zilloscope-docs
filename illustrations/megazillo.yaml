@@ -96,6 +96,10 @@ illustrations:
   effects/lightbikes: { effect: lightbikes, seconds: 12, still: 9 }
   effects/lightbikes-arena: { effect: lightbikes_arena, seconds: 8, still: 7.6 }
   effects/lightbikes-behind: { effect: lightbikes_behind, seconds: 12, still: 9 }
+  # speedster: from the start of a run (the canyon, the meadow, the harbour), the stills in a loop, or by a bomb
+  effects/speedster: { effect: speedster, seconds: 8, still: 6.07 }
+  effects/speedster-course: { effect: speedster_course, seconds: 7, still: 3.6 }
+  effects/speedster-pipe: { effect: speedster_pipe, seconds: 6, still: 5.4 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

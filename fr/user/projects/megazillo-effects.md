@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 64 effets, tirés de 26 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 67 effets, tirés de 27 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -442,6 +442,28 @@ il est éliminé, puis tourne autour du vainqueur. Le plan de l’arène est en 
 
 ![L’effet lightbikes_behind](/media/megazillo/effects/lightbikes-behind.webp)
 
+## Le lièvre
+
+Une course contre la montre qui se joue toute seule (type `speedster`) : un lièvre turquoise à l’écharpe orange file
+par monts et par vaux, dans des loopings et sur des ressorts. Il prend les anneaux d’or au passage, rebondit sur des
+machines et libère l’oiseau que chacune enferme, puis franchit le portique. Une nouvelle course part toutes les
+45 secondes, dans quatre zones à tour de rôle : une prairie, un canyon, un port la nuit et un glacier.
+
+**`speedster`** : un grand lièvre ; les loopings sont plus hauts que l’afficheur, et la caméra en fait le tour avec
+lui. En haut, les anneaux et le temps.
+
+![L’effet speedster](/media/megazillo/effects/speedster.webp)
+
+**`speedster_course`** (`style: course`) : un lièvre plus petit, avec les loopings entiers à l’écran et plus de chemin
+devant lui.
+
+![L’effet speedster_course](/media/megazillo/effects/speedster-course.webp)
+
+**`speedster_pipe`** (`style: pipe`) : le lièvre vu de derrière, dans un demi-tube qui serpente à travers les quatre
+mêmes zones. Il passe d’un bord à l’autre pour prendre les 144 anneaux, et reste loin des bombes.
+
+![L’effet speedster_pipe](/media/megazillo/effects/speedster-pipe.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -471,6 +493,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `screensavers` | `style` : `tour` (les six à tour de rôle, par défaut) ou celui où rester : `pipes` (tuyaux), `flying` (objets volants), `lines` (lignes), `logo`, `maze` (labyrinthe) ou `skyline` (ville) ; `pipes`, `flying`, `lines`, `logo`, `maze`, `skyline` : `false` retire celui-là de la tournée (`true` par défaut ; il doit en rester au moins un) ; `shuffle` : un nouvel ordre à chaque tour (`true` par défaut), ou toujours l’ordre ci-dessus ; `duration` : les secondes de chacun, de `20` à `55` (`45` par défaut) ; `tube` : le vieux tube qui se ferme et se rouvre entre deux (`true` par défaut), ou une coupe franche ; `speed` |
 | `shooter` | `style` : `console` (des sprites ombrés dans des mondes peints, par défaut) ou `shadows` (des silhouettes sombres sur un ciel lumineux) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `belt` (la ceinture de roches), `hive` (la ruche), `clouds` (les nuages) ou `foundry` (la fonderie) ; `hud` : le score, la charge du gros tir et la force du boss (`true` par défaut) ; `speed` (à `1`, un nouveau raid toutes les 48 s) |
 | `snow` | `speed` |
+| `speedster` | `style` : `run` (un grand lièvre, par défaut), `course` (un petit, avec les loopings entiers à l’écran) ou `pipe` (vu de derrière, dans un demi-tube) ; `zone` : `tour` (les quatre zones à tour de rôle, par défaut) ou celle où rester, dans les trois styles : `meadow` (la prairie), `canyon`, `neon` (le port la nuit) ou `glacier` ; `hud` : les anneaux et le temps, ou les anneaux seuls en `pipe` (`true` par défaut) ; `false` garde les grands mots qui ouvrent et ferment une course ; `speed` (à `1`, une nouvelle course toutes les 45 s) |
 | `sunset` | `cycle` : le soleil se couche et se relève en 90 s (`false` par défaut) ; `background` : `mountains` (par défaut) ou `city` ; `foreground` : `grid` (par défaut) ou `sea` (elles se combinent librement) ; `speed` |
 | `sweep` | `speed` ; une barre de lumière, l’exemple du [guide développeur](/fr/dev/custom/component-effect) : dans le code, pas dans la liste des effets |
 | `train` | `style` : `tour` (les six trains à tour de rôle, par défaut), `steam` (vapeur), `bullet` (grande vitesse), `freight` (marchandises), `night` (express de nuit), `frontier` (Far West) ou `metro` (métro aérien) ; `landscape` : `own` (celui de chaque train, par défaut), ou celui que tous les trains traversent : `country` (la campagne), `bay` (la baie), `plains` (les plaines), `north` (le Nord), `desert` (le désert) ou `city` (la ville) ; `light` : `cycle` (une journée en 4 minutes, par défaut), `morning` (matin), `day` (jour), `evening` (soir) ou `night` (nuit ; la ville est toujours de nuit) ; `weather` : les pétales, la neige, la pluie et les orages (`true` par défaut) ; `speed` |
