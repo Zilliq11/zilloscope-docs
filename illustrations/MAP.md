@@ -98,6 +98,13 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/meteors-deep` | the meteors_deep effect (style `deep`) | `user/projects/megazillo-effects` | `E/meteors.cpp`, `components/zilloscope_fx/rock_game.cpp` |
 | `megazillo/effects/shooter` | the shooter effect (a side-scrolling shooter, 11 s from the start of a raid) | `user/projects/megazillo-effects` | `E/shooter.cpp` |
 | `megazillo/effects/shooter-shadows` | the shooter_shadows effect (style `shadows`) | `user/projects/megazillo-effects` | `E/shooter.cpp` |
+| `megazillo/effects/train` | the train effect (trains seen from outside, 6 s from the start of the tour) | `user/projects/megazillo-effects` | `E/train.cpp` |
+| `megazillo/effects/train-steam` | the train_steam effect (style `steam`) | `user/projects/megazillo-effects` | `E/train.cpp` |
+| `megazillo/effects/train-bullet` | the train_bullet effect (style `bullet`) | `user/projects/megazillo-effects` | `E/train.cpp` |
+| `megazillo/effects/train-freight` | the train_freight effect (style `freight`) | `user/projects/megazillo-effects` | `E/train.cpp` |
+| `megazillo/effects/train-night` | the train_night effect (style `night`) | `user/projects/megazillo-effects` | `E/train.cpp` |
+| `megazillo/effects/train-frontier` | the train_frontier effect (style `frontier`) | `user/projects/megazillo-effects` | `E/train.cpp` |
+| `megazillo/effects/train-metro` | the train_metro effect (style `metro`) | `user/projects/megazillo-effects` | `E/train.cpp` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

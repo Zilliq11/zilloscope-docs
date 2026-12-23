@@ -23,7 +23,7 @@ Pour l’installer :
 2. Ouvrez-le, puis **⋮ → Modifier le tableau de bord → ⋮ → Éditeur de configuration**.
 3. Remplacez tout le contenu par ce YAML, puis enregistrez.
 
-::: details Le YAML du tableau (762 lignes)
+::: details Le YAML du tableau (860 lignes)
 
 ```yaml
 title: Megazillo
@@ -788,6 +788,104 @@ views:
               columns: 3
               rows: 2
             name: shooter_shadows
+          - type: button
+            icon: mdi:train
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: train
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: train
+          - type: button
+            icon: mdi:smoke
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: train_steam
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: train_steam
+          - type: button
+            icon: mdi:train-variant
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: train_bullet
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: train_bullet
+          - type: button
+            icon: mdi:train-car-container
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: train_freight
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: train_freight
+          - type: button
+            icon: mdi:weather-night
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: train_night
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: train_night
+          - type: button
+            icon: mdi:cactus
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: train_frontier
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: train_frontier
+          - type: button
+            icon: mdi:city-variant
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: train_metro
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: train_metro
 ```
 
 :::

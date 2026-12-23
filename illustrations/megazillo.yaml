@@ -56,6 +56,14 @@ illustrations:
   # shooter: from the start of a raid, up to the pod it picks up
   effects/shooter: { effect: shooter, seconds: 11, still: 10 }
   effects/shooter-shadows: { effect: shooter_shadows, seconds: 11, still: 10 }
+  # train: the tour from its first train, then each of the six
+  effects/train: { effect: train, seconds: 6 }
+  effects/train-steam: { effect: train_steam, seconds: 5 }
+  effects/train-bullet: { effect: train_bullet, seconds: 6 }
+  effects/train-freight: { effect: train_freight, seconds: 6 }
+  effects/train-night: { effect: train_night, seconds: 6 }
+  effects/train-frontier: { effect: train_frontier, seconds: 6 }
+  effects/train-metro: { effect: train_metro, seconds: 6 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 39 effets, tirés de 18 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 46 effets, tirés de 19 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -250,6 +250,44 @@ toujours.
 
 ![L’effet shooter_shadows](/media/megazillo/effects/shooter-shadows.webp)
 
+## Les trains
+
+Des trains vus de l’extérieur, qui traversent un paysage (type `train`). La caméra glisse le long des voitures et
+revient ; des ponts, des villes et des gares défilent, la journée passe en quatre minutes, du matin à la nuit, et le
+temps change. Chaque train a son paysage ; l’option `landscape` fait passer n’importe lequel dans un autre.
+
+**`train`** : les six trains à tour de rôle, 40 secondes chacun. Une falaise qui passe tout près cache le changement.
+
+![L’effet train](/media/megazillo/effects/train.webp)
+
+**`train_steam`** (`style: steam`) : une locomotive à vapeur et ses voitures, le long des champs, d’un village, de la
+mer et d’une forêt.
+
+![L’effet train_steam](/media/megazillo/effects/train-steam.webp)
+
+**`train_bullet`** (`style: bullet`) : un train à grande vitesse parmi les rizières, le thé et les cerisiers, au pied
+d’un volcan.
+
+![L’effet train_bullet](/media/megazillo/effects/train-bullet.webp)
+
+**`train_freight`** (`style: freight`) : deux locomotives diesel et une longue file de wagons dans les grandes plaines,
+avec un orage de temps en temps.
+
+![L’effet train_freight](/media/megazillo/effects/train-freight.webp)
+
+**`train_night`** (`style: night`) : un express dans la neige, sous des aurores boréales.
+
+![L’effet train_night](/media/megazillo/effects/train-night.webp)
+
+**`train_frontier`** (`style: frontier`) : une vieille locomotive et ses voitures en bois dans un désert rouge.
+
+![L’effet train_frontier](/media/megazillo/effects/train-frontier.webp)
+
+**`train_metro`** (`style: metro`) : une ligne aérienne dans une ville pleine d’enseignes au néon, sous la pluie,
+toujours de nuit.
+
+![L’effet train_metro](/media/megazillo/effects/train-metro.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -274,6 +312,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `snow` | `speed` |
 | `sunset` | `cycle` : le soleil se couche et se relève en 90 s (`false` par défaut) ; `background` : `mountains` (par défaut) ou `city` ; `foreground` : `grid` (par défaut) ou `sea` (elles se combinent librement) ; `speed` |
 | `sweep` | `speed` ; une barre de lumière, l’exemple du [guide développeur](/fr/dev/custom/component-effect) : dans le code, pas dans la liste des effets |
+| `train` | `style` : `tour` (les six trains à tour de rôle, par défaut), `steam` (vapeur), `bullet` (grande vitesse), `freight` (marchandises), `night` (express de nuit), `frontier` (Far West) ou `metro` (métro aérien) ; `landscape` : `own` (celui de chaque train, par défaut), ou celui que tous les trains traversent : `country` (la campagne), `bay` (la baie), `plains` (les plaines), `north` (le Nord), `desert` (le désert) ou `city` (la ville) ; `light` : `cycle` (une journée en 4 minutes, par défaut), `morning` (matin), `day` (jour), `evening` (soir) ou `night` (nuit ; la ville est toujours de nuit) ; `weather` : les pétales, la neige, la pluie et les orages (`true` par défaut) ; `speed` |
 | `trees` | `speed` |
 | `warp` | `hud` : le HUD de Megazillo (`true` par défaut) ; `tunnel` : des anneaux qui défilent pendant le saut ; `colors` : des traînées arc-en-ciel pendant le saut (`false` par défaut ; elles se combinent librement) ; `speed` |
 
