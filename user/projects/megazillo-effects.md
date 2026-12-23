@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 52 effects, made from 22 effect types: one type gives several effects with different options. In
+Megazillo has 55 effects, made from 23 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -348,6 +348,27 @@ marble from the lift to the end of the gutter, then another one, which takes ano
 
 ![The marble_run_close_up effect](/media/megazillo/effects/marble-run-close-up.webp)
 
+## The fireworks
+
+A firework show, another one every 45 seconds (type `fireworks`): shells one by one, then in pairs, then over three
+fountains, a volley, and five golden willows to end. There are fourteen kinds of shells, among them peonies, rings,
+hearts, stars, spirals and smiles.
+
+**`fireworks`**: over a town at night, with its clock tower and its big wheel; the shells light up the roofs, and the
+river mirrors the sky.
+
+![The fireworks effect](/media/megazillo/effects/fireworks.webp)
+
+**`fireworks_new_year`** (`new_year: true`): each show opens with a countdown drawn in sparks while the clock reaches
+midnight, then HAPPY NEW YEAR written in the sky.
+
+![The fireworks_new_year effect](/media/megazillo/effects/fireworks-new-year.webp)
+
+**`fireworks_close_up`** (`close_up: true`): no town, shells almost twice as large that go over the edges, with longer
+trails.
+
+![The fireworks_close_up effect](/media/megazillo/effects/fireworks-close-up.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -363,6 +384,7 @@ faster), `1` by default, unless stated otherwise.
 | `bubbles` | `speed` |
 | `crystals` | `speed` |
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |
+| `fireworks` | `new_year`: a countdown and wishes made of sparks at the start of each show; `close_up`: no town, shells almost twice as large (both `false` by default, they combine freely); `speed` (at `1`, a new show every 45 s) |
 | `life` | `style`: `colonies` (five colours that grow, meet and take land from each other, the default), `mandala` (a kaleidoscope) or `machines` (the famous patterns, four scenes in turn); `speed`: `2` at most (at `1`, a new board every 22 s) |
 | `marble_run` | `style`: `workshop` (the whole machine, the default) or `close_up` (twice as large, following a marble, then another); `neon`: lines of light in the dark and trails behind the marbles, in both styles (`false` by default); `speed` (at `1`, a marble every 1.3 s) |
 | `marbles` | `count`: the number of marbles, from `4` to `80` (`34` by default); no `speed`; requires the [motion](/user/capabilities/motion) capability |

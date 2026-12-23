@@ -78,6 +78,11 @@ illustrations:
   effects/marble-run: { effect: marble_run, seconds: 6 }
   effects/marble-run-neon: { effect: marble_run_neon, seconds: 6 }
   effects/marble-run-close-up: { effect: marble_run_close_up, seconds: 8, still: 5.0 }
+  # fireworks: the first shells of a show; for the new year, the countdown (1.3 to 6.3 s), then the wishes, the still on
+  # them
+  effects/fireworks: { effect: fireworks, seconds: 12, still: 3.2 }
+  effects/fireworks-new-year: { effect: fireworks_new_year, seconds: 12, still: 9 }
+  effects/fireworks-close-up: { effect: fireworks_close_up, seconds: 12, still: 8 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

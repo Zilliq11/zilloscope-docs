@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 52 effets, tirés de 22 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 55 effets, tirés de 23 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -359,6 +359,27 @@ une bille de l’ascenseur au bout de la gouttière, puis une autre, qui prend u
 
 ![L’effet marble_run_close_up](/media/megazillo/effects/marble-run-close-up.webp)
 
+## Le feu d’artifice
+
+Un feu d’artifice, un autre toutes les 45 secondes (type `fireworks`) : des fusées une par une, puis par deux, puis
+au-dessus de trois fontaines, une salve, et cinq saules dorés pour finir. Il y a quatorze sortes de fusées, dont des
+pivoines, des anneaux, des cœurs, des étoiles, des spirales et des sourires.
+
+**`fireworks`** : au-dessus d’une ville la nuit, avec sa tour à horloge et sa grande roue ; les fusées éclairent les
+toits, et la rivière reflète le ciel.
+
+![L’effet fireworks](/media/megazillo/effects/fireworks.webp)
+
+**`fireworks_new_year`** (`new_year: true`) : chaque feu s’ouvre sur un compte à rebours en étincelles pendant que
+l’horloge arrive à minuit, puis HAPPY NEW YEAR s’écrit dans le ciel.
+
+![L’effet fireworks_new_year](/media/megazillo/effects/fireworks-new-year.webp)
+
+**`fireworks_close_up`** (`close_up: true`) : sans la ville, des fusées presque deux fois plus grandes, qui dépassent
+des bords, aux traînées plus longues.
+
+![L’effet fireworks_close_up](/media/megazillo/effects/fireworks-close-up.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -374,6 +395,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `bubbles` | `speed` |
 | `crystals` | `speed` |
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
+| `fireworks` | `new_year` : un compte à rebours et des vœux en étincelles au début de chaque feu ; `close_up` : sans la ville, des fusées presque deux fois plus grandes (les deux `false` par défaut, ils se combinent librement) ; `speed` (à `1`, un nouveau feu toutes les 45 s) |
 | `life` | `style` : `colonies` (cinq couleurs qui grandissent, se rencontrent et se prennent du terrain, par défaut), `mandala` (un kaléidoscope) ou `machines` (les motifs célèbres, quatre scènes à tour de rôle) ; `speed` : `2` au plus (à `1`, un nouveau plateau toutes les 22 s) |
 | `marble_run` | `style` : `workshop` (la machine entière, par défaut) ou `close_up` (deux fois plus grande, en suivant une bille, puis une autre) ; `neon` : des traits de lumière dans le noir et des traînées derrière les billes, dans les deux styles (`false` par défaut) ; `speed` (à `1`, une bille toutes les 1,3 s) |
 | `marbles` | `count` : le nombre de billes, de `4` à `80` (`34` par défaut) ; pas de `speed` ; exige la capability [motion](/fr/user/capabilities/motion) |

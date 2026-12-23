@@ -22,7 +22,7 @@ To install it:
 2. Open it, then **⋮ → Edit dashboard → ⋮ → Raw configuration editor**.
 3. Replace all the content with this YAML, then save.
 
-::: details The dashboard's YAML (944 lines)
+::: details The dashboard's YAML (986 lines)
 
 ```yaml
 title: Megazillo
@@ -969,6 +969,48 @@ views:
               columns: 3
               rows: 2
             name: marble_run_close_up
+          - type: button
+            icon: mdi:firework
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: fireworks
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: fireworks
+          - type: button
+            icon: mdi:party-popper
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: fireworks_new_year
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: fireworks_new_year
+          - type: button
+            icon: mdi:creation
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: fireworks_close_up
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: fireworks_close_up
 ```
 
 :::

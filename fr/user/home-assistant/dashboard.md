@@ -23,7 +23,7 @@ Pour l’installer :
 2. Ouvrez-le, puis **⋮ → Modifier le tableau de bord → ⋮ → Éditeur de configuration**.
 3. Remplacez tout le contenu par ce YAML, puis enregistrez.
 
-::: details Le YAML du tableau (944 lignes)
+::: details Le YAML du tableau (986 lignes)
 
 ```yaml
 title: Megazillo
@@ -970,6 +970,48 @@ views:
               columns: 3
               rows: 2
             name: marble_run_close_up
+          - type: button
+            icon: mdi:firework
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: fireworks
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: fireworks
+          - type: button
+            icon: mdi:party-popper
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: fireworks_new_year
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: fireworks_new_year
+          - type: button
+            icon: mdi:creation
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: fireworks_close_up
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: fireworks_close_up
 ```
 
 :::
