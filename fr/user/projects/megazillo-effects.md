@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 69 effets, tirés de 29 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 70 effets, tirés de 30 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -490,6 +490,21 @@ barre montre les cartouches, la vie, le visage du soldat, qui regarde où il tou
 
 ![L’effet demons](/media/megazillo/effects/demons.webp)
 
+## Les petits bolides
+
+Quatre petits bolides dans la maison et autour, vus de dessus, qui courent tout seuls (type `tiny_racers`), une nouvelle
+course toutes les 45 secondes. L’image suit le premier ; celui qui se laisse distancer et sort de l’image est éliminé,
+et le dernier encore en course marque un point. Tous les quatre repartent alors de là, et trois points font gagner la
+course. En chemin, ils glissent dans les virages, partent en tête-à-queue sur ce qui est renversé sur la piste et
+sautent sur un tremplin.
+
+**`tiny_racers`** : huit lieux à tour de rôle. Des voitures courent sur la table du petit déjeuner, sur le bureau, sur
+l’établi et sur le billard, des bateaux dans la baignoire et sur la mare, des avions dans la chambre et au-dessus du
+jardin. Chaque lieu a ses véhicules, sa piste et les objets posés autour. Les points des quatre pilotes sont dans le
+coin.
+
+![L’effet tiny_racers](/media/megazillo/effects/tiny-racers.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -524,6 +539,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `speedster` | `style` : `run` (un grand lièvre, par défaut), `course` (un petit, avec les loopings entiers à l’écran) ou `pipe` (vu de derrière, dans un demi-tube) ; `zone` : `tour` (les quatre zones à tour de rôle, par défaut) ou celle où rester, dans les trois styles : `meadow` (la prairie), `canyon`, `neon` (le port la nuit) ou `glacier` ; `hud` : les anneaux et le temps, ou les anneaux seuls en `pipe` (`true` par défaut) ; `false` garde les grands mots qui ouvrent et ferment une course ; `speed` (à `1`, une nouvelle course toutes les 45 s) |
 | `sunset` | `cycle` : le soleil se couche et se relève en 90 s (`false` par défaut) ; `background` : `mountains` (par défaut) ou `city` ; `foreground` : `grid` (par défaut) ou `sea` (elles se combinent librement) ; `speed` |
 | `sweep` | `speed` ; une barre de lumière, l’exemple du [guide développeur](/fr/dev/custom/component-effect) : dans le code, pas dans la liste des effets |
+| `tiny_racers` | `place` : `tour` (les huit lieux à tour de rôle, par défaut) ou celui où rester : `breakfast` (la table du petit déjeuner), `desk` (le bureau), `workbench` (l’établi), `billiards` (le billard), `bath` (la baignoire), `pond` (la mare), `bedroom` (la chambre) ou `garden` (le jardin) ; `hud` : les points des quatre pilotes, dans le coin (`true` par défaut ; sans eux, le nom du lieu, le point qui vient d’être marqué et l’écran du vainqueur restent) ; `speed` (à `1`, une nouvelle course toutes les 45 s) |
 | `train` | `style` : `tour` (les six trains à tour de rôle, par défaut), `steam` (vapeur), `bullet` (grande vitesse), `freight` (marchandises), `night` (express de nuit), `frontier` (Far West) ou `metro` (métro aérien) ; `landscape` : `own` (celui de chaque train, par défaut), ou celui que tous les trains traversent : `country` (la campagne), `bay` (la baie), `plains` (les plaines), `north` (le Nord), `desert` (le désert) ou `city` (la ville) ; `light` : `cycle` (une journée en 4 minutes, par défaut), `morning` (matin), `day` (jour), `evening` (soir) ou `night` (nuit ; la ville est toujours de nuit) ; `weather` : les pétales, la neige, la pluie et les orages (`true` par défaut) ; `speed` |
 | `trees` | `speed` |
 | `warp` | `hud` : le HUD de Megazillo (`true` par défaut) ; `tunnel` : des anneaux qui défilent pendant le saut ; `colors` : des traînées arc-en-ciel pendant le saut (`false` par défaut ; elles se combinent librement) ; `speed` |

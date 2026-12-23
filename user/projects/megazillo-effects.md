@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 69 effects, made from 29 effect types: one type gives several effects with different options. In
+Megazillo has 70 effects, made from 30 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -475,6 +475,19 @@ shells, the life, the soldier’s face, which looks where he turns, his armour a
 
 ![The demons effect](/media/megazillo/effects/demons.webp)
 
+## The tiny racers
+
+Four tiny racers at home and around it, seen from above, who play by themselves (type `tiny_racers`), a new race every
+45 seconds. The picture follows the first one; whoever is left behind and goes out of the picture is out, and the last
+one still racing scores a point. Then all four start again from there, and three points win the race. On the way, they
+slide in the bends, spin on what is spilt on the road and jump over a ramp.
+
+**`tiny_racers`**: eight places in turn. Cars race on the breakfast table, on the desk, on the workbench and on the
+billiard table, boats in the bath and on the pond, planes in the bedroom and over the garden. Each place has its own
+vehicles, its own road and the things that lie around it. The points of the four racers are in the corner.
+
+![The tiny_racers effect](/media/megazillo/effects/tiny-racers.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -509,6 +522,7 @@ faster), `1` by default, unless stated otherwise.
 | `speedster` | `style`: `run` (a large hare, the default), `course` (a small one, the whole loops on the display) or `pipe` (seen from behind in a half pipe); `zone`: `tour` (the four zones in turn, the default) or the one to stay in, in the three styles: `meadow`, `canyon`, `neon` (the harbour at night) or `glacier`; `hud`: the rings and the time, or the rings alone in `pipe` (`true` by default); `false` keeps the large words that open and close a run; `speed` (at `1`, a new run every 45 s) |
 | `sunset` | `cycle`: the sun sets and rises again over 90 s (`false` by default); `background`: `mountains` (default) or `city`; `foreground`: `grid` (default) or `sea` (they combine freely); `speed` |
 | `sweep` | `speed`; a bar of light, the example of the [developer guide](/dev/custom/component-effect): in the code, not in the list of effects |
+| `tiny_racers` | `place`: `tour` (the eight places in turn, the default) or the one to stay in: `breakfast` (the breakfast table), `desk`, `workbench`, `billiards`, `bath`, `pond`, `bedroom` or `garden`; `hud`: the points of the four racers, in the corner (`true` by default; without them, the name of the place, the point just scored and the winner’s screen stay); `speed` (at `1`, a new race every 45 s) |
 | `train` | `style`: `tour` (the six trains in turn, the default), `steam`, `bullet`, `freight`, `night`, `frontier` or `metro`; `landscape`: `own` (each train’s own, the default), or the one that every train crosses: `country`, `bay`, `plains`, `north`, `desert` or `city`; `light`: `cycle` (a day in 4 minutes, the default), `morning`, `day`, `evening` or `night` (the city is always at night); `weather`: petals, snow, rain and storms (`true` by default); `speed` |
 | `trees` | `speed` |
 | `warp` | `hud`: Megazillo’s HUD (`true` by default); `tunnel`: rings rushing past during the jump; `colors`: rainbow streaks during the jump (`false` by default; they combine freely); `speed` |

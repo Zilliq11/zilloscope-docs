@@ -133,6 +133,7 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/speedster-pipe` | the speedster_pipe effect (`style: pipe`, in the harbour at night, from the start of a run) | `user/projects/megazillo-effects` | `E/speedster*` |
 | `megazillo/effects/blocks` | the blocks effect (two animals who play falling blocks, a stretch of a game) | `user/projects/megazillo-effects` | `E/blocks*` |
 | `megazillo/effects/demons` | the demons effect (a soldier alone against demons, seen through his eyes, the start of a map in the moon base) | `user/projects/megazillo-effects` | `E/demons*` |
+| `megazillo/effects/tiny-racers` | the tiny_racers effect (four tiny racers seen from above, the start of a race on the breakfast table) | `user/projects/megazillo-effects` | `E/tiny_racers*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

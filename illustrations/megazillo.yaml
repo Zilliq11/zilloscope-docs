@@ -104,6 +104,9 @@ illustrations:
   effects/blocks: { effect: blocks, seconds: 14, still: 9.45 }
   # demons: the start of a map in the moon base, the still as one falls and the next one comes; 7.5 s at most (max_mb)
   effects/demons: { effect_type: demons, options: { place: base }, seconds: 7.4, still: 6.34 }
+  # tiny_racers: the start of a race on the breakfast table, the still as the first one jumps over the ramp; 7.2 s at
+  # most (max_mb)
+  effects/tiny-racers: { effect_type: tiny_racers, options: { place: breakfast }, seconds: 7.2, still: 6.8 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:
