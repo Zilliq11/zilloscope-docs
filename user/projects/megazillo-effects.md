@@ -264,8 +264,8 @@ faster), `1` by default, unless stated otherwise.
 | `matrix` | `style`: `megazillo` (Megazillo’s glyph rain, the default) or `origin` (the Zillominee’s original effect, lines falling over a dark green background); `speed` |
 | `meteors` | `style`: `arcade` (bare lines of light, the default), `neon` (coloured tubes over a grid that bends), `relief` (rocks in relief, a planet behind) or `deep` (the screen follows the ship, with a radar); `ships`: `1` (default) or `2`, each with its own score; `hud`: the score and the ships left (`true` by default); `speed` (at `1`, a new wave every 45 s) |
 | `plasma` | `style`: `megazillo` (Megazillo’s own plasma, the default), `lava` (a lava lamp in a wide tank) or `neon` (the contour lines of a plasma, in neon); `speed` |
-| `plumber` | `hud`: the coins and the time left at the top (`true` by default); `speed` (at `1`, a new level every 48 s) |
-| `shooter` | `style`: `console` (shaded sprites in painted worlds, the default) or `shadows` (dark shapes against a bright sky); `hud`: the score, the charge of the big shot and the boss’s strength (`true` by default); `speed` (at `1`, a new raid every 48 s) |
+| `plumber` | `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `day`, `cave`, `forest` or `castle`; `hud`: the coins and the time left at the top (`true` by default); `speed` (at `1`, a new level every 48 s) |
+| `shooter` | `style`: `console` (shaded sprites in painted worlds, the default) or `shadows` (dark shapes against a bright sky); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `belt`, `hive`, `clouds` or `foundry`; `hud`: the score, the charge of the big shot and the boss’s strength (`true` by default); `speed` (at `1`, a new raid every 48 s) |
 | `snow` | `speed` |
 | `sunset` | `cycle`: the sun sets and rises again over 90 s (`false` by default); `background`: `mountains` (default) or `city`; `foreground`: `grid` (default) or `sea` (they combine freely); `speed` |
 | `sweep` | `speed`; a bar of light, the example of the [developer guide](/dev/custom/component-effect): in the code, not in the list of effects |
