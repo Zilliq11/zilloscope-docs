@@ -22,7 +22,7 @@ To install it:
 2. Open it, then **⋮ → Edit dashboard → ⋮ → Raw configuration editor**.
 3. Replace all the content with this YAML, then save.
 
-::: details The dashboard's YAML (1196 lines)
+::: details The dashboard's YAML (1224 lines)
 
 ```yaml
 title: Megazillo
@@ -1221,6 +1221,34 @@ views:
               columns: 3
               rows: 2
             name: tiny_racers
+          - type: button
+            icon: mdi:cookie
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: muncher
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: muncher
+          - type: button
+            icon: mdi:cookie-outline
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: muncher_retro
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: muncher_retro
 ```
 
 :::

@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 70 effects, made from 30 effect types: one type gives several effects with different options. In
+Megazillo has 72 effects, made from 31 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -488,6 +488,24 @@ vehicles, its own road and the things that lie around it. The points of the four
 
 ![The tiny_racers effect](/media/megazillo/effects/tiny-racers.webp)
 
+## The maze of crumbs
+
+A hungry hero in a maze, who plays by himself (type `muncher`). He eats every crumb while four pursuers hunt him, each
+in its own way. Four large crumbs turn the hunt round: for five seconds, the pursuers are afraid and slow, and it is the
+hero who catches them, for twice as many points each time. One who is caught goes home, two eyes in a bubble, then comes
+out again. A tunnel leads from one side of the maze to the other, and the hero has three lives. Every level is won, in
+another maze each time; then the hunt goes by in large, and the next level begins, every 55 seconds.
+
+**`muncher`**: four worlds in turn, each with its hero and its pursuers. A hamster runs from cats between the hedges of a
+garden, a puffer fish from sharks in the coral, a pumpkin from ghosts in a dark manor, where the light follows it, and a
+robot from drones between the tubes of light of a factory. The lives are on the left, the crumbs eaten on the right.
+
+![The muncher effect](/media/megazillo/effects/muncher.webp)
+
+**`muncher_retro`** (`style: retro`): the same levels in thin lines and flat colours on black.
+
+![The muncher_retro effect](/media/megazillo/effects/muncher-retro.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -513,6 +531,7 @@ faster), `1` by default, unless stated otherwise.
 | `marbles` | `count`: the number of marbles, from `4` to `80` (`34` by default); no `speed`; requires the [motion](/user/capabilities/motion) capability |
 | `matrix` | `style`: `megazillo` (Megazillo’s glyph rain, the default) or `origin` (the Zillominee’s original effect, lines falling over a dark green background); `speed` |
 | `meteors` | `style`: `arcade` (bare lines of light, the default), `neon` (coloured tubes over a grid that bends), `relief` (rocks in relief, a planet behind) or `deep` (the screen follows the ship, with a radar); `ships`: `1` (default) or `2`, each with its own score; `hud`: the score and the ships left (`true` by default); `speed` (at `1`, a new wave every 45 s) |
+| `muncher` | `style`: `modern` (hedges, coral, stone or tubes of light, the default) or `retro` (thin lines on black); `world`: `tour` (the four worlds in turn, the default) or the one to stay in, in both styles: `garden`, `reef`, `manor` or `factory`; `hud`: the lives and the gauge of the crumbs (`true` by default; without them, the large words and the points of a pursuer who is caught stay); `speed` (at `1`, a new level every 55 s) |
 | `plasma` | `style`: `megazillo` (Megazillo’s own plasma, the default), `lava` (a lava lamp in a wide tank) or `neon` (the contour lines of a plasma, in neon); `speed` |
 | `plumber` | `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `day`, `cave`, `forest` or `castle`; `hud`: the coins and the time left at the top (`true` by default); `speed` (at `1`, a new level every 48 s) |
 | `racer` | `vehicle`: `car` (an open car, the default), `motorbike` or `formula` (a grand prix); `style`: `tour` (the four places in turn, the default) or the one to stay in: `coast`, `desert`, `city` or `alps` (no effect with `vehicle: formula`, which has its own circuit); `hud`: the time or the position, the speed and the name of the stage (`true` by default); `speed` (at `1`, a new stage every 45 s) |

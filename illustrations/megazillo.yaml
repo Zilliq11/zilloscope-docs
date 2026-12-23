@@ -107,6 +107,9 @@ illustrations:
   # tiny_racers: the start of a race on the breakfast table, the still as the first one jumps over the ramp; 7.2 s at
   # most (max_mb)
   effects/tiny-racers: { effect_type: tiny_racers, options: { place: breakfast }, seconds: 7.2, still: 6.8 }
+  # muncher: from the start of a level in the garden, the stills just after a pursuer is caught
+  effects/muncher: { effect: muncher, seconds: 10.8, still: 9 }
+  effects/muncher-retro: { effect: muncher_retro, seconds: 14, still: 12 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

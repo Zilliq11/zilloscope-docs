@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 70 effets, tirés de 30 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 72 effets, tirés de 31 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -505,6 +505,26 @@ coin.
 
 ![L’effet tiny_racers](/media/megazillo/effects/tiny-racers.webp)
 
+## Le labyrinthe aux miettes
+
+Un héros affamé dans un labyrinthe, qui joue tout seul (type `muncher`). Il mange toutes les miettes pendant que quatre
+poursuivants le chassent, chacun à sa façon. Quatre grosses miettes renversent la chasse : pendant cinq secondes, les
+poursuivants ont peur et ralentissent, et c’est le héros qui les attrape, pour deux fois plus de points à chaque fois.
+Celui qui est attrapé rentre chez lui, deux yeux dans une bulle, puis ressort. Un tunnel relie les deux côtés du
+labyrinthe, et le héros a trois vies. Chaque niveau est gagné, dans un autre labyrinthe à chaque fois ; puis la chasse
+passe en grand, et le niveau suivant commence, toutes les 55 secondes.
+
+**`muncher`** : quatre mondes à tour de rôle, chacun avec son héros et ses poursuivants. Un hamster fuit des chats entre
+les haies d’un jardin, un poisson-globe des requins dans le corail, une citrouille des fantômes dans un manoir sombre,
+où la lumière la suit, et un robot des drones entre les tubes de lumière d’une usine. Les vies sont à gauche, les
+miettes mangées à droite.
+
+![L’effet muncher](/media/megazillo/effects/muncher.webp)
+
+**`muncher_retro`** (`style: retro`) : les mêmes niveaux en traits fins et en aplats de couleur sur fond noir.
+
+![L’effet muncher_retro](/media/megazillo/effects/muncher-retro.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -530,6 +550,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `marbles` | `count` : le nombre de billes, de `4` à `80` (`34` par défaut) ; pas de `speed` ; exige la capability [motion](/fr/user/capabilities/motion) |
 | `matrix` | `style` : `megazillo` (la pluie de glyphes de Megazillo, par défaut) ou `origin` (l’effet d’origine de la Zillominee, des traits qui tombent sur un fond vert sombre) ; `speed` |
 | `meteors` | `style` : `arcade` (de simples traits de lumière, par défaut), `neon` (des tubes de couleur sur une grille qui se déforme), `relief` (des roches en relief, une planète derrière) ou `deep` (l’écran suit le vaisseau, avec un radar) ; `ships` : `1` (par défaut) ou `2`, chacun avec son score ; `hud` : le score et les vaisseaux restants (`true` par défaut) ; `speed` (à `1`, une nouvelle vague toutes les 45 s) |
+| `muncher` | `style` : `modern` (des haies, du corail, de la pierre ou des tubes de lumière, par défaut) ou `retro` (des traits fins sur fond noir) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester, dans les deux styles : `garden` (le jardin), `reef` (le récif), `manor` (le manoir) ou `factory` (l’usine) ; `hud` : les vies et la jauge des miettes (`true` par défaut ; sans elles, les grands mots et les points d’un poursuivant attrapé restent) ; `speed` (à `1`, un nouveau niveau toutes les 55 s) |
 | `plasma` | `style` : `megazillo` (le plasma propre à Megazillo, par défaut), `lava` (une lampe à lave dans une grande cuve) ou `neon` (les lignes de niveau d’un plasma, en néon) ; `speed` |
 | `plumber` | `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `day` (jour), `cave` (grotte), `forest` (forêt) ou `castle` (château) ; `hud` : les pièces et le temps restant en haut (`true` par défaut) ; `speed` (à `1`, un nouveau niveau toutes les 48 s) |
 | `racer` | `vehicle` : `car` (une voiture décapotable, par défaut), `motorbike` (une moto) ou `formula` (un grand prix) ; `style` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester : `coast` (la côte), `desert` (le désert), `city` (la ville) ou `alps` (la montagne), sans effet avec `vehicle: formula`, qui a son propre circuit ; `hud` : le temps ou la place, la vitesse et le nom de l’étape (`true` par défaut) ; `speed` (à `1`, une nouvelle étape toutes les 45 s) |
