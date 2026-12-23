@@ -100,6 +100,8 @@ illustrations:
   effects/speedster: { effect: speedster, seconds: 8, still: 6.07 }
   effects/speedster-course: { effect: speedster_course, seconds: 7, still: 3.6 }
   effects/speedster-pipe: { effect: speedster_pipe, seconds: 6, still: 5.4 }
+  # blocks: from the start of a game, the still as grey lines fly to the other side
+  effects/blocks: { effect: blocks, seconds: 14, still: 9.45 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

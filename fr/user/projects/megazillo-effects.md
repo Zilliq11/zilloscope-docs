@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 67 effets, tirés de 27 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 68 effets, tirés de 28 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -464,6 +464,19 @@ mêmes zones. Il passe d’un bord à l’autre pour prendre les 144 anneaux, et
 
 ![L’effet speedster_pipe](/media/megazillo/effects/speedster-pipe.webp)
 
+## Le duel de blocs
+
+Deux animaux qui s’affrontent aux blocs qui tombent, tout seuls (type `blocks`) : un renard, une chouette, une
+grenouille ou un panda, une nouvelle partie toutes les 44 secondes. Une ligne pleine disparaît ; deux lignes ou plus
+d’un coup envoient des lignes grises en face, qui montent par le bas. Qui n’a plus de place a perdu. Quand une partie
+se prolonge, tout s’accélère. Les animaux, le style des blocs et le décor sont tirés au hasard à chaque partie, et
+chaque côté gagne aussi souvent que l’autre.
+
+**`blocks`** : quatre styles de blocs (pierres précieuses, néons, bonbons, cubes de bois) et quatre décors (une grotte
+de cristaux, une ville la nuit, des collines de crème, une chambre d’enfant), tirés chacun de son côté.
+
+![L’effet blocks](/media/megazillo/effects/blocks.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -474,6 +487,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `aliens` | `speed` |
 | `aquarium` | `depth` : un plan de devant qui passe, des rayons de lumière doux, les poissons qui battent de la queue ; `inhabitants` : une épave, une baudroie, des anguilles de jardin, des éponges et des oursins ; `life` : un deuxième poisson-clown, un banc argenté, une tortue de mer (toutes à `false` par défaut, elles se combinent librement) ; `speed` |
 | `aurora` | `speed` |
+| `blocks` | `blocks` : le style des blocs, `random` (un autre à chaque partie, par défaut), `gems` (pierres précieuses), `neon` (néons), `candy` (bonbons) ou `wood` (bois) ; `scene` : le décor, `random` (un autre à chaque partie, par défaut), `gems` (la grotte), `neon` (la ville la nuit), `candy` (les collines de crème) ou `wood` (la chambre d’enfant) ; les deux se combinent librement ; `speed` (à `1`, une nouvelle partie toutes les 44 s) |
 | `bombers` | `style` : `classic` (en plein jour, par défaut) ou `dark` (éclairé par les lampes, les mèches et les flammes) ; `arena` : `tour` (les quatre arènes à tour de rôle, par défaut), ou celle où rester : `garden` (jardin), `ice` (glace), `factory` (usine) ou `beach` (plage) ; `speed` (à `1`, une nouvelle manche toutes les 49 s) |
 | `bricks` | `style` : `classic` (une raquette en bas, par défaut), `duel` (deux raquettes sur les côtés, le mur entre elles, les briques de chacune comptées) ou `pictures` (le mur est une image en petites briques) ; `speed` (à `1`, un nouveau mur toutes les 45 s) |
 | `bubbles` | `speed` |

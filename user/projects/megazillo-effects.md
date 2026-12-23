@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 67 effects, made from 27 effect types: one type gives several effects with different options. In
+Megazillo has 68 effects, made from 28 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -451,6 +451,18 @@ goes from one side to the other to take the 144 rings, and keeps away from the b
 
 ![The speedster_pipe effect](/media/megazillo/effects/speedster-pipe.webp)
 
+## The falling blocks duel
+
+Two animals who play falling blocks against each other, by themselves (type `blocks`): a fox, an owl, a frog or a
+panda, a new game every 44 seconds. A full line goes; two lines or more at once send grey lines to the other side,
+which rise from the bottom. Who has no room left has lost. When a game goes on, everything gets faster. The animals,
+the look of the blocks and the scenery are drawn at random for each game, and each side wins as often as the other.
+
+**`blocks`**: four looks of blocks (gems, neon, candy, wooden cubes) and four sceneries (a cave of crystals, a town at
+night, hills of cream, a nursery), each drawn on its own.
+
+![The blocks effect](/media/megazillo/effects/blocks.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -461,6 +473,7 @@ faster), `1` by default, unless stated otherwise.
 | `aliens` | `speed` |
 | `aquarium` | `depth`: a near plane passing in front, soft light shafts, the fish beating their tails; `inhabitants`: a wreck, an anglerfish, garden eels, sponges and urchins; `life`: a second clownfish, a silver shoal, a sea turtle (all `false` by default, they combine freely); `speed` |
 | `aurora` | `speed` |
+| `blocks` | `blocks`: the look of the blocks, `random` (another one each game, the default), `gems`, `neon`, `candy` or `wood`; `scene`: the scenery, `random` (another one each game, the default), `gems` (the cave), `neon` (the town at night), `candy` (the hills of cream) or `wood` (the nursery); the two combine freely; `speed` (at `1`, a new game every 44 s) |
 | `bombers` | `style`: `classic` (in daylight, the default) or `dark` (lit by the lamps, the fuses and the flames); `arena`: `tour` (the four arenas in turn, the default) or the one to stay in: `garden`, `ice`, `factory` or `beach`; `speed` (at `1`, a new round every 49 s) |
 | `bricks` | `style`: `classic` (a paddle at the bottom, the default), `duel` (two paddles at the sides, the wall between them, each one’s bricks counted) or `pictures` (the wall is a picture in small bricks); `speed` (at `1`, a new wall every 45 s) |
 | `bubbles` | `speed` |

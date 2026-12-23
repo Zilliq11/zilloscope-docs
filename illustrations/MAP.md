@@ -131,6 +131,7 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/speedster` | the speedster effect (the canyon, from the start of a run, a loop) | `user/projects/megazillo-effects` | `E/speedster*` |
 | `megazillo/effects/speedster-course` | the speedster_course effect (`style: course`, in the meadow, from the start of a run) | `user/projects/megazillo-effects` | `E/speedster*` |
 | `megazillo/effects/speedster-pipe` | the speedster_pipe effect (`style: pipe`, in the harbour at night, from the start of a run) | `user/projects/megazillo-effects` | `E/speedster*` |
+| `megazillo/effects/blocks` | the blocks effect (two animals who play falling blocks, a stretch of a game) | `user/projects/megazillo-effects` | `E/blocks*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |
