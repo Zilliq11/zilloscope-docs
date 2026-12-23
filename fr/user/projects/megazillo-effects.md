@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 49 effets, tirés de 21 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 52 effets, tirés de 22 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -338,6 +338,27 @@ atteinte juste avant la fin.
 
 ![L’effet screensavers, économiseur skyline](/media/megazillo/effects/screensavers-skyline.webp)
 
+## La machine à billes
+
+Une machine que des billes traversent, une toutes les 1,3 seconde (type `marble_run`) : un ascenseur, un looping, puis
+une bascule qui les répartit. À gauche, un zigzag et quatre lames de métal qui s’allument quand une bille rebondit
+dessus ; à droite, un saut à travers un anneau, puis une grande roue et sa cloche, ou un bol où la bille tourne jusqu’au
+trou. Une gouttière les ramène toutes à l’ascenseur.
+
+**`marble_run`** : la machine entière, en bois et en acier devant un mur de briques.
+
+![L’effet marble_run](/media/megazillo/effects/marble-run.webp)
+
+**`marble_run_neon`** (`neon: true`) : la même machine en traits de lumière dans le noir, une traînée derrière chaque
+bille.
+
+![L’effet marble_run_neon](/media/megazillo/effects/marble-run-neon.webp)
+
+**`marble_run_close_up`** (`style: close_up`) : la machine deux fois plus grande, un jouet en plein air. L’afficheur suit
+une bille de l’ascenseur au bout de la gouttière, puis une autre, qui prend un autre chemin.
+
+![L’effet marble_run_close_up](/media/megazillo/effects/marble-run-close-up.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -354,6 +375,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `crystals` | `speed` |
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
 | `life` | `style` : `colonies` (cinq couleurs qui grandissent, se rencontrent et se prennent du terrain, par défaut), `mandala` (un kaléidoscope) ou `machines` (les motifs célèbres, quatre scènes à tour de rôle) ; `speed` : `2` au plus (à `1`, un nouveau plateau toutes les 22 s) |
+| `marble_run` | `style` : `workshop` (la machine entière, par défaut) ou `close_up` (deux fois plus grande, en suivant une bille, puis une autre) ; `neon` : des traits de lumière dans le noir et des traînées derrière les billes, dans les deux styles (`false` par défaut) ; `speed` (à `1`, une bille toutes les 1,3 s) |
 | `marbles` | `count` : le nombre de billes, de `4` à `80` (`34` par défaut) ; pas de `speed` ; exige la capability [motion](/fr/user/capabilities/motion) |
 | `matrix` | `style` : `megazillo` (la pluie de glyphes de Megazillo, par défaut) ou `origin` (l’effet d’origine de la Zillominee, des traits qui tombent sur un fond vert sombre) ; `speed` |
 | `meteors` | `style` : `arcade` (de simples traits de lumière, par défaut), `neon` (des tubes de couleur sur une grille qui se déforme), `relief` (des roches en relief, une planète derrière) ou `deep` (l’écran suit le vaisseau, avec un radar) ; `ships` : `1` (par défaut) ou `2`, chacun avec son score ; `hud` : le score et les vaisseaux restants (`true` par défaut) ; `speed` (à `1`, une nouvelle vague toutes les 45 s) |

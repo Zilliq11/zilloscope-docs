@@ -74,6 +74,10 @@ illustrations:
   effects/screensavers-logo: { effect_type: screensavers, options: { style: logo }, seconds: 6 }
   effects/screensavers-maze: { effect_type: screensavers, options: { style: maze }, seconds: 6, still: 5.8 }
   effects/screensavers-skyline: { effect_type: screensavers, options: { style: skyline }, seconds: 16, still: 15 }
+  # marble_run: the machine is full from the start; the close up, its marble in the loop
+  effects/marble-run: { effect: marble_run, seconds: 6 }
+  effects/marble-run-neon: { effect: marble_run_neon, seconds: 6 }
+  effects/marble-run-close-up: { effect: marble_run_close_up, seconds: 8, still: 5.0 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

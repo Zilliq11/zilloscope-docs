@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 49 effects, made from 21 effect types: one type gives several effects with different options. In
+Megazillo has 52 effects, made from 22 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -328,6 +328,26 @@ it comes round, with fireworks.
 
 ![The screensavers effect, skyline saver](/media/megazillo/effects/screensavers-skyline.webp)
 
+## The marble run
+
+A machine that marbles go through, one every 1.3 seconds (type `marble_run`): a lift, a loop, then a see-saw that
+shares them out. To the left, a zigzag and four metal bars that light up when a marble bounces on them; to the right, a
+jump through a ring, then a big wheel and its bell, or a bowl where the marble goes round down to the hole. A gutter
+takes them all back to the lift.
+
+**`marble_run`**: the whole machine, in wood and steel in front of a brick wall.
+
+![The marble_run effect](/media/megazillo/effects/marble-run.webp)
+
+**`marble_run_neon`** (`neon: true`): the same machine in lines of light in the dark, a trail behind each marble.
+
+![The marble_run_neon effect](/media/megazillo/effects/marble-run-neon.webp)
+
+**`marble_run_close_up`** (`style: close_up`): the machine twice as large, a toy in the open air. The display follows a
+marble from the lift to the end of the gutter, then another one, which takes another way.
+
+![The marble_run_close_up effect](/media/megazillo/effects/marble-run-close-up.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -344,6 +364,7 @@ faster), `1` by default, unless stated otherwise.
 | `crystals` | `speed` |
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |
 | `life` | `style`: `colonies` (five colours that grow, meet and take land from each other, the default), `mandala` (a kaleidoscope) or `machines` (the famous patterns, four scenes in turn); `speed`: `2` at most (at `1`, a new board every 22 s) |
+| `marble_run` | `style`: `workshop` (the whole machine, the default) or `close_up` (twice as large, following a marble, then another); `neon`: lines of light in the dark and trails behind the marbles, in both styles (`false` by default); `speed` (at `1`, a marble every 1.3 s) |
 | `marbles` | `count`: the number of marbles, from `4` to `80` (`34` by default); no `speed`; requires the [motion](/user/capabilities/motion) capability |
 | `matrix` | `style`: `megazillo` (Megazillo’s glyph rain, the default) or `origin` (the Zillominee’s original effect, lines falling over a dark green background); `speed` |
 | `meteors` | `style`: `arcade` (bare lines of light, the default), `neon` (coloured tubes over a grid that bends), `relief` (rocks in relief, a planet behind) or `deep` (the screen follows the ship, with a radar); `ships`: `1` (default) or `2`, each with its own score; `hud`: the score and the ships left (`true` by default); `speed` (at `1`, a new wave every 45 s) |
