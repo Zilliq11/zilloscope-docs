@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 55 effects, made from 23 effect types: one type gives several effects with different options. In
+Megazillo has 58 effects, made from 24 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -369,6 +369,25 @@ trails.
 
 ![The fireworks_close_up effect](/media/megazillo/effects/fireworks-close-up.webp)
 
+## The racer
+
+A road race seen from behind, that plays by itself (type `racer`): bends, hills and other vehicles to overtake. The
+speed is at the top right; at the top left, the seconds left in the stage, or our position in the race.
+
+**`racer`**: an open car, on a road by the sea with palm trees, in a red desert, in a city at night, then in the
+mountains. A stage lasts 45 seconds, and a tunnel leads from one place to the next.
+
+![The racer effect](/media/megazillo/effects/racer.webp)
+
+**`racer_motorbike`** (`vehicle: motorbike`): the same road on a motorbike, whose rider leans in the bends.
+
+![The racer_motorbike effect](/media/megazillo/effects/racer-motorbike.webp)
+
+**`racer_formula`** (`vehicle: formula`): a grand prix on its own circuit: five red lights, a start from the back of the
+grid, seven cars to overtake one by one, then the chequered flag.
+
+![The racer_formula effect](/media/megazillo/effects/racer-formula.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -392,6 +411,7 @@ faster), `1` by default, unless stated otherwise.
 | `meteors` | `style`: `arcade` (bare lines of light, the default), `neon` (coloured tubes over a grid that bends), `relief` (rocks in relief, a planet behind) or `deep` (the screen follows the ship, with a radar); `ships`: `1` (default) or `2`, each with its own score; `hud`: the score and the ships left (`true` by default); `speed` (at `1`, a new wave every 45 s) |
 | `plasma` | `style`: `megazillo` (Megazillo’s own plasma, the default), `lava` (a lava lamp in a wide tank) or `neon` (the contour lines of a plasma, in neon); `speed` |
 | `plumber` | `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `day`, `cave`, `forest` or `castle`; `hud`: the coins and the time left at the top (`true` by default); `speed` (at `1`, a new level every 48 s) |
+| `racer` | `vehicle`: `car` (an open car, the default), `motorbike` or `formula` (a grand prix); `style`: `tour` (the four places in turn, the default) or the one to stay in: `coast`, `desert`, `city` or `alps` (no effect with `vehicle: formula`, which has its own circuit); `hud`: the time or the position, the speed and the name of the stage (`true` by default); `speed` (at `1`, a new stage every 45 s) |
 | `screensavers` | `style`: `tour` (the six savers in turn, the default) or the one to stay on: `pipes`, `flying`, `lines`, `logo`, `maze` or `skyline`; `pipes`, `flying`, `lines`, `logo`, `maze`, `skyline`: `false` leaves that one out of the tour (`true` by default; at least one must stay); `shuffle`: a new order each round (`true` by default), or always the order above; `duration`: the seconds of each one, from `20` to `55` (`45` by default); `tube`: the old tube that shuts and opens again between two savers (`true` by default), or a plain cut; `speed` |
 | `shooter` | `style`: `console` (shaded sprites in painted worlds, the default) or `shadows` (dark shapes against a bright sky); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `belt`, `hive`, `clouds` or `foundry`; `hud`: the score, the charge of the big shot and the boss’s strength (`true` by default); `speed` (at `1`, a new raid every 48 s) |
 | `snow` | `speed` |

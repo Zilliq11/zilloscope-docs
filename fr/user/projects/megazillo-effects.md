@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 55 effets, tirés de 23 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 58 effets, tirés de 24 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -380,6 +380,26 @@ des bords, aux traînées plus longues.
 
 ![L’effet fireworks_close_up](/media/megazillo/effects/fireworks-close-up.webp)
 
+## La course
+
+Une course sur route vue de derrière, qui se joue toute seule (type `racer`) : des virages, des côtes et d’autres
+véhicules à doubler. La vitesse est en haut à droite ; en haut à gauche, les secondes qui restent dans l’étape, ou notre
+place dans la course.
+
+**`racer`** : une voiture décapotable, sur une route de bord de mer avec des palmiers, dans un désert rouge, dans une
+ville la nuit, puis en montagne. Une étape dure 45 secondes, et un tunnel mène d’un endroit au suivant.
+
+![L’effet racer](/media/megazillo/effects/racer.webp)
+
+**`racer_motorbike`** (`vehicle: motorbike`) : la même route à moto, avec un pilote qui se penche dans les virages.
+
+![L’effet racer_motorbike](/media/megazillo/effects/racer-motorbike.webp)
+
+**`racer_formula`** (`vehicle: formula`) : un grand prix sur son propre circuit : cinq feux rouges, un départ en fond de
+grille, sept voitures à doubler une par une, puis le drapeau à damier.
+
+![L’effet racer_formula](/media/megazillo/effects/racer-formula.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -403,6 +423,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `meteors` | `style` : `arcade` (de simples traits de lumière, par défaut), `neon` (des tubes de couleur sur une grille qui se déforme), `relief` (des roches en relief, une planète derrière) ou `deep` (l’écran suit le vaisseau, avec un radar) ; `ships` : `1` (par défaut) ou `2`, chacun avec son score ; `hud` : le score et les vaisseaux restants (`true` par défaut) ; `speed` (à `1`, une nouvelle vague toutes les 45 s) |
 | `plasma` | `style` : `megazillo` (le plasma propre à Megazillo, par défaut), `lava` (une lampe à lave dans une grande cuve) ou `neon` (les lignes de niveau d’un plasma, en néon) ; `speed` |
 | `plumber` | `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `day` (jour), `cave` (grotte), `forest` (forêt) ou `castle` (château) ; `hud` : les pièces et le temps restant en haut (`true` par défaut) ; `speed` (à `1`, un nouveau niveau toutes les 48 s) |
+| `racer` | `vehicle` : `car` (une voiture décapotable, par défaut), `motorbike` (une moto) ou `formula` (un grand prix) ; `style` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester : `coast` (la côte), `desert` (le désert), `city` (la ville) ou `alps` (la montagne), sans effet avec `vehicle: formula`, qui a son propre circuit ; `hud` : le temps ou la place, la vitesse et le nom de l’étape (`true` par défaut) ; `speed` (à `1`, une nouvelle étape toutes les 45 s) |
 | `screensavers` | `style` : `tour` (les six à tour de rôle, par défaut) ou celui où rester : `pipes` (tuyaux), `flying` (objets volants), `lines` (lignes), `logo`, `maze` (labyrinthe) ou `skyline` (ville) ; `pipes`, `flying`, `lines`, `logo`, `maze`, `skyline` : `false` retire celui-là de la tournée (`true` par défaut ; il doit en rester au moins un) ; `shuffle` : un nouvel ordre à chaque tour (`true` par défaut), ou toujours l’ordre ci-dessus ; `duration` : les secondes de chacun, de `20` à `55` (`45` par défaut) ; `tube` : le vieux tube qui se ferme et se rouvre entre deux (`true` par défaut), ou une coupe franche ; `speed` |
 | `shooter` | `style` : `console` (des sprites ombrés dans des mondes peints, par défaut) ou `shadows` (des silhouettes sombres sur un ciel lumineux) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `belt` (la ceinture de roches), `hive` (la ruche), `clouds` (les nuages) ou `foundry` (la fonderie) ; `hud` : le score, la charge du gros tir et la force du boss (`true` par défaut) ; `speed` (à `1`, un nouveau raid toutes les 48 s) |
 | `snow` | `speed` |

@@ -23,7 +23,7 @@ Pour l’installer :
 2. Ouvrez-le, puis **⋮ → Modifier le tableau de bord → ⋮ → Éditeur de configuration**.
 3. Remplacez tout le contenu par ce YAML, puis enregistrez.
 
-::: details Le YAML du tableau (986 lignes)
+::: details Le YAML du tableau (1028 lignes)
 
 ```yaml
 title: Megazillo
@@ -1012,6 +1012,48 @@ views:
               columns: 3
               rows: 2
             name: fireworks_close_up
+          - type: button
+            icon: mdi:car-convertible
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: racer
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: racer
+          - type: button
+            icon: mdi:motorbike
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: racer_motorbike
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: racer_motorbike
+          - type: button
+            icon: mdi:flag-checkered
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: racer_formula
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: racer_formula
 ```
 
 :::

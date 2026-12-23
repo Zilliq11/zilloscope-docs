@@ -119,6 +119,9 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/fireworks` | the fireworks effect (the first shells of a show, over the town) | `user/projects/megazillo-effects` | `E/fireworks.cpp` |
 | `megazillo/effects/fireworks-new-year` | the fireworks_new_year effect (`new_year`: the countdown, then the wishes) | `user/projects/megazillo-effects` | `E/fireworks.cpp` |
 | `megazillo/effects/fireworks-close-up` | the fireworks_close_up effect (`close_up`) | `user/projects/megazillo-effects` | `E/fireworks.cpp` |
+| `megazillo/effects/racer` | the racer effect (style `coast`: the car, from the start of a stage) | `user/projects/megazillo-effects` | `E/racer.cpp` |
+| `megazillo/effects/racer-motorbike` | the racer_motorbike effect (`vehicle: motorbike`, in the desert) | `user/projects/megazillo-effects` | `E/racer.cpp` |
+| `megazillo/effects/racer-formula` | the racer_formula effect (`vehicle: formula`: the lights, the start, the first cars overtaken) | `user/projects/megazillo-effects` | `E/racer.cpp` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

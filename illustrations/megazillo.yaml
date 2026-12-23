@@ -83,6 +83,11 @@ illustrations:
   effects/fireworks: { effect: fireworks, seconds: 12, still: 3.2 }
   effects/fireworks-new-year: { effect: fireworks_new_year, seconds: 12, still: 9 }
   effects/fireworks-close-up: { effect: fireworks_close_up, seconds: 12, still: 8 }
+  # racer: from the start of a stage, out of its tunnel (the car on the coast, the first place that the page names), or
+  # from the lights of the grand prix, that go out at 3.2 s
+  effects/racer: { effect_type: racer, options: { style: coast }, seconds: 6, still: 5 }
+  effects/racer-motorbike: { effect: racer_motorbike, seconds: 7, still: 4.5 }
+  effects/racer-formula: { effect: racer_formula, seconds: 9, still: 8 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

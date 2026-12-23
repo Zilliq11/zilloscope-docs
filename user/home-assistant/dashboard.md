@@ -22,7 +22,7 @@ To install it:
 2. Open it, then **⋮ → Edit dashboard → ⋮ → Raw configuration editor**.
 3. Replace all the content with this YAML, then save.
 
-::: details The dashboard's YAML (986 lines)
+::: details The dashboard's YAML (1028 lines)
 
 ```yaml
 title: Megazillo
@@ -1011,6 +1011,48 @@ views:
               columns: 3
               rows: 2
             name: fireworks_close_up
+          - type: button
+            icon: mdi:car-convertible
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: racer
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: racer
+          - type: button
+            icon: mdi:motorbike
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: racer_motorbike
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: racer_motorbike
+          - type: button
+            icon: mdi:flag-checkered
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: racer_formula
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: racer_formula
 ```
 
 :::
