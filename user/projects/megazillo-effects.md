@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 37 effects, made from 17 effect types: one type gives several effects with different options. In
+Megazillo has 39 effects, made from 18 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -231,6 +231,20 @@ shows the rest.
 
 ![The meteors_deep effect](/media/megazillo/effects/meteors-deep.webp)
 
+## The shooter
+
+A side-scrolling shooter that plays by itself (type `shooter`): a new raid every 48 seconds, in four worlds in turn (a
+belt of rocks, a hive, the clouds and a foundry). The ship fights its way through the waves, picks up new weapons, then
+faces the boss of the world, which one last beam always brings down.
+
+**`shooter`**: shaded sprites in painted worlds.
+
+![The shooter effect](/media/megazillo/effects/shooter.webp)
+
+**`shooter_shadows`** (`style: shadows`): the same game as dark shapes against a bright sky.
+
+![The shooter_shadows effect](/media/megazillo/effects/shooter-shadows.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -251,6 +265,7 @@ faster), `1` by default, unless stated otherwise.
 | `meteors` | `style`: `arcade` (bare lines of light, the default), `neon` (coloured tubes over a grid that bends), `relief` (rocks in relief, a planet behind) or `deep` (the screen follows the ship, with a radar); `ships`: `1` (default) or `2`, each with its own score; `hud`: the score and the ships left (`true` by default); `speed` (at `1`, a new wave every 45 s) |
 | `plasma` | `style`: `megazillo` (Megazillo’s own plasma, the default), `lava` (a lava lamp in a wide tank) or `neon` (the contour lines of a plasma, in neon); `speed` |
 | `plumber` | `hud`: the coins and the time left at the top (`true` by default); `speed` (at `1`, a new level every 48 s) |
+| `shooter` | `style`: `console` (shaded sprites in painted worlds, the default) or `shadows` (dark shapes against a bright sky); `hud`: the score, the charge of the big shot and the boss’s strength (`true` by default); `speed` (at `1`, a new raid every 48 s) |
 | `snow` | `speed` |
 | `sunset` | `cycle`: the sun sets and rises again over 90 s (`false` by default); `background`: `mountains` (default) or `city`; `foreground`: `grid` (default) or `sea` (they combine freely); `speed` |
 | `sweep` | `speed`; a bar of light, the example of the [developer guide](/dev/custom/component-effect): in the code, not in the list of effects |

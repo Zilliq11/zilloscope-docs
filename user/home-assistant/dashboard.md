@@ -22,7 +22,7 @@ To install it:
 2. Open it, then **⋮ → Edit dashboard → ⋮ → Raw configuration editor**.
 3. Replace all the content with this YAML, then save.
 
-::: details The dashboard's YAML (734 lines)
+::: details The dashboard's YAML (762 lines)
 
 ```yaml
 title: Megazillo
@@ -759,6 +759,34 @@ views:
               columns: 3
               rows: 2
             name: meteors_deep
+          - type: button
+            icon: mdi:rocket
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: shooter
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: shooter
+          - type: button
+            icon: mdi:weather-sunset-up
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: shooter_shadows
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: shooter_shadows
 ```
 
 :::

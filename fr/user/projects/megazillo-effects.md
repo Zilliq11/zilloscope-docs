@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 37 effets, tirés de 17 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 39 effets, tirés de 18 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -235,6 +235,21 @@ radar montre le reste.
 
 ![L’effet meteors_deep](/media/megazillo/effects/meteors-deep.webp)
 
+## Le jeu de tir
+
+Un jeu de tir à défilement horizontal, qui joue tout seul (type `shooter`) : un nouveau raid toutes les 48 secondes,
+dans quatre mondes à tour de rôle (une ceinture de roches, une ruche, les nuages et une fonderie). Le vaisseau se fraie
+un chemin à travers les vagues, ramasse de nouvelles armes, puis affronte le boss du monde, qu’un dernier rayon abat
+toujours.
+
+**`shooter`** : des sprites ombrés dans des mondes peints.
+
+![L’effet shooter](/media/megazillo/effects/shooter.webp)
+
+**`shooter_shadows`** (`style: shadows`) : le même jeu en silhouettes sombres sur un ciel lumineux.
+
+![L’effet shooter_shadows](/media/megazillo/effects/shooter-shadows.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -255,6 +270,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `meteors` | `style` : `arcade` (de simples traits de lumière, par défaut), `neon` (des tubes de couleur sur une grille qui se déforme), `relief` (des roches en relief, une planète derrière) ou `deep` (l’écran suit le vaisseau, avec un radar) ; `ships` : `1` (par défaut) ou `2`, chacun avec son score ; `hud` : le score et les vaisseaux restants (`true` par défaut) ; `speed` (à `1`, une nouvelle vague toutes les 45 s) |
 | `plasma` | `style` : `megazillo` (le plasma propre à Megazillo, par défaut), `lava` (une lampe à lave dans une grande cuve) ou `neon` (les lignes de niveau d’un plasma, en néon) ; `speed` |
 | `plumber` | `hud` : les pièces et le temps restant en haut (`true` par défaut) ; `speed` (à `1`, un nouveau niveau toutes les 48 s) |
+| `shooter` | `style` : `console` (des sprites ombrés dans des mondes peints, par défaut) ou `shadows` (des silhouettes sombres sur un ciel lumineux) ; `hud` : le score, la charge du gros tir et la force du boss (`true` par défaut) ; `speed` (à `1`, un nouveau raid toutes les 48 s) |
 | `snow` | `speed` |
 | `sunset` | `cycle` : le soleil se couche et se relève en 90 s (`false` par défaut) ; `background` : `mountains` (par défaut) ou `city` ; `foreground` : `grid` (par défaut) ou `sea` (elles se combinent librement) ; `speed` |
 | `sweep` | `speed` ; une barre de lumière, l’exemple du [guide développeur](/fr/dev/custom/component-effect) : dans le code, pas dans la liste des effets |

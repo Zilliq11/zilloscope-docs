@@ -85,7 +85,9 @@ project gives the seeds and the colours (the `life` of both projects).
 `zilloscope_fx/cycles.h` draws at random from the time only (`hash32`, `rng_of`, `cycle_at`): a mirror that joins late
 finds the same draws.
 
-Each project also has its kit, which stays in the project: the Zillominee’s `kit.h`, Megazillo’s `palette.h`. A helper wanted by two projects goes into `zilloscope_fx`.
+Each project also has its kit, which stays in the project: the Zillominee’s `kit.h`; Megazillo’s `palette.h`, `pen.h`
+(pixel art straight on the canvas: shapes, light, 3 × 5 letters) and `drawing.h` (drawings kept in a header of their own,
+as rows of letters, checked by the build). A helper wanted by two projects goes into `zilloscope_fx`.
 
 ## The fonts
 

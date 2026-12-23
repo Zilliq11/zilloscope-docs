@@ -130,7 +130,8 @@ What this example respects, and every effect must respect (in detail in [The rul
 
 The drawing kits save rewriting everything: `zilloscope_gfx` (the canvas, its shapes, its colours), `zilloscope_fx`
 (`fx.h`: sine table, `Fb`, sprites, gradients; `cycles.h`: draws from the time only), and the projects’ own (the
-Zillominee’s `kit.h`, Megazillo’s `palette.h`). The project’s existing effects are the best models.
+Zillominee’s `kit.h`, Megazillo’s `palette.h`, `pen.h` and `drawing.h`). The project’s existing effects are the best
+models.
 
 ### An effect that uses capabilities
 

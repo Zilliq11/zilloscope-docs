@@ -87,8 +87,9 @@ deux projets).
 `zilloscope_fx/cycles.h` tire au hasard à partir du temps seul (`hash32`, `rng_of`, `cycle_at`) : un miroir qui arrive
 en retard retrouve les mêmes tirages.
 
-Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee, `palette.h` de Megazillo.
-Une aide voulue par deux projets va dans `zilloscope_fx`.
+Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee ; `palette.h`, `pen.h` (le pixel art
+directement sur le canevas : formes, lumière, lettres de 3 × 5) et `drawing.h` (des dessins rangés dans un en-tête à
+eux, en lignes de lettres, vérifiés à la compilation) de Megazillo. Une aide voulue par deux projets va dans `zilloscope_fx`.
 
 ## Les polices
 

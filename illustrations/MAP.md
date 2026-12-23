@@ -96,6 +96,8 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/meteors-neon` | the meteors_neon effect (style `neon`) | `user/projects/megazillo-effects` | `E/meteors.cpp`, `components/zilloscope_fx/rock_game.cpp` |
 | `megazillo/effects/meteors-relief` | the meteors_relief effect (style `relief`) | `user/projects/megazillo-effects` | `E/meteors.cpp`, `components/zilloscope_fx/rock_game.cpp` |
 | `megazillo/effects/meteors-deep` | the meteors_deep effect (style `deep`) | `user/projects/megazillo-effects` | `E/meteors.cpp`, `components/zilloscope_fx/rock_game.cpp` |
+| `megazillo/effects/shooter` | the shooter effect (a side-scrolling shooter, 11 s from the start of a raid) | `user/projects/megazillo-effects` | `E/shooter.cpp` |
+| `megazillo/effects/shooter-shadows` | the shooter_shadows effect (style `shadows`) | `user/projects/megazillo-effects` | `E/shooter.cpp` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |
