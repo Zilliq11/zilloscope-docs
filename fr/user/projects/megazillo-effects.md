@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 61 effets, tirés de 25 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 64 effets, tirés de 26 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -421,6 +421,27 @@ familial des années 80, avec une ligne de score en bas.
 
 ![L’effet gold_runner_retro](/media/megazillo/effects/gold-runner-retro.webp)
 
+## Les motos de lumière
+
+Un jeu de murs qui se joue tout seul (type `lightbikes`) : quatre pilotes, cyan, orange, rose et vert, laissent chacun
+un mur de lumière derrière eux. Qui touche un mur est éliminé, et son mur se consume ; le dernier en course gagne.
+Quand une manche se prolonge, les bords de l’arène passent au rouge, puis se referment. Une manche dure 25 secondes, le
+nom du vainqueur compris, et chaque couleur gagne aussi souvent que les autres.
+
+**`lightbikes`** : l’arène entière, vue du dessus.
+
+![L’effet lightbikes](/media/megazillo/effects/lightbikes.webp)
+
+**`lightbikes_arena`** (`style: arena`) : les mêmes manches en perspective, depuis les tribunes. En haut à gauche, les
+pilotes encore en course.
+
+![L’effet lightbikes_arena](/media/megazillo/effects/lightbikes-arena.webp)
+
+**`lightbikes_behind`** (`style: behind`) : la caméra suit l’un des quatre pilotes de derrière, passe à un autre quand
+il est éliminé, puis tourne autour du vainqueur. Le plan de l’arène est en haut à droite.
+
+![L’effet lightbikes_behind](/media/megazillo/effects/lightbikes-behind.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -439,6 +460,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `fireworks` | `new_year` : un compte à rebours et des vœux en étincelles au début de chaque feu ; `close_up` : sans la ville, des fusées presque deux fois plus grandes (les deux `false` par défaut, ils se combinent librement) ; `speed` (à `1`, un nouveau feu toutes les 45 s) |
 | `gold_runner` | `style` : `modern` (un monde peint pour chaque niveau, par défaut) ou `retro` (des aplats de couleur sur fond noir) ; `close_up` : deux fois plus grand, en suivant le coureur, dans les deux styles (`false` par défaut) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `mine` (la mine), `temple` (le temple), `ice` (le glacier) ou `castle` (le château) ; `hud` : le compteur d’or et le petit nom du niveau, ou la ligne de score de `retro` (`true` par défaut) ; `false` garde les grands mots qui ouvrent et ferment un niveau en `modern` ; `speed` (à `1`, un nouveau niveau toutes les 25 s environ) |
 | `life` | `style` : `colonies` (cinq couleurs qui grandissent, se rencontrent et se prennent du terrain, par défaut), `mandala` (un kaléidoscope) ou `machines` (les motifs célèbres, quatre scènes à tour de rôle) ; `speed` : `2` au plus (à `1`, un nouveau plateau toutes les 22 s) |
+| `lightbikes` | `style` : `above` (l’arène entière vue du dessus, par défaut), `arena` (en perspective, depuis les tribunes) ou `behind` (derrière l’un des pilotes) ; `speed` (à `1`, une nouvelle manche toutes les 25 s) |
 | `marble_run` | `style` : `workshop` (la machine entière, par défaut) ou `close_up` (deux fois plus grande, en suivant une bille, puis une autre) ; `neon` : des traits de lumière dans le noir et des traînées derrière les billes, dans les deux styles (`false` par défaut) ; `speed` (à `1`, une bille toutes les 1,3 s) |
 | `marbles` | `count` : le nombre de billes, de `4` à `80` (`34` par défaut) ; pas de `speed` ; exige la capability [motion](/fr/user/capabilities/motion) |
 | `matrix` | `style` : `megazillo` (la pluie de glyphes de Megazillo, par défaut) ou `origin` (l’effet d’origine de la Zillominee, des traits qui tombent sur un fond vert sombre) ; `speed` |

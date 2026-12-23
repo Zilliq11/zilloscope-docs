@@ -125,6 +125,9 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/gold-runner` | the gold_runner effect (the glacier, from the start of the level, a guard in a hole) | `user/projects/megazillo-effects` | `E/gold_runner*` |
 | `megazillo/effects/gold-runner-close-up` | the gold_runner_close_up effect (`close_up`, in the mine) | `user/projects/megazillo-effects` | `E/gold_runner*` |
 | `megazillo/effects/gold-runner-retro` | the gold_runner_retro effect (`style: retro`, the level of the mine) | `user/projects/megazillo-effects` | `E/gold_runner*` |
+| `megazillo/effects/lightbikes` | the lightbikes effect (style `above`, from the start of a round) | `user/projects/megazillo-effects` | `E/lightbikes*` |
+| `megazillo/effects/lightbikes-arena` | the lightbikes_arena effect (`style: arena`, from the start of a round) | `user/projects/megazillo-effects` | `E/lightbikes*` |
+| `megazillo/effects/lightbikes-behind` | the lightbikes_behind effect (`style: behind`, from the start of a round) | `user/projects/megazillo-effects` | `E/lightbikes*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

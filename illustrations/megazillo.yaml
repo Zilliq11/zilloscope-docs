@@ -92,6 +92,10 @@ illustrations:
   effects/gold-runner: { effect: gold_runner, seconds: 12, still: 8 }
   effects/gold-runner-close-up: { effect: gold_runner_close_up, seconds: 9, still: 6.4 }
   effects/gold-runner-retro: { effect: gold_runner_retro, seconds: 12, still: 8 }
+  # lightbikes: from the start of a round, the stills once the walls are long
+  effects/lightbikes: { effect: lightbikes, seconds: 12, still: 9 }
+  effects/lightbikes-arena: { effect: lightbikes_arena, seconds: 8, still: 7.6 }
+  effects/lightbikes-behind: { effect: lightbikes_behind, seconds: 12, still: 9 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:
