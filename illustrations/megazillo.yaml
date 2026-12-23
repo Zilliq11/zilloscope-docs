@@ -67,6 +67,13 @@ illustrations:
   # bombers: from the start of a round, the stills in a blast
   effects/bombers: { effect: bombers, seconds: 12, still: 10.4 }
   effects/bombers-dark: { effect: bombers_dark, seconds: 12, still: 5.0 }
+  # screensavers: each of the six, alone; the pipes and the town take longer to fill
+  effects/screensavers-pipes: { effect_type: screensavers, options: { style: pipes }, seconds: 16, still: 15 }
+  effects/screensavers-flying: { effect_type: screensavers, options: { style: flying }, seconds: 6 }
+  effects/screensavers-lines: { effect_type: screensavers, options: { style: lines }, seconds: 6 }
+  effects/screensavers-logo: { effect_type: screensavers, options: { style: logo }, seconds: 6 }
+  effects/screensavers-maze: { effect_type: screensavers, options: { style: maze }, seconds: 6, still: 5.8 }
+  effects/screensavers-skyline: { effect_type: screensavers, options: { style: skyline }, seconds: 16, still: 15 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

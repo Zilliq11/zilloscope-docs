@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 48 effects, made from 20 effect types: one type gives several effects with different options. In
+Megazillo has 49 effects, made from 21 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -296,6 +296,38 @@ flames.
 
 ![The bombers_dark effect](/media/megazillo/effects/bombers-dark.webp)
 
+## The screen savers
+
+Six screen savers of the nineties, on an old tube (type `screensavers`). The one effect in the list, `screensavers`,
+plays them all, 45 seconds each, in a new order each round; between two of them, the picture shrinks to a line then a
+dot, as when the set was switched off, and opens again on the next one. An option leaves one out, or stays on a single
+one (`style`).
+
+**`pipes`**: pipes that grow in every direction, turn at random and fill the space.
+
+![The screensavers effect, pipes saver](/media/megazillo/effects/screensavers-pipes.webp)
+
+**`flying`**: television sets with wings, doughnuts and slices of toast that cross the night.
+
+![The screensavers effect, flying saver](/media/megazillo/effects/screensavers-flying.webp)
+
+**`lines`**: two shapes whose corners bounce on the edges, with their echoes behind them.
+
+![The screensavers effect, lines saver](/media/megazillo/effects/screensavers-lines.webp)
+
+**`logo`**: a logo that bounces and changes colour at each edge. Everybody hopes to see it hit a corner: it does, once each time
+it comes round, with fireworks.
+
+![The screensavers effect, logo saver](/media/megazillo/effects/screensavers-logo.webp)
+
+**`maze`**: a walk in a brick maze seen from inside, to the way out, a door of light reached just before the end.
+
+![The screensavers effect, maze saver](/media/megazillo/effects/screensavers-maze.webp)
+
+**`skyline`**: a town at night drawn by its windows alone, which light up one by one, then go out.
+
+![The screensavers effect, skyline saver](/media/megazillo/effects/screensavers-skyline.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -317,6 +349,7 @@ faster), `1` by default, unless stated otherwise.
 | `meteors` | `style`: `arcade` (bare lines of light, the default), `neon` (coloured tubes over a grid that bends), `relief` (rocks in relief, a planet behind) or `deep` (the screen follows the ship, with a radar); `ships`: `1` (default) or `2`, each with its own score; `hud`: the score and the ships left (`true` by default); `speed` (at `1`, a new wave every 45 s) |
 | `plasma` | `style`: `megazillo` (Megazillo’s own plasma, the default), `lava` (a lava lamp in a wide tank) or `neon` (the contour lines of a plasma, in neon); `speed` |
 | `plumber` | `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `day`, `cave`, `forest` or `castle`; `hud`: the coins and the time left at the top (`true` by default); `speed` (at `1`, a new level every 48 s) |
+| `screensavers` | `style`: `tour` (the six savers in turn, the default) or the one to stay on: `pipes`, `flying`, `lines`, `logo`, `maze` or `skyline`; `pipes`, `flying`, `lines`, `logo`, `maze`, `skyline`: `false` leaves that one out of the tour (`true` by default; at least one must stay); `shuffle`: a new order each round (`true` by default), or always the order above; `duration`: the seconds of each one, from `20` to `55` (`45` by default); `tube`: the old tube that shuts and opens again between two savers (`true` by default), or a plain cut; `speed` |
 | `shooter` | `style`: `console` (shaded sprites in painted worlds, the default) or `shadows` (dark shapes against a bright sky); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `belt`, `hive`, `clouds` or `foundry`; `hud`: the score, the charge of the big shot and the boss’s strength (`true` by default); `speed` (at `1`, a new raid every 48 s) |
 | `snow` | `speed` |
 | `sunset` | `cycle`: the sun sets and rises again over 90 s (`false` by default); `background`: `mountains` (default) or `city`; `foreground`: `grid` (default) or `sea` (they combine freely); `speed` |

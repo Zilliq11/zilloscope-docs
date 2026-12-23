@@ -259,7 +259,8 @@ _effect("sweep", cv.Schema({cv.Optional("speed"): registry.SPEED}))
 
 `_effect`, made once by `registry.effects_of("megazillo", _SIZE, __name__)`, calls `registry.register_effect` with
 the type’s function `megazillo::register_sweep` and the project’s size (`registry.exactly(192, 64)`: ESPHome refuses the
-effect on a display of another size) and the files `sweep.cpp` and `sweep.h`. The schema validates the YAML’s options
+effect on a display of another size) and the files `sweep.cpp` and `sweep.h`; an effect written in more files names the
+others in `sources=` (Megazillo’s `screensavers`). The schema validates the YAML’s options
 and gives its fields to the simulator’s test bench (see [Options](/dev/custom/component-options)).
 An effect that uses a **capability** (an optional hardware function of the display: SD card, motion, presence or
 light sensor, sound…, see [Capabilities](/user/capabilities/overview)) declares it, required or optional, in

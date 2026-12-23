@@ -23,7 +23,7 @@ Pour l’installer :
 2. Ouvrez-le, puis **⋮ → Modifier le tableau de bord → ⋮ → Éditeur de configuration**.
 3. Remplacez tout le contenu par ce YAML, puis enregistrez.
 
-::: details Le YAML du tableau (888 lignes)
+::: details Le YAML du tableau (902 lignes)
 
 ```yaml
 title: Megazillo
@@ -914,6 +914,20 @@ views:
               columns: 3
               rows: 2
             name: bombers_dark
+          - type: button
+            icon: mdi:television-classic
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: screensavers
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: screensavers
 ```
 
 :::

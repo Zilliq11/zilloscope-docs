@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 48 effets, tirés de 20 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 49 effets, tirés de 21 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -305,6 +305,39 @@ mèches et les flammes.
 
 ![L’effet bombers_dark](/media/megazillo/effects/bombers-dark.webp)
 
+## Les économiseurs d’écran
+
+Six économiseurs d’écran des années 90, sur un vieux tube (type `screensavers`). Le seul effet de la liste,
+`screensavers`, les joue tous, 45 secondes chacun, dans un nouvel ordre à chaque tour ; entre deux, l’image se réduit à
+une ligne puis à un point, comme quand on éteignait le poste, et se rouvre sur le suivant. Une option en retire un, ou
+reste sur un seul (`style`).
+
+**`pipes`** (les tuyaux) : des tuyaux qui poussent en tous sens, tournent au hasard et remplissent l’espace.
+
+![L’effet screensavers, économiseur pipes](/media/megazillo/effects/screensavers-pipes.webp)
+
+**`flying`** (les objets volants) : des téléviseurs ailés, des beignets et des tranches de pain grillé qui traversent la nuit.
+
+![L’effet screensavers, économiseur flying](/media/megazillo/effects/screensavers-flying.webp)
+
+**`lines`** (les lignes) : deux formes dont les coins rebondissent sur les bords, suivies de leurs échos.
+
+![L’effet screensavers, économiseur lines](/media/megazillo/effects/screensavers-lines.webp)
+
+**`logo`** (le logo) : un logo qui rebondit et change de couleur à chaque bord. Tout le monde espère le voir toucher un coin : il
+le fait, une fois à chacun de ses passages, avec un feu d’artifice.
+
+![L’effet screensavers, économiseur logo](/media/megazillo/effects/screensavers-logo.webp)
+
+**`maze`** (le labyrinthe) : une marche dans un labyrinthe de briques vu de l’intérieur, jusqu’à la sortie, une porte de lumière
+atteinte juste avant la fin.
+
+![L’effet screensavers, économiseur maze](/media/megazillo/effects/screensavers-maze.webp)
+
+**`skyline`** (la ville) : une ville la nuit dessinée par ses seules fenêtres, qui s’allument une à une, puis s’éteignent.
+
+![L’effet screensavers, économiseur skyline](/media/megazillo/effects/screensavers-skyline.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -326,6 +359,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `meteors` | `style` : `arcade` (de simples traits de lumière, par défaut), `neon` (des tubes de couleur sur une grille qui se déforme), `relief` (des roches en relief, une planète derrière) ou `deep` (l’écran suit le vaisseau, avec un radar) ; `ships` : `1` (par défaut) ou `2`, chacun avec son score ; `hud` : le score et les vaisseaux restants (`true` par défaut) ; `speed` (à `1`, une nouvelle vague toutes les 45 s) |
 | `plasma` | `style` : `megazillo` (le plasma propre à Megazillo, par défaut), `lava` (une lampe à lave dans une grande cuve) ou `neon` (les lignes de niveau d’un plasma, en néon) ; `speed` |
 | `plumber` | `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `day` (jour), `cave` (grotte), `forest` (forêt) ou `castle` (château) ; `hud` : les pièces et le temps restant en haut (`true` par défaut) ; `speed` (à `1`, un nouveau niveau toutes les 48 s) |
+| `screensavers` | `style` : `tour` (les six à tour de rôle, par défaut) ou celui où rester : `pipes` (tuyaux), `flying` (objets volants), `lines` (lignes), `logo`, `maze` (labyrinthe) ou `skyline` (ville) ; `pipes`, `flying`, `lines`, `logo`, `maze`, `skyline` : `false` retire celui-là de la tournée (`true` par défaut ; il doit en rester au moins un) ; `shuffle` : un nouvel ordre à chaque tour (`true` par défaut), ou toujours l’ordre ci-dessus ; `duration` : les secondes de chacun, de `20` à `55` (`45` par défaut) ; `tube` : le vieux tube qui se ferme et se rouvre entre deux (`true` par défaut), ou une coupe franche ; `speed` |
 | `shooter` | `style` : `console` (des sprites ombrés dans des mondes peints, par défaut) ou `shadows` (des silhouettes sombres sur un ciel lumineux) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `belt` (la ceinture de roches), `hive` (la ruche), `clouds` (les nuages) ou `foundry` (la fonderie) ; `hud` : le score, la charge du gros tir et la force du boss (`true` par défaut) ; `speed` (à `1`, un nouveau raid toutes les 48 s) |
 | `snow` | `speed` |
 | `sunset` | `cycle` : le soleil se couche et se relève en 90 s (`false` par défaut) ; `background` : `mountains` (par défaut) ou `city` ; `foreground` : `grid` (par défaut) ou `sea` (elles se combinent librement) ; `speed` |

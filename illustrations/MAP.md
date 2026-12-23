@@ -107,6 +107,12 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/train-metro` | the train_metro effect (style `metro`) | `user/projects/megazillo-effects` | `E/train.cpp` |
 | `megazillo/effects/bombers` | the bombers effect (four players in a maze, 12 s from the start of a round) | `user/projects/megazillo-effects` | `E/bombers.cpp` |
 | `megazillo/effects/bombers-dark` | the bombers_dark effect (style `dark`) | `user/projects/megazillo-effects` | `E/bombers.cpp` |
+| `megazillo/effects/screensavers-pipes` | the screensavers effect, style `pipes`: pipes that fill the space | `user/projects/megazillo-effects` | `E/screensavers.cpp`, `E/screensavers_pipes.cpp` |
+| `megazillo/effects/screensavers-flying` | the screensavers effect, style `flying`: winged television sets | `user/projects/megazillo-effects` | `E/screensavers.cpp`, `E/screensavers_flying.cpp` |
+| `megazillo/effects/screensavers-lines` | the screensavers effect, style `lines`: shapes that bounce, and their echoes | `user/projects/megazillo-effects` | `E/screensavers.cpp`, `E/screensavers_lines.cpp` |
+| `megazillo/effects/screensavers-logo` | the screensavers effect, style `logo`: the logo that bounces | `user/projects/megazillo-effects` | `E/screensavers.cpp`, `E/screensavers_logo.cpp` |
+| `megazillo/effects/screensavers-maze` | the screensavers effect, style `maze`: the walk in the maze | `user/projects/megazillo-effects` | `E/screensavers.cpp`, `E/screensavers_maze.cpp` |
+| `megazillo/effects/screensavers-skyline` | the screensavers effect, style `skyline`: the town's windows | `user/projects/megazillo-effects` | `E/screensavers.cpp`, `E/screensavers_skyline.cpp` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

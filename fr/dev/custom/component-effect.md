@@ -260,7 +260,8 @@ _effect("sweep", cv.Schema({cv.Optional("speed"): registry.SPEED}))
 
 `_effect`, fait une fois par `registry.effects_of("megazillo", _SIZE, __name__)`, appelle `registry.register_effect`
 avec la fonction du type `megazillo::register_sweep` et la taille du projet (`registry.exactly(192, 64)` : ESPHome refuse
-l’effet sur un afficheur d’une autre taille) et les fichiers `sweep.cpp` et `sweep.h`. Le schéma valide les options du
+l’effet sur un afficheur d’une autre taille) et les fichiers `sweep.cpp` et `sweep.h` ; un effet écrit en plus de
+fichiers nomme les autres dans `sources=` (`screensavers` de Megazillo). Le schéma valide les options du
 YAML et donne ses champs au banc du simulateur (voir [Les options](/fr/dev/custom/component-options)).
 Un effet qui se sert d’une **capability** (une fonction matérielle optionnelle de l’afficheur : carte SD, capteur
 de mouvement, de présence, de luminosité, son…, voir [Les capabilities](/fr/user/capabilities/overview)) la déclare,
