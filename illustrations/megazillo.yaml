@@ -117,6 +117,10 @@ illustrations:
   effects/artillery: { effect_type: artillery, options: { place: canyon }, seconds: 12, still: 8.3 }
   effects/artillery-close-up:
     { effect_type: artillery, options: { place: meadow, close_up: "true" }, seconds: 7.4, still: 5.47 }
+  # crossing: the first animals of a round of eight in the country, the still with four of them on their way; 8 s at most
+  # (max_mb)
+  effects/crossing:
+    { effect_type: crossing, options: { place: country, animals: "8" }, seconds: 8, still: 7.4 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

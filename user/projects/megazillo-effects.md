@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 75 effects, made from 32 effect types: one type gives several effects with different options. In
+Megazillo has 76 effects, made from 33 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -532,6 +532,21 @@ to its shot, then to what it hits.
 
 ![The artillery_close_up effect](/media/megazillo/effects/artillery-close-up.webp)
 
+## The crossing
+
+Animals who cross roads, rails and rivers by themselves, from left to right (type `crossing`): a frog, a rabbit, a hen,
+a hedgehog and a duck. Each one waits for a gap between the cars, minds the signals of the trains, and rides on what
+floats to get over the water. Nobody is hurt: whoever is bumped flies off, in a burst of stars or a splash, then starts
+again. Once all are home, on the right, another crossing begins, every 33 seconds.
+
+**`crossing`**: four places in turn, with other vehicles and other things that float in each: the country, with its
+tractors, its logs and its water lilies; the city at night, with its taxis, its barges and its street lamps; the
+jungle, with its tracks and its crocodiles, who bite nobody; the snow, with its snow ploughs and its ice floes. From one
+to ten animals cross, another number each time; one alone crosses twice. At the top right, a dot for each crossing to
+make takes the colour of the animal once it is made.
+
+![The crossing effect](/media/megazillo/effects/crossing.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -547,6 +562,7 @@ faster), `1` by default, unless stated otherwise.
 | `bombers` | `style`: `classic` (in daylight, the default) or `dark` (lit by the lamps, the fuses and the flames); `arena`: `tour` (the four arenas in turn, the default) or the one to stay in: `garden`, `ice`, `factory` or `beach`; `speed` (at `1`, a new round every 49 s) |
 | `bricks` | `style`: `classic` (a paddle at the bottom, the default), `duel` (two paddles at the sides, the wall between them, each one’s bricks counted) or `pictures` (the wall is a picture in small bricks); `speed` (at `1`, a new wall every 45 s) |
 | `bubbles` | `speed` |
+| `crossing` | `animals`: how many cross, `random` (another number each time, the default) or from `1` to `10`; `place`: `tour` (the four places in turn, the default) or the one to stay in: `country`, `city`, `jungle` or `winter`; `hud`: the dots of the crossings made (`true` by default; without them, the name of the place and the words at the end stay); `speed` (at `1`, a new crossing every 33 s) |
 | `crystals` | `speed` |
 | `demons` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `base` (the moon base), `citadel`, `foundry` or `inferno`; `hud`: the bar under the view (`true` by default; without it, the view takes the whole height, and only the weapon, the name of the place and the score at the end stay); `speed` (at `1`, a new map every 45 s) |
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |

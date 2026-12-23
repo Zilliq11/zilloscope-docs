@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 75 effets, tirés de 32 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 76 effets, tirés de 33 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -552,6 +552,22 @@ tire à son projectile, puis à ce qu’il touche.
 
 ![L’effet artillery_close_up](/media/megazillo/effects/artillery-close-up.webp)
 
+## La traversée
+
+Des animaux qui traversent tout seuls des routes, des voies ferrées et des rivières, de gauche à droite (type
+`crossing`) : une grenouille, un lapin, une poule, un hérisson et un canard. Chacun attend un trou entre les voitures,
+fait attention aux signaux des trains, et monte sur ce qui flotte pour passer l’eau. Personne n’est blessé : qui se fait
+bousculer s’envole, dans une volée d’étoiles ou une gerbe d’eau, puis repart du début. Quand tous sont arrivés, à
+droite, une autre traversée commence, toutes les 33 secondes.
+
+**`crossing`** : quatre endroits à tour de rôle, avec dans chacun d’autres véhicules et d’autres choses qui flottent :
+la campagne, ses tracteurs, ses rondins et ses nénuphars ; la ville la nuit, ses taxis, ses péniches et ses
+réverbères ; la jungle, ses pistes et ses crocodiles, qui ne mordent personne ; la neige, ses chasse-neige et ses
+plaques de glace. De un à dix animaux traversent, un autre nombre à chaque fois ; un animal seul traverse deux fois. En
+haut à droite, un point par traversée à faire prend la couleur de l’animal une fois qu’elle est faite.
+
+![L’effet crossing](/media/megazillo/effects/crossing.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -567,6 +583,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `bombers` | `style` : `classic` (en plein jour, par défaut) ou `dark` (éclairé par les lampes, les mèches et les flammes) ; `arena` : `tour` (les quatre arènes à tour de rôle, par défaut), ou celle où rester : `garden` (jardin), `ice` (glace), `factory` (usine) ou `beach` (plage) ; `speed` (à `1`, une nouvelle manche toutes les 49 s) |
 | `bricks` | `style` : `classic` (une raquette en bas, par défaut), `duel` (deux raquettes sur les côtés, le mur entre elles, les briques de chacune comptées) ou `pictures` (le mur est une image en petites briques) ; `speed` (à `1`, un nouveau mur toutes les 45 s) |
 | `bubbles` | `speed` |
+| `crossing` | `animals` : combien d’animaux traversent, `random` (un autre nombre à chaque fois, par défaut) ou de `1` à `10` ; `place` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester : `country` (la campagne), `city` (la ville), `jungle` (la jungle) ou `winter` (la neige) ; `hud` : les points des traversées faites (`true` par défaut ; sans eux, le nom de l’endroit et les mots de la fin restent) ; `speed` (à `1`, une nouvelle traversée toutes les 33 s) |
 | `crystals` | `speed` |
 | `demons` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `base` (la base lunaire), `citadel` (la citadelle), `foundry` (la fonderie) ou `inferno` (l’enfer) ; `hud` : la barre sous la vue (`true` par défaut ; sans elle, la vue prend toute la hauteur, et seuls restent l’arme, le nom du lieu et le score à la fin) ; `speed` (à `1`, une nouvelle carte toutes les 45 s) |
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
