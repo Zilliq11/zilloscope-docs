@@ -102,6 +102,8 @@ illustrations:
   effects/speedster-pipe: { effect: speedster_pipe, seconds: 6, still: 5.4 }
   # blocks: from the start of a game, the still as grey lines fly to the other side
   effects/blocks: { effect: blocks, seconds: 14, still: 9.45 }
+  # demons: the start of a map in the moon base, the still as one falls and the next one comes; 7.5 s at most (max_mb)
+  effects/demons: { effect_type: demons, options: { place: base }, seconds: 7.4, still: 6.34 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

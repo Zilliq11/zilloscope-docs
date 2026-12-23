@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 68 effets, tirés de 28 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 69 effets, tirés de 29 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -477,6 +477,19 @@ de cristaux, une ville la nuit, des collines de crème, une chambre d’enfant),
 
 ![L’effet blocks](/media/megazillo/effects/blocks.webp)
 
+## Le soldat et les démons
+
+Un soldat seul contre des démons, vu par ses yeux, qui joue tout seul (type `demons`), une nouvelle carte toutes les
+45 secondes. Des salles de toutes les hauteurs, avec des piliers, des bassins, des caisses et des marches, mènent à une
+cour à ciel ouvert où attend un seigneur cornu ; derrière lui, le portail, puis le score. En chemin, le soldat trouve une
+trousse de soins, des cartouches et une armure, et à chaque fois une autre arme. Les barils explosent avec les démons
+qui sont à côté.
+
+**`demons`** : quatre lieux à tour de rôle, une base lunaire, une citadelle, une fonderie et un enfer. Sous la vue, une
+barre montre les cartouches, la vie, le visage du soldat, qui regarde où il tourne, son armure et les démons tués.
+
+![L’effet demons](/media/megazillo/effects/demons.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -492,6 +505,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `bricks` | `style` : `classic` (une raquette en bas, par défaut), `duel` (deux raquettes sur les côtés, le mur entre elles, les briques de chacune comptées) ou `pictures` (le mur est une image en petites briques) ; `speed` (à `1`, un nouveau mur toutes les 45 s) |
 | `bubbles` | `speed` |
 | `crystals` | `speed` |
+| `demons` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `base` (la base lunaire), `citadel` (la citadelle), `foundry` (la fonderie) ou `inferno` (l’enfer) ; `hud` : la barre sous la vue (`true` par défaut ; sans elle, la vue prend toute la hauteur, et seuls restent l’arme, le nom du lieu et le score à la fin) ; `speed` (à `1`, une nouvelle carte toutes les 45 s) |
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
 | `fireworks` | `new_year` : un compte à rebours et des vœux en étincelles au début de chaque feu ; `close_up` : sans la ville, des fusées presque deux fois plus grandes (les deux `false` par défaut, ils se combinent librement) ; `speed` (à `1`, un nouveau feu toutes les 45 s) |
 | `gold_runner` | `style` : `modern` (un monde peint pour chaque niveau, par défaut) ou `retro` (des aplats de couleur sur fond noir) ; `close_up` : deux fois plus grand, en suivant le coureur, dans les deux styles (`false` par défaut) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `mine` (la mine), `temple` (le temple), `ice` (le glacier) ou `castle` (le château) ; `hud` : le compteur d’or et le petit nom du niveau, ou la ligne de score de `retro` (`true` par défaut) ; `false` garde les grands mots qui ouvrent et ferment un niveau en `modern` ; `speed` (à `1`, un nouveau niveau toutes les 25 s environ) |

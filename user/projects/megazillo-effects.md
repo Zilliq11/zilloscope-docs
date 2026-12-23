@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 68 effects, made from 28 effect types: one type gives several effects with different options. In
+Megazillo has 69 effects, made from 29 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -463,6 +463,18 @@ night, hills of cream, a nursery), each drawn on its own.
 
 ![The blocks effect](/media/megazillo/effects/blocks.webp)
 
+## The soldier and the demons
+
+A soldier alone against demons, seen through his eyes, who plays by himself (type `demons`), another map every 45
+seconds. Rooms of all heights, with pillars, pools, crates and stairs, lead to a courtyard under the sky, where a horned
+lord waits; behind it, the gate, then the score. On the way, the soldier finds a medical kit, shells and an armour, and
+another weapon with each. The barrels blow up with the demons next to them.
+
+**`demons`**: four places in turn, a moon base, a citadel, a foundry and an inferno. A bar under the view shows the
+shells, the life, the soldier’s face, which looks where he turns, his armour and the demons killed.
+
+![The demons effect](/media/megazillo/effects/demons.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -478,6 +490,7 @@ faster), `1` by default, unless stated otherwise.
 | `bricks` | `style`: `classic` (a paddle at the bottom, the default), `duel` (two paddles at the sides, the wall between them, each one’s bricks counted) or `pictures` (the wall is a picture in small bricks); `speed` (at `1`, a new wall every 45 s) |
 | `bubbles` | `speed` |
 | `crystals` | `speed` |
+| `demons` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `base` (the moon base), `citadel`, `foundry` or `inferno`; `hud`: the bar under the view (`true` by default; without it, the view takes the whole height, and only the weapon, the name of the place and the score at the end stay); `speed` (at `1`, a new map every 45 s) |
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |
 | `fireworks` | `new_year`: a countdown and wishes made of sparks at the start of each show; `close_up`: no town, shells almost twice as large (both `false` by default, they combine freely); `speed` (at `1`, a new show every 45 s) |
 | `gold_runner` | `style`: `modern` (a painted world for each level, the default) or `retro` (flat colours on black); `close_up`: twice as large, following the runner, in both styles (`false` by default); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `mine`, `temple`, `ice` or `castle`; `hud`: the gold counter and the small name of the level, or the line of score of `retro` (`true` by default); `false` keeps the large words that open and close a level in `modern`; `speed` (at `1`, a new level every 25 s or so) |
