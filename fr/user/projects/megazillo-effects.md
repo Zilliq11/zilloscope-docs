@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 46 effets, tirés de 19 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 48 effets, tirés de 20 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -288,6 +288,23 @@ toujours de nuit.
 
 ![L’effet train_metro](/media/megazillo/effects/train-metro.webp)
 
+## Les poseurs de bombes
+
+Quatre joueurs dans un labyrinthe, qui jouent tout seuls (type `bombers`) : une nouvelle manche toutes les 49 secondes,
+dans quatre arènes à tour de rôle (un jardin, la glace, une usine et une plage). Ils cassent des caisses avec leurs
+bombes, ramassent ce qu’elles cachent (une flamme plus longue, une bombe de plus, des bottes plus rapides), se piègent
+et fuient les flammes. Chaque joueur a deux cœurs. La ligne du haut est le temps qui reste : au bout de 24 secondes, des
+blocs tombent en spirale et ferment le labyrinthe, et chaque manche finit avec un gagnant.
+
+**`bombers`** : le labyrinthe en plein jour.
+
+![L’effet bombers](/media/megazillo/effects/bombers.webp)
+
+**`bombers_dark`** (`style: dark`) : les mêmes manches dans un labyrinthe obscur, éclairé par les lampes des joueurs, les
+mèches et les flammes.
+
+![L’effet bombers_dark](/media/megazillo/effects/bombers-dark.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -298,6 +315,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `aliens` | `speed` |
 | `aquarium` | `depth` : un plan de devant qui passe, des rayons de lumière doux, les poissons qui battent de la queue ; `inhabitants` : une épave, une baudroie, des anguilles de jardin, des éponges et des oursins ; `life` : un deuxième poisson-clown, un banc argenté, une tortue de mer (toutes à `false` par défaut, elles se combinent librement) ; `speed` |
 | `aurora` | `speed` |
+| `bombers` | `style` : `classic` (en plein jour, par défaut) ou `dark` (éclairé par les lampes, les mèches et les flammes) ; `arena` : `tour` (les quatre arènes à tour de rôle, par défaut), ou celle où rester : `garden` (jardin), `ice` (glace), `factory` (usine) ou `beach` (plage) ; `speed` (à `1`, une nouvelle manche toutes les 49 s) |
 | `bricks` | `style` : `classic` (une raquette en bas, par défaut), `duel` (deux raquettes sur les côtés, le mur entre elles, les briques de chacune comptées) ou `pictures` (le mur est une image en petites briques) ; `speed` (à `1`, un nouveau mur toutes les 45 s) |
 | `bubbles` | `speed` |
 | `crystals` | `speed` |

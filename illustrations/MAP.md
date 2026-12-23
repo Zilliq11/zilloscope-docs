@@ -105,6 +105,8 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/train-night` | the train_night effect (style `night`) | `user/projects/megazillo-effects` | `E/train.cpp` |
 | `megazillo/effects/train-frontier` | the train_frontier effect (style `frontier`) | `user/projects/megazillo-effects` | `E/train.cpp` |
 | `megazillo/effects/train-metro` | the train_metro effect (style `metro`) | `user/projects/megazillo-effects` | `E/train.cpp` |
+| `megazillo/effects/bombers` | the bombers effect (four players in a maze, 12 s from the start of a round) | `user/projects/megazillo-effects` | `E/bombers.cpp` |
+| `megazillo/effects/bombers-dark` | the bombers_dark effect (style `dark`) | `user/projects/megazillo-effects` | `E/bombers.cpp` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

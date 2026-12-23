@@ -64,6 +64,9 @@ illustrations:
   effects/train-night: { effect: train_night, seconds: 6 }
   effects/train-frontier: { effect: train_frontier, seconds: 6 }
   effects/train-metro: { effect: train_metro, seconds: 6 }
+  # bombers: from the start of a round, the stills in a blast
+  effects/bombers: { effect: bombers, seconds: 12, still: 10.4 }
+  effects/bombers-dark: { effect: bombers_dark, seconds: 12, still: 5.0 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

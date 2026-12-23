@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 46 effects, made from 19 effect types: one type gives several effects with different options. In
+Megazillo has 48 effects, made from 20 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -280,6 +280,22 @@ then.
 
 ![The train_metro effect](/media/megazillo/effects/train-metro.webp)
 
+## The bombers
+
+Four players in a maze, who play by themselves (type `bombers`): a new round every 49 seconds, in four arenas in turn (a
+garden, ice, a factory and a beach). They break crates with their bombs, pick up what these hide (a longer flame, one
+more bomb, quicker boots), trap each other and run from the flames. Each player has two hearts. The line at the top is
+the time left: after 24 seconds, blocks fall in a spiral and close the maze, and every round ends with one winner.
+
+**`bombers`**: the maze in broad daylight.
+
+![The bombers effect](/media/megazillo/effects/bombers.webp)
+
+**`bombers_dark`** (`style: dark`): the same rounds in a dark maze, lit by the players’ lamps, the fuses and the
+flames.
+
+![The bombers_dark effect](/media/megazillo/effects/bombers-dark.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -290,6 +306,7 @@ faster), `1` by default, unless stated otherwise.
 | `aliens` | `speed` |
 | `aquarium` | `depth`: a near plane passing in front, soft light shafts, the fish beating their tails; `inhabitants`: a wreck, an anglerfish, garden eels, sponges and urchins; `life`: a second clownfish, a silver shoal, a sea turtle (all `false` by default, they combine freely); `speed` |
 | `aurora` | `speed` |
+| `bombers` | `style`: `classic` (in daylight, the default) or `dark` (lit by the lamps, the fuses and the flames); `arena`: `tour` (the four arenas in turn, the default) or the one to stay in: `garden`, `ice`, `factory` or `beach`; `speed` (at `1`, a new round every 49 s) |
 | `bricks` | `style`: `classic` (a paddle at the bottom, the default), `duel` (two paddles at the sides, the wall between them, each one’s bricks counted) or `pictures` (the wall is a picture in small bricks); `speed` (at `1`, a new wall every 45 s) |
 | `bubbles` | `speed` |
 | `crystals` | `speed` |
