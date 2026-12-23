@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 73 effets, tirés de 31 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 75 effets, tirés de 32 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -532,6 +532,26 @@ miettes mangées à droite.
 
 ![L’effet muncher_retro](/media/megazillo/effects/muncher-retro.webp)
 
+## L’artillerie
+
+Deux équipes de trois taupes qui se tirent dessus sur une île, et qui jouent toutes seules (type `artillery`). Quand
+vient son tour, une taupe fait quelques pas, vise en tenant compte du vent, puis tire une roquette, une grenade qui
+rebondit ou un obus qui s’ouvre en cinq pendant sa chute. Une fois par bataille, chaque équipe peut aussi appeler un
+bombardier. Chaque explosion creuse un trou dans l’île et projette ceux qui sont tout près ; un baril touché explose à
+son tour, et qui tombe à la mer est perdu. La dernière équipe debout gagne, puis vient une autre île, toutes les 55
+secondes.
+
+**`artillery`** : l’île entière, dans quatre endroits à tour de rôle : une prairie, un canyon, la neige et la lune, où
+tout tombe plus lentement. Les points de chaque taupe sont au-dessus de sa tête, ceux des deux équipes en haut, avec le
+vent entre les deux.
+
+![L’effet artillery](/media/megazillo/effects/artillery.webp)
+
+**`artillery_close_up`** (`close_up: true`) : les mêmes batailles deux fois plus grandes ; l’image va de la taupe qui
+tire à son projectile, puis à ce qu’il touche.
+
+![L’effet artillery_close_up](/media/megazillo/effects/artillery-close-up.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -541,6 +561,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 |---|---|
 | `aliens` | `speed` |
 | `aquarium` | `depth` : un plan de devant qui passe, des rayons de lumière doux, les poissons qui battent de la queue ; `inhabitants` : une épave, une baudroie, des anguilles de jardin, des éponges et des oursins ; `life` : un deuxième poisson-clown, un banc argenté, une tortue de mer (toutes à `false` par défaut, elles se combinent librement) ; `speed` |
+| `artillery` | `close_up` : deux fois plus grand, en suivant les tirs (`false` par défaut) ; `place` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester, dans les deux vues : `meadow` (la prairie), `canyon` (le canyon), `snow` (la neige) ou `moon` (la lune) ; `hud` : les points et le vent (`true` par défaut ; sans eux, le nom de l’endroit et celui du vainqueur restent) ; `speed` (à `1`, une nouvelle bataille toutes les 55 s) |
 | `aurora` | `speed` |
 | `blocks` | `blocks` : le style des blocs, `random` (un autre à chaque partie, par défaut), `gems` (pierres précieuses), `neon` (néons), `candy` (bonbons) ou `wood` (bois) ; `scene` : le décor, `random` (un autre à chaque partie, par défaut), `gems` (la grotte), `neon` (la ville la nuit), `candy` (les collines de crème) ou `wood` (la chambre d’enfant) ; les deux se combinent librement ; `speed` (à `1`, une nouvelle partie toutes les 44 s) |
 | `bombers` | `style` : `classic` (en plein jour, par défaut) ou `dark` (éclairé par les lampes, les mèches et les flammes) ; `arena` : `tour` (les quatre arènes à tour de rôle, par défaut), ou celle où rester : `garden` (jardin), `ice` (glace), `factory` (usine) ou `beach` (plage) ; `speed` (à `1`, une nouvelle manche toutes les 49 s) |

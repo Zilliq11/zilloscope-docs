@@ -112,6 +112,11 @@ illustrations:
   # muncher: from the start of a level in the garden, the stills just after a pursuer is caught
   effects/muncher: { effect: muncher, seconds: 10.8, still: 9 }
   effects/muncher-retro: { effect: muncher_retro, seconds: 14, still: 12 }
+  # artillery: from the start of a battle in the canyon, then in the meadow, the stills as a mole is thrown by a blast;
+  # 12 s and 7.4 s at most (max_mb)
+  effects/artillery: { effect_type: artillery, options: { place: canyon }, seconds: 12, still: 8.3 }
+  effects/artillery-close-up:
+    { effect_type: artillery, options: { place: meadow, close_up: "true" }, seconds: 7.4, still: 5.47 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 73 effects, made from 31 effect types: one type gives several effects with different options. In
+Megazillo has 75 effects, made from 32 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -513,6 +513,25 @@ robot from drones between the tubes of light of a factory. The lives are on the 
 
 ![The muncher_retro effect](/media/megazillo/effects/muncher-retro.webp)
 
+## The artillery
+
+Two teams of three moles who shoot at each other on an island, and play by themselves (type `artillery`). When its turn
+comes, a mole takes a few steps, aims against the wind and fires a rocket, a grenade that bounces, or a shell that opens
+into five on its way down. Once a battle, each team can also call a bomber. Every blast digs a hole in the island and
+throws whoever is near; a barrel that is hit blows up as well, and whoever falls into the sea is gone. The last team
+standing wins, then comes another island, every 55 seconds.
+
+**`artillery`**: the whole island, in four places in turn: a meadow, a canyon, the snow and the moon, where everything
+falls more slowly. The points of each mole are over its head, those of the two teams at the top, with the wind between
+them.
+
+![The artillery effect](/media/megazillo/effects/artillery.webp)
+
+**`artillery_close_up`** (`close_up: true`): the same battles twice as large; the picture goes from the mole that fires
+to its shot, then to what it hits.
+
+![The artillery_close_up effect](/media/megazillo/effects/artillery-close-up.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -522,6 +541,7 @@ faster), `1` by default, unless stated otherwise.
 |---|---|
 | `aliens` | `speed` |
 | `aquarium` | `depth`: a near plane passing in front, soft light shafts, the fish beating their tails; `inhabitants`: a wreck, an anglerfish, garden eels, sponges and urchins; `life`: a second clownfish, a silver shoal, a sea turtle (all `false` by default, they combine freely); `speed` |
+| `artillery` | `close_up`: twice as large, following the shots (`false` by default); `place`: `tour` (the four places in turn, the default) or the one to stay in, in both views: `meadow`, `canyon`, `snow` or `moon`; `hud`: the points and the wind (`true` by default; without them, the name of the place and that of the winner stay); `speed` (at `1`, a new battle every 55 s) |
 | `aurora` | `speed` |
 | `blocks` | `blocks`: the look of the blocks, `random` (another one each game, the default), `gems`, `neon`, `candy` or `wood`; `scene`: the scenery, `random` (another one each game, the default), `gems` (the cave), `neon` (the town at night), `candy` (the hills of cream) or `wood` (the nursery); the two combine freely; `speed` (at `1`, a new game every 44 s) |
 | `bombers` | `style`: `classic` (in daylight, the default) or `dark` (lit by the lamps, the fuses and the flames); `arena`: `tour` (the four arenas in turn, the default) or the one to stay in: `garden`, `ice`, `factory` or `beach`; `speed` (at `1`, a new round every 49 s) |
