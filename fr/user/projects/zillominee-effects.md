@@ -9,6 +9,13 @@ avec des options différentes. Entre parenthèses, les options de chacun dans le
 Deux viennent de l’afficheur d’origine : `feu` et `matrice_origine`. Les autres sont nouveaux, souvent repris de
 Megazillo et redessinés pour 35 × 25.
 
+::: info Les images sont des extraits
+Les animations de cette page ne montrent pas tout. Chacune est coupée à quelques secondes, certaines réunissent
+plusieurs moments, et les effets ont trop de variantes (lieux, styles, couleurs, tirages au hasard) pour les montrer
+toutes. Elles peuvent aussi avoir moins d’images par seconde que l’afficheur, qui en dessine 30, pour que la page reste
+légère : sur l’afficheur, le mouvement est plus fluide.
+:::
+
 ## Le feu
 
 **`feu`** : le feu de l’afficheur d’origine, image pour image : des flammes rouges, jaunes et blanches (type `fire`).

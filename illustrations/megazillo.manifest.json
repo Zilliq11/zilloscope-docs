@@ -19,11 +19,6 @@
     "frames": "cf7f98e59633b131",
     "render": "93d938cef4cc1745"
   },
-  "effects/artillery-close-up": {
-    "recording": "e7e3b9baa9b5356e",
-    "frames": "751b826cb05d4d9f",
-    "render": "1510d97755923d29"
-  },
   "effects/aurora": {
     "recording": "9a9ff2b3d317349d",
     "frames": "3fac78d03e3f3f37",
@@ -235,14 +230,14 @@
     "render": "9df7cbd10d463a4f"
   },
   "effects/muncher": {
-    "recording": "ed32889a873e4bcc",
-    "frames": "345b7ee8744bc3ff",
-    "render": "34b7e52a1824cfcc"
+    "recording": "420a5fe4544d963d",
+    "frames": "a82a1943cf765a23",
+    "render": "ce8fb56a717bbe4a"
   },
   "effects/muncher-retro": {
-    "recording": "fc97805b78d807f0",
-    "frames": "b622051f88191228",
-    "render": "db8d997ea7a39ec2"
+    "recording": "00b6d5488d01dd24",
+    "frames": "e65c5897aa7ee70f",
+    "render": "ce8fb56a717bbe4a"
   },
   "effects/plasma": {
     "recording": "c26e205d0178ec09",
@@ -345,19 +340,14 @@
     "render": "c13cde8930c47965"
   },
   "effects/speedster": {
-    "recording": "2386350a3f684e0c",
-    "frames": "1dd4ebab62108275",
-    "render": "5f8b3886037b2f76"
-  },
-  "effects/speedster-course": {
-    "recording": "5f440edb55bd3030",
-    "frames": "fb6a76ea4513c075",
-    "render": "b54f312871105e10"
+    "recording": "f49354af334f5856",
+    "frames": "b052fda63fa11f47",
+    "render": "ce8fb56a717bbe4a"
   },
   "effects/speedster-pipe": {
-    "recording": "c8849c3e72d34ec6",
-    "frames": "6370179954ece0ed",
-    "render": "b8e9b0c325cb11f1"
+    "recording": "368fd61ca29ea2c2",
+    "frames": "254bf66d9a57f807",
+    "render": "5c5d94e73193b8f2"
   },
   "effects/storm-sea": {
     "recording": "492ead0569e97fff",
@@ -399,10 +389,20 @@
     "frames": "9197acb5079f2893",
     "render": "c13cde8930c47965"
   },
-  "effects/tiny-racers": {
-    "recording": "23f075d13d9bd684",
-    "frames": "ff6daa5e05440794",
-    "render": "bceea6e468733155"
+  "effects/tiny-racers-boats": {
+    "recording": "37b2c5331bb40ce0",
+    "frames": "c6cf934f053a4d7d",
+    "render": "ce8fb56a717bbe4a"
+  },
+  "effects/tiny-racers-cars": {
+    "recording": "c5e95a893c1aea8e",
+    "frames": "24b8ed1c8048081b",
+    "render": "ce8fb56a717bbe4a"
+  },
+  "effects/tiny-racers-planes": {
+    "recording": "a7e6e7257741906e",
+    "frames": "21ca12bc2044dfda",
+    "render": "ce8fb56a717bbe4a"
   },
   "effects/train": {
     "recording": "5da3a5cf395976b7",

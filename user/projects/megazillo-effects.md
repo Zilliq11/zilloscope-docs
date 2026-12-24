@@ -5,6 +5,12 @@ Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows
 Megazillo has 84 effects, made from 39 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
+::: info The images are excerpts
+The animations on this page do not show everything. Each one is cut to a few seconds, some join several moments, and the
+effects have too many variants (places, styles, colours, random draws) to show them all. They can also have fewer frames
+per second than the display, which draws 30, so that the page stays light: on the display, the movement is smoother.
+:::
+
 ## Fire
 
 Flames pushed by the wind, with sparks (type `fire`). The three effects differ by the size of the squares that draw
@@ -447,16 +453,14 @@ turn: a meadow, a canyon, a harbour at night and a glacier.
 **`speedster`**: a large hare; the loops are taller than the display, and the camera goes round them with it. At the
 top, the rings and the time.
 
-![The speedster effect](/media/megazillo/effects/speedster.webp)
-
 **`speedster_course`** (`style: course`): a smaller hare, with the whole loops on the display and more of the way ahead.
 
-![The speedster_course effect](/media/megazillo/effects/speedster-course.webp)
+![The speedster and speedster_course effects, in the four zones](/media/megazillo/effects/speedster.webp)
 
 **`speedster_pipe`** (`style: pipe`): the hare seen from behind, in a half pipe that winds in the same four zones. It
 goes from one side to the other to take the 144 rings, and keeps away from the bombs.
 
-![The speedster_pipe effect](/media/megazillo/effects/speedster-pipe.webp)
+![The speedster_pipe effect, in the four zones](/media/megazillo/effects/speedster-pipe.webp)
 
 ## The falling blocks duel
 
@@ -489,11 +493,20 @@ Four tiny racers at home and around it, seen from above, who play by themselves 
 one still racing scores a point. Then all four start again from there, and three points win the race. On the way, they
 slide in the bends, spin on what is spilt on the road and jump over a ramp.
 
-**`tiny_racers`**: eight places in turn. Cars race on the breakfast table, on the desk, on the workbench and on the
-billiard table, boats in the bath and on the pond, planes in the bedroom and over the garden. Each place has its own
-vehicles, its own road and the things that lie around it. The points of the four racers are in the corner.
+**`tiny_racers`**: eight places in turn. Each one has its own vehicles, its own road and the things that lie around it.
+The points of the four racers are in the corner.
 
-![The tiny_racers effect](/media/megazillo/effects/tiny-racers.webp)
+Cars race on the breakfast table, on the desk, on the workbench and on the billiard table:
+
+![The tiny_racers effect, the cars](/media/megazillo/effects/tiny-racers-cars.webp)
+
+Boats race in the bath and on the pond:
+
+![The tiny_racers effect, the boats](/media/megazillo/effects/tiny-racers-boats.webp)
+
+Planes race in the bedroom and over the garden:
+
+![The tiny_racers effect, the planes](/media/megazillo/effects/tiny-racers-planes.webp)
 
 ## The maze of crumbs
 
@@ -530,8 +543,6 @@ them.
 
 **`artillery_close_up`** (`close_up: true`): the same battles twice as large; the picture goes from the mole that fires
 to its shot, then to what it hits.
-
-![The artillery_close_up effect](/media/megazillo/effects/artillery-close-up.webp)
 
 ## The crossing
 

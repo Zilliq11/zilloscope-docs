@@ -129,16 +129,16 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/lightbikes` | the lightbikes effect (style `above`, from the start of a round) | `user/projects/megazillo-effects` | `E/lightbikes*` |
 | `megazillo/effects/lightbikes-arena` | the lightbikes_arena effect (`style: arena`, from the start of a round) | `user/projects/megazillo-effects` | `E/lightbikes*` |
 | `megazillo/effects/lightbikes-behind` | the lightbikes_behind effect (`style: behind`, from the start of a round) | `user/projects/megazillo-effects` | `E/lightbikes*` |
-| `megazillo/effects/speedster` | the speedster effect (the canyon, from the start of a run, a loop) | `user/projects/megazillo-effects` | `E/speedster*` |
-| `megazillo/effects/speedster-course` | the speedster_course effect (`style: course`, in the meadow, from the start of a run) | `user/projects/megazillo-effects` | `E/speedster*` |
-| `megazillo/effects/speedster-pipe` | the speedster_pipe effect (`style: pipe`, in the harbour at night, from the start of a run) | `user/projects/megazillo-effects` | `E/speedster*` |
+| `megazillo/effects/speedster` | the speedster and speedster_course effects (the side view: the large hare, then the small one, a loop in each of the four zones) | `user/projects/megazillo-effects` | `E/speedster*` |
+| `megazillo/effects/speedster-pipe` | the speedster_pipe effect (`style: pipe`, seen from behind, in each of the four zones) | `user/projects/megazillo-effects` | `E/speedster*` |
 | `megazillo/effects/blocks` | the blocks effect (two animals who play falling blocks, a stretch of a game) | `user/projects/megazillo-effects` | `E/blocks*` |
 | `megazillo/effects/demons` | the demons effect (a soldier alone against demons, seen through his eyes, the start of a map in the moon base) | `user/projects/megazillo-effects` | `E/demons*` |
-| `megazillo/effects/tiny-racers` | the tiny_racers effect (four tiny racers seen from above, the start of a race on the breakfast table) | `user/projects/megazillo-effects` | `E/tiny_racers*` |
-| `megazillo/effects/muncher` | the muncher effect (a hungry hero in a maze, hunted by four pursuers, the start of a level in the garden) | `user/projects/megazillo-effects` | `E/muncher*` |
-| `megazillo/effects/muncher-retro` | the muncher_retro effect (`style: retro`, the start of a level) | `user/projects/megazillo-effects` | `E/muncher*` |
+| `megazillo/effects/tiny-racers-cars` | the tiny_racers effect (four tiny racers seen from above: the cars, in each of their four places) | `user/projects/megazillo-effects` | `E/tiny_racers*` |
+| `megazillo/effects/tiny-racers-boats` | the tiny_racers effect (the boats, in the bath, then on the pond) | `user/projects/megazillo-effects` | `E/tiny_racers*` |
+| `megazillo/effects/tiny-racers-planes` | the tiny_racers effect (the planes, in the bedroom, then over the garden) | `user/projects/megazillo-effects` | `E/tiny_racers*` |
+| `megazillo/effects/muncher` | the muncher effect (a hungry hero in a maze, hunted by four pursuers, a moment in each of the four worlds) | `user/projects/megazillo-effects` | `E/muncher*` |
+| `megazillo/effects/muncher-retro` | the muncher_retro effect (`style: retro`, a moment in each of the four worlds) | `user/projects/megazillo-effects` | `E/muncher*` |
 | `megazillo/effects/artillery` | the artillery effect (two teams of moles who shoot at each other, the first two shots of a battle in the canyon) | `user/projects/megazillo-effects` | `E/artillery*` |
-| `megazillo/effects/artillery-close-up` | the artillery_close_up effect (`close_up`, the first shot of a battle in the meadow) | `user/projects/megazillo-effects` | `E/artillery*` |
 | `megazillo/effects/crossing` | the crossing effect (animals who cross roads, rails and rivers by themselves, the start of a round in the country) | `user/projects/megazillo-effects` | `E/crossing*` |
 | `megazillo/effects/dungeon` | the dungeon effect (`speed: 2`, four adventurers in a dungeon, seen through their eyes, from the start of a level in the temple to its first fight) | `user/projects/megazillo-effects` | `E/dungeon*`, `E/stones.h` |
 | `megazillo/effects/storm-window` | the storm effect (behind a window, the city out of focus, the drops and the cat) | `user/projects/megazillo-effects` | `E/storm*` |

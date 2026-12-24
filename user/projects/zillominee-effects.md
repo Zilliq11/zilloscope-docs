@@ -8,6 +8,12 @@ different options. In brackets, the options of each one in the YAML.
 Two come from the original display: `feu` and `matrice_origine`. The others are new, often taken from Megazillo and
 redrawn for 35 × 25.
 
+::: info The images are excerpts
+The animations on this page do not show everything. Each one is cut to a few seconds, some join several moments, and the
+effects have too many variants (places, styles, colours, random draws) to show them all. They can also have fewer frames
+per second than the display, which draws 30, so that the page stays light: on the display, the movement is smoother.
+:::
+
 ## Fire
 
 **`feu`**: the original display’s fire, frame for frame: red, yellow and white flames (type `fire`).

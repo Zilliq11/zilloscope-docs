@@ -6,6 +6,13 @@ règle.
 Megazillo a 84 effets, tirés de 39 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
+::: info Les images sont des extraits
+Les animations de cette page ne montrent pas tout. Chacune est coupée à quelques secondes, certaines réunissent
+plusieurs moments, et les effets ont trop de variantes (lieux, styles, couleurs, tirages au hasard) pour les montrer
+toutes. Elles peuvent aussi avoir moins d’images par seconde que l’afficheur, qui en dessine 30, pour que la page reste
+légère : sur l’afficheur, le mouvement est plus fluide.
+:::
+
 ## Le feu
 
 Des flammes poussées par le vent, avec des étincelles (type `fire`). Les trois effets diffèrent par la taille des
@@ -459,17 +466,15 @@ machines et libère l’oiseau que chacune enferme, puis franchit le portique. U
 **`speedster`** : un grand lièvre ; les loopings sont plus hauts que l’afficheur, et la caméra en fait le tour avec
 lui. En haut, les anneaux et le temps.
 
-![L’effet speedster](/media/megazillo/effects/speedster.webp)
-
 **`speedster_course`** (`style: course`) : un lièvre plus petit, avec les loopings entiers à l’écran et plus de chemin
 devant lui.
 
-![L’effet speedster_course](/media/megazillo/effects/speedster-course.webp)
+![Les effets speedster et speedster_course, dans les quatre zones](/media/megazillo/effects/speedster.webp)
 
 **`speedster_pipe`** (`style: pipe`) : le lièvre vu de derrière, dans un demi-tube qui serpente à travers les quatre
 mêmes zones. Il passe d’un bord à l’autre pour prendre les 144 anneaux, et reste loin des bombes.
 
-![L’effet speedster_pipe](/media/megazillo/effects/speedster-pipe.webp)
+![L’effet speedster_pipe, dans les quatre zones](/media/megazillo/effects/speedster-pipe.webp)
 
 ## Le duel de blocs
 
@@ -505,12 +510,20 @@ et le dernier encore en course marque un point. Tous les quatre repartent alors 
 course. En chemin, ils glissent dans les virages, partent en tête-à-queue sur ce qui est renversé sur la piste et
 sautent sur un tremplin.
 
-**`tiny_racers`** : huit lieux à tour de rôle. Des voitures courent sur la table du petit déjeuner, sur le bureau, sur
-l’établi et sur le billard, des bateaux dans la baignoire et sur la mare, des avions dans la chambre et au-dessus du
-jardin. Chaque lieu a ses véhicules, sa piste et les objets posés autour. Les points des quatre pilotes sont dans le
-coin.
+**`tiny_racers`** : huit lieux à tour de rôle. Chacun a ses véhicules, sa piste et les objets posés autour. Les points
+des quatre pilotes sont dans le coin.
 
-![L’effet tiny_racers](/media/megazillo/effects/tiny-racers.webp)
+Des voitures courent sur la table du petit déjeuner, sur le bureau, sur l’établi et sur le billard :
+
+![L’effet tiny_racers, les voitures](/media/megazillo/effects/tiny-racers-cars.webp)
+
+Des bateaux, dans la baignoire et sur la mare :
+
+![L’effet tiny_racers, les bateaux](/media/megazillo/effects/tiny-racers-boats.webp)
+
+Des avions, dans la chambre et au-dessus du jardin :
+
+![L’effet tiny_racers, les avions](/media/megazillo/effects/tiny-racers-planes.webp)
 
 ## Le labyrinthe aux miettes
 
@@ -550,8 +563,6 @@ vent entre les deux.
 
 **`artillery_close_up`** (`close_up: true`) : les mêmes batailles deux fois plus grandes ; l’image va de la taupe qui
 tire à son projectile, puis à ce qu’il touche.
-
-![L’effet artillery_close_up](/media/megazillo/effects/artillery-close-up.webp)
 
 ## La traversée
 

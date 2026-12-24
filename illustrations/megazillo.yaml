@@ -1,7 +1,9 @@
 # Illustrations of Megazillo, the reference display of the documentation site, drawn by
 # web/simulator/tools/illustrate.ts into public/media/megazillo/<name>.webp (animated) and <name>.png (still).
 # Each entry is a recording of record.ts (Recording): an effect type with options, a screen slot alone, a
-# notification, a mode's view or a scenario; `still`: the time of the still image in s (default: the middle).
+# notification, a mode's view or a scenario; `still`: the time of the still image in s (default: the middle);
+# `parts`: several moments one after the other in the same image, each with its own options, `from` the seconds left out
+# at its start; `fps`: that of this image alone.
 # No text of one language, so that the same images serve both; the exception is the doorbell notification of the
 # home page, whose text must mean something: one per language (decision of the user, 2026-11-28).
 defaults:
@@ -98,25 +100,80 @@ illustrations:
   effects/lightbikes: { effect: lightbikes, seconds: 12, still: 9 }
   effects/lightbikes-arena: { effect: lightbikes_arena, seconds: 8, still: 7.6 }
   effects/lightbikes-behind: { effect: lightbikes_behind, seconds: 12, still: 9 }
-  # speedster: from the start of a run (the canyon, the meadow, the harbour), the stills in a loop, or by a bomb
-  effects/speedster: { effect: speedster, seconds: 8, still: 6.07 }
-  effects/speedster-course: { effect: speedster_course, seconds: 7, still: 3.6 }
-  effects/speedster-pipe: { effect: speedster_pipe, seconds: 6, still: 5.4 }
+  # speedster: the side view (its two sizes of hare), then the pipe, each in the four zones one after the other
+  effects/speedster:
+    effect_type: speedster
+    fps: 10
+    seconds: 2
+    parts:
+      - { options: { style: run, zone: meadow }, from: 4 }
+      - { options: { style: course, zone: canyon }, from: 4 }
+      - { options: { style: run, zone: neon }, from: 4 }
+      - { options: { style: course, zone: glacier }, from: 4 }
+    still: 1
+  effects/speedster-pipe:
+    effect_type: speedster
+    options: { style: pipe }
+    seconds: 1.6
+    parts:
+      - { options: { zone: neon }, from: 3 }
+      - { options: { zone: meadow }, from: 3 }
+      - { options: { zone: glacier }, from: 3 }
+      - { options: { zone: canyon }, from: 3 }
+    still: 0.8
   # blocks: from the start of a game, the still as grey lines fly to the other side
   effects/blocks: { effect: blocks, seconds: 14, still: 9.45 }
   # demons: the start of a map in the moon base, the still as one falls and the next one comes; 7.5 s at most (max_mb)
   effects/demons: { effect_type: demons, options: { place: base }, seconds: 7.4, still: 6.34 }
-  # tiny_racers: the start of a race on the breakfast table, the still as the first one jumps over the ramp; 7.2 s at
-  # most (max_mb)
-  effects/tiny-racers: { effect_type: tiny_racers, options: { place: breakfast }, seconds: 7.2, still: 6.8 }
-  # muncher: from the start of a level in the garden, the stills just after a pursuer is caught
-  effects/muncher: { effect: muncher, seconds: 10.8, still: 9 }
-  effects/muncher-retro: { effect: muncher_retro, seconds: 14, still: 12 }
-  # artillery: from the start of a battle in the canyon, then in the meadow, the stills as a mole is thrown by a blast;
-  # 12 s and 7.4 s at most (max_mb)
+  # tiny_racers: an image per kind of vehicle, in each of its places one after the other; 7.6 s at most (max_mb)
+  effects/tiny-racers-cars:
+    effect_type: tiny_racers
+    fps: 10
+    seconds: 1.9
+    parts:
+      - { options: { place: breakfast }, from: 4 }
+      - { options: { place: desk }, from: 4 }
+      - { options: { place: workbench }, from: 4 }
+      - { options: { place: billiards }, from: 4 }
+    still: 1
+  effects/tiny-racers-boats:
+    effect_type: tiny_racers
+    fps: 10
+    seconds: 3.8
+    parts:
+      - { options: { place: bath }, from: 4 }
+      - { options: { place: pond }, from: 4 }
+    still: 1
+  effects/tiny-racers-planes:
+    effect_type: tiny_racers
+    fps: 10
+    seconds: 3.6
+    parts:
+      - { options: { place: bedroom }, from: 4 }
+      - { options: { place: garden }, from: 4 }
+    still: 1
+  # muncher: its two looks, each in the four worlds one after the other, as the first pursuers are caught
+  effects/muncher:
+    effect_type: muncher
+    seconds: 2.6
+    parts:
+      - { options: { world: garden }, from: 9 }
+      - { options: { world: reef }, from: 9 }
+      - { options: { world: manor }, from: 9 }
+      - { options: { world: factory }, from: 9 }
+    still: 1
+  effects/muncher-retro:
+    effect_type: muncher
+    options: { style: retro }
+    seconds: 3.2
+    parts:
+      - { options: { world: garden }, from: 9 }
+      - { options: { world: reef }, from: 9 }
+      - { options: { world: manor }, from: 9 }
+      - { options: { world: factory }, from: 9 }
+    still: 1
+  # artillery: from the start of a battle in the canyon, the still as a mole is thrown by a blast; 12 s at most (max_mb)
   effects/artillery: { effect_type: artillery, options: { place: canyon }, seconds: 12, still: 8.04 }
-  effects/artillery-close-up:
-    { effect_type: artillery, options: { place: meadow, close_up: "true" }, seconds: 7.4, still: 6.77 }
   # crossing: the first animals of a round of eight in the country, the still with four of them on their way; 8 s at most
   # (max_mb)
   effects/crossing:
