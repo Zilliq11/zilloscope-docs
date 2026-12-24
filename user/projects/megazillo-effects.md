@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 78 effects, made from 35 effect types: one type gives several effects with different options. In
+Megazillo has 80 effects, made from 36 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -576,6 +576,25 @@ boat rides the waves.
 
 ![The storm effect](/media/megazillo/effects/storm.webp)
 
+## The VU meters
+
+The sound of the room, on the front of an old hi-fi machine (type `vu_meter`). The
+[mic](/user/capabilities/mic) capability is required. In both images, the sound is made up: beats that grow, then
+silence.
+
+**`vu_meter`**: two dials and their needles. The left one follows the level, and it has weight: a sudden sound throws it
+a little past its mark. The right one keeps the peak, holds it for a moment, then comes back slowly. When it is loud, a
+red lamp lights in the corner of the right dial; after three seconds of silence, the lamps behind the dials go down. The
+finish is drawn at the start: cream, blue, green or night.
+
+![The vu_meter effect](/media/megazillo/effects/vu-meter.webp)
+
+**`vu_meter_cassette`** (`style: cassette`): a cassette deck. Two bars of light follow the sound, and under them its
+last seconds go by. The reels turn, the tape goes from one to the other and the counter runs; after three seconds of
+silence, the tape stops, and starts again with the first sound. The cassette is one of four, drawn at the start.
+
+![The vu_meter_cassette effect](/media/megazillo/effects/vu-meter-cassette.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -618,6 +637,7 @@ faster), `1` by default, unless stated otherwise.
 | `tiny_racers` | `place`: `tour` (the eight places in turn, the default) or the one to stay in: `breakfast` (the breakfast table), `desk`, `workbench`, `billiards`, `bath`, `pond`, `bedroom` or `garden`; `hud`: the points of the four racers, in the corner (`true` by default; without them, the name of the place, the point just scored and the winner’s screen stay); `speed` (at `1`, a new race every 45 s) |
 | `train` | `style`: `tour` (the six trains in turn, the default), `steam`, `bullet`, `freight`, `night`, `frontier` or `metro`; `landscape`: `own` (each train’s own, the default), or the one that every train crosses: `country`, `bay`, `plains`, `north`, `desert` or `city`; `light`: `cycle` (a day in 4 minutes, the default), `morning`, `day`, `evening` or `night` (the city is always at night); `weather`: petals, snow, rain and storms (`true` by default); `speed` |
 | `trees` | `speed` |
+| `vu_meter` | `style`: `dials` (two needles, the default) or `cassette` (a cassette deck); `finish`: `random` (drawn at the start, the default), `cream`, `blue`, `green` or `night` (of the dials only: the configuration refuses it with `style: cassette`); `speed`: the pace of the needles, the bars and the tape; requires the [mic](/user/capabilities/mic) capability |
 | `warp` | `hud`: Megazillo’s HUD (`true` by default); `tunnel`: rings rushing past during the jump; `colors`: rainbow streaks during the jump (`false` by default; they combine freely); `ludicrous`: a longer jump, which ends in a tunnel of tartan: `tour` (another tartan at each jump) or the one to keep: `red`, `green`, `blue` or `gold` (without it, the usual jump). With `ludicrous`, `hud` shows the names of the speeds, the warp factor and its gauge, and the configuration refuses `tunnel: true` and `colors: true`; `speed` |
 
 ## Choosing them

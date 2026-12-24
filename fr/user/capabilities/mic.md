@@ -4,11 +4,13 @@ La capability `mic` mesure le niveau sonore de la pièce, pour les effets qui r�
 
 ## Au quotidien
 
-Le niveau sonore sert aux effets ; aucune règle du YAML partagé ne s’en sert, et aucun effet de Megazillo ne s’en
-sert encore. Les miroirs (la carte de Home Assistant, la page du simulateur) ne le reçoivent pas : un tel effet y
-montre sa propre image.
+Le niveau sonore sert aux effets ; aucune règle du YAML partagé ne s’en sert. Sur Megazillo, les aiguilles de
+`vu_meter` et les barres de lumière de `vu_meter_cassette` le suivent
+([les effets de Megazillo](/fr/user/projects/megazillo-effects#les-vumetres)). La carte de Home Assistant les montre
+aussi, par le même moyen que tout [effet live](../home-assistant/card#les-effets-live).
 
-La capability est **présente** tant que son capteur a une valeur. Dans le YAML partagé, elle s’active sans option :
+La capability est **présente** tant que son capteur a une valeur. Sans elle, ces effets montrent l’écran `NO MIC`. Dans
+le YAML partagé, elle s’active sans option :
 
 ```yaml
 zilloscope:

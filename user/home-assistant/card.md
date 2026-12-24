@@ -173,8 +173,9 @@ Without `relay`, the card shows a placeholder instead, "paint", on a dark screen
 
 ## Live effects
 
-A **live** effect draws what the display senses: Megazillo's `marbles` rolls its marbles with the board's IMU. The
-card does not receive these values from Home Assistant, so it cannot compute the effect on its own.
+A **live** effect draws what the display senses: Megazillo's `marbles` rolls its marbles with the board's IMU, and its
+`vu_meter` moves its needles with the sound of the room. The card does not receive these values from Home Assistant, so
+it cannot compute the effect on its own.
 
 With the `relay` option, it follows it all the same. While it shows a live effect, the relay of the Zilloscope Cast
 add-on subscribes to the display and passes on, from the display's web page, the effect's state at a step (a
@@ -186,7 +187,7 @@ This needs:
 
 - a display with its web page (`zilloscope_web`), and the display's `web` option in the add-on if its page is not at
   the default address (see [The Cast add-on](./cast-addon));
-- an effect that can save itself; `marbles` can.
+- an effect that can save itself; `marbles` and `vu_meter` can.
 
 Without `relay`, or while waiting for the first snapshot, the card shows a placeholder, "LIVE", on a dark screen. A
 card linked to a simulator (`simulator` option) follows the effect through the simulator's page, without a relay.

@@ -4,10 +4,12 @@ The `mic` capability measures the room's sound level, for the effects that react
 
 ## Day to day
 
-The sound level is for the effects; no rule of the shared YAML uses it, and no effect of Megazillo uses it yet. The
-mirrors (the Home Assistant card, the simulator's page) do not get it: such an effect shows its own picture there.
+The sound level is for the effects; no rule of the shared YAML uses it. On Megazillo, the needles of `vu_meter` and the
+bars of light of `vu_meter_cassette` follow it ([Megazillo's effects](/user/projects/megazillo-effects#the-vu-meters)).
+The Home Assistant card shows them too, by the same means as every [live effect](../home-assistant/card#live-effects).
 
-The capability is **present** while its sensor has a value. In the shared YAML, it is enabled without options:
+The capability is **present** while its sensor has a value. Without it, these effects show the `NO MIC` screen. In the
+shared YAML, it is enabled without options:
 
 ```yaml
 zilloscope:

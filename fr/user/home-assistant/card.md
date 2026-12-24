@@ -178,7 +178,8 @@ Sans `relay`, la carte montre à la place un remplaçant, « paint », sur un é
 ## Les effets live
 
 Un effet **live** dessine ce que l’afficheur capte : `marbles` de Megazillo fait rouler ses billes selon l’IMU de la
-carte. La carte ne reçoit pas ces mesures de Home Assistant, et ne peut donc pas calculer l’effet seule.
+carte, et son `vu_meter` bouge ses aiguilles selon le son de la pièce. La carte ne reçoit pas ces mesures de
+Home Assistant, et ne peut donc pas calculer l’effet seule.
 
 Avec l’option `relay`, elle le suit quand même. Tant qu’elle montre un effet live, le relais de l’add-on Zilloscope
 Cast s’abonne à l’afficheur et lui fait passer, depuis la page web de l’afficheur, l’état de l’effet à un pas (un
@@ -191,7 +192,7 @@ Il faut pour cela :
 
 - un afficheur avec sa page web (`zilloscope_web`), et l’option `web` de l’afficheur dans l’add-on si sa page n’est
   pas à l’adresse par défaut (voir [L’add-on Cast](./cast-addon)) ;
-- un effet qui sait se sauver ; `marbles` le sait.
+- un effet qui sait se sauver ; `marbles` et `vu_meter` le savent.
 
 Sans `relay`, ou en attendant le premier instantané, la carte montre un remplaçant, « LIVE », sur un écran sombre.
 Une carte reliée à un simulateur (option `simulator`) suit l’effet par la page du simulateur, sans relais.

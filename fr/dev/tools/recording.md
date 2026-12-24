@@ -44,6 +44,13 @@ la verticale, 90 couché face en haut), et `tap: true` pour une tape sur le cadr
 npx tsx simulator/tools/record.ts '{"effect":"marbles","seconds":8,"motion":[{"at":0,"roll":0},{"at":3,"roll":35},{"at":6,"roll":-35,"tap":true}]}' marbles.bin 15
 ```
 
+Un effet qui écoute (`vu_meter`) s’enregistre avec `sound` : le niveau à des secondes données, linéaire entre elles, en
+dBFS (sans réglage, -60 est une pièce calme, -20 un bruit fort) :
+
+```sh
+npx tsx simulator/tools/record.ts '{"effect":"vu_meter","seconds":6,"sound":[{"at":0,"level":-60},{"at":2,"level":-20},{"at":3,"level":-60}]}' vu-meter.bin 15
+```
+
 `SORTIE.bin` contient la taille et la cadence, puis les images ; `SORTIE.bin.json`, le rendu LED du projet.
 `ZS_PROJECT=<projet>` choisit l’afficheur quand plusieurs sont construits.
 

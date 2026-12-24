@@ -43,6 +43,13 @@ clockwise, its right side down; `lean`, back from upright, 90 lying face up), an
 npx tsx simulator/tools/record.ts '{"effect":"marbles","seconds":8,"motion":[{"at":0,"roll":0},{"at":3,"roll":35},{"at":6,"roll":-35,"tap":true}]}' marbles.bin 15
 ```
 
+One that listens (`vu_meter`) is recorded with `sound`: the level at given seconds, linear between them, in dBFS
+(without a setup, -60 is a quiet room, -20 a loud noise):
+
+```sh
+npx tsx simulator/tools/record.ts '{"effect":"vu_meter","seconds":6,"sound":[{"at":0,"level":-60},{"at":2,"level":-20},{"at":3,"level":-60}]}' vu-meter.bin 15
+```
+
 `OUTPUT.bin` holds the size and the frame rate, then the frames; `OUTPUT.bin.json`, the project’s LED look.
 `ZS_PROJECT=<project>` picks the display when several are built.
 

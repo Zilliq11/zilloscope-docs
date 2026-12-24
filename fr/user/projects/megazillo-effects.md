@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 78 effets, tirés de 35 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 80 effets, tirés de 36 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -598,6 +598,26 @@ phare fait tourner son faisceau dans la pluie, et un petit bateau suit les vague
 
 ![L’effet storm](/media/megazillo/effects/storm.webp)
 
+## Les vumètres
+
+Le son de la pièce, sur la façade d’un vieil appareil hi-fi (type `vu_meter`). Il faut la capability
+[mic](/fr/user/capabilities/mic). Sur les deux images, le son est inventé : des battements de plus en plus forts, puis
+le silence.
+
+**`vu_meter`** : deux cadrans et leurs aiguilles. Celle de gauche suit le niveau, et elle a du poids : un son soudain la
+lance un peu au-delà de sa marque. Celle de droite garde la crête, la tient un moment, puis revient lentement. Quand
+c’est fort, une lampe rouge s’allume dans le coin du cadran de droite ; après trois secondes de silence, l’éclairage des
+cadrans baisse. La finition est tirée au sort au départ : crème, bleue, verte ou nuit.
+
+![L’effet vu_meter](/media/megazillo/effects/vu-meter.webp)
+
+**`vu_meter_cassette`** (`style: cassette`) : une platine cassette. Deux barres de lumière suivent le son, et ses
+dernières secondes défilent en dessous. Les bobines tournent, la bande passe de l’une à l’autre et le compteur avance ;
+après trois secondes de silence, la bande s’arrête, et repart au premier son. La cassette est l’une des quatre, tirée au
+sort au départ.
+
+![L’effet vu_meter_cassette](/media/megazillo/effects/vu-meter-cassette.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -640,6 +660,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `tiny_racers` | `place` : `tour` (les huit lieux à tour de rôle, par défaut) ou celui où rester : `breakfast` (la table du petit déjeuner), `desk` (le bureau), `workbench` (l’établi), `billiards` (le billard), `bath` (la baignoire), `pond` (la mare), `bedroom` (la chambre) ou `garden` (le jardin) ; `hud` : les points des quatre pilotes, dans le coin (`true` par défaut ; sans eux, le nom du lieu, le point qui vient d’être marqué et l’écran du vainqueur restent) ; `speed` (à `1`, une nouvelle course toutes les 45 s) |
 | `train` | `style` : `tour` (les six trains à tour de rôle, par défaut), `steam` (vapeur), `bullet` (grande vitesse), `freight` (marchandises), `night` (express de nuit), `frontier` (Far West) ou `metro` (métro aérien) ; `landscape` : `own` (celui de chaque train, par défaut), ou celui que tous les trains traversent : `country` (la campagne), `bay` (la baie), `plains` (les plaines), `north` (le Nord), `desert` (le désert) ou `city` (la ville) ; `light` : `cycle` (une journée en 4 minutes, par défaut), `morning` (matin), `day` (jour), `evening` (soir) ou `night` (nuit ; la ville est toujours de nuit) ; `weather` : les pétales, la neige, la pluie et les orages (`true` par défaut) ; `speed` |
 | `trees` | `speed` |
+| `vu_meter` | `style` : `dials` (deux aiguilles, par défaut) ou `cassette` (une platine cassette) ; `finish` : `random` (tirée au sort au départ, par défaut), `cream` (crème), `blue` (bleue), `green` (verte) ou `night` (nuit) (des cadrans seulement : la configuration la refuse avec `style: cassette`) ; `speed` : l’allure des aiguilles, des barres et de la bande ; exige la capability [mic](/fr/user/capabilities/mic) |
 | `warp` | `hud` : le HUD de Megazillo (`true` par défaut) ; `tunnel` : des anneaux qui défilent pendant le saut ; `colors` : des traînées arc-en-ciel pendant le saut (`false` par défaut ; elles se combinent librement) ; `ludicrous` : un saut plus long, qui finit dans un tunnel de tissu écossais : `tour` (un autre écossais à chaque saut) ou celui à garder : `red` (rouge), `green` (vert), `blue` (bleu) ou `gold` (or) (sans elle, le saut habituel). Avec `ludicrous`, `hud` montre le nom des vitesses, le facteur de vitesse et sa jauge, et la configuration refuse `tunnel: true` et `colors: true` ; `speed` |
 
 ## Les choisir

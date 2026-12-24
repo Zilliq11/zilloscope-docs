@@ -147,7 +147,7 @@ fois, depuis l’onglet **Setup** de sa page ; ensuite, elle travaille seule.
 | `presence` | l’écran s’éteint quand personne n’est là | non |
 | `sd` | une carte microSD pour les images du dessin | oui |
 | `speaker` | un son pour les notifications | oui : avertissements et alertes, sauf entre 22 h et 8 h |
-| `mic` | le niveau sonore de la pièce | oui : l’entité **Sound Level** |
+| `mic` | le niveau sonore de la pièce | oui : `vu_meter`, et l’entité **Sound Level** |
 
 Un effet qui a besoin d’une capability absente montre un écran « NO … » à la place. La section
 [Matériel en option](/fr/user/capabilities/overview) décrit chacune.

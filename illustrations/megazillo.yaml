@@ -128,6 +128,24 @@ illustrations:
   # storm: at sea, from the start of a round to two strikes, the still at the second one and its bolt; 8 s at most (max_mb)
   effects/storm:
     { effect_type: storm, options: { place: sea }, seconds: 8, still: 5.6 }
+  # vu_meter with the mic capability and a sound (record.ts `sound`): beats that grow, then silence from 7.8 s, up to the
+  # lamps down and the tape stopped; the stills at the loudest beat, the red lamp lit
+  effects/vu-meter:
+    effect_type: vu_meter
+    options: { finish: cream }
+    seconds: 13
+    still: 6.7
+    sound: &beats [
+      { at: 0, level: -64 }, { at: 0.5, level: -62 }, { at: 0.58, level: -44 }, { at: 1, level: -57 },
+      { at: 1.08, level: -40 }, { at: 1.5, level: -52 }, { at: 1.58, level: -35 }, { at: 2, level: -52 },
+      { at: 2.08, level: -39 }, { at: 2.5, level: -50 }, { at: 2.58, level: -31 }, { at: 3, level: -48 },
+      { at: 3.08, level: -35 }, { at: 3.5, level: -46 }, { at: 3.58, level: -27 }, { at: 4, level: -44 },
+      { at: 4.08, level: -32 }, { at: 4.5, level: -43 }, { at: 4.58, level: -24 }, { at: 5, level: -42 },
+      { at: 5.08, level: -29 }, { at: 5.5, level: -40 }, { at: 5.58, level: -21 }, { at: 6, level: -39 },
+      { at: 6.08, level: -27 }, { at: 6.5, level: -38 }, { at: 6.58, level: -18 }, { at: 7, level: -35 },
+      { at: 7.08, level: -22 }, { at: 7.8, level: -64 }
+    ]
+  effects/vu-meter-cassette: { effect: vu_meter_cassette, seconds: 13, still: 6.7, sound: *beats }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

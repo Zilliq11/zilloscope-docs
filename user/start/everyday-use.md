@@ -144,7 +144,7 @@ the **Setup** tab of its page; then it works on its own.
 | `presence` | the screen goes off when nobody is there | no |
 | `sd` | a microSD card for the drawing's images | yes |
 | `speaker` | a sound for the notifications | yes: warnings and alerts, except between 10 pm and 8 am |
-| `mic` | the room's sound level | yes: the **Sound Level** entity |
+| `mic` | the room's sound level | yes: `vu_meter`, and the **Sound Level** entity |
 
 An effect that needs an absent capability shows a "NO …" screen instead. The
 [optional hardware](/user/capabilities/overview) section describes each one.
