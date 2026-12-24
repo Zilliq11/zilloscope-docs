@@ -590,13 +590,21 @@ Un orage la nuit, sur une ville et en mer (type `storm`). Il pleut sans arrêt, 
 scène : tout s’illumine un instant, souvent avec un éclair à travers le ciel. Une autre scène toutes les 40 secondes,
 avec d’autres lumières et d’autres couleurs.
 
-**`storm`** : trois endroits à tour de rôle. Derrière une fenêtre, la ville est floue, et chaque goutte qui coule sur la
-vitre en porte une petite image, nette et à l’envers ; sur le rebord, une tasse fume, et un chat tourne la tête pour
-suivre les gouttes. Dans la rue, des passants marchent sous leur parapluie devant les boutiques, des voitures passent,
-de temps en temps un bus, et la chaussée mouillée montre tout une deuxième fois, enseignes au néon comprises. En mer, un
-phare fait tourner son faisceau dans la pluie, et un petit bateau suit les vagues.
+**`storm`** : trois endroits à tour de rôle.
 
-![L’effet storm](/media/megazillo/effects/storm.webp)
+Derrière une fenêtre (`place: window`), la ville est floue, et chaque goutte qui coule sur la vitre en porte une petite
+image, nette et à l’envers ; sur le rebord, une tasse fume, et un chat tourne la tête pour suivre les gouttes.
+
+![L’effet storm, derrière une fenêtre](/media/megazillo/effects/storm-window.webp)
+
+Dans la rue (`place: street`), des passants marchent sous leur parapluie devant les boutiques, des voitures passent, de
+temps en temps un bus, et la chaussée mouillée montre tout une deuxième fois, enseignes au néon comprises.
+
+![L’effet storm, dans la rue](/media/megazillo/effects/storm-street.webp)
+
+En mer (`place: sea`), un phare fait tourner son faisceau dans la pluie, et un petit bateau suit les vagues.
+
+![L’effet storm, en mer](/media/megazillo/effects/storm-sea.webp)
 
 ## Les vumètres
 

@@ -141,7 +141,9 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/artillery-close-up` | the artillery_close_up effect (`close_up`, the first shot of a battle in the meadow) | `user/projects/megazillo-effects` | `E/artillery*` |
 | `megazillo/effects/crossing` | the crossing effect (animals who cross roads, rails and rivers by themselves, the start of a round in the country) | `user/projects/megazillo-effects` | `E/crossing*` |
 | `megazillo/effects/dungeon` | the dungeon effect (`speed: 2`, four adventurers in a dungeon, seen through their eyes, from the start of a level in the temple to its first fight) | `user/projects/megazillo-effects` | `E/dungeon*`, `E/stones.h` |
-| `megazillo/effects/storm` | the storm effect (at sea, the lighthouse, the boat and two strikes of lightning) | `user/projects/megazillo-effects` | `E/storm*` |
+| `megazillo/effects/storm-window` | the storm effect (behind a window, the city out of focus, the drops and the cat) | `user/projects/megazillo-effects` | `E/storm*` |
+| `megazillo/effects/storm-street` | the storm effect (in the street, the shops, the umbrellas and a car) | `user/projects/megazillo-effects` | `E/storm*` |
+| `megazillo/effects/storm-sea` | the storm effect (at sea, the lighthouse, the boat and two strikes of lightning) | `user/projects/megazillo-effects` | `E/storm*` |
 | `megazillo/effects/vu-meter` | the vu_meter effect (`finish: cream`), a sound that grows, then silence (record.ts `sound`) | `user/projects/megazillo-effects` | `E/vu_meter*` |
 | `megazillo/effects/vu-meter-cassette` | the vu_meter_cassette effect, the same sound | `user/projects/megazillo-effects` | `E/vu_meter*` |
 | `megazillo/effects/demo` | the demo effect (`chapter: copper`, the copper bars around the name, the words that go by) | `user/projects/megazillo-effects` | `E/demo.*`, `E/demo_*` |

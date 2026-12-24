@@ -329,9 +329,19 @@
     "frames": "6370179954ece0ed",
     "render": "b8e9b0c325cb11f1"
   },
-  "effects/storm": {
+  "effects/storm-sea": {
     "recording": "d2945e70d6d2892d",
     "frames": "f16306074eaac28a",
+    "render": "b288610b60955f82"
+  },
+  "effects/storm-street": {
+    "recording": "5ce3ba4c2294abe8",
+    "frames": "0276cd0357dd9fa1",
+    "render": "b288610b60955f82"
+  },
+  "effects/storm-window": {
+    "recording": "170e313b55787969",
+    "frames": "3df7723349a28542",
     "render": "b288610b60955f82"
   },
   "effects/sunset": {

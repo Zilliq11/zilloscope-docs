@@ -568,13 +568,21 @@ A storm by night, over a city and at sea (type `storm`). It rains without a paus
 times a scene: for an instant everything lights up, often with a bolt across the sky. Another scene every 40 seconds,
 with other lights and other colours.
 
-**`storm`**: three places in turn. Behind a window, the city is out of focus, and every drop that runs down the glass
-holds a small picture of it, sharp and upside down; on the sill, a mug steams, and a cat turns its head to follow the
-drops. In the street, people walk by under their umbrellas in front of the shops, cars go past, now and then a bus, and
-the wet road shows it all again, neon signs included. At sea, a lighthouse turns its beam through the rain, and a small
-boat rides the waves.
+**`storm`**: three places in turn.
 
-![The storm effect](/media/megazillo/effects/storm.webp)
+Behind a window (`place: window`), the city is out of focus, and every drop that runs down the glass holds a small
+picture of it, sharp and upside down; on the sill, a mug steams, and a cat turns its head to follow the drops.
+
+![The storm effect, behind a window](/media/megazillo/effects/storm-window.webp)
+
+In the street (`place: street`), people walk by under their umbrellas in front of the shops, cars go past, now and then
+a bus, and the wet road shows it all again, neon signs included.
+
+![The storm effect, in the street](/media/megazillo/effects/storm-street.webp)
+
+At sea (`place: sea`), a lighthouse turns its beam through the rain, and a small boat rides the waves.
+
+![The storm effect, at sea](/media/megazillo/effects/storm-sea.webp)
 
 ## The VU meters
 

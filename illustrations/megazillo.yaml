@@ -125,8 +125,13 @@ illustrations:
   # before 5.8 s, its longest (max_mb); the still as the monster strikes back
   effects/dungeon:
     { effect_type: dungeon, options: { place: temple, speed: "2" }, seconds: 5.8, still: 5.7 }
-  # storm: at sea, from the start of a round to two strikes, the still at the second one and its bolt; 8 s at most (max_mb)
-  effects/storm:
+  # storm: each place, from the start of a round to two strikes, the still at the second one and its bolt; 8 s at most at
+  # sea, 5.8 s in the street (max_mb)
+  effects/storm-window:
+    { effect_type: storm, options: { place: window }, seconds: 8, still: 5.6 }
+  effects/storm-street:
+    { effect_type: storm, options: { place: street }, seconds: 5.8, still: 5.6 }
+  effects/storm-sea:
     { effect_type: storm, options: { place: sea }, seconds: 8, still: 5.6 }
   # vu_meter with the mic capability and a sound (record.ts `sound`): beats that grow, then silence from 7.8 s, up to the
   # lamps down and the tape stopped; the stills at the loudest beat, the red lamp lit
