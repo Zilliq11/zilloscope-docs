@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 84 effects, made from 39 effect types: one type gives several effects with different options. In
+Megazillo has 86 effects, made from 40 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ::: info The images are excerpts
@@ -682,6 +682,25 @@ them, the moon shows in the water, and fireflies pass over it.
 
 ![The koi effect, by night](/media/megazillo/effects/koi-night.webp)
 
+## The Solar System
+
+The Sun and its planets, Pluto included (type `orrery`). Each one is a globe that turns in the light of the Sun, with
+its own ground or its own clouds. The sizes and the distances are squeezed to fit the display; the figures written are
+the real ones.
+
+**`orrery`**: a journey from body to body, 16.5 seconds each. The whole system turns, seen from afar, then the view
+dives towards the Sun or a planet, until its globe and its moons are close. Its name appears with three figures: for a
+planet, its year, its day and the time that sunlight takes to get there. Then the view goes back to the whole system,
+and on to the next one.
+
+![The orrery effect, the journey to Saturn, then to Jupiter](/media/megazillo/effects/orrery.webp)
+
+**`orrery_orbit`** (`style: orbit`): a probe flies low around a world that fills the bottom of the display, 14 seconds
+each: the planets, Pluto and the Moon. The Sun rises, the ground goes by, then night falls. On the Earth, the continents
+pass under the clouds, and the cities light up in the dark.
+
+![The orrery effect, a low orbit around the Earth](/media/megazillo/effects/orrery-orbit.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -713,6 +732,7 @@ faster), `1` by default, unless stated otherwise.
 | `matrix` | `style`: `megazillo` (Megazillo’s glyph rain, the default) or `origin` (the Zillominee’s original effect, lines falling over a dark green background); `speed` |
 | `meteors` | `style`: `arcade` (bare lines of light, the default), `neon` (coloured tubes over a grid that bends), `relief` (rocks in relief, a planet behind) or `deep` (the screen follows the ship, with a radar); `ships`: `1` (default) or `2`, each with its own score; `hud`: the score and the ships left (`true` by default); `speed` (at `1`, a new wave every 45 s) |
 | `muncher` | `style`: `modern` (hedges, coral, stone or tubes of light, the default) or `retro` (thin lines on black); `world`: `tour` (the four worlds in turn, the default) or the one to stay in, in both styles: `garden`, `reef`, `manor` or `factory`; `hud`: the lives and the gauge of the crumbs (`true` by default; without them, the large words and the points of a pursuer who is caught stay); `speed` (at `1`, a new level every 55 s) |
+| `orrery` | `style`: `journey` (from the whole system down to a body, then back, the default) or `orbit` (a probe around a world that fills the bottom of the display); `planet`: `tour` (each one in turn, the default) or the one to stay with: `mercury`, `venus`, `earth`, `mars`, `jupiter`, `saturn`, `uranus`, `neptune`, `pluto`, `sun` (with `journey` only) or `moon` (with `orbit` only); `hud`: the marks, the names and the figures (`true` by default); `speed` (at `1`, another body every 16.5 s, or another world every 14 s with `orbit`) |
 | `plasma` | `style`: `megazillo` (Megazillo’s own plasma, the default), `lava` (a lava lamp in a wide tank) or `neon` (the contour lines of a plasma, in neon); `speed` |
 | `plumber` | `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `day`, `cave`, `forest` or `castle`; `hud`: the coins and the time left at the top (`true` by default); `speed` (at `1`, a new level every 48 s) |
 | `racer` | `vehicle`: `car` (an open car, the default), `motorbike` or `formula` (a grand prix); `style`: `tour` (the four places in turn, the default) or the one to stay in: `coast`, `desert`, `city` or `alps` (no effect with `vehicle: formula`, which has its own circuit); `hud`: the time or the position, the speed and the name of the stage (`true` by default); `speed` (at `1`, a new stage every 45 s) |

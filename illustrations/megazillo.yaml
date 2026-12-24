@@ -228,6 +228,22 @@ illustrations:
     { effect_type: koi, options: { style: day, season: summer, rain: "false", hud: "false" }, seconds: 5, still: 3 }
   effects/koi-night:
     { effect_type: koi, options: { style: night, season: summer, rain: "false", hud: "false" }, seconds: 8, still: 4 }
+  # orrery: the zoom from the whole system down to Saturn, then to Jupiter; a low orbit around the Earth, by day, then as
+  # the cities light up. Without the names nor the figures (in English)
+  effects/orrery:
+    effect_type: orrery
+    options: { hud: "false" }
+    parts:
+      - { options: { planet: saturn }, from: 1.5, seconds: 7 }
+      - { options: { planet: jupiter }, from: 2.5, seconds: 6 }
+    still: 6
+  effects/orrery-orbit:
+    effect_type: orrery
+    options: { style: orbit, planet: earth, hud: "false" }
+    parts:
+      - { from: 1.5, seconds: 4 }
+      - { from: 9.5, seconds: 4 }
+    still: 1
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

@@ -1,596 +1,606 @@
 {
   "effects/aliens": {
-    "recording": "972870447e211e88",
+    "recording": "3a8b5323d0b2e7cf",
     "frames": "e5720b5dda4024b5",
     "render": "c13cde8930c47965"
   },
   "effects/aquarium": {
-    "recording": "c842b9864d4c7bea",
+    "recording": "5b1211a7f742a747",
     "frames": "ab2918081e55a98b",
     "render": "c13cde8930c47965"
   },
   "effects/aquarium-full": {
-    "recording": "9dc13e7a82b9217e",
+    "recording": "8a625f351d0334b6",
     "frames": "b070682252056bb0",
     "render": "c13cde8930c47965"
   },
   "effects/artillery": {
-    "recording": "be82e13d8a447e55",
+    "recording": "115335efa5acfa9a",
     "frames": "cf7f98e59633b131",
     "render": "93d938cef4cc1745"
   },
   "effects/aurora": {
-    "recording": "9a9ff2b3d317349d",
+    "recording": "4b8f67188657a140",
     "frames": "3fac78d03e3f3f37",
     "render": "c13cde8930c47965"
   },
   "effects/blocks": {
-    "recording": "01259e753078055b",
+    "recording": "b3ea9e250ebd58e3",
     "frames": "ef6fba0504012bf9",
     "render": "528e24a3c763f8c7"
   },
   "effects/bombers": {
-    "recording": "4a9bafd196854e2e",
+    "recording": "4ba666a943928e07",
     "frames": "d7fc654e86c4fdd8",
     "render": "a931c1ffe102d32a"
   },
   "effects/bombers-dark": {
-    "recording": "e427a9b3957d862c",
+    "recording": "9073291f8708cd67",
     "frames": "26dd23ea29a6b916",
     "render": "2a2c97d6ea264a9e"
   },
   "effects/bricks": {
-    "recording": "85ed9100a5fb3bcf",
+    "recording": "514f890376173ace",
     "frames": "9804ffb6b3a0a2f3",
     "render": "34b7e52a1824cfcc"
   },
   "effects/bricks-duel": {
-    "recording": "cc4a399d1329903e",
+    "recording": "f7166df008235dd7",
     "frames": "8d66974cbc94bd22",
     "render": "34b7e52a1824cfcc"
   },
   "effects/bricks-pictures": {
-    "recording": "13fadc3a0780731c",
+    "recording": "d87b819fc6e9a769",
     "frames": "5e931c70cd487224",
     "render": "2a2c97d6ea264a9e"
   },
   "effects/bubbles": {
-    "recording": "aa612aacc718edc8",
+    "recording": "5e2570ba938d0b5b",
     "frames": "ef36838ace5d81c7",
     "render": "c13cde8930c47965"
   },
   "effects/crossing": {
-    "recording": "18163e9cf7637bb9",
+    "recording": "e0b0db18393202cf",
     "frames": "b50f8c81cb9f83ca",
     "render": "9f7fa832ea4d5756"
   },
   "effects/crystals": {
-    "recording": "aee9d0227288ce2e",
+    "recording": "5dc3ae7041e39db1",
     "frames": "287c8ed82581a8fa",
     "render": "c13cde8930c47965"
   },
   "effects/demo": {
-    "recording": "768b462b15d73586",
+    "recording": "261569b08e34fd49",
     "frames": "c54fc7a30b03b101",
     "render": "2a2c97d6ea264a9e"
   },
   "effects/demo-pc": {
-    "recording": "8ae23cd5e842a9fe",
+    "recording": "f3f60d03c67a599d",
     "frames": "a61e68ae6a0f91ef",
     "render": "b0dfa17d560d6400"
   },
   "effects/demons": {
-    "recording": "057fd2a71eb923e1",
+    "recording": "0a804c3b01ec1b14",
     "frames": "93da3fb414f5cfc9",
     "render": "efa163e9005c17bb"
   },
   "effects/dungeon": {
-    "recording": "01e2e9eed778e841",
+    "recording": "9a95f2b1a63c288b",
     "frames": "7eab1431bed67eb0",
     "render": "8f7843890086f946"
   },
   "effects/fire": {
-    "recording": "1fe40a46ed53e6f8",
+    "recording": "c39160c77901cbca",
     "frames": "e336a5850b82a0d8",
     "render": "c13cde8930c47965"
   },
   "effects/fire-coarse": {
-    "recording": "224933515ece61d6",
+    "recording": "4839c7d75dc7fa12",
     "frames": "672e97321afa8f95",
     "render": "c13cde8930c47965"
   },
   "effects/fire-fine": {
-    "recording": "2155e16c513c06b9",
+    "recording": "1d8ed63200bca090",
     "frames": "5c060f9f65aa9555",
     "render": "c13cde8930c47965"
   },
   "effects/fireworks": {
-    "recording": "d5cc3ceb0c891993",
+    "recording": "15b9a196617f16ed",
     "frames": "fecf9ab7870ee9ad",
     "render": "83c02bf0a33bd833"
   },
   "effects/fireworks-close-up": {
-    "recording": "f50e1814892e74e4",
+    "recording": "52c082dcfdc4e8b9",
     "frames": "fffbb4a212b17138",
     "render": "9df7cbd10d463a4f"
   },
   "effects/fireworks-new-year": {
-    "recording": "cde3e426d4f453c8",
+    "recording": "ac622fcb20ae9b3c",
     "frames": "60a68828398f41e2",
     "render": "34b7e52a1824cfcc"
   },
   "effects/gold-runner": {
-    "recording": "1bafe271a2f7f3de",
+    "recording": "8fcdc4bc808e1f04",
     "frames": "165651493adc52f2",
     "render": "9df7cbd10d463a4f"
   },
   "effects/gold-runner-close-up": {
-    "recording": "d619b3863d183fc7",
+    "recording": "30c757b34c83fe3b",
     "frames": "10b024b012f943b9",
     "render": "d862bd7ca4cc230b"
   },
   "effects/gold-runner-retro": {
-    "recording": "1fb2d82f130d39f4",
+    "recording": "1797bec7f58db97c",
     "frames": "0b6de72f881dc909",
     "render": "9df7cbd10d463a4f"
   },
   "effects/hyperspace": {
-    "recording": "50255420fc43a3cf",
+    "recording": "40a2e2c8413ad328",
     "frames": "ae8ef7d11c2b767f",
     "render": "66f9b65635425a3d"
   },
   "effects/koi-day": {
-    "recording": "b4883e7769bc8974",
+    "recording": "3e6caaa55b4bc47e",
     "frames": "aca52dd5effa14c5",
     "render": "b0dfa17d560d6400"
   },
   "effects/koi-night": {
-    "recording": "d264032bd3a24c2d",
+    "recording": "3f1a7e973998d1b4",
     "frames": "d2bac4ef53e08c24",
     "render": "9149812702be3216"
   },
   "effects/life": {
-    "recording": "ce35553d947f61ff",
+    "recording": "ff1f71dbc256e2ff",
     "frames": "e968607503e1be32",
     "render": "9df7cbd10d463a4f"
   },
   "effects/life-machines": {
-    "recording": "67c47c1dbb287444",
+    "recording": "110033803e8bc453",
     "frames": "8d8d3a8a417e6278",
     "render": "2a99e94d6b8ce2bb"
   },
   "effects/life-mandala": {
-    "recording": "f0c45129a8dffcf8",
+    "recording": "6fa21feb34640ed7",
     "frames": "07af08140fe9fb0b",
     "render": "9df7cbd10d463a4f"
   },
   "effects/lightbikes": {
-    "recording": "a69e7c1dcd5d9ced",
+    "recording": "8eaaef8be72f66ea",
     "frames": "f496034358500887",
     "render": "34b7e52a1824cfcc"
   },
   "effects/lightbikes-arena": {
-    "recording": "e652670241bc0fb8",
+    "recording": "8246e848754aa0de",
     "frames": "a0ebcb0afda095a0",
     "render": "2a316e651ed55515"
   },
   "effects/lightbikes-behind": {
-    "recording": "bac1ac6c6d5fe3b3",
+    "recording": "3b6cd796766144fa",
     "frames": "7cb9cb71f8571ec3",
     "render": "34b7e52a1824cfcc"
   },
   "effects/marble-run": {
-    "recording": "ca4fd75093f48d2e",
+    "recording": "9065d4ed8fd0d9b9",
     "frames": "aa3c7f344e3cca94",
     "render": "c13cde8930c47965"
   },
   "effects/marble-run-close-up": {
-    "recording": "407dcf724220cc33",
+    "recording": "a9112ff928b872b6",
     "frames": "bb34f9ad9a715593",
     "render": "2a2c97d6ea264a9e"
   },
   "effects/marble-run-neon": {
-    "recording": "cd2ed74aa26226cc",
+    "recording": "22b477c914471d5f",
     "frames": "4e232d1490399fd4",
     "render": "c13cde8930c47965"
   },
   "effects/marbles": {
-    "recording": "b56af8299e23a23c",
+    "recording": "b10cd1be447aec34",
     "frames": "2ddff7256d84d75e",
     "render": "db8d997ea7a39ec2"
   },
   "effects/matrix": {
-    "recording": "dcf07169210d6ec4",
+    "recording": "a4822e1c17b7c781",
     "frames": "8aa8d134726ded40",
     "render": "c13cde8930c47965"
   },
   "effects/matrix-origin": {
-    "recording": "28e22fed2ef1599c",
+    "recording": "8c934ba59758f2c5",
     "frames": "3f5efc84b25fabc1",
     "render": "c13cde8930c47965"
   },
   "effects/meteors": {
-    "recording": "217ffe6f6cc99b7a",
+    "recording": "d0c0d73a7b0ef365",
     "frames": "4efca53dd2bd2867",
     "render": "9df7cbd10d463a4f"
   },
   "effects/meteors-deep": {
-    "recording": "85315c2b50144c16",
+    "recording": "9fa2459d4fd271e3",
     "frames": "41611d87f959651d",
     "render": "9df7cbd10d463a4f"
   },
   "effects/meteors-neon": {
-    "recording": "24d395cdfa638644",
+    "recording": "17ae217b94ec3e0c",
     "frames": "b1be73db22b38a95",
     "render": "9df7cbd10d463a4f"
   },
   "effects/meteors-relief": {
-    "recording": "244a353c5524bd66",
+    "recording": "862fd285e3b3a8c2",
     "frames": "a5b74139062ade1c",
     "render": "9df7cbd10d463a4f"
   },
   "effects/muncher": {
-    "recording": "420a5fe4544d963d",
+    "recording": "f7b1fcf7a95d7d8f",
     "frames": "a82a1943cf765a23",
     "render": "ce8fb56a717bbe4a"
   },
   "effects/muncher-retro": {
-    "recording": "00b6d5488d01dd24",
+    "recording": "d327b9d164011bbf",
     "frames": "e65c5897aa7ee70f",
     "render": "ce8fb56a717bbe4a"
   },
+  "effects/orrery": {
+    "recording": "ffab1528f42a212a",
+    "frames": "043792bd7f477298",
+    "render": "2a99e94d6b8ce2bb"
+  },
+  "effects/orrery-orbit": {
+    "recording": "c3e45c5b0313af94",
+    "frames": "174fa56cdd5fbe54",
+    "render": "ce8fb56a717bbe4a"
+  },
   "effects/plasma": {
-    "recording": "c26e205d0178ec09",
+    "recording": "362f0e7a908f347c",
     "frames": "893ba94a74a701c5",
     "render": "c13cde8930c47965"
   },
   "effects/plasma-lava": {
-    "recording": "1d082dedd6102c08",
+    "recording": "60c52a11913c4021",
     "frames": "9d588242e1e4ea61",
     "render": "c13cde8930c47965"
   },
   "effects/plasma-neon": {
-    "recording": "d0578897a52c72a3",
+    "recording": "678cd365757ebb4b",
     "frames": "8c9c8a4a62ce5091",
     "render": "c13cde8930c47965"
   },
   "effects/plumber": {
-    "recording": "cffee185b2e01700",
+    "recording": "6ae5446f64266873",
     "frames": "ab69c3f6e798ad10",
     "render": "ea886058be4d582c"
   },
   "effects/racer": {
-    "recording": "dcaa4a4621a51c48",
+    "recording": "d0f00b705cd34736",
     "frames": "aa7a6600a55acaea",
     "render": "2a2c97d6ea264a9e"
   },
   "effects/racer-formula": {
-    "recording": "d076bbbee164bf02",
+    "recording": "98e87875de4c9fb3",
     "frames": "fb333f6f132b3331",
     "render": "9df7cbd10d463a4f"
   },
   "effects/racer-motorbike": {
-    "recording": "6bd197a607d41c9e",
+    "recording": "34e39b6da98e1c82",
     "frames": "6c4ad975a9daab78",
     "render": "ef39433f92035fd0"
   },
   "effects/rescue-garden": {
-    "recording": "f2d9251b0cd7ab70",
+    "recording": "f6c59f7b5ab89dde",
     "frames": "837ed94f5a9af125",
     "render": "b8e9b0c325cb11f1"
   },
   "effects/rescue-ice": {
-    "recording": "6f2da5bab3a70896",
+    "recording": "a31c7c3d5a5a0884",
     "frames": "4ee236f86dbbcd29",
     "render": "b8e9b0c325cb11f1"
   },
   "effects/rescue-mine": {
-    "recording": "59aae79bef249d11",
+    "recording": "3b3f0df94af6a3c2",
     "frames": "e3b066758ed17370",
     "render": "059d178376bd0267"
   },
   "effects/rescue-works": {
-    "recording": "0fecd984a3005321",
+    "recording": "d0200938f0fb706d",
     "frames": "750a5ae50d5a2dfa",
     "render": "2a99e94d6b8ce2bb"
   },
   "effects/screensavers-flying": {
-    "recording": "d3ace2ded90cd2be",
+    "recording": "e19e43d5e770e2d3",
     "frames": "8937a87b5b217433",
     "render": "c13cde8930c47965"
   },
   "effects/screensavers-lines": {
-    "recording": "6ba7e0c024d9512b",
+    "recording": "f355747f2a6e65b0",
     "frames": "a5c68cdd54febaef",
     "render": "c13cde8930c47965"
   },
   "effects/screensavers-logo": {
-    "recording": "074952a041dcccaf",
+    "recording": "d089fdf596827a9c",
     "frames": "fd9a46781bd53ca6",
     "render": "c13cde8930c47965"
   },
   "effects/screensavers-maze": {
-    "recording": "1fdd317e0f455a52",
+    "recording": "6bc92c4c4909d9ef",
     "frames": "f9ac5f5254962533",
     "render": "d805f7d62572a9fe"
   },
   "effects/screensavers-pipes": {
-    "recording": "94a4475ad1844618",
+    "recording": "8852608f4719ec00",
     "frames": "b6a482cb05f1caf8",
     "render": "c386da2d1bfd9eab"
   },
   "effects/screensavers-skyline": {
-    "recording": "b0ec520f88042454",
+    "recording": "c2db6e77a2ad9839",
     "frames": "99a838e91160470b",
     "render": "c386da2d1bfd9eab"
   },
   "effects/shooter": {
-    "recording": "5cd971841b831138",
+    "recording": "740e9719ea63fe46",
     "frames": "31a179d9966aac88",
     "render": "3156a1e40644b28b"
   },
   "effects/shooter-shadows": {
-    "recording": "33ba3157eb2f6ccc",
+    "recording": "b999901cb30bb53e",
     "frames": "5b125c7a9fcfe481",
     "render": "3156a1e40644b28b"
   },
   "effects/snow": {
-    "recording": "b62029b7b203dc03",
+    "recording": "7a6412db8ec06287",
     "frames": "0dcbfe32e2fd6965",
     "render": "c13cde8930c47965"
   },
   "effects/speedster": {
-    "recording": "f49354af334f5856",
+    "recording": "3f8445eb7883990c",
     "frames": "b052fda63fa11f47",
     "render": "ce8fb56a717bbe4a"
   },
   "effects/speedster-pipe": {
-    "recording": "368fd61ca29ea2c2",
+    "recording": "e40b863c08ce9800",
     "frames": "254bf66d9a57f807",
     "render": "5c5d94e73193b8f2"
   },
   "effects/storm-sea": {
-    "recording": "492ead0569e97fff",
+    "recording": "b6c4094c8d4c037a",
     "frames": "f16306074eaac28a",
     "render": "b288610b60955f82"
   },
   "effects/storm-street": {
-    "recording": "0bbda5a066ce38f3",
+    "recording": "00c50c0311bf6dfa",
     "frames": "0276cd0357dd9fa1",
     "render": "b288610b60955f82"
   },
   "effects/storm-window": {
-    "recording": "a3578bf8db055ff0",
+    "recording": "595c68bd6cb50ae8",
     "frames": "3df7723349a28542",
     "render": "b288610b60955f82"
   },
   "effects/sunset": {
-    "recording": "98efae3ca880f09e",
+    "recording": "e84669b801721612",
     "frames": "fc773e7138459440",
     "render": "c13cde8930c47965"
   },
   "effects/sunset-all": {
-    "recording": "bfb03b0843048b93",
+    "recording": "d8697dd9040fa574",
     "frames": "03a04a7167ce0db1",
     "render": "c13cde8930c47965"
   },
   "effects/sunset-city": {
-    "recording": "51c2f4cc8567ca45",
+    "recording": "f20411c9240cc04e",
     "frames": "a73678176c0d3b94",
     "render": "c13cde8930c47965"
   },
   "effects/sunset-cycle": {
-    "recording": "9b92e5fab70408a9",
+    "recording": "1a55a04366bfd6ee",
     "frames": "a8915a66bfcc2540",
     "render": "c13cde8930c47965"
   },
   "effects/sunset-sea": {
-    "recording": "8d32e42cffc510b9",
+    "recording": "3ed324165252ab5e",
     "frames": "9197acb5079f2893",
     "render": "c13cde8930c47965"
   },
   "effects/tiny-racers-boats": {
-    "recording": "37b2c5331bb40ce0",
+    "recording": "fba1296d27ed77c8",
     "frames": "c6cf934f053a4d7d",
     "render": "ce8fb56a717bbe4a"
   },
   "effects/tiny-racers-cars": {
-    "recording": "c5e95a893c1aea8e",
+    "recording": "c6ce48929512a927",
     "frames": "24b8ed1c8048081b",
     "render": "ce8fb56a717bbe4a"
   },
   "effects/tiny-racers-planes": {
-    "recording": "a7e6e7257741906e",
+    "recording": "9d659079b82d6a28",
     "frames": "21ca12bc2044dfda",
     "render": "ce8fb56a717bbe4a"
   },
   "effects/train": {
-    "recording": "5da3a5cf395976b7",
+    "recording": "2b029845b966d873",
     "frames": "c39dba6ad7cd1e52",
     "render": "c13cde8930c47965"
   },
   "effects/train-bullet": {
-    "recording": "12432df61f7492f0",
+    "recording": "c9e45733448d3cdb",
     "frames": "4fab40695ae35f25",
     "render": "c13cde8930c47965"
   },
   "effects/train-freight": {
-    "recording": "c560d118b771fda2",
+    "recording": "06d40d59ff314915",
     "frames": "921697a14a4eaca7",
     "render": "c13cde8930c47965"
   },
   "effects/train-frontier": {
-    "recording": "cdc6a51f3506caa0",
+    "recording": "cf1c964e23434181",
     "frames": "7f69640af89a67f0",
     "render": "c13cde8930c47965"
   },
   "effects/train-metro": {
-    "recording": "9825c47ad09073c1",
+    "recording": "74441b9b29423f88",
     "frames": "15635be2169e67e4",
     "render": "c13cde8930c47965"
   },
   "effects/train-night": {
-    "recording": "828ae0b2cf437b1b",
+    "recording": "f553eda41cd18a8c",
     "frames": "e1c8eca907c25b54",
     "render": "c13cde8930c47965"
   },
   "effects/train-steam": {
-    "recording": "dd26243413a664a6",
+    "recording": "03ffa74a79da25f9",
     "frames": "f70577fd98c24ad5",
     "render": "c13cde8930c47965"
   },
   "effects/trees": {
-    "recording": "3c5d03bdbb2bcf39",
+    "recording": "84a64eb64e8af782",
     "frames": "9b6f49fd41d8dd80",
     "render": "c13cde8930c47965"
   },
   "effects/vu-meter": {
-    "recording": "ac59f72ad38bad4f",
+    "recording": "fe0de7d870cd20e6",
     "frames": "eefacf23e6bfc706",
     "render": "9d041ab7fc26ee8a"
   },
   "effects/vu-meter-cassette": {
-    "recording": "17d6ce9f17b45965",
+    "recording": "fe2d43c7c4742545",
     "frames": "ce1d15637e0c13ea",
     "render": "9d041ab7fc26ee8a"
   },
   "effects/warp": {
-    "recording": "7afb2117c5ab6009",
+    "recording": "134bff4bed7389ec",
     "frames": "8a55ba7b87e7058a",
     "render": "66f9b65635425a3d"
   },
   "effects/warp-ludicrous": {
-    "recording": "336b022fc5e3f304",
+    "recording": "45c5a3f60fcb8f50",
     "frames": "57320b1fb4a1b28f",
     "render": "b6d14296f56a8bc8"
   },
   "effects/warp-rainbow": {
-    "recording": "6193ed694fef12ea",
+    "recording": "d0bcbbd805e9b454",
     "frames": "974b56a5b59a964c",
     "render": "66f9b65635425a3d"
   },
   "effects/warp-tunnel": {
-    "recording": "57e1ed13af504fad",
+    "recording": "052def1ea6e2e6fc",
     "frames": "ffeb7bb0b06f141a",
     "render": "66f9b65635425a3d"
   },
   "home/aurora": {
-    "recording": "cc8f857e3d372f95",
+    "recording": "091b3cb03ae21aba",
     "frames": "1762f5a0577d84b1",
     "render": "fb1d14f594088e24"
   },
   "home/matrix": {
-    "recording": "9425403821df83d0",
+    "recording": "7b6f7a4f44060386",
     "frames": "14fbcd0af06c2f2d",
     "render": "fb1d14f594088e24"
   },
   "home/sunset": {
-    "recording": "78396980071d7397",
+    "recording": "cba5fd5a87b32a9d",
     "frames": "4cb5460b98aee1d0",
     "render": "fb1d14f594088e24"
   },
   "notifications/alert": {
-    "recording": "533f72b36c20002f",
+    "recording": "477ead4b11ce7f89",
     "frames": "b6ed6dfd38063ab1",
     "render": "c13cde8930c47965"
   },
   "notifications/doorbell-en": {
-    "recording": "8e027cdfe0d91da9",
+    "recording": "72da9df6d1f92af8",
     "frames": "09b2ecbf7e962020",
     "render": "c13cde8930c47965"
   },
   "notifications/doorbell-fr": {
-    "recording": "55c8585d695470d6",
+    "recording": "fd8cb5e73be7bbaa",
     "frames": "277cadda46bb3cef",
     "render": "c13cde8930c47965"
   },
   "notifications/info": {
-    "recording": "1d8b46c8786fa07c",
+    "recording": "a74b6624c2244913",
     "frames": "754ead25d6108600",
     "render": "c13cde8930c47965"
   },
   "notifications/warning": {
-    "recording": "7b0fafd64bde6e7e",
+    "recording": "230f51da65875810",
     "frames": "216be2f016873928",
     "render": "c13cde8930c47965"
   },
   "scenarios/boot": {
-    "recording": "c650794ee5bbcb78",
+    "recording": "606ac607666213b3",
     "frames": "cd62a2dbc0e1e742",
     "render": "4e5a7b1136f61a4c"
   },
   "scenarios/ota": {
-    "recording": "1521f75e27a46cf4",
+    "recording": "d221348b4fd194d2",
     "frames": "9c94ebd09c4ca6db",
     "render": "2a2c97d6ea264a9e"
   },
   "scenarios/stream": {
-    "recording": "ab2f7c682f3cbc87",
+    "recording": "7c7e74d89cd9c828",
     "frames": "1056b33803540187",
     "render": "9149812702be3216"
   },
   "screens/no-capability": {
-    "recording": "dc5d722115476eb2",
+    "recording": "18bac54a5ebe8efd",
     "frames": "29d058ea747fa992",
     "render": "c13cde8930c47965"
   },
   "screens/offline": {
-    "recording": "d3cfa039e502b33b",
+    "recording": "2bf66848ae59613e",
     "frames": "545e52ef646567de",
     "render": "c13cde8930c47965"
   },
   "screens/ota": {
-    "recording": "8c7cc9063e8b6d6a",
+    "recording": "d11710fdbc64f3eb",
     "frames": "3058c69a974cf27c",
     "render": "c13cde8930c47965"
   },
   "screens/splash": {
-    "recording": "8bc2ba7fae9c8d20",
+    "recording": "2c652eaf749f7f5f",
     "frames": "b355891d820adadd",
     "render": "c13cde8930c47965"
   },
   "screens/stream-remote": {
-    "recording": "143a6eeb2f2b7c5a",
+    "recording": "ad460438dc17424c",
     "frames": "975bb4e7461abb03",
     "render": "c13cde8930c47965"
   },
   "screens/stream-waiting": {
-    "recording": "dcf02789a0ca58d3",
+    "recording": "f45850d1df40ab6e",
     "frames": "ab9fcabf488af1f8",
     "render": "c13cde8930c47965"
   },
   "screens/waiting": {
-    "recording": "c022868088bea9aa",
+    "recording": "81c5a6c407bc27e5",
     "frames": "1e299c920683b328",
     "render": "c13cde8930c47965"
   },
   "views/clock": {
-    "recording": "f30ffc4933b206b3",
+    "recording": "ca79c6f4271e79fa",
     "frames": "ec48380857bd1aa9",
     "render": "c13cde8930c47965"
   },
   "views/flights": {
-    "recording": "529b15886e45fce4",
+    "recording": "6d0d50bd54c1d166",
     "frames": "5d671cb15cab5835",
     "render": "c13cde8930c47965"
   },
   "views/flights-board": {
-    "recording": "a089430df46128e4",
+    "recording": "6c5a797d70411a88",
     "frames": "6b7787e95619fa35",
     "render": "c13cde8930c47965"
   },
   "views/flights-radar": {
-    "recording": "0b36f0c204ae6444",
+    "recording": "d2fa5fa008b25abf",
     "frames": "386ac74892dc8659",
     "render": "c13cde8930c47965"
   },
   "views/media": {
-    "recording": "d967a4b2849067fa",
+    "recording": "84a9590170378e03",
     "frames": "520c4b2d7e0ee569",
     "render": "c13cde8930c47965"
   },
   "views/weather": {
-    "recording": "897c672a14351518",
+    "recording": "1bae1e10acbd5f60",
     "frames": "c17f9fa4e3fefc48",
     "render": "c13cde8930c47965"
   }

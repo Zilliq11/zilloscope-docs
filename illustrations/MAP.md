@@ -154,6 +154,8 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/rescue-works` | the rescue effect (`speed: 2`, in the clockworks, a bomb, a tunnel, then a ramp) | `user/projects/megazillo-effects` | `E/rescue*` |
 | `megazillo/effects/koi-day` | the koi effect (`style: day`, the carps of a pond in summer, the lines of light, the dragonfly) | `user/projects/megazillo-effects` | `E/koi*` |
 | `megazillo/effects/koi-night` | the koi effect (`style: night`, the same pond under the lanterns and the moon) | `user/projects/megazillo-effects` | `E/koi*` |
+| `megazillo/effects/orrery` | the orrery effect (from the whole Solar System down to Saturn, then down to Jupiter) | `user/projects/megazillo-effects` | `E/orrery*` |
+| `megazillo/effects/orrery-orbit` | the orrery effect (`style: orbit`, `planet: earth`, by day, then as night falls and the cities light up) | `user/projects/megazillo-effects` | `E/orrery*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

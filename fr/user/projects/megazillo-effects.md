@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 84 effets, tirés de 39 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 86 effets, tirés de 40 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ::: info Les images sont des extraits
@@ -710,6 +710,25 @@ La nuit (`style: night` pour y rester, avec des carpes moins nombreuses et plus 
 
 ![L’effet koi, la nuit](/media/megazillo/effects/koi-night.webp)
 
+## Le Système solaire
+
+Le Soleil et ses planètes, Pluton comprise (type `orrery`). Chacun est un globe qui tourne à la lumière du Soleil, avec
+son sol ou ses nuages à lui. Les tailles et les distances sont resserrées pour tenir sur l’afficheur ; les chiffres
+écrits sont les vrais.
+
+**`orrery`** : un voyage d’astre en astre, 16,5 secondes chacun. Le système entier tourne, vu de loin, puis la vue
+plonge vers le Soleil ou une planète, jusqu’à voir de près son globe et ses lunes. Son nom s’affiche avec trois
+chiffres : pour une planète, son année, son jour et le temps que met la lumière du Soleil pour y arriver. Puis la vue
+revient au système entier, et repart vers l’astre suivant.
+
+![L’effet orrery, le voyage vers Saturne, puis vers Jupiter](/media/megazillo/effects/orrery.webp)
+
+**`orrery_orbit`** (`style: orbit`) : une sonde vole bas autour d’un monde qui remplit le bas de l’afficheur,
+14 secondes chacun : les planètes, Pluton et la Lune. Le Soleil se lève, le sol défile, puis la nuit tombe. Sur la
+Terre, les continents passent sous les nuages, et les villes s’allument dans le noir.
+
+![L’effet orrery, en orbite basse autour de la Terre](/media/megazillo/effects/orrery-orbit.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -741,6 +760,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `matrix` | `style` : `megazillo` (la pluie de glyphes de Megazillo, par défaut) ou `origin` (l’effet d’origine de la Zillominee, des traits qui tombent sur un fond vert sombre) ; `speed` |
 | `meteors` | `style` : `arcade` (de simples traits de lumière, par défaut), `neon` (des tubes de couleur sur une grille qui se déforme), `relief` (des roches en relief, une planète derrière) ou `deep` (l’écran suit le vaisseau, avec un radar) ; `ships` : `1` (par défaut) ou `2`, chacun avec son score ; `hud` : le score et les vaisseaux restants (`true` par défaut) ; `speed` (à `1`, une nouvelle vague toutes les 45 s) |
 | `muncher` | `style` : `modern` (des haies, du corail, de la pierre ou des tubes de lumière, par défaut) ou `retro` (des traits fins sur fond noir) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester, dans les deux styles : `garden` (le jardin), `reef` (le récif), `manor` (le manoir) ou `factory` (l’usine) ; `hud` : les vies et la jauge des miettes (`true` par défaut ; sans elles, les grands mots et les points d’un poursuivant attrapé restent) ; `speed` (à `1`, un nouveau niveau toutes les 55 s) |
+| `orrery` | `style` : `journey` (du système entier jusqu’à un astre, puis retour, par défaut) ou `orbit` (une sonde autour d’un monde qui remplit le bas de l’afficheur) ; `planet` : `tour` (chacun à tour de rôle, par défaut) ou celui où rester : `mercury` (Mercure), `venus` (Vénus), `earth` (la Terre), `mars` (Mars), `jupiter` (Jupiter), `saturn` (Saturne), `uranus` (Uranus), `neptune` (Neptune), `pluto` (Pluton), `sun` (le Soleil, avec `journey` seulement) ou `moon` (la Lune, avec `orbit` seulement) ; `hud` : les repères, les noms et les chiffres (`true` par défaut) ; `speed` (à `1`, un autre astre toutes les 16,5 s, ou un autre monde toutes les 14 s avec `orbit`) |
 | `plasma` | `style` : `megazillo` (le plasma propre à Megazillo, par défaut), `lava` (une lampe à lave dans une grande cuve) ou `neon` (les lignes de niveau d’un plasma, en néon) ; `speed` |
 | `plumber` | `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `day` (jour), `cave` (grotte), `forest` (forêt) ou `castle` (château) ; `hud` : les pièces et le temps restant en haut (`true` par défaut) ; `speed` (à `1`, un nouveau niveau toutes les 48 s) |
 | `racer` | `vehicle` : `car` (une voiture décapotable, par défaut), `motorbike` (une moto) ou `formula` (un grand prix) ; `style` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester : `coast` (la côte), `desert` (le désert), `city` (la ville) ou `alps` (la montagne), sans effet avec `vehicle: formula`, qui a son propre circuit ; `hud` : le temps ou la place, la vitesse et le nom de l’étape (`true` par défaut) ; `speed` (à `1`, une nouvelle étape toutes les 45 s) |
