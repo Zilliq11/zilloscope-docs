@@ -22,7 +22,7 @@ To install it:
 2. Open it, then **⋮ → Edit dashboard → ⋮ → Raw configuration editor**.
 3. Replace all the content with this YAML, then save.
 
-::: details The dashboard's YAML (1462 lines)
+::: details The dashboard's YAML (1490 lines)
 
 ```yaml
 title: Megazillo
@@ -1487,6 +1487,34 @@ views:
               columns: 3
               rows: 2
             name: getaway_dynamic
+          - type: button
+            icon: mdi:guitar-electric
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: fretboard
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: fretboard
+          - type: button
+            icon: mdi:guitar-pick
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: fretboard_horizontal
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: fretboard_horizontal
 ```
 
 :::

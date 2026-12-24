@@ -154,6 +154,8 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/orrery-orbit` | the orrery effect (`style: orbit`, `planet: earth`, by day, then as night falls and the cities light up) | `user/projects/megazillo-effects` | `E/orrery*` |
 | `megazillo/effects/getaway` | the getaway effect (`district: downtown`, the chase by day, the helicopter, the leap over the road block) | `user/projects/megazillo-effects` | `E/getaway*` |
 | `megazillo/effects/getaway-dynamic` | the getaway effect (`zoom_level: dynamic`, `time: cycling`, from the start of the car to full speed, the view that goes up) | `user/projects/megazillo-effects` | `E/getaway*` |
+| `megazillo/effects/fretboard` | the fretboard effect (`stage: club`, a riff, then `stage: arena`, the chorus of the blue neck) | `user/projects/megazillo-effects` | `E/fretboard*` |
+| `megazillo/effects/fretboard-horizontal` | the fretboard effect (`orientation: horizontal`, `stage: festival`, a riff, then `stage: club`, the chorus of the blue neck) | `user/projects/megazillo-effects` | `E/fretboard*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

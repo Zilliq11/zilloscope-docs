@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 89 effects, made from 41 effect types: one type gives several effects with different options. In
+Megazillo has 91 effects, made from 42 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ::: info The images are excerpts
@@ -716,6 +716,27 @@ at the end of the first one, and the day comes back at the end of the second.
 
 ![The getaway_dynamic effect, the view that goes up with the speed](/media/megazillo/effects/getaway-dynamic.webp)
 
+## The fretboard
+
+Notes of five colours come down the neck of a guitar, while a band plays on its stage (type `fretboard`). Each colour
+has its ring: the note is struck as it goes through it, on the beat, and a flame leaps up; for a long note, the flame
+stays. The effect plays by itself and makes no sound; now and then, it misses a note. Every 50 seconds, another song on
+another stage: a club, an arena or a festival.
+
+Each note scores, up to four times more after a long streak without a miss, and the needle shows how much the crowd
+likes it. Once a song, for a whole chorus, the neck turns blue and the points count double. The song ends with its
+result: one to five stars, the share of the notes struck and the longest streak.
+
+**`fretboard`**: the neck is in the middle, in perspective, and the notes come towards us. The singer and the guitarist
+are on its left, the drummer and the bass player on its right. While the neck is blue, fire shoots up from the stage.
+
+![The fretboard effect, the neck in perspective](/media/megazillo/effects/fretboard.webp)
+
+**`fretboard_horizontal`** (`orientation: horizontal`): the neck lies along the display, and the notes come from the
+right. The whole band plays above it.
+
+![The fretboard_horizontal effect, the neck along the display](/media/megazillo/effects/fretboard-horizontal.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -738,6 +759,7 @@ faster), `1` by default, unless stated otherwise.
 | `dungeon` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `crypt`, `sewers`, `temple` or `forge`; `hud`: the four faces and their life, the map and the line of text (`true` by default; without them, the name of the place stays, and in a fight the name of the monster, its strength and the figures of the blows); `speed` (at `1`, a new level every 45 s) |
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |
 | `fireworks` | `new_year`: a countdown and wishes made of sparks at the start of each show; `close_up`: no town, shells almost twice as large (both `false` by default, they combine freely); `speed` (at `1`, a new show every 45 s) |
+| `fretboard` | `orientation`: `vertical` (the neck in perspective, the band on both sides, the default) or `horizontal` (the neck along the display, the band above); `stage`: `tour` (the three stages in turn, the default) or the one to stay on: `club`, `arena` or `festival`; `hud`: the score, the multiplier, the streak and the needle (`true` by default; without them, the title of the song, the countdown and the result stay); `speed` (at `1`, another song every 50 s) |
 | `getaway` | `time`: `day` (the default), `night` or `cycling` (a whole day in two jobs); `zoom_level`: from `0.5` (seen from higher, more of the city and more cars) to `1.5`, `1` by default, or `dynamic` (the faster the car, the higher the view); `district`: `tour` (the three districts in turn, the default) or the one to stay in: `downtown`, `suburbs` or `harbour`; `hud`: the stars, the money and the pager (`true` by default; without them, the arrow and the large words stay); `speed` (at `1`, another job every 50 s) |
 | `gold_runner` | `style`: `modern` (a painted world for each level, the default) or `retro` (flat colours on black); `close_up`: twice as large, following the runner, in both styles (`false` by default); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `mine`, `temple`, `ice` or `castle`; `hud`: the gold counter and the small name of the level, or the line of score of `retro` (`true` by default); `false` keeps the large words that open and close a level in `modern`; `speed` (at `1`, a new level every 25 s or so) |
 | `koi` | `style`: `cycling` (a whole day, from dawn to the night, the default), `day` or `night` (always that hour); `season`: `tour` (the four seasons in turn, the default) or the one to stay in: `spring`, `summer`, `autumn` or `winter`; `rain`: the shower of the summer (`true` by default); `hud`: the name of the season as it begins (`true` by default); `speed` (at `1`, a day lasts 86 s; with `day` or `night`, another season every 43 s) |

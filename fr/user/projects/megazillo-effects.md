@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 89 effets, tirés de 41 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 91 effets, tirés de 42 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ::: info Les images sont des extraits
@@ -744,6 +744,28 @@ entière passe en deux missions : la nuit tombe à la fin de la première, et le
 
 ![L’effet getaway_dynamic, la vue qui monte avec la vitesse](/media/megazillo/effects/getaway-dynamic.webp)
 
+## Le manche de guitare
+
+Des notes de cinq couleurs descendent le manche d’une guitare, pendant qu’un groupe joue sur sa scène (type
+`fretboard`). Chaque couleur a son anneau : la note est jouée quand elle le traverse, sur le temps, et une flamme
+jaillit ; pour une note longue, la flamme reste. L’effet joue tout seul, sans aucun son ; de temps en temps, il rate une
+note. Toutes les 50 secondes, un autre morceau sur une autre scène : un club, une grande salle ou un festival.
+
+Chaque note rapporte des points, jusqu’à quatre fois plus après une longue série sans faute, et l’aiguille montre si le
+public est content. Une fois par morceau, le temps d’un refrain, le manche devient bleu et les points comptent double.
+Le morceau se termine par son résultat : d’une à cinq étoiles, la part des notes jouées et la plus longue série.
+
+**`fretboard`** : le manche est au milieu, en perspective, et les notes viennent vers nous. La personne qui chante et
+celle qui joue de la guitare sont à sa gauche, la batterie et la basse à sa droite. Tant que le manche est bleu, du feu
+jaillit de la scène.
+
+![L’effet fretboard, le manche en perspective](/media/megazillo/effects/fretboard.webp)
+
+**`fretboard_horizontal`** (`orientation: horizontal`) : le manche est couché le long de l’afficheur, et les notes
+arrivent par la droite. Tout le groupe joue au-dessus.
+
+![L’effet fretboard_horizontal, le manche le long de l’afficheur](/media/megazillo/effects/fretboard-horizontal.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -766,6 +788,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `dungeon` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `crypt` (la crypte), `sewers` (les égouts), `temple` (le temple) ou `forge` (la forge) ; `hud` : les quatre visages et leur vie, la carte et la ligne de texte (`true` par défaut ; sans eux, le nom du lieu reste, et pendant un combat le nom du monstre, sa force et les chiffres des coups) ; `speed` (à `1`, un nouveau niveau toutes les 45 s) |
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
 | `fireworks` | `new_year` : un compte à rebours et des vœux en étincelles au début de chaque feu ; `close_up` : sans la ville, des fusées presque deux fois plus grandes (les deux `false` par défaut, ils se combinent librement) ; `speed` (à `1`, un nouveau feu toutes les 45 s) |
+| `fretboard` | `orientation` : `vertical` (le manche en perspective, le groupe des deux côtés, par défaut) ou `horizontal` (le manche le long de l’afficheur, le groupe au-dessus) ; `stage` : `tour` (les trois scènes à tour de rôle, par défaut) ou celle où rester : `club` (le club), `arena` (la grande salle) ou `festival` (le festival) ; `hud` : le score, le multiplicateur, la série et l’aiguille (`true` par défaut ; sans eux, le titre du morceau, le décompte et le résultat restent) ; `speed` (à `1`, un autre morceau toutes les 50 s) |
 | `getaway` | `time` : `day` (le jour, par défaut), `night` (la nuit) ou `cycling` (une journée entière en deux missions) ; `zoom_level` : de `0.5` (vu de plus haut, plus de ville et plus de voitures) à `1.5`, `1` par défaut, ou `dynamic` (plus la voiture va vite, plus la vue est haute) ; `district` : `tour` (les trois quartiers à tour de rôle, par défaut) ou celui où rester : `downtown` (le centre), `suburbs` (la banlieue) ou `harbour` (le port) ; `hud` : les étoiles, l’argent et le bipeur (`true` par défaut ; sans eux, la flèche et les grands mots restent) ; `speed` (à `1`, une autre mission toutes les 50 s) |
 | `gold_runner` | `style` : `modern` (un monde peint pour chaque niveau, par défaut) ou `retro` (des aplats de couleur sur fond noir) ; `close_up` : deux fois plus grand, en suivant le coureur, dans les deux styles (`false` par défaut) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `mine` (la mine), `temple` (le temple), `ice` (le glacier) ou `castle` (le château) ; `hud` : le compteur d’or et le petit nom du niveau, ou la ligne de score de `retro` (`true` par défaut) ; `false` garde les grands mots qui ouvrent et ferment un niveau en `modern` ; `speed` (à `1`, un nouveau niveau toutes les 25 s environ) |
 | `koi` | `style` : `cycling` (une journée entière, de l’aube à la nuit, par défaut), `day` (toujours le jour) ou `night` (toujours la nuit) ; `season` : `tour` (les quatre saisons à tour de rôle, par défaut) ou celle où rester : `spring` (le printemps), `summer` (l’été), `autumn` (l’automne) ou `winter` (l’hiver) ; `rain` : l’averse de l’été (`true` par défaut) ; `hud` : le nom de la saison quand elle commence (`true` par défaut) ; `speed` (à `1`, une journée dure 86 s ; avec `day` ou `night`, une autre saison toutes les 43 s) |

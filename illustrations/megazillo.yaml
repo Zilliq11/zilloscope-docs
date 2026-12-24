@@ -259,6 +259,21 @@ illustrations:
     parts:
       - { from: 3.5, seconds: 13 }
     still: 12.5
+  # fretboard: a riff on a stage, then the chorus of the blue neck on another one. The score and the needle, but neither
+  # the title nor the result (in English); 7 s at most (max_mb)
+  effects/fretboard:
+    effect_type: fretboard
+    parts:
+      - { options: { stage: club }, from: 5.5, seconds: 3.5 }
+      - { options: { stage: arena }, from: 20, seconds: 3.5 }
+    still: 3.8
+  effects/fretboard-horizontal:
+    effect_type: fretboard
+    options: { orientation: horizontal }
+    parts:
+      - { options: { stage: festival }, from: 7, seconds: 3 }
+      - { options: { stage: club }, from: 20, seconds: 3.5 }
+    still: 2
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

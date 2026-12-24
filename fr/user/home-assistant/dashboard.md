@@ -23,7 +23,7 @@ Pour l’installer :
 2. Ouvrez-le, puis **⋮ → Modifier le tableau de bord → ⋮ → Éditeur de configuration**.
 3. Remplacez tout le contenu par ce YAML, puis enregistrez.
 
-::: details Le YAML du tableau (1462 lignes)
+::: details Le YAML du tableau (1490 lignes)
 
 ```yaml
 title: Megazillo
@@ -1488,6 +1488,34 @@ views:
               columns: 3
               rows: 2
             name: getaway_dynamic
+          - type: button
+            icon: mdi:guitar-electric
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: fretboard
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: fretboard
+          - type: button
+            icon: mdi:guitar-pick
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: fretboard_horizontal
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: fretboard_horizontal
 ```
 
 :::
