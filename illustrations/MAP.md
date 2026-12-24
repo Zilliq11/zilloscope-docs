@@ -22,6 +22,7 @@ How to read the tables:
 | Kind | Made by | To regenerate |
 |---|---|---|
 | Recording of a display | `illustrations/<project>.yaml` (the list), drawn by `web/simulator/tools/illustrate.ts` in `zilloscope-sdk` | [Recordings](#regenerating-recordings) |
+| Recording in which something happens (a drawing, a value that changes) | `scripts/live-recordings.ts`, on the same simulator | [Recordings](#regenerating-recordings) |
 | Diagram or mock-up in a page | inline SVG in the page and its French twin, `zs-diagram-*` classes (`.vitepress/theme/style.css`) | edit both pages, check in light and dark mode |
 | Mock-up of the home page | Vue in `.vitepress/theme/ZsVisual.vue` and `ZsHome.vue` | edit the component; data and code excerpts are copied from `zilloscope-sdk` |
 | Screenshot of Home Assistant | the Megazillo simulator in a real Home Assistant, `scripts/ha-dashboard.py` | [Home Assistant screenshots](#regenerating-home-assistant-screenshots) |
@@ -42,7 +43,7 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | a screen (`S/<screen>.cpp`, `S/style.cpp`) | its `megazillo/screens/…`, the scenarios that show it | the dashboard screenshots, if the card shows it |
 | the notification screen (`S/notification.cpp`), its speed or its font | `megazillo/notifications/…` | `DOORBELL` frame times in `ZsHome.vue`; the figures of `user/home-assistant/notifications` (11 characters, 64 px/s, 4 s) |
 | an effect of the Zillominee (`projects/zillominee/esphome/components/zillominee_effects/`) or its options in `zillominee.yaml` | its `zillominee/effects/…` (`npm run illustrate -- zillominee`) | — |
-| a view (`S/clock_view.cpp`, `S/weather_view.cpp`, `S/weather_icons.cpp`, `S/media_view.cpp`, `S/flights_view.cpp`) | `megazillo/views/…`, `zillominee/cover` for the Zillominee's | — |
+| a view (`S/clock_view.cpp`, `S/weather_view.cpp`, `S/weather_icons.cpp`, `S/media_view.cpp`, `S/tiles_view.cpp`, `S/flights_view.cpp`) | `megazillo/views/…`, `zillominee/cover` for the Zillominee's | — |
 | the lifecycle or the stream (`components/zilloscope/controller.cpp`) | `megazillo/scenarios/…` | — |
 | the LED look (`web/common/display.ts`, `megazillo.simulator.json`) | every recording (`npm run illustrate` does it alone) | the social cards |
 | the dashboard (`projects/megazillo/home-assistant/dashboard.py`) | the dashboard YAML of the pages, the dashboard screenshots | — |
@@ -164,8 +165,12 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/notifications/alert` | an alert notification, "INTRUSION" | `user/home-assistant/notifications` | `S/notification.cpp` |
 | `megazillo/notifications/doorbell-en` | the clock, the doorbell notification scrolling through in English, the clock | `user/start/everyday-use`, `user/home-assistant/notifications`, `user/home-assistant/automations`, `index` | `S/notification.cpp`, `S/clock_view.cpp` |
 | `megazillo/notifications/doorbell-fr` | the same in French | `user/start/everyday-use`, `user/home-assistant/notifications`, `user/home-assistant/automations`, `index` | `S/notification.cpp`, `S/clock_view.cpp` |
-| `megazillo/views/clock` | the clock mode's view | `index`, `user/projects/index`, `user/projects/megazillo`, `user/start/what-is-zilloscope` | `S/clock_view.cpp` |
+| `megazillo/views/clock` | the clock mode's view | `index`, `user/customize/modes`, `user/projects/index`, `user/projects/megazillo`, `user/start/what-is-zilloscope` | `S/clock_view.cpp` |
 | `megazillo/views/weather` | the weather mode's view | `index`, `user/home-assistant/automations`, `user/projects/megazillo`, `user/start/everyday-use` | `S/weather_view.cpp`, `S/weather_icons.cpp` |
+| `megazillo/views/weather-conditions` | the same view, six conditions one after the other (sun, rain, storm, snow, fog, a clear night) | `user/customize/modes` | the same |
+| `megazillo/views/tiles` | the tiles mode's view, four items in turn, with invented values (`scripts/live-recordings.ts`) | `user/customize/modes`, `user/projects/megazillo` | `S/tiles_view.cpp`, `components/zilloscope_mode_tiles/`, `projects/megazillo/assets/icons/`, the items of `megazillo.yaml` |
+| `megazillo/views/tiles-change` | the same view, a counter that goes past its million: the digits roll, then the confetti (`scripts/live-recordings.ts`) | `user/customize/modes` | the same |
+| `megazillo/views/paint` | the paint mode, a drawing being made: a house, HELLO, the moon (`scripts/live-recordings.ts`) | `user/customize/modes`, `user/projects/megazillo`, `user/web/paint` | `components/zilloscope_paint/`, `web/common/paint.ts`, `web/common/protocol.ts` |
 | `megazillo/views/media` | the media mode's view: a track then a radio, invented, each with its cover (`inputs` of the list; the covers: `illustrations/covers/`, drawn by `scripts/covers.py`) | `user/customize/modes`, `user/home-assistant/automations`, `user/projects/megazillo` | `S/media_view.cpp` |
 | `megazillo/views/flights` | the flights mode's view, the radar and the cards (the sky of `megazillo.simulator.json`'s inputs) | `user/customize/modes`, `user/projects/megazillo` | `S/flights_view.cpp`, `components/zilloscope_gfx/radar.cpp`, `components/zilloscope_mode_flights/` |
 | `megazillo/views/flights-radar` | the same view, the radar alone (`card: false`) | `user/customize/modes` | the same |
@@ -299,6 +304,13 @@ default):
 cd ../zilloscope-sdk
 python3 tools/build_wasm.py                  # if the code changed
 cd web && npm run illustrate -- megazillo    # only what changed (manifest); "zillominee" for its cover
+```
+
+The recordings in which something happens (`tiles`, `tiles-change`, `paint` in `megazillo/views/`) are not in the list nor
+in the manifest: draw them again by hand when what they depend on changes, from the same folder:
+
+```sh
+npx tsx ../../zilloscope-docs/scripts/live-recordings.ts    # or some of them: paint tiles tiles-change
 ```
 
 Then look at the changed images in the pages that use them (the tables above), in light and dark mode. If the

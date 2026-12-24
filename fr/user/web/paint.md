@@ -13,6 +13,8 @@ Dès le premier trait, l’afficheur passe au mode `paint` et montre le dessin p
 jusqu’à son redémarrage, même en passant à un autre mode puis en revenant. Pour le garder plus longtemps, enregistrez-le
 comme image (plus bas).
 
+![Megazillo pendant que se dessinent une maison, HELLO et la lune](/media/megazillo/views/paint.webp)
+
 Tous les navigateurs ouverts sur la page dessinent sur le même dessin, et chacun voit aussitôt les traits des autres.
 
 ## Les outils

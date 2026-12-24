@@ -159,6 +159,10 @@ The full files are commented: most settings say there why they are there.
 |---|---|
 | ![What Home Assistant's players play](/media/megazillo/views/media.webp) | ![The radar and the cards of the aircraft](/media/megazillo/views/flights.webp) |
 
+| Home Assistant's values | A drawing |
+|---|---|
+| ![The tiles: views, stars, usage, a 3D print](/media/megazillo/views/tiles.webp) | ![A drawing being made](/media/megazillo/views/paint.webp) |
+
 | Start-up | An update |
 |---|---|
 | ![The title falling at start-up](/media/megazillo/screens/splash.webp) | ![The update over the network](/media/megazillo/screens/ota.webp) |
