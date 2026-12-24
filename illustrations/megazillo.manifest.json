@@ -120,12 +120,12 @@
     "render": "34b7e52a1824cfcc"
   },
   "effects/getaway": {
-    "recording": "893e75529931a449",
+    "recording": "7db1c3c236957cbc",
     "frames": "3e6ce8822fb195d9",
     "render": "736cd745d747aa54"
   },
   "effects/getaway-dynamic": {
-    "recording": "83c0957f28facb34",
+    "recording": "b69daabf6e6c192b",
     "frames": "3444541be6072b57",
     "render": "efe4787c68859d2d"
   },
@@ -150,13 +150,13 @@
     "render": "66f9b65635425a3d"
   },
   "effects/koi-day": {
-    "recording": "494771a5792d77f1",
-    "frames": "aca52dd5effa14c5",
+    "recording": "76565887ab08feed",
+    "frames": "aae7092778d7f579",
     "render": "b0dfa17d560d6400"
   },
   "effects/koi-night": {
-    "recording": "cd13bbd0f3b79571",
-    "frames": "d2bac4ef53e08c24",
+    "recording": "ab037cfc51dbc6f9",
+    "frames": "c0db23a5422898ec",
     "render": "9149812702be3216"
   },
   "effects/life": {
