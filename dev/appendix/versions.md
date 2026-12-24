@@ -14,7 +14,7 @@ The versions the repository is built and tested with. They hold for the machine 
 | Debian (image) | trixie, by its digest | `tools/toolchain.versions` |
 | Python of the integrations’ tests | 3.14.11 in the image (python-build-standalone 20261211); 3.14.2 at least on the machine | `tools/toolchain.versions` |
 | Home Assistant (integrations’ tests) | 2026.12.2 (`pytest-homeassistant`) | `integrations/zilloscope-flights/requirements_test.txt`, pinned in `requirements_test.lock` |
-| esp-hub75 (Megazillo) | 0.4.2 | `megazillo-waveshare.yaml` |
+| esp-hub75 (Megazillo) | 0.4.2 and later changes, from Megazillo’s fork for now ([why](/dev/build/hub75#the-number-of-colours)) | `megazillo-waveshare.yaml` |
 
 A version that changes goes through these files, and the Docker image’s tag changes with them
 ([The build tools](/dev/tools/toolchain)).

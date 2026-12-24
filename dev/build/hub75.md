@@ -9,7 +9,7 @@ ESPHome’s `hub75` component builds on the **esp-hub75** library. ESPHome 2026.
 frames can only live in internal RAM. Version 0.4.0 can put them in **PSRAM** (two 96 KB frames in 8 bits, double
 buffered), provided the PSRAM is octal at 80 MHz.
 
-Megazillo takes **0.4.2**, which draws whole frames in the order of the DMA buffers (a change from Megazillo’s fork,
+Megazillo needs at least **0.4.2**, which draws whole frames in the order of the DMA buffers (a change from Megazillo’s fork,
 merged upstream: [esp-hub75 #201](https://github.com/esphome-libs/esp-hub75/pull/201)): a frame goes to the panels in **13.7 ms** instead of 29 at the 16 MHz clock.
 
 ```yaml
@@ -20,18 +20,29 @@ esp32:
     type: esp-idf
     components:
       - name: esphome/esp-hub75
-        source: https://github.com/esphome-libs/esp-hub75.git
+        source: https://github.com/docteurzoidberg/esp-hub75.git   # temporary, see below
         path: components/hub75
-        ref: v0.4.2
+        ref: 6c7311cc96c28b9af4b9ff90c087ab8863d598c7
     sdkconfig_options:
       CONFIG_HUB75_EXTERNAL_FRAMEBUFFERS: y
+      CONFIG_HUB75_LSB_OE_WEIGHTING: y
 
 psram:
   mode: octal
   speed: 80MHz
 ```
 
-ESPHome reports a version conflict: it is expected, until ESPHome provides 0.4.2 itself.
+ESPHome reports a version conflict: it is expected, until ESPHome provides a recent enough version itself.
+
+### The number of colours
+
+To refresh the panels often enough, the driver sends the lowest bits of each colour only once, and lights them all for
+the same time: of the 256 values of a colour, **33** levels are left on Megazillo, and gradients show bands. The option
+`HUB75_LSB_OE_WEIGHTING` lights each of these bits half as long as the next one: **174** levels, at the same refresh
+rate and with the same output time, for a white about 6 % dimmer.
+
+The option is not in esp-hub75 yet. **For now**, Megazillo takes the driver from its fork (0.4.2, the changes
+merged since, and this option); it will go back to an esp-hub75 release once the change is merged upstream.
 
 ## The display
 

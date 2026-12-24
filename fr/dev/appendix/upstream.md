@@ -37,8 +37,8 @@ Pour tenir 30 images par seconde sur Megazillo, une demande de fusion vers esp-h
 par plan de bits. Une image passe aux dalles en 13,7 ms au lieu de 29, à 16 MHz, sans rien changer d’autre
 ([La sortie HUB75](/fr/dev/build/hub75)).
 
-Elle vient du fork de Megazillo (tag `v0.4.0-fastdraw.1`), où elle a d’abord été mesurée. Megazillo prend désormais la
-0.4.2 dans son YAML, jusqu’à ce qu’ESPHome la fournisse lui-même.
+Elle vient du fork de Megazillo (tag `v0.4.0-fastdraw.1`), où elle a d’abord été mesurée. Megazillo prend le pilote dans
+son YAML, jusqu’à ce qu’ESPHome fournisse lui-même une version assez récente.
 
 ## Les règles
 

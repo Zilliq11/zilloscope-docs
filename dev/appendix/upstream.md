@@ -35,8 +35,8 @@ released in 0.4.2, adds a path for whole frames: the DMA buffers are walked in t
 goes to the panels in 13.7 ms instead of 29, at 16 MHz, without changing anything else
 ([The HUB75 output](/dev/build/hub75)).
 
-It came from Megazillo’s fork (tag `v0.4.0-fastdraw.1`), measured there first. Megazillo now takes 0.4.2 in its YAML,
-until ESPHome provides it itself.
+It came from Megazillo’s fork (tag `v0.4.0-fastdraw.1`), measured there first. Megazillo takes the driver in
+its YAML, until ESPHome provides a recent enough version itself.
 
 ## The rules
 

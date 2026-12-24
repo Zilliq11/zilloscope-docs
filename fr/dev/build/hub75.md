@@ -9,7 +9,7 @@ Le composant `hub75` d’ESPHome s’appuie sur la bibliothèque **esp-hub75**. 
 dont les images ne peuvent vivre qu’en mémoire interne. La 0.4.0 peut les mettre en **PSRAM** (deux images de 96 Ko en
 8 bits, double tampon), à condition d’une PSRAM octale à 80 MHz.
 
-Megazillo prend la **0.4.2**, qui dessine les images entières dans l’ordre des tampons du DMA (un changement venu du
+Megazillo demande au moins la **0.4.2**, qui dessine les images entières dans l’ordre des tampons du DMA (un changement venu du
 fork de Megazillo, fusionné en amont : [esp-hub75 #201](https://github.com/esphome-libs/esp-hub75/pull/201)) : une image passe aux dalles en **13,7 ms** au lieu de 29
 à l’horloge de 16 MHz.
 
@@ -21,18 +21,31 @@ esp32:
     type: esp-idf
     components:
       - name: esphome/esp-hub75
-        source: https://github.com/esphome-libs/esp-hub75.git
+        source: https://github.com/docteurzoidberg/esp-hub75.git   # temporary, see below
         path: components/hub75
-        ref: v0.4.2
+        ref: 6c7311cc96c28b9af4b9ff90c087ab8863d598c7
     sdkconfig_options:
       CONFIG_HUB75_EXTERNAL_FRAMEBUFFERS: y
+      CONFIG_HUB75_LSB_OE_WEIGHTING: y
 
 psram:
   mode: octal
   speed: 80MHz
 ```
 
-ESPHome signale un conflit de version : il est attendu, jusqu’à ce qu’ESPHome fournisse lui-même la 0.4.2.
+ESPHome signale un conflit de version : il est attendu, jusqu’à ce qu’ESPHome fournisse lui-même une version assez
+récente.
+
+### Le nombre de couleurs
+
+Pour rafraîchir les dalles assez souvent, le pilote n’envoie qu’une fois les bits les plus faibles de chaque couleur, et
+les allume tous aussi longtemps : des 256 valeurs d’une couleur, il reste **33** niveaux sur Megazillo, et les dégradés
+montrent des bandes. L’option `HUB75_LSB_OE_WEIGHTING` allume chacun de ces bits deux fois moins longtemps que le
+suivant : **174** niveaux, au même rafraîchissement et avec le même temps de sortie, pour un blanc environ 6 % moins
+lumineux.
+
+L’option n’est pas encore dans esp-hub75. **Pour l’instant**, Megazillo prend le pilote dans son fork (la 0.4.2, les
+changements fusionnés depuis et cette option) ; il reviendra à une version d’esp-hub75 une fois le changement fusionné en amont.
 
 ## L’affichage
 
