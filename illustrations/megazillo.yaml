@@ -93,9 +93,8 @@ illustrations:
   effects/racer: { effect_type: racer, options: { style: coast }, seconds: 6, still: 5 }
   effects/racer-motorbike: { effect: racer_motorbike, seconds: 7, still: 4.5 }
   effects/racer-formula: { effect: racer_formula, seconds: 9, still: 8 }
-  # gold_runner: from the start of a level (the glacier, then the mine twice), the stills with a guard in a hole
+  # gold_runner: from the start of a level (the glacier, then the mine), the stills with a guard in a hole
   effects/gold-runner: { effect: gold_runner, seconds: 12, still: 8 }
-  effects/gold-runner-close-up: { effect: gold_runner_close_up, seconds: 9, still: 6.4 }
   effects/gold-runner-retro: { effect: gold_runner_retro, seconds: 12, still: 8 }
   # lightbikes: from the start of a round, the stills once the walls are long
   effects/lightbikes: { effect: lightbikes, seconds: 12, still: 9 }
@@ -213,16 +212,17 @@ illustrations:
   effects/demo: { effect_type: demo, options: { chapter: copper }, seconds: 7.2, still: 5 }
   # demo_pc: twice as fast, a chapter every 5 s: the plate under its lamps, then the dots
   effects/demo-pc: { effect_type: demo, options: { style: pc, speed: "2" }, seconds: 10, still: 3 }
-  # rescue: each place, from the start of a cave, twice as fast: the bridge, the tunnel or the bomb of the first floor,
-  # then the way down; the stills as a bomb goes off, as another one burns, on a bridge, in a tunnel
-  effects/rescue-mine:
-    { effect_type: rescue, options: { place: mine, speed: "2" }, seconds: 8, still: 6.13 }
-  effects/rescue-garden:
-    { effect_type: rescue, options: { place: garden, speed: "2" }, seconds: 8, still: 5.4 }
-  effects/rescue-ice:
-    { effect_type: rescue, options: { place: ice, speed: "2" }, seconds: 8, still: 5.4 }
-  effects/rescue-works:
-    { effect_type: rescue, options: { place: works, speed: "2" }, seconds: 8, still: 6 }
+  # rescue: one place after the other and one cave as it goes, twice as fast: a bomb, a ramp, another bomb, then home,
+  # before the last words (in English); the still as the second bomb goes off
+  effects/rescue:
+    effect_type: rescue
+    seconds: 2.3
+    parts:
+      - { options: { place: works, speed: "2" }, from: 2.2 }
+      - { options: { place: ice, speed: "2" }, from: 7 }
+      - { options: { place: mine, speed: "2" }, from: 17.5 }
+      - { options: { place: garden, speed: "2" }, from: 21.8, seconds: 2.7 }
+    still: 6.2
   # koi: by day and by night, from the start of a round in summer, without its shower nor its name (in English); 5 s at
   # most by day, 8 s by night (max_mb)
   effects/koi-day:

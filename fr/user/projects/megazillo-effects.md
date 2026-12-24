@@ -428,8 +428,6 @@ Le nom du niveau est en bas à gauche, l’or ramassé en bas à droite.
 
 **`gold_runner_close_up`** (`close_up: true`) : les mêmes niveaux deux fois plus grands ; l’image suit le coureur.
 
-![L’effet gold_runner_close_up](/media/megazillo/effects/gold-runner-close-up.webp)
-
 **`gold_runner_retro`** (`style: retro`) : les mêmes niveaux en aplats de couleur sur fond noir, comme sur un ordinateur
 familial des années 80, avec une ligne de score en bas.
 
@@ -669,26 +667,19 @@ vers l’étage du dessous, ou pose une bombe. Pour un pont ou une bombe, un aut
 monde rentre, et une autre grotte arrive toutes les 57 secondes.
 
 **`rescue`** : quatre endroits à tour de rôle. En haut à droite, le nombre de gnomes rentrés ; quatre coins encadrent
-celui qui travaille, ou celui qui est en tête. Les images ci-dessous vont deux fois plus vite.
+celui qui travaille, ou celui qui est en tête.
 
-Une vieille mine (`place: mine`), ses étais en bois, ses lampes qui vacillent, une pierre précieuse çà et là dans la
-roche.
+- `place: mine` : une vieille mine, ses étais en bois, ses lampes qui vacillent, une pierre précieuse çà et là dans la
+  roche ;
+- `place: garden` : sous un jardin, le premier étage à l’air libre, sous les nuages ; en dessous, des racines pendent
+  dans la terre ;
+- `place: ice` : des grottes de glace, couvertes de neige, où la glace scintille ;
+- `place: works` : un mécanisme d’horloge, des plaques et des rivets, des roues qui tournent au fond, une eau verte qui
+  bout.
 
-![L’effet rescue, dans la vieille mine](/media/megazillo/effects/rescue-mine.webp)
+L’image passe d’un endroit à l’autre, deux fois plus vite.
 
-Sous un jardin (`place: garden`) : le premier étage est à l’air libre, sous les nuages ; en dessous, des racines
-pendent dans la terre.
-
-![L’effet rescue, sous le jardin](/media/megazillo/effects/rescue-garden.webp)
-
-Des grottes de glace (`place: ice`), couvertes de neige, où la glace scintille.
-
-![L’effet rescue, dans les grottes de glace](/media/megazillo/effects/rescue-ice.webp)
-
-Un mécanisme d’horloge (`place: works`) : des plaques et des rivets, des roues qui tournent au fond, une eau verte qui
-bout.
-
-![L’effet rescue, dans l’horloge](/media/megazillo/effects/rescue-works.webp)
+![L’effet rescue, ses quatre endroits](/media/megazillo/effects/rescue.webp)
 
 ## Le bassin aux carpes
 

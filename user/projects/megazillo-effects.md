@@ -415,8 +415,6 @@ level is at the bottom left, the gold taken at the bottom right.
 
 **`gold_runner_close_up`** (`close_up: true`): the same levels twice as large; the picture goes with the runner.
 
-![The gold_runner_close_up effect](/media/megazillo/effects/gold-runner-close-up.webp)
-
 **`gold_runner_retro`** (`style: retro`): the same levels in flat colours on black, as on a home computer of the
 eighties, with a line of score at the bottom.
 
@@ -644,23 +642,16 @@ For a bridge or a bomb, another one holds the others back in the meantime. Every
 every 57 seconds.
 
 **`rescue`**: four places in turn. At the top right, the number of gnomes who are home; four corners frame the one who
-works, or the one who is ahead. The images below go twice as fast.
+works, or the one who is ahead.
 
-An old mine (`place: mine`), its props of wood, its lamps that flicker, a gem here and there in the rock.
+- `place: mine`: an old mine, its props of wood, its lamps that flicker, a gem here and there in the rock;
+- `place: garden`: under a garden, the first floor in the open, under the clouds; below it, roots hang in the earth;
+- `place: ice`: ice caves, covered with snow, where the ice glitters;
+- `place: works`: clockworks, plates and rivets, wheels that turn in the background, a green water that boils.
 
-![The rescue effect, in the old mine](/media/megazillo/effects/rescue-mine.webp)
+The image goes from one place to the next, twice as fast.
 
-Under a garden (`place: garden`): the first floor is in the open, under the clouds; below it, roots hang in the earth.
-
-![The rescue effect, under the garden](/media/megazillo/effects/rescue-garden.webp)
-
-Ice caves (`place: ice`), covered with snow, where the ice glitters.
-
-![The rescue effect, in the ice caves](/media/megazillo/effects/rescue-ice.webp)
-
-Clockworks (`place: works`): plates and rivets, wheels that turn in the background, a green water that boils.
-
-![The rescue effect, in the clockworks](/media/megazillo/effects/rescue-works.webp)
+![The rescue effect, its four places](/media/megazillo/effects/rescue.webp)
 
 ## The koi pond
 

@@ -124,7 +124,6 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/racer-motorbike` | the racer_motorbike effect (`vehicle: motorbike`, in the desert) | `user/projects/megazillo-effects` | `E/racer.cpp` |
 | `megazillo/effects/racer-formula` | the racer_formula effect (`vehicle: formula`: the lights, the start, the first cars overtaken) | `user/projects/megazillo-effects` | `E/racer.cpp` |
 | `megazillo/effects/gold-runner` | the gold_runner effect (the glacier, from the start of the level, a guard in a hole) | `user/projects/megazillo-effects` | `E/gold_runner*` |
-| `megazillo/effects/gold-runner-close-up` | the gold_runner_close_up effect (`close_up`, in the mine) | `user/projects/megazillo-effects` | `E/gold_runner*` |
 | `megazillo/effects/gold-runner-retro` | the gold_runner_retro effect (`style: retro`, the level of the mine) | `user/projects/megazillo-effects` | `E/gold_runner*` |
 | `megazillo/effects/lightbikes` | the lightbikes effect (style `above`, from the start of a round) | `user/projects/megazillo-effects` | `E/lightbikes*` |
 | `megazillo/effects/lightbikes-arena` | the lightbikes_arena effect (`style: arena`, from the start of a round) | `user/projects/megazillo-effects` | `E/lightbikes*` |
@@ -148,10 +147,7 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/vu-meter-cassette` | the vu_meter_cassette effect, the same sound | `user/projects/megazillo-effects` | `E/vu_meter*` |
 | `megazillo/effects/demo` | the demo effect (`chapter: copper`, the copper bars around the name, the words that go by) | `user/projects/megazillo-effects` | `E/demo.*`, `E/demo_*` |
 | `megazillo/effects/demo-pc` | the demo_pc effect (`speed: 2`, the plate under its two lamps, then the cloud of dots) | `user/projects/megazillo-effects` | `E/demo.*`, `E/demo_*` |
-| `megazillo/effects/rescue-mine` | the rescue effect (`speed: 2`, in the old mine, a bridge, then a bomb) | `user/projects/megazillo-effects` | `E/rescue*` |
-| `megazillo/effects/rescue-garden` | the rescue effect (`speed: 2`, under the garden, a bridge, then a bomb) | `user/projects/megazillo-effects` | `E/rescue*` |
-| `megazillo/effects/rescue-ice` | the rescue effect (`speed: 2`, in the ice caves, a tunnel, then a bridge) | `user/projects/megazillo-effects` | `E/rescue*` |
-| `megazillo/effects/rescue-works` | the rescue effect (`speed: 2`, in the clockworks, a bomb, a tunnel, then a ramp) | `user/projects/megazillo-effects` | `E/rescue*` |
+| `megazillo/effects/rescue` | the rescue effect (`speed: 2`, the clockworks, the ice caves, the old mine, then under the garden: two bombs, a ramp, the way home) | `user/projects/megazillo-effects` | `E/rescue*` |
 | `megazillo/effects/koi-day` | the koi effect (`style: day`, the carps of a pond in summer, the lines of light, the dragonfly) | `user/projects/megazillo-effects` | `E/koi*` |
 | `megazillo/effects/koi-night` | the koi effect (`style: night`, the same pond under the lanterns and the moon) | `user/projects/megazillo-effects` | `E/koi*` |
 | `megazillo/effects/orrery` | the orrery effect (from the whole Solar System down to Saturn, then down to Jupiter) | `user/projects/megazillo-effects` | `E/orrery*` |
