@@ -107,7 +107,7 @@ de 45 secondes.
 
 Le lecteur réduit le média à la taille de l’afficheur, avec le cadrage de l’option `fit` de l’add-on, et l’envoie
 au relais avec la priorité 150. L’afficheur passe au mode `stream`, puis revient à son mode à la fin de la lecture.
-Il n’y a pas de son.
+Il n’y a pas de son : le haut-parleur d’un afficheur qui en a un est [un autre lecteur](../home-assistant/media-player).
 
 | Média | Lecture |
 |---|---|

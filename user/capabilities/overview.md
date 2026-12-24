@@ -11,7 +11,7 @@ something to everyday use.
 | `motion` | [Tilt and taps](./motion) | effects that follow the tilt; a tap on the frame to change effect |
 | `presence` | [Presence](./presence) | the screen goes off when nobody is there, and back on when someone returns |
 | `sd` | [Memory card](./sd) | a microSD card for the web page's images |
-| `speaker` | [Sounds](./speaker) | a sound for the notifications |
+| `speaker` | [Sounds](./speaker) | a sound for the notifications; the speaker is also a [media player](../home-assistant/media-player) of Home Assistant |
 | `mic` | [Sound level](./mic) | the room's sound level, for the effects that react to sound |
 
 ## Enabling and binding it

@@ -73,3 +73,5 @@ Voir [L’add-on Cast](./cast-addon).
 2. Installer [la carte](./card), puis composer [un tableau de bord](./dashboard).
 3. Piloter l’afficheur depuis vos automatisations : [les services](./services),
    [les notifications](./notifications), [des exemples](./automations).
+4. S’il a un haut-parleur, en faire [une enceinte](./media-player) ; avec un micro en plus,
+   [un assistant vocal](./voice-assistant).

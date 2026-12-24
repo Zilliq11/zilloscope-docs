@@ -51,6 +51,10 @@ dBFS (sans réglage, -60 est une pièce calme, -20 un bruit fort) :
 npx tsx simulator/tools/record.ts '{"effect":"vu_meter","seconds":6,"sound":[{"at":0,"level":-60},{"at":2,"level":-20},{"at":3,"level":-60}]}' vu-meter.bin 15
 ```
 
+D’autres valeurs de Home Assistant que celles du `simulator.json` se donnent avec `inputs`, par entrée
+(`"media.i0.title": "Horizon"`). Une pochette (`media.i0.picture`) est un fichier, son chemin commençant par `/` dans
+le dossier courant (`illustrations/` de ce dépôt pour `illustrate.ts`) : rien n’est téléchargé.
+
 `SORTIE.bin` contient la taille et la cadence, puis les images ; `SORTIE.bin.json`, le rendu LED du projet.
 `ZS_PROJECT=<projet>` choisit l’afficheur quand plusieurs sont construits.
 

@@ -95,7 +95,8 @@ rallume. Pour qu’elle soit vue, allumez l’écran avant de l’envoyer (voir
 ## Le son
 
 Un afficheur qui a un haut-parleur (la capability `speaker`, comme Megazillo) joue un son en montrant une
-notification, selon son type, sauf pendant ses heures calmes : voir [Les sons](../capabilities/speaker).
+notification, selon son type, sauf pendant ses heures calmes : voir [Les sons](../capabilities/speaker). Il peut aussi
+lire un texte à voix haute : voir [Faire parler l’afficheur](./media-player#faire-parler-l-afficheur).
 
 ## Selon l’afficheur
 

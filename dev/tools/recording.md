@@ -50,6 +50,10 @@ One that listens (`vu_meter`) is recorded with `sound`: the level at given secon
 npx tsx simulator/tools/record.ts '{"effect":"vu_meter","seconds":6,"sound":[{"at":0,"level":-60},{"at":2,"level":-20},{"at":3,"level":-60}]}' vu-meter.bin 15
 ```
 
+Values of Home Assistant other than the `simulator.json`’s are given with `inputs`, by input
+(`"media.i0.title": "Horizon"`). A cover (`media.i0.picture`) is a file, its path starting with `/` in the current
+folder (`illustrations/` of this repository for `illustrate.ts`): nothing is downloaded.
+
 `OUTPUT.bin` holds the size and the frame rate, then the frames; `OUTPUT.bin.json`, the project’s LED look.
 `ZS_PROJECT=<project>` picks the display when several are built.
 

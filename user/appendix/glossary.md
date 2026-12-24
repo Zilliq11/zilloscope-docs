@@ -35,3 +35,4 @@ The words of this documentation, and what they mean in Zilloscope.
 | **Step** | the 33 ms tick at which every animation moves, counted from a fixed date: the display and its mirrors compute the same frame at the same step. |
 | **Universe** | an E1.31 packet of 170 pixels; a display takes as many as its pixels need, Megazillo 73. |
 | **View** | a mode's drawing for a project: Megazillo's clock view, the Zillominee's. The base computes the mode's data, the view draws it. |
+| **Voice satellite** | a device that listens and answers for Home Assistant's assistant; a display with a microphone and a speaker can be one. See [The voice assistant](../home-assistant/voice-assistant). |

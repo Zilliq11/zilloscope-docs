@@ -94,7 +94,8 @@ come back on. For it to be seen, turn the screen on before sending it (see
 ## The sound
 
 A display with a speaker (the `speaker` capability, as Megazillo has) plays a sound as it shows a notification,
-depending on its type, except during its quiet hours: see [Sounds](../capabilities/speaker).
+depending on its type, except during its quiet hours: see [Sounds](../capabilities/speaker). It can also read a text
+aloud: see [Making the display speak](./media-player#making-the-display-speak).
 
 ## Depending on the display
 

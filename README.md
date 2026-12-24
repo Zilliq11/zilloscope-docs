@@ -54,6 +54,9 @@ The screenshots of Megazillo's dashboard (`public/media/home-assistant/`) are ta
 Megazillo's simulator; `scripts/ha-dashboard.py` writes the dashboard's YAML into its pages, the dashboards for the
 simulator, and crops the screenshots (procedure in the map).
 
+The covers of the media mode's image (`illustrations/covers/`) are drawn by `scripts/covers.py`, with Pillow: invented
+albums, since a real cover is protected.
+
 The social cards (`public/social-card-en.png`, `public/social-card-fr.png`) are the images shown when a link to the
 site is posted on Discord, Mastodon, Slack... (Open Graph tags, `.vitepress/config.ts`). They hold the tagline, so
 there is one per language. Redraw them with the site's fonts (Google Fonts) and Pillow:

@@ -4,8 +4,8 @@ The `speaker` capability gives the notifications a sound, through a speaker of t
 
 ## Day to day
 
-A notification plays its sound as it shows, as an announcement: music playing ducks under it meanwhile. The shared
-YAML says which types sound, and when to keep quiet:
+A notification plays its sound as it shows, as an announcement. The shared YAML says which types sound, and when to
+keep quiet:
 
 ```yaml
 zilloscope:
@@ -15,8 +15,10 @@ zilloscope:
       quiet_hours: { from: "22:00", to: "08:00" }  # none then (optional; may cross midnight)
 ```
 
-The display's media player is also Home Assistant's: music, announcements and text-to-speech, through ESPHome alone.
-The volume is the player's, set from Home Assistant.
+The same speaker serves Home Assistant for music, announcements and text-to-speech: see
+[The speaker's media player](../home-assistant/media-player). On Megazillo, which plays one sound at a time, a chime
+stops the music playing. With a microphone as well, the display can also become
+[a voice assistant](../home-assistant/voice-assistant).
 
 The capability is **present** once its media player is in the firmware.
 
@@ -50,9 +52,9 @@ The **SPEAKER** assistant, in the [Setup](../web/setup) tab of the display's pag
 notification type that sounds (a button each, even in the quiet hours), and sets the **chimes' volume** with a
 slider, the trials following it.
 
-This volume is the chimes' only: the player's volume stays Home Assistant's. The player takes this announcement volume
-when nothing else plays; over music, a chime keeps the music's volume, which it lowers while it sounds. Without a
-setting, the chimes sound at the player's announcement volume (its `announcement_volume`, else its volume).
+This volume is the chimes' only: the player's volume stays Home Assistant's. It serves when nothing else plays; a chime
+that arrives during music sounds at the music's volume. Without a setting, the chimes sound at the player's
+announcement volume (its `announcement_volume`, else its volume).
 
 The display keeps the volume; to keep it after an erase of the flash as well, copy the line the page gives into the
 binding:

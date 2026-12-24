@@ -138,7 +138,7 @@ The Zillominee has it too (view `zillominee_media`, without a cover): a record t
 paused), its label a colour drawn from the title, its outer grooves lit with the sound; the title crosses the screen
 once, the bottom row shows the progress in amber (a glint running along it for a radio).
 
-![Megazillo's media view](/media/megazillo/views/media.webp)
+![Megazillo's media view: a song, then a radio, each with its cover](/media/megazillo/views/media.webp)
 
 ```yaml
   - platform: zilloscope_mode_media
@@ -152,6 +152,8 @@ once, the bottom row shows the progress in amber (a glint running along it for a
 
 The players to show are those of other rooms: what plays on a display's own players (the add-on's DLNA player,
 Music Assistant's through it) comes to the display as a pixel stream, and the `stream` mode then takes over.
+Its speaker gives neither title nor cover:
+[The speaker's media player](../home-assistant/media-player#showing-the-title-and-the-cover) says how to have them.
 
 | Setting | Role |
 |---|---|

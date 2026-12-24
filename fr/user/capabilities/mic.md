@@ -9,6 +9,9 @@ Le niveau sonore sert aux effets ; aucune règle du YAML partagé ne s’en sert
 ([les effets de Megazillo](/fr/user/projects/megazillo-effects#les-vumetres)). La carte de Home Assistant les montre
 aussi, par le même moyen que tout [effet live](../home-assistant/card#les-effets-live).
 
+Cette capability mesure un niveau, elle n’écoute pas ce qui se dit. Pour parler à l’afficheur, avec le même micro :
+[L’assistant vocal](../home-assistant/voice-assistant).
+
 La capability est **présente** tant que son capteur a une valeur. Sans elle, ces effets montrent l’écran `NO MIC`. Dans
 le YAML partagé, elle s’active sans option :
 

@@ -103,6 +103,13 @@ Sous une notification, un effet continue de tourner : à la fin du texte, il rep
 Un afficheur qui a un haut-parleur joue aussi un son : sur Megazillo, les avertissements et les alertes sonnent, sauf
 entre 22 h et 8 h.
 
+## Le son et la voix
+
+Le haut-parleur est aussi une enceinte de Home Assistant, pour la musique, les annonces et la synthèse vocale : voir
+[Le lecteur multimédia du haut-parleur](/fr/user/home-assistant/media-player). Avec un micro en plus, l’afficheur peut
+répondre à la voix, une fois l’assistant ajouté à son firmware : voir
+[L’assistant vocal](/fr/user/home-assistant/voice-assistant).
+
 ## Le flux de pixels
 
 Un programme peut envoyer des images à l’afficheur en E1.31 (sACN), un protocole d’éclairage : un logiciel

@@ -31,6 +31,7 @@ Les mots de cette documentation, et ce qu’ils désignent dans Zilloscope.
 | **Priorité** | le rang d’une source E1.31, de 0 à 200 : la plus haute est montrée. Voir [Plusieurs sources](../streaming/priorities). |
 | **Projet** | ce qui est propre à un afficheur : sa taille, ses écrans, ses effets, son YAML. Megazillo et la Zillominee sont deux projets. |
 | **Relais** | le programme de l’add-on Zilloscope Cast qui reçoit les flux E1.31, choisit la source de chaque afficheur, la lui renvoie et la passe aux cartes. |
+| **Satellite vocal** | un appareil qui écoute et répond pour l’assistant de Home Assistant ; un afficheur avec un micro et un haut-parleur peut en être un. Voir [L’assistant vocal](../home-assistant/voice-assistant). |
 | **Simulateur** | l’afficheur reproduit sur un PC, dans une page web, avec le même code ; Home Assistant le voit comme un vrai appareil. |
 | **Socle** | le code commun à tous les afficheurs : le contrôleur, les modes, les services, la carte, le simulateur. Chaque projet s’y ajoute. |
 | **Univers** | un paquet E1.31 de 170 pixels ; un afficheur en occupe autant que ses pixels en demandent, Megazillo 73. |

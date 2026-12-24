@@ -39,9 +39,14 @@ Sixteen. They go one by one; beyond that, the oldest waiting is dropped.
 
 ## Does the display make sound?
 
-With a speaker, yes: the `speaker` capability (Megazillo has one) plays a sound for the notifications, and its media
-player also serves Home Assistant (music, announcements, text-to-speech). See [Sounds](../capabilities/speaker). A
+With a speaker, yes (Megazillo has one): [a sound for the notifications](../capabilities/speaker), and
+[a media player](../home-assistant/media-player) of Home Assistant, for music, announcements and text-to-speech. A
 video or a song cast by DLNA through the add-on still only shows its frames, or the song's cover.
+
+## Can I speak to the display?
+
+With a microphone and a speaker, yes: it becomes a voice satellite of Home Assistant. The assistant is not in
+Megazillo's firmware, but a few lines of YAML add it. See [The voice assistant](../home-assistant/voice-assistant).
 
 ## Where are my drawings kept?
 

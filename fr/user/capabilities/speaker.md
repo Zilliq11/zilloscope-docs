@@ -4,8 +4,8 @@ La capability `speaker` donne un son aux notifications, par un haut-parleur de l
 
 ## Au quotidien
 
-Une notification joue son son en s’affichant, comme une annonce : la musique en cours baisse pendant ce temps. Le YAML
-partagé dit quels types sonnent, et quand se taire :
+Une notification joue son son en s’affichant, comme une annonce. Le YAML partagé dit quels types sonnent, et quand se
+taire :
 
 ```yaml
 zilloscope:
@@ -15,8 +15,10 @@ zilloscope:
       quiet_hours: { from: "22:00", to: "08:00" }  # aucun son alors (facultatif ; peut passer minuit)
 ```
 
-Le lecteur multimédia de l’afficheur est aussi celui de Home Assistant : musique, annonces et synthèse vocale, par
-ESPHome seul. Le volume est celui du lecteur, réglé depuis Home Assistant.
+Le même haut-parleur sert à Home Assistant pour la musique, les annonces et la synthèse vocale : voir
+[Le lecteur multimédia du haut-parleur](../home-assistant/media-player). Sur Megazillo, qui ne joue qu’un son à la
+fois, un carillon arrête la musique en cours. Avec un micro en plus, l’afficheur peut aussi devenir
+[un assistant vocal](../home-assistant/voice-assistant).
 
 La capability est **présente** une fois son lecteur multimédia dans le firmware.
 
@@ -52,10 +54,9 @@ L’assistant **SPEAKER**, dans l’onglet [Setup](../web/setup) de la page de l
 type de notification qui sonne (un bouton chacun, même pendant les heures calmes), et règle au curseur le **volume des
 carillons**, les essais suivant le curseur.
 
-Ce volume ne vaut que pour les carillons : le volume du lecteur reste celui de Home Assistant. Le lecteur prend ce
-volume d’annonce quand rien d’autre ne joue ; par-dessus une musique, un carillon garde le volume de la musique, qu’il
-baisse le temps de sonner. Sans réglage, les carillons sonnent au volume d’annonce du lecteur (son
-`announcement_volume`, sinon son volume).
+Ce volume ne vaut que pour les carillons : le volume du lecteur reste celui de Home Assistant. Il sert quand rien
+d’autre ne joue ; un carillon qui arrive pendant une musique sonne au volume de la musique. Sans réglage, les carillons
+sonnent au volume d’annonce du lecteur (son `announcement_volume`, sinon son volume).
 
 L’afficheur garde le volume ; pour le garder aussi après un effacement de la flash, recopiez dans la liaison la ligne
 que donne la page :

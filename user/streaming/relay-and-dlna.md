@@ -106,7 +106,8 @@ per display at most; a card that no longer answers (a tablet off the Wi-Fi) is d
 
 The player scales the media down to the display's size, with the framing of the add-on's `fit` option, and sends it
 to the relay at priority 150. The display switches to the `stream` mode, then comes back to its mode at the end of
-playback. There is no sound.
+playback. There is no sound: the speaker of a display that has one is
+[another player](../home-assistant/media-player).
 
 | Media | Playback |
 |---|---|

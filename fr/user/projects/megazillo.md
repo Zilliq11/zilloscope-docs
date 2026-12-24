@@ -50,8 +50,8 @@ La carte apporte aussi des fonctions que Megazillo utilise :
 | **Horloge sauvegardée** (puce RTC) | l’heure juste dès le démarrage, avant le réseau, quand sa pile est en place |
 | **Carte microSD** | de la place pour les images de la page de l’afficheur |
 | **Capteur de mouvement** (IMU) | les billes de l’effet `marbles` roulent quand on penche l’afficheur ; une tape sur le cadre passe à l’effet suivant |
-| **Haut-parleur** | un son pour les notifications d’avertissement et d’alerte, sauf entre 22 h et 8 h |
-| **Microphones** | le niveau sonore de la pièce, pour les effets et pour Home Assistant |
+| **Haut-parleur** | un son pour les notifications d’avertissement et d’alerte, sauf entre 22 h et 8 h ; un [lecteur multimédia](/fr/user/home-assistant/media-player) de Home Assistant |
+| **Microphones** | le niveau sonore de la pièce, pour les effets et pour Home Assistant ; de quoi ajouter un [assistant vocal](/fr/user/home-assistant/voice-assistant) |
 
 ## Le boîtier
 

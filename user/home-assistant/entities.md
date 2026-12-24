@@ -104,7 +104,7 @@ Megazillo publishes the `present` of its five capabilities, but no `setup_state`
 | `binary_sensor.megazillo_microphone` | `mic` |
 
 Its hardware YAML also adds two ordinary ESPHome entities: `media_player.megazillo_speaker`, the player of its
-speaker (music, announcements, text-to-speech: see [Sounds](../capabilities/speaker)), and
+speaker (music, announcements, text-to-speech: see [The speaker's media player](./media-player)), and
 `sensor.megazillo_sound_level`, the room's sound level, averaged over 5 s (see [Sound level](../capabilities/mic)).
 
 ## The item

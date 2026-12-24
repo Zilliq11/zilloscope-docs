@@ -39,10 +39,16 @@ Seize. Elles passent une à une ; au-delà, la plus ancienne en attente est oubl
 
 ## L’afficheur fait-il du son ?
 
-Avec un haut-parleur, oui : la capability `speaker` (Megazillo en a un) joue un son pour les notifications, et son
-lecteur multimédia sert aussi à Home Assistant (musique, annonces, synthèse vocale). Voir
-[Les sons](../capabilities/speaker). Une vidéo ou un morceau diffusés par DLNA par l’add-on ne montrent toujours que
-leurs images, ou la pochette du morceau.
+Avec un haut-parleur, oui (Megazillo en a un) : [un son pour les notifications](../capabilities/speaker), et
+[un lecteur multimédia](../home-assistant/media-player) de Home Assistant, pour la musique, les annonces et la synthèse
+vocale. Une vidéo ou un morceau diffusés par DLNA par l’add-on ne montrent toujours que leurs images, ou la pochette du
+morceau.
+
+## Peut-on parler à l’afficheur ?
+
+Avec un micro et un haut-parleur, oui : il devient un satellite vocal de Home Assistant. L’assistant n’est pas dans le
+firmware de Megazillo, mais s’y ajoute par quelques lignes de YAML. Voir
+[L’assistant vocal](../home-assistant/voice-assistant).
 
 ## Où sont gardés mes dessins ?
 

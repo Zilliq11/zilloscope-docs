@@ -73,3 +73,5 @@ See [The Cast add-on](./cast-addon).
 2. Install [the card](./card), then build [a dashboard](./dashboard).
 3. Drive the display from your automations: [the services](./services), [the notifications](./notifications),
    [examples](./automations).
+4. If it has a speaker, make it [a speaker of the house](./media-player); with a microphone as well,
+   [a voice assistant](./voice-assistant).

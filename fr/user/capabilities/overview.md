@@ -11,7 +11,7 @@ fonctionne sans aucune ; chacune ajoute quelque chose au quotidien.
 | `motion` | [Inclinaison et tapes](./motion) | des effets qui suivent l’inclinaison ; une tape sur le cadre pour changer d’effet |
 | `presence` | [La présence](./presence) | l’écran s’éteint quand personne n’est là, et se rallume au retour |
 | `sd` | [La carte mémoire](./sd) | une carte microSD pour les images de la page web |
-| `speaker` | [Les sons](./speaker) | un son pour les notifications |
+| `speaker` | [Les sons](./speaker) | un son pour les notifications ; le haut-parleur sert aussi de [lecteur multimédia](../home-assistant/media-player) à Home Assistant |
 | `mic` | [Le niveau sonore](./mic) | le niveau sonore de la pièce, pour les effets qui réagissent au son |
 
 ## L’activer et la lier

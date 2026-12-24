@@ -8,6 +8,9 @@ The sound level is for the effects; no rule of the shared YAML uses it. On Megaz
 bars of light of `vu_meter_cassette` follow it ([Megazillo's effects](/user/projects/megazillo-effects#the-vu-meters)).
 The Home Assistant card shows them too, by the same means as every [live effect](../home-assistant/card#live-effects).
 
+This capability measures a level, it does not listen to what is said. To speak to the display, with the same
+microphone: [The voice assistant](../home-assistant/voice-assistant).
+
 The capability is **present** while its sensor has a value. Without it, these effects show the `NO MIC` screen. In the
 shared YAML, it is enabled without options:
 

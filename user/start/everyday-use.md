@@ -100,6 +100,12 @@ Under a notification, an effect keeps running: at the end of the text, it goes o
 
 A display with a speaker also plays a sound: on Megazillo, warnings and alerts sound, except between 10 pm and 8 am.
 
+## Sound and voice
+
+The speaker is also a speaker of Home Assistant, for music, announcements and text-to-speech: see
+[The speaker's media player](/user/home-assistant/media-player). With a microphone as well, the display can answer your
+voice, once the assistant is added to its firmware: see [The voice assistant](/user/home-assistant/voice-assistant).
+
 ## The pixel stream
 
 A program can send images to the display over E1.31 (sACN), a lighting protocol: LED animation software, a video

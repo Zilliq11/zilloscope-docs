@@ -50,8 +50,8 @@ The board also brings features that Megazillo uses:
 | **Backed-up clock** (RTC chip) | the right time from start-up, before the network, when its battery is in |
 | **microSD card** | room for the pictures of the display’s web page |
 | **Motion sensor** (IMU) | the marbles of the `marbles` effect roll when the display is tilted; a tap on the frame moves to the next effect |
-| **Speaker** | a sound for the warning and alert notifications, except between 10 pm and 8 am |
-| **Microphones** | the sound level of the room, for the effects and for Home Assistant |
+| **Speaker** | a sound for the warning and alert notifications, except between 10 pm and 8 am; a [media player](/user/home-assistant/media-player) of Home Assistant |
+| **Microphones** | the sound level of the room, for the effects and for Home Assistant; what it takes to add a [voice assistant](/user/home-assistant/voice-assistant) |
 
 ## The enclosure
 

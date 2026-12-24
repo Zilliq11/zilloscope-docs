@@ -3,7 +3,8 @@
 # Each entry is a recording of record.ts (Recording): an effect type with options, a screen slot alone, a
 # notification, a mode's view or a scenario; `still`: the time of the still image in s (default: the middle);
 # `parts`: several moments one after the other in the same image, each with its own options, `from` the seconds left out
-# at its start; `fps`: that of this image alone.
+# at its start; `fps`: that of this image alone; `inputs`: values of Home Assistant in place of the simulator.json's, a
+# picture as a file of this folder.
 # No text of one language, so that the same images serve both; the exception is the doorbell notification of the
 # home page, whose text must mean something: one per language (decision of the user, 2026-11-28).
 defaults:
@@ -312,8 +313,25 @@ illustrations:
   # Views of the modes
   views/clock: { view: clock }
   views/weather: { view: weather }
-  # The media mode's view, with the players of the simulator.json's inputs (a track, a radio)
-  views/media: { view: media }
+  # The media mode's view: a track then a radio, each with its cover, and the slide from one to the other; invented,
+  # with covers of our own (scripts/covers.py)
+  views/media:
+    view: media
+    options: { dwell_ms: "4000" }
+    seconds: 8
+    still: 6
+    inputs:
+      media.i0.friendly_name: Studio
+      media.i0.title: Horizon
+      media.i0.artist: Solaris Duo
+      media.i0.album: Aurora
+      media.i0.duration: "214"
+      media.i0.position: "62"
+      media.i0.picture: /covers/horizon.png
+      media.i1.friendly_name: Hi-Fi
+      media.i1.title: Radio Pixel
+      media.i1.artist: Cosmos
+      media.i1.picture: /covers/cosmos.png
   # The flights mode's view in its three layouts, with the simulator.json's sky (Paris, recorded on 2026-12-11)
   views/flights: { view: flights, seconds: 8 }
   views/flights-radar: { view: flights, options: { card: "false" }, seconds: 6 }

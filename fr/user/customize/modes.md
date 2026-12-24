@@ -139,7 +139,7 @@ le morceau (arrêté en pause), son étiquette d’une couleur tirée du titre, 
 le titre traverse l’écran une fois, la dernière ligne montre la progression en ambre (un reflet qui la parcourt pour
 une radio).
 
-![La vue média de Megazillo](/media/megazillo/views/media.webp)
+![La vue média de Megazillo : un morceau, puis une radio, chacun avec sa pochette](/media/megazillo/views/media.webp)
 
 ```yaml
   - platform: zilloscope_mode_media
@@ -153,7 +153,8 @@ une radio).
 
 Les lecteurs à montrer sont ceux d’autres pièces : ce que jouent les lecteurs de l’afficheur lui-même (le lecteur
 DLNA de l’add-on, celui de Music Assistant qui passe par lui) arrive sur l’afficheur en flux de pixels, et le mode
-`stream` prend alors la main.
+`stream` prend alors la main. Son haut-parleur, lui, ne donne ni titre ni pochette :
+[Le lecteur multimédia du haut-parleur](../home-assistant/media-player#voir-le-titre-et-la-pochette) dit comment les avoir.
 
 | Réglage | Rôle |
 |---|---|

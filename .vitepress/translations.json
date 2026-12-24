@@ -236,8 +236,8 @@
     "fr": "24536eb605ce9bb0"
   },
   "dev/tools/recording.md": {
-    "en": "5c9d15de8ac8be23",
-    "fr": "94d4790a36e83ae0"
+    "en": "fd8d4927ea8ea578",
+    "fr": "5e03dcfe2bde42d4"
   },
   "dev/tools/simulator-page.md": {
     "en": "527143a435c775ba",
@@ -272,12 +272,12 @@
     "fr": "7260abc3396aff87"
   },
   "user/appendix/faq.md": {
-    "en": "4be26b5d4fd3f9e8",
-    "fr": "f89aca7298f6b322"
+    "en": "366cb5d34a4dcac7",
+    "fr": "b69fb7731678db0c"
   },
   "user/appendix/glossary.md": {
-    "en": "da5a5ad2199751f0",
-    "fr": "93058188f5a8564d"
+    "en": "24285cb933268547",
+    "fr": "4cc6b3791de4debd"
   },
   "user/appendix/troubleshooting.md": {
     "en": "ed31048e580aefec",
@@ -288,16 +288,16 @@
     "fr": "aa2d0988a8bfb730"
   },
   "user/capabilities/mic.md": {
-    "en": "ce9eda09a43f1b3b",
-    "fr": "74fa578f0a7bbe21"
+    "en": "ffcb163de048152a",
+    "fr": "7ed6eac93f7e70c5"
   },
   "user/capabilities/motion.md": {
     "en": "2169595ccc02ea80",
     "fr": "b21035a27831734e"
   },
   "user/capabilities/overview.md": {
-    "en": "d3aefbf9b867d4b3",
-    "fr": "b0e99824ccb994eb"
+    "en": "d2f3eb9e6baa126b",
+    "fr": "1c88767e9fa51825"
   },
   "user/capabilities/presence.md": {
     "en": "0f3c26be56cb2d58",
@@ -312,16 +312,16 @@
     "fr": "9b92c2d275c7dff4"
   },
   "user/capabilities/speaker.md": {
-    "en": "38cd541d2aca3ebd",
-    "fr": "72f23cac271019fe"
+    "en": "b71ddebca71ee5ce",
+    "fr": "26b789003be2b86b"
   },
   "user/customize/effects.md": {
     "en": "4320e273dd9670f7",
     "fr": "0847d8deae80da50"
   },
   "user/customize/modes.md": {
-    "en": "bb9e08d9c36874aa",
-    "fr": "7c78665758425e16"
+    "en": "d1c4f922e833c277",
+    "fr": "c9d52e42899e20e3"
   },
   "user/customize/settings.md": {
     "en": "bd50c1d60ce516c3",
@@ -360,24 +360,32 @@
     "fr": "a9a3d0111c0cb98c"
   },
   "user/home-assistant/entities.md": {
-    "en": "de1876e46356b10c",
-    "fr": "439bd1b5bbab3aa0"
+    "en": "d02f89b0343e24a0",
+    "fr": "a49581c86ff82f3f"
   },
   "user/home-assistant/flights-integration.md": {
     "en": "1150265744db56ca",
     "fr": "0b08849fece75307"
   },
+  "user/home-assistant/media-player.md": {
+    "en": "01bdadf1d9faad77",
+    "fr": "1daadbe18d084613"
+  },
   "user/home-assistant/notifications.md": {
-    "en": "b6d21e228f49b023",
-    "fr": "ac0322a6ef348c27"
+    "en": "a199d7fdb074e454",
+    "fr": "64b8604d50d98a96"
   },
   "user/home-assistant/overview.md": {
-    "en": "ac859835e3d561b4",
-    "fr": "97de8c1902965d89"
+    "en": "dae099d9b1a431d0",
+    "fr": "cbc9767677b01c6f"
   },
   "user/home-assistant/services.md": {
     "en": "8469d6b4b03ec5b2",
     "fr": "45e85486932ed157"
+  },
+  "user/home-assistant/voice-assistant.md": {
+    "en": "94d4d4d0b095fc0d",
+    "fr": "9d776a3551a511b1"
   },
   "user/projects/add-your-project.md": {
     "en": "c2f03c40206e5192",
@@ -392,8 +400,8 @@
     "fr": "07dfb84db64c9a06"
   },
   "user/projects/megazillo.md": {
-    "en": "ad40eee10761a489",
-    "fr": "188e5267e7224f4b"
+    "en": "c8054eb48d756d57",
+    "fr": "8cbc7902ad29afdc"
   },
   "user/projects/zillominee-effects.md": {
     "en": "4a20ea3f4167d7f5",
@@ -404,8 +412,8 @@
     "fr": "e9154e51e3857c5a"
   },
   "user/start/everyday-use.md": {
-    "en": "36192e7c6a1a5b7c",
-    "fr": "7d9b72b2c986811e"
+    "en": "c8686d6c905f420b",
+    "fr": "56871ba9df9e694e"
   },
   "user/start/requirements.md": {
     "en": "8ca255340d461fb4",
@@ -424,8 +432,8 @@
     "fr": "3a3ccd95bf2a5ecc"
   },
   "user/streaming/relay-and-dlna.md": {
-    "en": "bfdd635a84abad25",
-    "fr": "b2dbca6e614548c4"
+    "en": "40486c8c08afa133",
+    "fr": "d0878e2e6a900172"
   },
   "user/web/overview.md": {
     "en": "10f90bb8e9b6ed07",

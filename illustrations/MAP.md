@@ -144,7 +144,7 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/storm-window` | the storm effect (behind a window, the city out of focus, the drops and the cat) | `user/projects/megazillo-effects` | `E/storm*` |
 | `megazillo/effects/storm-street` | the storm effect (in the street, the shops, the umbrellas and a car) | `user/projects/megazillo-effects` | `E/storm*` |
 | `megazillo/effects/storm-sea` | the storm effect (at sea, the lighthouse, the boat and two strikes of lightning) | `user/projects/megazillo-effects` | `E/storm*` |
-| `megazillo/effects/vu-meter` | the vu_meter effect (`finish: cream`), a sound that grows, then silence (record.ts `sound`) | `user/projects/megazillo-effects` | `E/vu_meter*` |
+| `megazillo/effects/vu-meter` | the vu_meter effect (`finish: cream`), a sound that grows, then silence (record.ts `sound`) | `user/home-assistant/voice-assistant`, `user/projects/megazillo-effects` | `E/vu_meter*` |
 | `megazillo/effects/vu-meter-cassette` | the vu_meter_cassette effect, the same sound | `user/projects/megazillo-effects` | `E/vu_meter*` |
 | `megazillo/effects/demo` | the demo effect (`chapter: copper`, the copper bars around the name, the words that go by) | `user/projects/megazillo-effects` | `E/demo.*`, `E/demo_*` |
 | `megazillo/effects/demo-pc` | the demo_pc effect (`speed: 2`, the plate under its two lamps, then the cloud of dots) | `user/projects/megazillo-effects` | `E/demo.*`, `E/demo_*` |
@@ -166,7 +166,7 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/notifications/doorbell-fr` | the same in French | `user/start/everyday-use`, `user/home-assistant/notifications`, `user/home-assistant/automations`, `index` | `S/notification.cpp`, `S/clock_view.cpp` |
 | `megazillo/views/clock` | the clock mode's view | `index`, `user/projects/index`, `user/projects/megazillo`, `user/start/what-is-zilloscope` | `S/clock_view.cpp` |
 | `megazillo/views/weather` | the weather mode's view | `index`, `user/home-assistant/automations`, `user/projects/megazillo`, `user/start/everyday-use` | `S/weather_view.cpp`, `S/weather_icons.cpp` |
-| `megazillo/views/media` | the media mode's view (the players of `megazillo.simulator.json`'s inputs) | `user/customize/modes`, `user/home-assistant/automations`, `user/projects/megazillo` | `S/media_view.cpp` |
+| `megazillo/views/media` | the media mode's view: a track then a radio, invented, each with its cover (`inputs` of the list; the covers: `illustrations/covers/`, drawn by `scripts/covers.py`) | `user/customize/modes`, `user/home-assistant/automations`, `user/projects/megazillo` | `S/media_view.cpp` |
 | `megazillo/views/flights` | the flights mode's view, the radar and the cards (the sky of `megazillo.simulator.json`'s inputs) | `user/customize/modes`, `user/projects/megazillo` | `S/flights_view.cpp`, `components/zilloscope_gfx/radar.cpp`, `components/zilloscope_mode_flights/` |
 | `megazillo/views/flights-radar` | the same view, the radar alone (`card: false`) | `user/customize/modes` | the same |
 | `megazillo/views/flights-board` | the same view, the departure board (`radar: false`) | `user/customize/modes` | the same |
@@ -256,6 +256,7 @@ languages.
 |---|---|---|---|
 | `user/home-assistant/overview` | 1 | the display, Home Assistant (entities, services, automations, dashboard and card, the Cast add-on), a phone; native API, E1.31, DLNA | the architecture: `components/zilloscope/`, `addon/`, `web/card/` |
 | `user/home-assistant/device` | 1 | mock-up of Settings › Devices & services: the "Discovered" card of Megazillo, Add | Home Assistant's interface |
+| `user/home-assistant/voice-assistant` | 1 | a voice command: the display's microphone waits for the wake word → Home Assistant (speech to text, agent, text to speech) → the display's speaker | the YAML of the page (ESPHome's `micro_wake_word`, `voice_assistant`) |
 | `user/home-assistant/card` | 2 | mock-ups of the Dashboards page with its ⋮ › Resources menu, and of the Add resource dialog | Home Assistant's interface; the resource address (`tools/deploy_card.py`) |
 | `user/streaming/relay-and-dlna` | 1 | the add-on's flow: Home Assistant's Media and a phone (DLNA) → DLNA player → E1.31 relay, another sender → relay; relay → display (E1.31) and card (WebSocket) | `addon/` (relay, cast), the card's `relay` option |
 
