@@ -29,7 +29,7 @@ Assistant before any real drawing:
 | Created | Content |
 |---|---|
 | `esphome/components/<name>_screens/` | a placeholder screen for every slot (its name, a colour, the status line), a notification screen and a clock view, for this size only |
-| `esphome/components/<name>_effects/` | an example effect, `gradient` |
+| `esphome/components/<name>_effects/` | an example effect, `gradient`, and `pen.h`, the core’s pen of pixel art at this size |
 | `esphome/devices/<name>.yaml` | the shared YAML: screens, the `clock`, `effects` and `paint` modes, the dashboard’s entities |
 | `esphome/devices/<name>.simulator.json` | free ports for the simulator and a MAC of its own, mDNS off |
 | `CLAUDE.md`, `README.md` | the project’s instructions and presentation |
