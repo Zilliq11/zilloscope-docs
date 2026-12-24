@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 82 effets, tirés de 37 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 83 effets, tirés de 38 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -649,6 +649,36 @@ fois plus vite.
 
 ![L’effet demo_pc](/media/megazillo/effects/demo-pc.webp)
 
+## Le sauvetage
+
+Vingt gnomes qui rentrent chez eux tout seuls, à travers une grotte à trois étages (type `rescue`). Ils tombent un par
+un d’une trappe, marchent droit devant eux et font demi-tour devant les murs. Là où le chemin est coupé, le premier
+arrivé se met au travail : il construit un pont au-dessus de l’eau, creuse un tunnel dans un mur, un puits ou une rampe
+vers l’étage du dessous, ou pose une bombe. Pour un pont ou une bombe, un autre retient la troupe en attendant. Tout le
+monde rentre, et une autre grotte arrive toutes les 57 secondes.
+
+**`rescue`** : quatre endroits à tour de rôle. En haut à droite, le nombre de gnomes rentrés ; quatre coins encadrent
+celui qui travaille, ou celui qui est en tête. Les images ci-dessous vont deux fois plus vite.
+
+Une vieille mine (`place: mine`), ses étais en bois, ses lampes qui vacillent, une pierre précieuse çà et là dans la
+roche.
+
+![L’effet rescue, dans la vieille mine](/media/megazillo/effects/rescue-mine.webp)
+
+Sous un jardin (`place: garden`) : le premier étage est à l’air libre, sous les nuages ; en dessous, des racines
+pendent dans la terre.
+
+![L’effet rescue, sous le jardin](/media/megazillo/effects/rescue-garden.webp)
+
+Des grottes de glace (`place: ice`), couvertes de neige, où la glace scintille.
+
+![L’effet rescue, dans les grottes de glace](/media/megazillo/effects/rescue-ice.webp)
+
+Un mécanisme d’horloge (`place: works`) : des plaques et des rivets, des roues qui tournent au fond, une eau verte qui
+bout.
+
+![L’effet rescue, dans l’horloge](/media/megazillo/effects/rescue-works.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -682,6 +712,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `plasma` | `style` : `megazillo` (le plasma propre à Megazillo, par défaut), `lava` (une lampe à lave dans une grande cuve) ou `neon` (les lignes de niveau d’un plasma, en néon) ; `speed` |
 | `plumber` | `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `day` (jour), `cave` (grotte), `forest` (forêt) ou `castle` (château) ; `hud` : les pièces et le temps restant en haut (`true` par défaut) ; `speed` (à `1`, un nouveau niveau toutes les 48 s) |
 | `racer` | `vehicle` : `car` (une voiture décapotable, par défaut), `motorbike` (une moto) ou `formula` (un grand prix) ; `style` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester : `coast` (la côte), `desert` (le désert), `city` (la ville) ou `alps` (la montagne), sans effet avec `vehicle: formula`, qui a son propre circuit ; `hud` : le temps ou la place, la vitesse et le nom de l’étape (`true` par défaut) ; `speed` (à `1`, une nouvelle étape toutes les 45 s) |
+| `rescue` | `place` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester : `mine` (la mine), `garden` (le jardin), `ice` (la glace) ou `works` (l’horloge) ; `hud` : le nombre de gnomes rentrés et les coins autour de l’un d’eux (`true` par défaut ; sans eux, le nom de l’endroit et les mots de la fin restent) ; `speed` (à `1`, une nouvelle grotte toutes les 57 s) |
 | `screensavers` | `style` : `tour` (les six à tour de rôle, par défaut) ou celui où rester : `pipes` (tuyaux), `flying` (objets volants), `lines` (lignes), `logo`, `maze` (labyrinthe) ou `skyline` (ville) ; `pipes`, `flying`, `lines`, `logo`, `maze`, `skyline` : `false` retire celui-là de la tournée (`true` par défaut ; il doit en rester au moins un) ; `shuffle` : un nouvel ordre à chaque tour (`true` par défaut), ou toujours l’ordre ci-dessus ; `duration` : les secondes de chacun, de `20` à `55` (`45` par défaut) ; `tube` : le vieux tube qui se ferme et se rouvre entre deux (`true` par défaut), ou une coupe franche ; `speed` |
 | `shooter` | `style` : `console` (des sprites ombrés dans des mondes peints, par défaut) ou `shadows` (des silhouettes sombres sur un ciel lumineux) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `belt` (la ceinture de roches), `hive` (la ruche), `clouds` (les nuages) ou `foundry` (la fonderie) ; `hud` : le score, la charge du gros tir et la force du boss (`true` par défaut) ; `speed` (à `1`, un nouveau raid toutes les 48 s) |
 | `snow` | `speed` |

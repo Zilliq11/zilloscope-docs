@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 82 effects, made from 37 effect types: one type gives several effects with different options. In
+Megazillo has 83 effects, made from 38 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -624,6 +624,33 @@ of dots that goes from one shape to the next. The image shows the last two, twic
 
 ![The demo_pc effect](/media/megazillo/effects/demo-pc.webp)
 
+## The rescue
+
+Twenty gnomes who go home by themselves, through a cave on three floors (type `rescue`). They fall in one by one through
+a trapdoor, walk straight on, and turn back at walls. Where the way is cut, the first one to get there goes to work: it
+builds a bridge over the water, digs a tunnel through a wall, a shaft or a ramp down to the next floor, or lays a bomb.
+For a bridge or a bomb, another one holds the others back in the meantime. Everybody gets home, and another cave comes
+every 57 seconds.
+
+**`rescue`**: four places in turn. At the top right, the number of gnomes who are home; four corners frame the one who
+works, or the one who is ahead. The images below go twice as fast.
+
+An old mine (`place: mine`), its props of wood, its lamps that flicker, a gem here and there in the rock.
+
+![The rescue effect, in the old mine](/media/megazillo/effects/rescue-mine.webp)
+
+Under a garden (`place: garden`): the first floor is in the open, under the clouds; below it, roots hang in the earth.
+
+![The rescue effect, under the garden](/media/megazillo/effects/rescue-garden.webp)
+
+Ice caves (`place: ice`), covered with snow, where the ice glitters.
+
+![The rescue effect, in the ice caves](/media/megazillo/effects/rescue-ice.webp)
+
+Clockworks (`place: works`): plates and rivets, wheels that turn in the background, a green water that boils.
+
+![The rescue effect, in the clockworks](/media/megazillo/effects/rescue-works.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -657,6 +684,7 @@ faster), `1` by default, unless stated otherwise.
 | `plasma` | `style`: `megazillo` (Megazillo’s own plasma, the default), `lava` (a lava lamp in a wide tank) or `neon` (the contour lines of a plasma, in neon); `speed` |
 | `plumber` | `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `day`, `cave`, `forest` or `castle`; `hud`: the coins and the time left at the top (`true` by default); `speed` (at `1`, a new level every 48 s) |
 | `racer` | `vehicle`: `car` (an open car, the default), `motorbike` or `formula` (a grand prix); `style`: `tour` (the four places in turn, the default) or the one to stay in: `coast`, `desert`, `city` or `alps` (no effect with `vehicle: formula`, which has its own circuit); `hud`: the time or the position, the speed and the name of the stage (`true` by default); `speed` (at `1`, a new stage every 45 s) |
+| `rescue` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `mine`, `garden`, `ice` or `works` (the clockworks); `hud`: the number of gnomes who are home and the corners around one of them (`true` by default; without them, the name of the place and the words at the end stay); `speed` (at `1`, a new cave every 57 s) |
 | `screensavers` | `style`: `tour` (the six savers in turn, the default) or the one to stay on: `pipes`, `flying`, `lines`, `logo`, `maze` or `skyline`; `pipes`, `flying`, `lines`, `logo`, `maze`, `skyline`: `false` leaves that one out of the tour (`true` by default; at least one must stay); `shuffle`: a new order each round (`true` by default), or always the order above; `duration`: the seconds of each one, from `20` to `55` (`45` by default); `tube`: the old tube that shuts and opens again between two savers (`true` by default), or a plain cut; `speed` |
 | `shooter` | `style`: `console` (shaded sprites in painted worlds, the default) or `shadows` (dark shapes against a bright sky); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `belt`, `hive`, `clouds` or `foundry`; `hud`: the score, the charge of the big shot and the boss’s strength (`true` by default); `speed` (at `1`, a new raid every 48 s) |
 | `snow` | `speed` |

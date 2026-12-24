@@ -148,6 +148,10 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/vu-meter-cassette` | the vu_meter_cassette effect, the same sound | `user/projects/megazillo-effects` | `E/vu_meter*` |
 | `megazillo/effects/demo` | the demo effect (`chapter: copper`, the copper bars around the name, the words that go by) | `user/projects/megazillo-effects` | `E/demo.*`, `E/demo_*` |
 | `megazillo/effects/demo-pc` | the demo_pc effect (`speed: 2`, the plate under its two lamps, then the cloud of dots) | `user/projects/megazillo-effects` | `E/demo.*`, `E/demo_*` |
+| `megazillo/effects/rescue-mine` | the rescue effect (`speed: 2`, in the old mine, a bridge, then a bomb) | `user/projects/megazillo-effects` | `E/rescue*` |
+| `megazillo/effects/rescue-garden` | the rescue effect (`speed: 2`, under the garden, a bridge, then a bomb) | `user/projects/megazillo-effects` | `E/rescue*` |
+| `megazillo/effects/rescue-ice` | the rescue effect (`speed: 2`, in the ice caves, a tunnel, then a bridge) | `user/projects/megazillo-effects` | `E/rescue*` |
+| `megazillo/effects/rescue-works` | the rescue effect (`speed: 2`, in the clockworks, a bomb, a tunnel, then a ramp) | `user/projects/megazillo-effects` | `E/rescue*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

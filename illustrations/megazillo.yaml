@@ -155,6 +155,16 @@ illustrations:
   effects/demo: { effect_type: demo, options: { chapter: copper }, seconds: 7.2, still: 5 }
   # demo_pc: twice as fast, a chapter every 5 s: the plate under its lamps, then the dots
   effects/demo-pc: { effect_type: demo, options: { style: pc, speed: "2" }, seconds: 10, still: 3 }
+  # rescue: each place, from the start of a cave, twice as fast: the bridge, the tunnel or the bomb of the first floor,
+  # then the way down; the stills as a bomb goes off, as another one burns, on a bridge, in a tunnel
+  effects/rescue-mine:
+    { effect_type: rescue, options: { place: mine, speed: "2" }, seconds: 8, still: 6.13 }
+  effects/rescue-garden:
+    { effect_type: rescue, options: { place: garden, speed: "2" }, seconds: 8, still: 5.4 }
+  effects/rescue-ice:
+    { effect_type: rescue, options: { place: ice, speed: "2" }, seconds: 8, still: 5.4 }
+  effects/rescue-works:
+    { effect_type: rescue, options: { place: works, speed: "2" }, seconds: 8, still: 6 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:
