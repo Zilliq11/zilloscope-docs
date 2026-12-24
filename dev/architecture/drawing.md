@@ -64,7 +64,12 @@ Hashes, for what is drawn from a number rather than from a generator (a particle
 | `fx::tmul`, `fx::round_js`, `fx::below`, `fx::rangef` | the lab’s computations, identical |
 | `fx::turn(now, period)`, `fx::units(radians)`, `fx::wrapf(x, n)` | an angle on the table turning once a period; radians as table steps; a position in a looping world |
 | `fx::channel(v)` | a colour channel rounded once and bounded to 0..255 |
-| `fx::smoothstep(t)`, `smoothstep(a, b, v)` | the smooth step 3t² − 2t³, of t or of v between a and b |
+| `fx::smoothstep(t)`, `smoothstep(a, b, v)`, `ease(t)` | the smooth step 3t² − 2t³, of t, of v between a and b, or of any t (0 before 0, 1 after 1) |
+| `fx::bounce(v, n)` | there and back between 0 and n |
+| `fx::turn_of(x, y)` | the direction of a vector on the sine table (256 per turn): a quick arctangent, the same float everywhere |
+| `fx::decay(x)` | e⁻ˣ for x ≥ 0, the same float everywhere |
+| `fx::hsvf(h, s, v)` | a hue in turns, a saturation and a value to a colour in floats (`fx::Colorf`), to round once it is mixed |
+| `fx::word(rgb)`, `color_of`, `write(q, word)`, `between(a, b, k)` | a colour in one word, in the order of the canvas’s bytes, for fast loops: its three bytes written, two of them mixed |
 | `fx::table_phase(now, rate)` | an angle on the table turning at `rate` thousandths of a step per second, exact however long the time |
 | `fx::gradient` | a colour table from stops |
 | `fx::make_sprite`, `make_palette` | sprites written as lines of text, and their colour variants |
@@ -94,7 +99,7 @@ light of its cells (births flash, the dead leave trails, a halo), and `life_patt
 project gives the seeds and the colours (the `life` of both projects).
 
 `zilloscope_fx/cycles.h` draws at random from the time only (`hash32`, `rng_of`, `cycle_at`): a mirror that joins late
-finds the same draws.
+finds the same draws. `hash_xy(x, y)` is the hash of a place, for the grain of a texture.
 
 Each project also has its kit, which stays in the project: the Zillominee’s `kit.h`; Megazillo’s `palette.h`, and its
 `pen.h`, the core’s pen at its size. A helper wanted by two projects goes into `zilloscope_fx`.

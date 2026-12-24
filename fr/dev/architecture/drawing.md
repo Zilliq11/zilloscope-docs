@@ -67,7 +67,12 @@ partout.
 | `fx::tmul`, `fx::round_js`, `fx::below`, `fx::rangef` | les calculs du laboratoire, à l’identique |
 | `fx::turn(now, period)`, `fx::units(radians)`, `fx::wrapf(x, n)` | un angle sur la table qui fait un tour par période ; des radians en pas de la table ; une position dans un monde qui boucle |
 | `fx::channel(v)` | une composante de couleur arrondie une fois et bornée à 0..255 |
-| `fx::smoothstep(t)`, `smoothstep(a, b, v)` | le pas lissé 3t² − 2t³, de t ou de v entre a et b |
+| `fx::smoothstep(t)`, `smoothstep(a, b, v)`, `ease(t)` | le pas lissé 3t² − 2t³, de t, de v entre a et b, ou d’un t quelconque (0 avant 0, 1 après 1) |
+| `fx::bounce(v, n)` | l’aller-retour entre 0 et n |
+| `fx::turn_of(x, y)` | la direction d’un vecteur sur la table de sinus (256 par tour) : une arctangente rapide, le même flottant partout |
+| `fx::decay(x)` | e⁻ˣ pour x ≥ 0, le même flottant partout |
+| `fx::hsvf(h, s, v)` | une teinte en tours, une saturation et une valeur vers une couleur en flottants (`fx::Colorf`), à arrondir une fois mélangée |
+| `fx::word(rgb)`, `color_of`, `write(q, word)`, `between(a, b, k)` | une couleur en un mot, dans l’ordre des octets du canevas, pour les boucles rapides : ses trois octets écrits, deux couleurs mélangées |
 | `fx::table_phase(now, rate)` | un angle sur la table tournant de `rate` millièmes de pas par seconde, exact quelle que soit la durée |
 | `fx::gradient` | une table de couleurs depuis des arrêts |
 | `fx::make_sprite`, `make_palette` | des sprites écrits en lignes de texte, et leurs variantes de couleurs |
@@ -98,7 +103,7 @@ halo), et `life_patterns.h` contient les motifs célèbres. Un projet donne les 
 deux projets).
 
 `zilloscope_fx/cycles.h` tire au hasard à partir du temps seul (`hash32`, `rng_of`, `cycle_at`) : un miroir qui arrive
-en retard retrouve les mêmes tirages.
+en retard retrouve les mêmes tirages. `hash_xy(x, y)` est le hachage d’un endroit, pour le grain d’une texture.
 
 Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee ; `palette.h` de Megazillo, et son
 `pen.h`, le crayon du socle à sa taille. Une aide voulue par deux projets va dans `zilloscope_fx`.
