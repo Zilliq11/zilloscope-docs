@@ -70,7 +70,9 @@ From the cheapest to the heaviest:
 | 3. the display | `effect_timing: true`, then `tools/measure_effects.py <yaml> [effect…]` (`--mode <mode>…` for a mode’s view) | the render time in the real loop, and the passes that caught up steps |
 
 The second stage flashes the board: a test board, never a display in service. The third needs a measurement firmware
-flashed, then the usual firmware put back, built from the last commit. The first two in detail:
+flashed, then the usual firmware put back, built from the last commit. Megazillo has a file for that firmware,
+`megazillo-timing.yaml`, with every effect of the project in it: compiled, it also says whether everything fits in the
+flash. The first two in detail:
 [An effect, step by step](/dev/custom/component-effect#_4-measuring-it).
 
 ## Checking

@@ -72,8 +72,9 @@ Du moins cher au plus lourd :
 | 3. l’afficheur | `effect_timing: true`, puis `tools/measure_effects.py <yaml> [effet…]` (`--mode <mode>…` pour la vue d’un mode) | le temps de dessin dans la vraie boucle, et les passages qui ont rattrapé des pas |
 
 Le deuxième étage flashe la carte : une carte de test, jamais un afficheur en service. Le troisième demande de flasher
-un firmware de mesure, puis de remettre le firmware habituel, construit depuis le dernier commit. Le détail des deux
-premiers : [Un effet, pas à pas](/fr/dev/custom/component-effect#_4-le-mesurer).
+un firmware de mesure, puis de remettre le firmware habituel, construit depuis le dernier commit. Megazillo a un fichier
+pour ce firmware, `megazillo-timing.yaml`, avec tous les effets du projet : compilé, il dit aussi si tout tient dans la
+flash. Le détail des deux premiers : [Un effet, pas à pas](/fr/dev/custom/component-effect#_4-le-mesurer).
 
 ## Vérifier
 

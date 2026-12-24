@@ -15,14 +15,14 @@
     "render": "c13cde8930c47965"
   },
   "effects/artillery": {
-    "recording": "183ec6174fb9928c",
-    "frames": "9925d6cb8aa515a6",
-    "render": "96a5a966a8088509"
+    "recording": "0ff6cf0711cddbf7",
+    "frames": "cf7f98e59633b131",
+    "render": "93d938cef4cc1745"
   },
   "effects/artillery-close-up": {
-    "recording": "0a27e2ac15c81ce7",
-    "frames": "27b8507df397c51d",
-    "render": "61c5ca42809492e6"
+    "recording": "f11304db176eadf5",
+    "frames": "751b826cb05d4d9f",
+    "render": "1510d97755923d29"
   },
   "effects/aurora": {
     "recording": "a44af2bfb2455d70",
@@ -65,8 +65,8 @@
     "render": "c13cde8930c47965"
   },
   "effects/crossing": {
-    "recording": "f7a8ee1a97b0d46c",
-    "frames": "18938b2b7112f582",
+    "recording": "3af40d74a531a1ba",
+    "frames": "b50f8c81cb9f83ca",
     "render": "9f7fa832ea4d5756"
   },
   "effects/crystals": {
@@ -215,12 +215,12 @@
     "render": "9df7cbd10d463a4f"
   },
   "effects/muncher": {
-    "recording": "ca7b90504db22075",
+    "recording": "a49a34a4d4b26ee1",
     "frames": "345b7ee8744bc3ff",
     "render": "34b7e52a1824cfcc"
   },
   "effects/muncher-retro": {
-    "recording": "0a65f2750b440fe0",
+    "recording": "4a68b8fae0a80165",
     "frames": "b622051f88191228",
     "render": "db8d997ea7a39ec2"
   },

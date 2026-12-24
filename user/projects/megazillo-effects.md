@@ -500,8 +500,9 @@ vehicles, its own road and the things that lie around it. The points of the four
 A hungry hero in a maze, who plays by himself (type `muncher`). He eats every crumb while four pursuers hunt him, each
 in its own way. Four large crumbs turn the hunt round: for five seconds, the pursuers are afraid and slow, and it is the
 hero who catches them, for twice as many points each time. One who is caught goes home, two eyes in a bubble, then comes
-out again. A tunnel leads from one side of the maze to the other, and the hero has three lives. Every level is won, in
-another maze each time; then the hunt goes by in large, and the next level begins, every 55 seconds.
+out again. A tunnel leads from one side of the maze to the other, and the hero has three lives. He nearly always
+wins, in another maze each time; about one game in eight is lost, when there was almost nothing left to eat. Then the
+hunt goes by in large, and the next level begins, every 55 seconds.
 
 **`muncher`**: four worlds in turn, each with its hero and its pursuers. A hamster runs from cats between the hedges of a
 garden, a puffer fish from sharks in the coral, a pumpkin from ghosts in a dark manor, where the light follows it, and a
@@ -537,7 +538,7 @@ to its shot, then to what it hits.
 Animals who cross roads, rails and rivers by themselves, from left to right (type `crossing`): a frog, a rabbit, a hen,
 a hedgehog and a duck. Each one waits for a gap between the cars, minds the signals of the trains, and rides on what
 floats to get over the water. Nobody is hurt: whoever is bumped flies off, in a burst of stars or a splash, then starts
-again. Once all are home, on the right, another crossing begins, every 33 seconds.
+again. Once all are home, on the right, another crossing begins, every 30 seconds.
 
 **`crossing`**: four places in turn, with other vehicles and other things that float in each: the country, with its
 tractors, its logs and its water lilies; the city at night, with its taxis, its barges and its street lamps; the
@@ -576,7 +577,7 @@ faster), `1` by default, unless stated otherwise.
 | `bombers` | `style`: `classic` (in daylight, the default) or `dark` (lit by the lamps, the fuses and the flames); `arena`: `tour` (the four arenas in turn, the default) or the one to stay in: `garden`, `ice`, `factory` or `beach`; `speed` (at `1`, a new round every 49 s) |
 | `bricks` | `style`: `classic` (a paddle at the bottom, the default), `duel` (two paddles at the sides, the wall between them, each one’s bricks counted) or `pictures` (the wall is a picture in small bricks); `speed` (at `1`, a new wall every 45 s) |
 | `bubbles` | `speed` |
-| `crossing` | `animals`: how many cross, `random` (another number each time, the default) or from `1` to `10`; `place`: `tour` (the four places in turn, the default) or the one to stay in: `country`, `city`, `jungle` or `winter`; `hud`: the dots of the crossings made (`true` by default; without them, the name of the place and the words at the end stay); `speed` (at `1`, a new crossing every 33 s) |
+| `crossing` | `animals`: how many cross, `random` (another number each time, the default) or from `1` to `10`; `place`: `tour` (the four places in turn, the default) or the one to stay in: `country`, `city`, `jungle` or `winter`; `hud`: the dots of the crossings made (`true` by default; without them, the name of the place and the words at the end stay); `speed` (at `1`, a new crossing every 30 s) |
 | `crystals` | `speed` |
 | `demons` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `base` (the moon base), `citadel`, `foundry` or `inferno`; `hud`: the bar under the view (`true` by default; without it, the view takes the whole height, and only the weapon, the name of the place and the score at the end stay); `speed` (at `1`, a new map every 45 s) |
 | `dungeon` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `crypt`, `sewers`, `temple` or `forge`; `hud`: the four faces and their life, the map and the line of text (`true` by default; without them, the name of the place stays, and in a fight the name of the monster, its strength and the figures of the blows); `speed` (at `1`, a new level every 45 s) |

@@ -518,8 +518,9 @@ Un héros affamé dans un labyrinthe, qui joue tout seul (type `muncher`). Il ma
 poursuivants le chassent, chacun à sa façon. Quatre grosses miettes renversent la chasse : pendant cinq secondes, les
 poursuivants ont peur et ralentissent, et c’est le héros qui les attrape, pour deux fois plus de points à chaque fois.
 Celui qui est attrapé rentre chez lui, deux yeux dans une bulle, puis ressort. Un tunnel relie les deux côtés du
-labyrinthe, et le héros a trois vies. Chaque niveau est gagné, dans un autre labyrinthe à chaque fois ; puis la chasse
-passe en grand, et le niveau suivant commence, toutes les 55 secondes.
+labyrinthe, et le héros a trois vies. Il gagne presque toujours, dans un autre labyrinthe à chaque fois ; environ une partie
+sur huit est perdue, quand il ne restait presque plus rien à manger. Puis la chasse passe en grand, et le niveau suivant
+commence, toutes les 55 secondes.
 
 **`muncher`** : quatre mondes à tour de rôle, chacun avec son héros et ses poursuivants. Un hamster fuit des chats entre
 les haies d’un jardin, un poisson-globe des requins dans le corail, une citrouille des fantômes dans un manoir sombre,
@@ -558,7 +559,7 @@ Des animaux qui traversent tout seuls des routes, des voies ferrées et des rivi
 `crossing`) : une grenouille, un lapin, une poule, un hérisson et un canard. Chacun attend un trou entre les voitures,
 fait attention aux signaux des trains, et monte sur ce qui flotte pour passer l’eau. Personne n’est blessé : qui se fait
 bousculer s’envole, dans une volée d’étoiles ou une gerbe d’eau, puis repart du début. Quand tous sont arrivés, à
-droite, une autre traversée commence, toutes les 33 secondes.
+droite, une autre traversée commence, toutes les 30 secondes.
 
 **`crossing`** : quatre endroits à tour de rôle, avec dans chacun d’autres véhicules et d’autres choses qui flottent :
 la campagne, ses tracteurs, ses rondins et ses nénuphars ; la ville la nuit, ses taxis, ses péniches et ses
@@ -598,7 +599,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `bombers` | `style` : `classic` (en plein jour, par défaut) ou `dark` (éclairé par les lampes, les mèches et les flammes) ; `arena` : `tour` (les quatre arènes à tour de rôle, par défaut), ou celle où rester : `garden` (jardin), `ice` (glace), `factory` (usine) ou `beach` (plage) ; `speed` (à `1`, une nouvelle manche toutes les 49 s) |
 | `bricks` | `style` : `classic` (une raquette en bas, par défaut), `duel` (deux raquettes sur les côtés, le mur entre elles, les briques de chacune comptées) ou `pictures` (le mur est une image en petites briques) ; `speed` (à `1`, un nouveau mur toutes les 45 s) |
 | `bubbles` | `speed` |
-| `crossing` | `animals` : combien d’animaux traversent, `random` (un autre nombre à chaque fois, par défaut) ou de `1` à `10` ; `place` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester : `country` (la campagne), `city` (la ville), `jungle` (la jungle) ou `winter` (la neige) ; `hud` : les points des traversées faites (`true` par défaut ; sans eux, le nom de l’endroit et les mots de la fin restent) ; `speed` (à `1`, une nouvelle traversée toutes les 33 s) |
+| `crossing` | `animals` : combien d’animaux traversent, `random` (un autre nombre à chaque fois, par défaut) ou de `1` à `10` ; `place` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester : `country` (la campagne), `city` (la ville), `jungle` (la jungle) ou `winter` (la neige) ; `hud` : les points des traversées faites (`true` par défaut ; sans eux, le nom de l’endroit et les mots de la fin restent) ; `speed` (à `1`, une nouvelle traversée toutes les 30 s) |
 | `crystals` | `speed` |
 | `demons` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `base` (la base lunaire), `citadel` (la citadelle), `foundry` (la fonderie) ou `inferno` (l’enfer) ; `hud` : la barre sous la vue (`true` par défaut ; sans elle, la vue prend toute la hauteur, et seuls restent l’arme, le nom du lieu et le score à la fin) ; `speed` (à `1`, une nouvelle carte toutes les 45 s) |
 | `dungeon` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `crypt` (la crypte), `sewers` (les égouts), `temple` (le temple) ou `forge` (la forge) ; `hud` : les quatre visages et leur vie, la carte et la ligne de texte (`true` par défaut ; sans eux, le nom du lieu reste, et pendant un combat le nom du monstre, sa force et les chiffres des coups) ; `speed` (à `1`, un nouveau niveau toutes les 45 s) |
