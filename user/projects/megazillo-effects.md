@@ -176,7 +176,7 @@ edges. A tap on the frame makes them jump. The [motion](/user/capabilities/motio
 image, the display is tilted to the right, then to the left, laid flat and turned in a circle, stood up again, then
 tapped.
 
-![The marbles effect](/media/megazillo/effects/marbles.webp){width=768 height=256}
+![The marbles effect](/media/megazillo/effects/marbles.webp)
 
 ## The brick breaker
 

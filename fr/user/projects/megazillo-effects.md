@@ -179,7 +179,7 @@ Des formes de couleur qui se déforment lentement (type `plasma`).
 sur les bords. Une tape sur le cadre les fait sauter. Il faut la capability [motion](/fr/user/capabilities/motion).
 Sur l’image, l’afficheur est penché à droite, puis à gauche, couché à plat et tourné en rond, redressé, puis tapoté.
 
-![L’effet marbles](/media/megazillo/effects/marbles.webp){width=768 height=256}
+![L’effet marbles](/media/megazillo/effects/marbles.webp)
 
 ## Le casse-brique
 

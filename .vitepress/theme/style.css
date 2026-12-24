@@ -303,6 +303,9 @@ html:not(.dark) .vp-code span { color: var(--shiki-dark, inherit); }
   }
 }
 
+/* An animation made with smaller LEDs, shown as large as the others (config.ts): its pixels stay sharp. */
+.vp-doc img.zs-enlarged { image-rendering: pixelated; }
+
 /* A few of a display's effects (its project page): a grid of equal cells, each the animation and the effect's name. */
 .zs-effects { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; margin: 16px 0; }
 .zs-effects p { margin: 0; text-align: center; font-size: 13px; }

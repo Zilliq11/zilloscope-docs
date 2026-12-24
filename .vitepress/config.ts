@@ -6,7 +6,7 @@
    The navigation and the sidebar come from the table of contents (toc.ts); its pages not written yet are served as
    "under construction" pages (stubs.ts). */
 import { execSync } from 'node:child_process';
-import { existsSync, readFileSync, utimesSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, utimesSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Plugin } from 'vite';
@@ -152,13 +152,38 @@ function imageSize(src: string): [number, number] | undefined {
   return undefined;
 }
 
+/* The size of the largest image of a folder of public/media/ */
+const folderSizes = new Map<string, [number, number]>();
+function largestSize(folder: string): [number, number] {
+  let largest = folderSizes.get(folder);
+  if (!largest) {
+    largest = [0, 0];
+    for (const name of readdirSync(join(ROOT, 'public', folder))) {
+      const size = name.endsWith('.webp') ? imageSize(`${folder}/${name}`) : undefined;
+      if (size && size[0] > largest[0]) largest = size;
+    }
+    folderSizes.set(folder, largest);
+  }
+  return largest;
+}
+
 /* The images load as they come near the screen (markdown.image.lazyLoading). Each one carries its size, so that the
-   page keeps its height until then: a link to a section lands on it. */
+   page keeps its height until then: a link to a section lands on it. An animation of a display too heavy at its full
+   size is made with smaller LEDs (max_mb of illustrations/): it is shown as large as the others of its folder, with
+   sharp pixels (.zs-enlarged). */
 function sizedImages(md: MarkdownRenderer) {
   const render = md.renderer.rules.image!;
   md.renderer.rules.image = (tokens, idx, options, env, self) => {
     const token = tokens[idx];
-    const size = token.attrGet('width') ? undefined : imageSize(token.attrGet('src') ?? '');
+    const src = token.attrGet('src') ?? '';
+    let size = token.attrGet('width') ? undefined : imageSize(src);
+    if (size && src.startsWith('/media/') && src.endsWith('.webp')) {
+      const largest = largestSize(dirname(src));
+      if (largest[0] > size[0] && largest[0] * size[1] === largest[1] * size[0]) {
+        size = largest;
+        token.attrJoin('class', 'zs-enlarged');
+      }
+    }
     if (size) {
       token.attrSet('width', String(size[0]));
       token.attrSet('height', String(size[1]));
