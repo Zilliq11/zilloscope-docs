@@ -160,6 +160,10 @@ Les fichiers complets sont commentés : la plupart des réglages y disent pourqu
 |---|---|
 | ![Ce que jouent les lecteurs de Home Assistant](/media/megazillo/views/media.webp) | ![Le radar et les fiches des avions](/media/megazillo/views/flights.webp) |
 
+| Les valeurs de Home Assistant | Un dessin |
+|---|---|
+| ![Les tuiles : vues, étoiles, usage, impression 3D](/media/megazillo/views/tiles.webp) | ![Un dessin en train de se faire](/media/megazillo/views/paint.webp) |
+
 | Le démarrage | Une mise à jour |
 |---|---|
 | ![Le titre qui tombe au démarrage](/media/megazillo/screens/splash.webp) | ![La mise à jour par le réseau](/media/megazillo/screens/ota.webp) |

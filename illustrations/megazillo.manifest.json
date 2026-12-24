@@ -608,5 +608,10 @@
     "recording": "79456d9f711fcb3c",
     "frames": "c17f9fa4e3fefc48",
     "render": "c13cde8930c47965"
+  },
+  "views/weather-conditions": {
+    "recording": "66d13ed390917bd7",
+    "frames": "3e065c10c1e637d2",
+    "render": "b0dfa17d560d6400"
   }
 }

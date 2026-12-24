@@ -35,7 +35,11 @@ Removing a mode from the list removes it from the display; at least one is neede
 ## The clock
 
 The `zilloscope_mode_clock` mode has no option of its own: the time comes from Home Assistant, and its view draws it.
-Megazillo's view has no option either. The Zillominee's has some:
+Megazillo's view has no option either:
+
+![Megazillo's clock: the time, the line of the seconds, the date](/media/megazillo/views/clock.webp)
+
+The Zillominee's has some:
 
 ```yaml
   - platform: zilloscope_mode_clock
@@ -51,6 +55,11 @@ Megazillo's view has no option either. The Zillominee's has some:
 
 ## The weather
 
+The `zilloscope_mode_weather` mode shows the weather and the temperature, with an animated icon for each condition. On
+Megazillo:
+
+![Megazillo's weather view: sun, rain, storm, snow, fog, then a clear night](/media/megazillo/views/weather-conditions.webp)
+
 | Option | Role |
 |---|---|
 | `entity_id` | Home Assistant's weather entity (`weather.…`): the conditions and the temperature |
@@ -64,6 +73,8 @@ of the icons (`speed`) and the colour of the temperature by steps (`temp_colors`
 The `zilloscope_mode_tiles` mode shows Home Assistant values in turn, each item with its icon: YouTube views, GitHub
 stars, Claude's usage, a 3D print's progress, the display's Wi-Fi. Megazillo has it (view `megazillo_tiles`): the icon on the left, the
 value as large as it fits on the right, or two rows with their gauges; a value that changes is animated.
+
+![Megazillo's tiles, with invented values: YouTube views, GitHub stars, Claude's usage, a 3D print](/media/megazillo/views/tiles.webp)
 
 ```yaml
   - platform: zilloscope_mode_tiles
@@ -101,6 +112,10 @@ value as large as it fits on the right, or two rows with their gauges; a value t
 | `on_change` | how a value that changes is animated: `roll` (its digits roll like a counter, the default), `count` (it counts from the old value to the new one, its gauge with it), `flash`, `bounce` (the icon jumps), `celebrate` with `milestone` (confetti when it goes past a multiple: `milestone: 1000000` for the million views), `none` |
 | `show_if` | the item only while an entity is in one of these states |
 | `dwell`, `transition` | each item's time on screen (`8s`), and how the next one comes (`slide_left`, `fade`, `dissolve`…) |
+
+With `on_change: celebrate` and `milestone: 1000000`, the counter that goes past its million:
+
+![A counter on Megazillo: its digits roll, then confetti as it goes past the million](/media/megazillo/views/tiles-change.webp)
 
 Home Assistant can show one item and stop the rotation: the **Current Item** sensor, the **Item Rotation** switch, the
 `item` service with the item's `label` (or its `name:`, when two items share a label)
@@ -246,3 +261,5 @@ The `zilloscope_mode_paint` mode shows a drawing the display keeps until it rest
 [web page](../web/paint), or an image it keeps, shown by the `paint_show` service. It comes with the paint
 extension: the `zilloscope_paint:` block is needed, else the mode is refused. Drawing from the page, or `paint_show`,
 switches the display to it.
+
+![Megazillo's paint mode, while a house, HELLO and the moon are being drawn](/media/megazillo/views/paint.webp)

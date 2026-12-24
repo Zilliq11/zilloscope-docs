@@ -12,6 +12,8 @@ Megazillo and the Zillominee both have; its configuration is in
 From the first stroke, the display moves to the `paint` mode and shows the drawing while it is being drawn. It keeps
 it until it restarts, even when it moves to another mode and back. To keep it longer, save it as an image (below).
 
+![Megazillo while a house, HELLO and the moon are being drawn](/media/megazillo/views/paint.webp)
+
 Every browser open on the page draws on the same drawing, and each one sees the others' strokes at once.
 
 ## The tools

@@ -35,7 +35,11 @@ mode de la liste le retire de l’afficheur ; il en faut au moins un.
 ## L’horloge
 
 Le mode `zilloscope_mode_clock` n’a pas d’option à lui : l’heure vient de Home Assistant, et sa vue la dessine. La
-vue de Megazillo n’a pas d’option non plus. Celle de la Zillominee en a :
+vue de Megazillo n’a pas d’option non plus :
+
+![L’horloge de Megazillo : l’heure, la ligne des secondes, la date](/media/megazillo/views/clock.webp)
+
+Celle de la Zillominee en a :
 
 ```yaml
   - platform: zilloscope_mode_clock
@@ -51,6 +55,11 @@ vue de Megazillo n’a pas d’option non plus. Celle de la Zillominee en a :
 
 ## La météo
 
+Le mode `zilloscope_mode_weather` montre le temps qu’il fait et la température, avec une icône animée pour chaque
+temps. Sur Megazillo :
+
+![La vue météo de Megazillo : soleil, pluie, orage, neige, brouillard, puis nuit claire](/media/megazillo/views/weather-conditions.webp)
+
 | Option | Rôle |
 |---|---|
 | `entity_id` | l’entité météo de Home Assistant (`weather.…`) : le temps et la température |
@@ -65,6 +74,8 @@ Le mode `zilloscope_mode_tiles` montre des valeurs de Home Assistant à tour de 
 les vues YouTube, les étoiles GitHub, l’usage de Claude, l’avancement d’une impression 3D, le Wi-Fi de l’afficheur. Megazillo l’a (vue
 `megazillo_tiles`) : l’icône à gauche, la valeur aussi grande qu’elle tient à droite, ou deux lignes avec leurs jauges ;
 une valeur qui change est animée.
+
+![Les tuiles de Megazillo, avec des valeurs inventées : vues YouTube, étoiles GitHub, usage de Claude, impression 3D](/media/megazillo/views/tiles.webp)
 
 ```yaml
   - platform: zilloscope_mode_tiles
@@ -102,6 +113,10 @@ une valeur qui change est animée.
 | `on_change` | l’animation d’une valeur qui change : `roll` (ses chiffres roulent comme un compteur, par défaut), `count` (elle compte de l’ancienne valeur à la nouvelle, sa jauge avec elle), `flash`, `bounce` (l’icône saute), `celebrate` avec `milestone` (des confettis quand elle passe un multiple : `milestone: 1000000` pour le million de vues), `none` |
 | `show_if` | l’élément seulement quand une entité est dans l’un de ces états |
 | `dwell`, `transition` | le temps de chaque élément à l’écran (`8s`), et la façon dont le suivant arrive (`slide_left`, `fade`, `dissolve`…) |
+
+Avec `on_change: celebrate` et `milestone: 1000000`, le compteur qui passe son million :
+
+![Un compteur sur Megazillo : ses chiffres roulent, puis des confettis au passage du million](/media/megazillo/views/tiles-change.webp)
 
 Home Assistant peut montrer un élément et arrêter la rotation : le capteur **Current Item**, l’interrupteur
 **Item Rotation**, le service `item` avec le `label` de l’élément (ou son `name:`, quand deux éléments ont le même
@@ -248,3 +263,5 @@ Le mode `zilloscope_mode_paint` montre un dessin que l’afficheur garde jusqu�
 [page web](../web/paint), ou une image qu’il garde, montrée par le service `paint_show`. Il vient avec
 l’extension paint : le bloc `zilloscope_paint:` est nécessaire, sinon le mode est refusé. Dessiner depuis la page, ou
 `paint_show`, fait passer l’afficheur dans ce mode.
+
+![Le mode paint de Megazillo, pendant que se dessinent une maison, HELLO et la lune](/media/megazillo/views/paint.webp)

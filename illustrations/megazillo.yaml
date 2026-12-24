@@ -345,6 +345,18 @@ illustrations:
   # Views of the modes
   views/clock: { view: clock }
   views/weather: { view: weather }
+  # The weather's icons: six conditions, one after the other
+  views/weather-conditions:
+    view: weather
+    seconds: 2
+    parts:
+      - { inputs: { weather.condition: sunny, weather.temperature: "27" } }
+      - { inputs: { weather.condition: rainy, weather.temperature: "14" } }
+      - { inputs: { weather.condition: lightning-rainy, weather.temperature: "19" } }
+      - { inputs: { weather.condition: snowy, weather.temperature: "-2" } }
+      - { inputs: { weather.condition: fog, weather.temperature: "6" } }
+      - { inputs: { weather.condition: clear-night, weather.temperature: "9" } }
+    still: 3
   # The media mode's view: a track then a radio, each with its cover, and the slide from one to the other; invented,
   # with covers of our own (scripts/covers.py)
   views/media:
