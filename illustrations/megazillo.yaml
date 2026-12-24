@@ -245,6 +245,20 @@ illustrations:
       - { from: 1.5, seconds: 4 }
       - { from: 9.5, seconds: 4 }
     still: 1
+  # getaway: the chase downtown by day, the helicopter, then the leap over the road block; from the start of the car to
+  # full speed, the view that goes up. Without the stars nor the pager (in English)
+  effects/getaway:
+    effect_type: getaway
+    options: { district: downtown, hud: "false" }
+    parts:
+      - { from: 22.5, seconds: 7.5 }
+    still: 4.4
+  effects/getaway-dynamic:
+    effect_type: getaway
+    options: { zoom_level: dynamic, time: cycling, district: suburbs, hud: "false" }
+    parts:
+      - { from: 3.5, seconds: 13 }
+    still: 12.5
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

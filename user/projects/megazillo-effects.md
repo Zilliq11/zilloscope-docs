@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 86 effects, made from 40 effect types: one type gives several effects with different options. In
+Megazillo has 89 effects, made from 41 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ::: info The images are excerpts
@@ -701,6 +701,30 @@ pass under the clouds, and the cities light up in the dark.
 
 ![The orrery effect, a low orbit around the Earth](/media/megazillo/effects/orrery-orbit.webp)
 
+## The getaway
+
+A city seen from the sky, and a car on the run through it (type `getaway`). The buildings lean as the view passes over
+them, the traffic stops at the red lights, people walk on the pavements. Every 50 seconds, another car in another
+district: downtown and its towers, the suburbs and their gardens, or the harbour and its containers. Nobody is hurt:
+people step aside, and the cars that get bumped are only pushed away.
+
+**`getaway`**: by day. A pager gives the job, somebody gets into a parked car, and drives off. When the alarm goes, the
+stars go up at the top of the display, from one to four: up to four police cars follow, then a helicopter. Most of the
+time, a road block closes a street, and the car leaps over it. The yellow arrow shows where the paint shop is: the car
+goes in, the police go by, and it comes out in another colour.
+
+![The getaway effect, the helicopter and the road block](/media/megazillo/effects/getaway.webp)
+
+**`getaway_night`** (`time: night`): the same jobs by night, under the street lamps. The headlights go ahead of the
+cars, windows and signs are lit, the red and blue of the police sweeps over the walls, and the helicopter follows the
+car with its searchlight.
+
+**`getaway_dynamic`** (`time: cycling`, `zoom_level: dynamic`): the faster the car goes, the higher the view. It is close
+to the car when somebody gets in, and shows several blocks at full speed. A whole day goes by in two jobs: night falls
+at the end of the first one, and the day comes back at the end of the second.
+
+![The getaway_dynamic effect, the view that goes up with the speed](/media/megazillo/effects/getaway-dynamic.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -723,6 +747,7 @@ faster), `1` by default, unless stated otherwise.
 | `dungeon` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `crypt`, `sewers`, `temple` or `forge`; `hud`: the four faces and their life, the map and the line of text (`true` by default; without them, the name of the place stays, and in a fight the name of the monster, its strength and the figures of the blows); `speed` (at `1`, a new level every 45 s) |
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |
 | `fireworks` | `new_year`: a countdown and wishes made of sparks at the start of each show; `close_up`: no town, shells almost twice as large (both `false` by default, they combine freely); `speed` (at `1`, a new show every 45 s) |
+| `getaway` | `time`: `day` (the default), `night` or `cycling` (a whole day in two jobs); `zoom_level`: from `0.5` (seen from higher, more of the city and more cars) to `1.5`, `1` by default, or `dynamic` (the faster the car, the higher the view); `district`: `tour` (the three districts in turn, the default) or the one to stay in: `downtown`, `suburbs` or `harbour`; `hud`: the stars, the money and the pager (`true` by default; without them, the arrow and the large words stay); `speed` (at `1`, another job every 50 s) |
 | `gold_runner` | `style`: `modern` (a painted world for each level, the default) or `retro` (flat colours on black); `close_up`: twice as large, following the runner, in both styles (`false` by default); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `mine`, `temple`, `ice` or `castle`; `hud`: the gold counter and the small name of the level, or the line of score of `retro` (`true` by default); `false` keeps the large words that open and close a level in `modern`; `speed` (at `1`, a new level every 25 s or so) |
 | `koi` | `style`: `cycling` (a whole day, from dawn to the night, the default), `day` or `night` (always that hour); `season`: `tour` (the four seasons in turn, the default) or the one to stay in: `spring`, `summer`, `autumn` or `winter`; `rain`: the shower of the summer (`true` by default); `hud`: the name of the season as it begins (`true` by default); `speed` (at `1`, a day lasts 86 s; with `day` or `night`, another season every 43 s) |
 | `life` | `style`: `colonies` (five colours that grow, meet and take land from each other, the default), `mandala` (a kaleidoscope) or `machines` (the famous patterns, four scenes in turn); `speed`: `2` at most (at `1`, a new board every 22 s) |

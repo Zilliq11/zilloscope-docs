@@ -22,7 +22,7 @@ To install it:
 2. Open it, then **⋮ → Edit dashboard → ⋮ → Raw configuration editor**.
 3. Replace all the content with this YAML, then save.
 
-::: details The dashboard's YAML (1420 lines)
+::: details The dashboard's YAML (1462 lines)
 
 ```yaml
 title: Megazillo
@@ -1445,6 +1445,48 @@ views:
               columns: 3
               rows: 2
             name: orrery_orbit
+          - type: button
+            icon: mdi:car-sports
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: getaway
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: getaway
+          - type: button
+            icon: mdi:police-badge
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: getaway_night
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: getaway_night
+          - type: button
+            icon: mdi:helicopter
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: getaway_dynamic
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: getaway_dynamic
 ```
 
 :::

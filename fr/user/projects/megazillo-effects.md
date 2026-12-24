@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 86 effets, tirés de 40 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 89 effets, tirés de 41 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ::: info Les images sont des extraits
@@ -729,6 +729,30 @@ Terre, les continents passent sous les nuages, et les villes s’allument dans l
 
 ![L’effet orrery, en orbite basse autour de la Terre](/media/megazillo/effects/orrery-orbit.webp)
 
+## La cavale
+
+Une ville vue du ciel, et une voiture en fuite dans ses rues (type `getaway`). Les immeubles penchent quand la vue passe
+au-dessus d’eux, les voitures s’arrêtent au feu rouge, des gens marchent sur les trottoirs. Toutes les 50 secondes, une
+autre voiture dans un autre quartier : le centre et ses tours, la banlieue et ses jardins, ou le port et ses conteneurs.
+Personne n’est blessé : les gens s’écartent, et les voitures heurtées sont seulement poussées.
+
+**`getaway`** : de jour. Un bipeur donne la mission, quelqu’un monte dans une voiture garée et démarre. Quand l’alarme
+sonne, les étoiles montent en haut de l’afficheur, d’une à quatre : jusqu’à quatre voitures de police la suivent, puis un
+hélicoptère. Le plus souvent, un barrage ferme une rue, et la voiture saute par-dessus. La flèche jaune montre où est
+l’atelier de peinture : la voiture y entre, la police passe tout droit, et elle ressort d’une autre couleur.
+
+![L’effet getaway, l’hélicoptère et le barrage](/media/megazillo/effects/getaway.webp)
+
+**`getaway_night`** (`time: night`) : les mêmes missions la nuit, sous les réverbères. Les phares éclairent devant les
+voitures, des fenêtres et des enseignes sont allumées, le rouge et le bleu de la police balaient les murs, et
+l’hélicoptère suit la voiture de son projecteur.
+
+**`getaway_dynamic`** (`time: cycling`, `zoom_level: dynamic`) : plus la voiture va vite, plus la vue est haute. Elle est
+tout près de la voiture quand quelqu’un y monte, et montre plusieurs pâtés de maisons à pleine vitesse. Une journée
+entière passe en deux missions : la nuit tombe à la fin de la première, et le jour revient à la fin de la seconde.
+
+![L’effet getaway_dynamic, la vue qui monte avec la vitesse](/media/megazillo/effects/getaway-dynamic.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -751,6 +775,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `dungeon` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `crypt` (la crypte), `sewers` (les égouts), `temple` (le temple) ou `forge` (la forge) ; `hud` : les quatre visages et leur vie, la carte et la ligne de texte (`true` par défaut ; sans eux, le nom du lieu reste, et pendant un combat le nom du monstre, sa force et les chiffres des coups) ; `speed` (à `1`, un nouveau niveau toutes les 45 s) |
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
 | `fireworks` | `new_year` : un compte à rebours et des vœux en étincelles au début de chaque feu ; `close_up` : sans la ville, des fusées presque deux fois plus grandes (les deux `false` par défaut, ils se combinent librement) ; `speed` (à `1`, un nouveau feu toutes les 45 s) |
+| `getaway` | `time` : `day` (le jour, par défaut), `night` (la nuit) ou `cycling` (une journée entière en deux missions) ; `zoom_level` : de `0.5` (vu de plus haut, plus de ville et plus de voitures) à `1.5`, `1` par défaut, ou `dynamic` (plus la voiture va vite, plus la vue est haute) ; `district` : `tour` (les trois quartiers à tour de rôle, par défaut) ou celui où rester : `downtown` (le centre), `suburbs` (la banlieue) ou `harbour` (le port) ; `hud` : les étoiles, l’argent et le bipeur (`true` par défaut ; sans eux, la flèche et les grands mots restent) ; `speed` (à `1`, une autre mission toutes les 50 s) |
 | `gold_runner` | `style` : `modern` (un monde peint pour chaque niveau, par défaut) ou `retro` (des aplats de couleur sur fond noir) ; `close_up` : deux fois plus grand, en suivant le coureur, dans les deux styles (`false` par défaut) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `mine` (la mine), `temple` (le temple), `ice` (le glacier) ou `castle` (le château) ; `hud` : le compteur d’or et le petit nom du niveau, ou la ligne de score de `retro` (`true` par défaut) ; `false` garde les grands mots qui ouvrent et ferment un niveau en `modern` ; `speed` (à `1`, un nouveau niveau toutes les 25 s environ) |
 | `koi` | `style` : `cycling` (une journée entière, de l’aube à la nuit, par défaut), `day` (toujours le jour) ou `night` (toujours la nuit) ; `season` : `tour` (les quatre saisons à tour de rôle, par défaut) ou celle où rester : `spring` (le printemps), `summer` (l’été), `autumn` (l’automne) ou `winter` (l’hiver) ; `rain` : l’averse de l’été (`true` par défaut) ; `hud` : le nom de la saison quand elle commence (`true` par défaut) ; `speed` (à `1`, une journée dure 86 s ; avec `day` ou `night`, une autre saison toutes les 43 s) |
 | `life` | `style` : `colonies` (cinq couleurs qui grandissent, se rencontrent et se prennent du terrain, par défaut), `mandala` (un kaléidoscope) ou `machines` (les motifs célèbres, quatre scènes à tour de rôle) ; `speed` : `2` au plus (à `1`, un nouveau plateau toutes les 22 s) |
