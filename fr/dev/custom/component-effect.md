@@ -129,10 +129,10 @@ Ce que cet exemple respecte, et que tout effet doit respecter (le détail est da
   `unsigned int` sur le PC. `std::min(t, 7000u)` compile donc sur le PC et échoue pour l’appareil ; `fx::min` et
   `fx::max` acceptent deux types d’entiers.
 
-Les kits de dessin évitent de tout réécrire : `zilloscope_gfx` (le canevas, ses formes, ses couleurs), `zilloscope_fx`
-(`fx.h` : table de sinus, `Fb`, sprites, dégradés ; `cycles.h` : tirages à partir du temps seul), et ceux des projets
-(`kit.h` de la Zillominee, `palette.h`, `pen.h` et `drawing.h` de Megazillo). Les effets existants du projet sont les
-meilleurs modèles.
+Les kits de dessin évitent de tout réécrire : `zilloscope_gfx` (le canevas, ses formes, ses couleurs, les dessins en
+lettres de `drawing.h`), `zilloscope_fx` (`fx.h` : table de sinus, `Fb`, sprites, dégradés ; `cycles.h` : tirages à
+partir du temps seul), et ceux des projets (`kit.h` de la Zillominee, `palette.h` et `pen.h` de Megazillo). Les effets
+existants du projet sont les meilleurs modèles.
 
 ### Un effet qui se sert de capabilities
 

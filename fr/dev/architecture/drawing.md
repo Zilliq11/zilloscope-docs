@@ -27,6 +27,12 @@ Trois composants du socle servent à dessiner.
 `text_width(font, text, scale)` donne la largeur d’un texte telle que `text` le dessine. `draw_rows(canvas, rows, x, y,
 color, scale)` dessine une petite image écrite en lignes de caractères, `#` allumé (une icône, une note, un haut-parleur).
 
+Une image en plusieurs couleurs s’écrit de la même façon, avec `zilloscope_gfx/drawing.h` : des lignes de lettres, une
+par pixel, `.` transparent (`drawing(rows)`), et une table qui donne sa couleur à chaque lettre (`Ink`, `make_inks`,
+`change_inks` pour une variante). `DRAWING_CHECK(rows, inks)` arrête la compilation sur des lignes de longueurs
+différentes ou sur une lettre sans couleur. C’est un format, gardé en flash : le code qui le dessine est celui du
+projet (`pen.h` de Megazillo).
+
 Un texte plus long que sa colonne (une compagnie, un titre) : `ScrolledText` (`zilloscope_gfx/scroll.h`) le tient à son
 début, puis le fait défiler vers la gauche en boucle, compté depuis un moment que la vue donne (l’élément arrivé à
 l’écran), avec un `Scroll` (pixels par seconde, tenue, écart) ; il dessine sur une bande recopiée dans la colonne, rien
@@ -87,9 +93,8 @@ deux projets).
 `zilloscope_fx/cycles.h` tire au hasard à partir du temps seul (`hash32`, `rng_of`, `cycle_at`) : un miroir qui arrive
 en retard retrouve les mêmes tirages.
 
-Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee ; `palette.h`, `pen.h` (le pixel art
-directement sur le canevas : formes, lumière, lettres de 3 × 5) et `drawing.h` (des dessins rangés dans un en-tête à
-eux, en lignes de lettres, vérifiés à la compilation) de Megazillo. Une aide voulue par deux projets va dans `zilloscope_fx`.
+Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee ; `palette.h` et `pen.h` (le pixel art
+directement sur le canevas : formes, lumière, lettres de 3 × 5, dessins en lettres) de Megazillo. Une aide voulue par deux projets va dans `zilloscope_fx`.
 
 ## Les polices
 

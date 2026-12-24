@@ -27,6 +27,11 @@ of the core serve to draw.
 `text_width(font, text, scale)` gives a text’s width as `text` draws it. `draw_rows(canvas, rows, x, y, color, scale)`
 draws a small picture written as rows of characters, `#` lit (an icon, a note, a speaker).
 
+A picture in several colours is written the same way, with `zilloscope_gfx/drawing.h`: rows of letters, one per pixel,
+`.` transparent (`drawing(rows)`), and a table that gives each letter its colour (`Ink`, `make_inks`, `change_inks` for
+a variant). `DRAWING_CHECK(rows, inks)` stops the build at rows of different lengths or at a letter without a colour.
+It is a format, kept in flash: the code that draws it is the project’s (Megazillo’s `pen.h`).
+
 A text longer than its column (an airline, a title): `ScrolledText` (`zilloscope_gfx/scroll.h`) holds it at its start,
 then scrolls it to the left in a loop, counted from a time the view gives (the item that came on screen), with a
 `Scroll` (pixels a second, hold, gap); it draws on a strip copied into the column, so nothing spills out. A view keeps
@@ -85,9 +90,8 @@ project gives the seeds and the colours (the `life` of both projects).
 `zilloscope_fx/cycles.h` draws at random from the time only (`hash32`, `rng_of`, `cycle_at`): a mirror that joins late
 finds the same draws.
 
-Each project also has its kit, which stays in the project: the Zillominee’s `kit.h`; Megazillo’s `palette.h`, `pen.h`
-(pixel art straight on the canvas: shapes, light, 3 × 5 letters) and `drawing.h` (drawings kept in a header of their own,
-as rows of letters, checked by the build). A helper wanted by two projects goes into `zilloscope_fx`.
+Each project also has its kit, which stays in the project: the Zillominee’s `kit.h`; Megazillo’s `palette.h` and `pen.h`
+(pixel art straight on the canvas: shapes, light, 3 × 5 letters, the drawings in letters). A helper wanted by two projects goes into `zilloscope_fx`.
 
 ## The fonts
 
