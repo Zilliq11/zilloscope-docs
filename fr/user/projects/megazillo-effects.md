@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 83 effets, tirés de 38 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 84 effets, tirés de 39 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -679,6 +679,26 @@ bout.
 
 ![L’effet rescue, dans l’horloge](/media/megazillo/effects/rescue-works.webp)
 
+## Le bassin aux carpes
+
+Un bassin vu du dessus (type `koi`). Des carpes aux robes de toutes les couleurs nagent au-dessus des galets, leur ombre
+posée sur le fond. Toutes les 43 secondes, des miettes tombent sur l’eau : toutes les carpes viennent, tournent autour
+jusqu’à la dernière, puis repartent chacune de son côté.
+
+**`koi`** : une journée entière en 86 secondes. La brume de l’aube se lève, le soleil traverse l’eau, le soir se dore,
+puis la nuit tombe, et la brume revient. Chaque jour a une autre saison, dont le nom s’affiche dans la brume. Au
+printemps, des pétales flottent sur l’eau. En été, les nénuphars sont en fleur, une libellule passe et une averse tombe.
+En automne, des feuilles rouges et jaunes dérivent. En hiver, la glace et la neige couvrent les bords, et il neige.
+
+Le jour (`style: day` pour y rester), l’eau est claire, et les vagues jettent des lignes de lumière sur les galets.
+
+![L’effet koi, le jour](/media/megazillo/effects/koi-day.webp)
+
+La nuit (`style: night` pour y rester, avec des carpes moins nombreuses et plus grandes), trois lanternes dérivent et
+éclairent ce qui nage près d’elles, la lune se montre dans l’eau, et des lucioles passent au-dessus.
+
+![L’effet koi, la nuit](/media/megazillo/effects/koi-night.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -702,6 +722,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
 | `fireworks` | `new_year` : un compte à rebours et des vœux en étincelles au début de chaque feu ; `close_up` : sans la ville, des fusées presque deux fois plus grandes (les deux `false` par défaut, ils se combinent librement) ; `speed` (à `1`, un nouveau feu toutes les 45 s) |
 | `gold_runner` | `style` : `modern` (un monde peint pour chaque niveau, par défaut) ou `retro` (des aplats de couleur sur fond noir) ; `close_up` : deux fois plus grand, en suivant le coureur, dans les deux styles (`false` par défaut) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `mine` (la mine), `temple` (le temple), `ice` (le glacier) ou `castle` (le château) ; `hud` : le compteur d’or et le petit nom du niveau, ou la ligne de score de `retro` (`true` par défaut) ; `false` garde les grands mots qui ouvrent et ferment un niveau en `modern` ; `speed` (à `1`, un nouveau niveau toutes les 25 s environ) |
+| `koi` | `style` : `cycling` (une journée entière, de l’aube à la nuit, par défaut), `day` (toujours le jour) ou `night` (toujours la nuit) ; `season` : `tour` (les quatre saisons à tour de rôle, par défaut) ou celle où rester : `spring` (le printemps), `summer` (l’été), `autumn` (l’automne) ou `winter` (l’hiver) ; `rain` : l’averse de l’été (`true` par défaut) ; `hud` : le nom de la saison quand elle commence (`true` par défaut) ; `speed` (à `1`, une journée dure 86 s ; avec `day` ou `night`, une autre saison toutes les 43 s) |
 | `life` | `style` : `colonies` (cinq couleurs qui grandissent, se rencontrent et se prennent du terrain, par défaut), `mandala` (un kaléidoscope) ou `machines` (les motifs célèbres, quatre scènes à tour de rôle) ; `speed` : `2` au plus (à `1`, un nouveau plateau toutes les 22 s) |
 | `lightbikes` | `style` : `above` (l’arène entière vue du dessus, par défaut), `arena` (en perspective, depuis les tribunes) ou `behind` (derrière l’un des pilotes) ; `speed` (à `1`, une nouvelle manche toutes les 25 s) |
 | `marble_run` | `style` : `workshop` (la machine entière, par défaut) ou `close_up` (deux fois plus grande, en suivant une bille, puis une autre) ; `neon` : des traits de lumière dans le noir et des traînées derrière les billes, dans les deux styles (`false` par défaut) ; `speed` (à `1`, une bille toutes les 1,3 s) |

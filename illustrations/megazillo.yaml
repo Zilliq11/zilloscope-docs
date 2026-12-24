@@ -165,6 +165,12 @@ illustrations:
     { effect_type: rescue, options: { place: ice, speed: "2" }, seconds: 8, still: 5.4 }
   effects/rescue-works:
     { effect_type: rescue, options: { place: works, speed: "2" }, seconds: 8, still: 6 }
+  # koi: by day and by night, from the start of a round in summer, without its shower nor its name (in English); 5 s at
+  # most by day, 8 s by night (max_mb)
+  effects/koi-day:
+    { effect_type: koi, options: { style: day, season: summer, rain: "false", hud: "false" }, seconds: 5, still: 3 }
+  effects/koi-night:
+    { effect_type: koi, options: { style: night, season: summer, rain: "false", hud: "false" }, seconds: 8, still: 4 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

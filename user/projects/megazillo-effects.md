@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 83 effects, made from 38 effect types: one type gives several effects with different options. In
+Megazillo has 84 effects, made from 39 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -651,6 +651,26 @@ Clockworks (`place: works`): plates and rivets, wheels that turn in the backgrou
 
 ![The rescue effect, in the clockworks](/media/megazillo/effects/rescue-works.webp)
 
+## The koi pond
+
+A pond seen from above (type `koi`). Carps with coats of many colours swim over the pebbles, their shadows on the bed
+below them. Every 43 seconds, crumbs fall on the water: all the carps come, turn around them until nothing is left, then
+go their own way.
+
+**`koi`**: a whole day in 86 seconds. The mist of the dawn lifts, the sun crosses the water, the evening turns to gold,
+then the night comes, and the mist again. Each day has another season, whose name shows in the mist. In spring, petals
+float on the water. In summer, the water lilies are in flower, a dragonfly comes by and a shower falls. In autumn, red
+and yellow leaves drift. In winter, ice and snow cover the banks, and snow falls.
+
+By day (`style: day` to stay there), the water is clear, and the waves throw lines of light on the pebbles.
+
+![The koi effect, by day](/media/megazillo/effects/koi-day.webp)
+
+By night (`style: night` to stay there, with fewer and larger carps), three lanterns drift and light up what swims near
+them, the moon shows in the water, and fireflies pass over it.
+
+![The koi effect, by night](/media/megazillo/effects/koi-night.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -674,6 +694,7 @@ faster), `1` by default, unless stated otherwise.
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |
 | `fireworks` | `new_year`: a countdown and wishes made of sparks at the start of each show; `close_up`: no town, shells almost twice as large (both `false` by default, they combine freely); `speed` (at `1`, a new show every 45 s) |
 | `gold_runner` | `style`: `modern` (a painted world for each level, the default) or `retro` (flat colours on black); `close_up`: twice as large, following the runner, in both styles (`false` by default); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `mine`, `temple`, `ice` or `castle`; `hud`: the gold counter and the small name of the level, or the line of score of `retro` (`true` by default); `false` keeps the large words that open and close a level in `modern`; `speed` (at `1`, a new level every 25 s or so) |
+| `koi` | `style`: `cycling` (a whole day, from dawn to the night, the default), `day` or `night` (always that hour); `season`: `tour` (the four seasons in turn, the default) or the one to stay in: `spring`, `summer`, `autumn` or `winter`; `rain`: the shower of the summer (`true` by default); `hud`: the name of the season as it begins (`true` by default); `speed` (at `1`, a day lasts 86 s; with `day` or `night`, another season every 43 s) |
 | `life` | `style`: `colonies` (five colours that grow, meet and take land from each other, the default), `mandala` (a kaleidoscope) or `machines` (the famous patterns, four scenes in turn); `speed`: `2` at most (at `1`, a new board every 22 s) |
 | `lightbikes` | `style`: `above` (the whole arena from above, the default), `arena` (in perspective, from the stands) or `behind` (behind one of the riders); `speed` (at `1`, a new round every 25 s) |
 | `marble_run` | `style`: `workshop` (the whole machine, the default) or `close_up` (twice as large, following a marble, then another); `neon`: lines of light in the dark and trails behind the marbles, in both styles (`false` by default); `speed` (at `1`, a marble every 1.3 s) |

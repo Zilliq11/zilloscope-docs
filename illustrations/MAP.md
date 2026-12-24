@@ -152,6 +152,8 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/rescue-garden` | the rescue effect (`speed: 2`, under the garden, a bridge, then a bomb) | `user/projects/megazillo-effects` | `E/rescue*` |
 | `megazillo/effects/rescue-ice` | the rescue effect (`speed: 2`, in the ice caves, a tunnel, then a bridge) | `user/projects/megazillo-effects` | `E/rescue*` |
 | `megazillo/effects/rescue-works` | the rescue effect (`speed: 2`, in the clockworks, a bomb, a tunnel, then a ramp) | `user/projects/megazillo-effects` | `E/rescue*` |
+| `megazillo/effects/koi-day` | the koi effect (`style: day`, the carps of a pond in summer, the lines of light, the dragonfly) | `user/projects/megazillo-effects` | `E/koi*` |
+| `megazillo/effects/koi-night` | the koi effect (`style: night`, the same pond under the lanterns and the moon) | `user/projects/megazillo-effects` | `E/koi*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |
