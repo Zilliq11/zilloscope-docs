@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 77 effets, tirés de 34 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 78 effets, tirés de 35 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -584,6 +584,20 @@ se passer. L’image ci-dessous va deux fois plus vite.
 
 ![L’effet dungeon](/media/megazillo/effects/dungeon.webp)
 
+## L’orage
+
+Un orage la nuit, sur une ville et en mer (type `storm`). Il pleut sans arrêt, et la foudre tombe plusieurs fois par
+scène : tout s’illumine un instant, souvent avec un éclair à travers le ciel. Une autre scène toutes les 40 secondes,
+avec d’autres lumières et d’autres couleurs.
+
+**`storm`** : trois endroits à tour de rôle. Derrière une fenêtre, la ville est floue, et chaque goutte qui coule sur la
+vitre en porte une petite image, nette et à l’envers ; sur le rebord, une tasse fume, et un chat tourne la tête pour
+suivre les gouttes. Dans la rue, des passants marchent sous leur parapluie devant les boutiques, des voitures passent,
+de temps en temps un bus, et la chaussée mouillée montre tout une deuxième fois, enseignes au néon comprises. En mer, un
+phare fait tourner son faisceau dans la pluie, et un petit bateau suit les vagues.
+
+![L’effet storm](/media/megazillo/effects/storm.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -620,6 +634,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `shooter` | `style` : `console` (des sprites ombrés dans des mondes peints, par défaut) ou `shadows` (des silhouettes sombres sur un ciel lumineux) ; `world` : `tour` (les quatre mondes à tour de rôle, par défaut) ou celui où rester : `belt` (la ceinture de roches), `hive` (la ruche), `clouds` (les nuages) ou `foundry` (la fonderie) ; `hud` : le score, la charge du gros tir et la force du boss (`true` par défaut) ; `speed` (à `1`, un nouveau raid toutes les 48 s) |
 | `snow` | `speed` |
 | `speedster` | `style` : `run` (un grand lièvre, par défaut), `course` (un petit, avec les loopings entiers à l’écran) ou `pipe` (vu de derrière, dans un demi-tube) ; `zone` : `tour` (les quatre zones à tour de rôle, par défaut) ou celle où rester, dans les trois styles : `meadow` (la prairie), `canyon`, `neon` (le port la nuit) ou `glacier` ; `hud` : les anneaux et le temps, ou les anneaux seuls en `pipe` (`true` par défaut) ; `false` garde les grands mots qui ouvrent et ferment une course ; `speed` (à `1`, une nouvelle course toutes les 45 s) |
+| `storm` | `place` : `tour` (les trois endroits à tour de rôle, par défaut) ou celui où rester : `window` (la fenêtre), `street` (la rue) ou `sea` (la mer) ; `cat` : le chat à la fenêtre et sa tasse (`true` par défaut) ; `speed` (à `1`, une nouvelle scène toutes les 40 s) |
 | `sunset` | `cycle` : le soleil se couche et se relève en 90 s (`false` par défaut) ; `background` : `mountains` (par défaut) ou `city` ; `foreground` : `grid` (par défaut) ou `sea` (elles se combinent librement) ; `speed` |
 | `sweep` | `speed` ; une barre de lumière, l’exemple du [guide développeur](/fr/dev/custom/component-effect) : dans le code, pas dans la liste des effets |
 | `tiny_racers` | `place` : `tour` (les huit lieux à tour de rôle, par défaut) ou celui où rester : `breakfast` (la table du petit déjeuner), `desk` (le bureau), `workbench` (l’établi), `billiards` (le billard), `bath` (la baignoire), `pond` (la mare), `bedroom` (la chambre) ou `garden` (le jardin) ; `hud` : les points des quatre pilotes, dans le coin (`true` par défaut ; sans eux, le nom du lieu, le point qui vient d’être marqué et l’écran du vainqueur restent) ; `speed` (à `1`, une nouvelle course toutes les 45 s) |

@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 77 effects, made from 34 effect types: one type gives several effects with different options. In
+Megazillo has 78 effects, made from 35 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -562,6 +562,20 @@ goes twice as fast.
 
 ![The dungeon effect](/media/megazillo/effects/dungeon.webp)
 
+## The storm
+
+A storm by night, over a city and at sea (type `storm`). It rains without a pause, and the lightning strikes several
+times a scene: for an instant everything lights up, often with a bolt across the sky. Another scene every 40 seconds,
+with other lights and other colours.
+
+**`storm`**: three places in turn. Behind a window, the city is out of focus, and every drop that runs down the glass
+holds a small picture of it, sharp and upside down; on the sill, a mug steams, and a cat turns its head to follow the
+drops. In the street, people walk by under their umbrellas in front of the shops, cars go past, now and then a bus, and
+the wet road shows it all again, neon signs included. At sea, a lighthouse turns its beam through the rain, and a small
+boat rides the waves.
+
+![The storm effect](/media/megazillo/effects/storm.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -598,6 +612,7 @@ faster), `1` by default, unless stated otherwise.
 | `shooter` | `style`: `console` (shaded sprites in painted worlds, the default) or `shadows` (dark shapes against a bright sky); `world`: `tour` (the four worlds in turn, the default) or the one to stay in: `belt`, `hive`, `clouds` or `foundry`; `hud`: the score, the charge of the big shot and the boss’s strength (`true` by default); `speed` (at `1`, a new raid every 48 s) |
 | `snow` | `speed` |
 | `speedster` | `style`: `run` (a large hare, the default), `course` (a small one, the whole loops on the display) or `pipe` (seen from behind in a half pipe); `zone`: `tour` (the four zones in turn, the default) or the one to stay in, in the three styles: `meadow`, `canyon`, `neon` (the harbour at night) or `glacier`; `hud`: the rings and the time, or the rings alone in `pipe` (`true` by default); `false` keeps the large words that open and close a run; `speed` (at `1`, a new run every 45 s) |
+| `storm` | `place`: `tour` (the three places in turn, the default) or the one to stay in: `window`, `street` or `sea`; `cat`: the cat at the window and its mug (`true` by default); `speed` (at `1`, a new scene every 40 s) |
 | `sunset` | `cycle`: the sun sets and rises again over 90 s (`false` by default); `background`: `mountains` (default) or `city`; `foreground`: `grid` (default) or `sea` (they combine freely); `speed` |
 | `sweep` | `speed`; a bar of light, the example of the [developer guide](/dev/custom/component-effect): in the code, not in the list of effects |
 | `tiny_racers` | `place`: `tour` (the eight places in turn, the default) or the one to stay in: `breakfast` (the breakfast table), `desk`, `workbench`, `billiards`, `bath`, `pond`, `bedroom` or `garden`; `hud`: the points of the four racers, in the corner (`true` by default; without them, the name of the place, the point just scored and the winner’s screen stay); `speed` (at `1`, a new race every 45 s) |
