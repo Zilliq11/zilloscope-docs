@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 91 effets, tirés de 42 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 92 effets, tirés de 43 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ::: info Les images sont des extraits
@@ -766,6 +766,17 @@ arrivent par la droite. Tout le groupe joue au-dessus.
 
 ![L’effet fretboard_horizontal, le manche le long de l’afficheur](/media/megazillo/effects/fretboard-horizontal.webp)
 
+## La salle de guerre
+
+La fin du monde, suivie depuis une salle de guerre sur un écran vert au phosphore (type `war_room`), en 42 secondes.
+D’abord l’alerte : un radar se remplit, pendant que DEFCON passe de 5 à 1. Puis les lancements : un premier missile,
+bientôt beaucoup d’autres, au-dessus de la carte du monde, avec le compte des impacts. Enfin l’explosion : un éclair, un
+champignon, et GAME OVER. Les missiles prennent d’autres chemins à chaque fois. L’effet ne fait aucun son.
+
+**`war_room`** : toute la scène, en boucle.
+
+![L’effet war_room : l’alerte, les missiles au-dessus du monde, le champignon](/media/megazillo/effects/war-room.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -815,6 +826,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `train` | `style` : `tour` (les six trains à tour de rôle, par défaut), `steam` (vapeur), `bullet` (grande vitesse), `freight` (marchandises), `night` (express de nuit), `frontier` (Far West) ou `metro` (métro aérien) ; `landscape` : `own` (celui de chaque train, par défaut), ou celui que tous les trains traversent : `country` (la campagne), `bay` (la baie), `plains` (les plaines), `north` (le Nord), `desert` (le désert) ou `city` (la ville) ; `light` : `cycle` (une journée en 4 minutes, par défaut), `morning` (matin), `day` (jour), `evening` (soir) ou `night` (nuit ; la ville est toujours de nuit) ; `weather` : les pétales, la neige, la pluie et les orages (`true` par défaut) ; `speed` |
 | `trees` | `speed` |
 | `vu_meter` | `style` : `dials` (deux aiguilles, par défaut) ou `cassette` (une platine cassette) ; `finish` : `random` (tirée au sort au départ, par défaut), `cream` (crème), `blue` (bleue), `green` (verte) ou `night` (nuit) (des cadrans seulement : la configuration la refuse avec `style: cassette`) ; `speed` : l’allure des aiguilles, des barres et de la bande ; exige la capability [mic](/fr/user/capabilities/mic) |
+| `war_room` | `speed` (à `1`, un tour toutes les 42 s) |
 | `warp` | `hud` : le HUD de Megazillo (`true` par défaut) ; `tunnel` : des anneaux qui défilent pendant le saut ; `colors` : des traînées arc-en-ciel pendant le saut (`false` par défaut ; elles se combinent librement) ; `ludicrous` : un saut plus long, qui finit dans un tunnel de tissu écossais : `tour` (un autre écossais à chaque saut) ou celui à garder : `red` (rouge), `green` (vert), `blue` (bleu) ou `gold` (or) (sans elle, le saut habituel). Avec `ludicrous`, `hud` montre le nom des vitesses, le facteur de vitesse et sa jauge, et la configuration refuse `tunnel: true` et `colors: true` ; `speed` |
 
 ## Les choisir

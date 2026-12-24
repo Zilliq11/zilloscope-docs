@@ -276,6 +276,14 @@ illustrations:
       - { options: { stage: festival }, from: 7, seconds: 3 }
       - { options: { stage: club }, from: 20, seconds: 3.5 }
     still: 2
+  # war_room: the end of the alert, the missiles over the world, the flash and the cloud
+  effects/war-room:
+    effect_type: war_room
+    parts:
+      - { from: 6.5, seconds: 3 }
+      - { from: 20, seconds: 3.5 }
+      - { from: 26.3, seconds: 6 }
+    still: 5.5
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:
