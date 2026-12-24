@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 80 effects, made from 36 effect types: one type gives several effects with different options. In
+Megazillo has 82 effects, made from 37 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ## Fire
@@ -595,6 +595,27 @@ silence, the tape stops, and starts again with the first sound. The cassette is 
 
 ![The vu_meter_cassette effect](/media/megazillo/effects/vu-meter-cassette.webp)
 
+## The demos
+
+What computers once showed off with (type `demo`): small scenes with nothing to win, made to be watched. A chapter lasts
+10 seconds; a white flash, and the next one begins. The first one is drawn at the start; once all have been shown, they
+come back in other colours.
+
+**`demo`**: the home computer, eight chapters in turn. Copper bars go up and down around the name in chrome, over the
+words that go by; large letters wave above water, which mirrors them; four tiles turn and zoom; three solids turn over a
+mirror; a chequered ball bounces in a room of lines; shining beads dance; a ribbon full of holes twists; two sets of
+circles cross. The `text` option changes the words that go by: capitals (small letters become capitals), digits and
+`. , : ! ? - '`, with `*` for a star, `<` for a heart and `@` for a face; any other sign, an accented letter too, leaves
+a blank. The image shows the copper bars.
+
+![The demo effect](/media/megazillo/effects/demo.webp)
+
+**`demo_pc`** (`style: pc`): the PC, some years later, five chapters in turn. A tunnel of bricks, whose far end moves; a
+flight over mountains and lakes; a knot of polished metal; the name on a metal plate, under two lamps that pass; a cloud
+of dots that goes from one shape to the next. The image shows the last two, twice as fast.
+
+![The demo_pc effect](/media/megazillo/effects/demo-pc.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -612,6 +633,7 @@ faster), `1` by default, unless stated otherwise.
 | `bubbles` | `speed` |
 | `crossing` | `animals`: how many cross, `random` (another number each time, the default) or from `1` to `10`; `place`: `tour` (the four places in turn, the default) or the one to stay in: `country`, `city`, `jungle` or `winter`; `hud`: the dots of the crossings made (`true` by default; without them, the name of the place and the words at the end stay); `speed` (at `1`, a new crossing every 30 s) |
 | `crystals` | `speed` |
+| `demo` | `style`: `home` (the home computer, the default) or `pc`; `chapter`: `tour` (the chapters of the style in turn, the default) or the one to stay in: `copper`, `scroller`, `rotozoom`, `solids`, `ball`, `beads`, `twister` or `circles` with `home`, `tunnel`, `land`, `knot`, `bump` or `dots` with `pc` (the configuration refuses a chapter of the other style); `text`: the words that go by in `copper` and `scroller`, 255 characters at most (a greeting by default): about 40 pass in a chapter, and the next ones when it comes back; `speed` (at `1`, a new chapter every 10 s) |
 | `demons` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `base` (the moon base), `citadel`, `foundry` or `inferno`; `hud`: the bar under the view (`true` by default; without it, the view takes the whole height, and only the weapon, the name of the place and the score at the end stay); `speed` (at `1`, a new map every 45 s) |
 | `dungeon` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `crypt`, `sewers`, `temple` or `forge`; `hud`: the four faces and their life, the map and the line of text (`true` by default; without them, the name of the place stays, and in a fight the name of the monster, its strength and the figures of the blows); `speed` (at `1`, a new level every 45 s) |
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |

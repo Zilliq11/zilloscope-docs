@@ -146,6 +146,10 @@ illustrations:
       { at: 7.08, level: -22 }, { at: 7.8, level: -64 }
     ]
   effects/vu-meter-cassette: { effect: vu_meter_cassette, seconds: 13, still: 6.7, sound: *beats }
+  # demo: its first chapter, the copper bars, the still in the middle of the words; 7.2 s at most (max_mb)
+  effects/demo: { effect_type: demo, options: { chapter: copper }, seconds: 7.2, still: 5 }
+  # demo_pc: twice as fast, a chapter every 5 s: the plate under its lamps, then the dots
+  effects/demo-pc: { effect_type: demo, options: { style: pc, speed: "2" }, seconds: 10, still: 3 }
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

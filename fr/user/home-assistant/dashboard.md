@@ -23,7 +23,7 @@ Pour l’installer :
 2. Ouvrez-le, puis **⋮ → Modifier le tableau de bord → ⋮ → Éditeur de configuration**.
 3. Remplacez tout le contenu par ce YAML, puis enregistrez.
 
-::: details Le YAML du tableau (1336 lignes)
+::: details Le YAML du tableau (1364 lignes)
 
 ```yaml
 title: Megazillo
@@ -1362,6 +1362,34 @@ views:
               columns: 3
               rows: 2
             name: vu_meter_cassette
+          - type: button
+            icon: mdi:desktop-classic
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: demo
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: demo
+          - type: button
+            icon: mdi:desktop-tower-monitor
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: demo_pc
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: demo_pc
 ```
 
 :::

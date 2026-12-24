@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 80 effets, tirés de 36 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 82 effets, tirés de 37 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ## Le feu
@@ -618,6 +618,29 @@ sort au départ.
 
 ![L’effet vu_meter_cassette](/media/megazillo/effects/vu-meter-cassette.webp)
 
+## Les démos
+
+Ce que les ordinateurs montraient autrefois pour épater (type `demo`) : de petites scènes où il n’y a rien à gagner,
+faites pour être regardées. Un chapitre dure 10 secondes ; un éclair blanc, et le suivant commence. Le premier est
+tiré au sort au départ ; une fois tous passés, ils reviennent dans d’autres couleurs.
+
+**`demo`** : l’ordinateur familial, huit chapitres à tour de rôle. Des barres de cuivre montent et descendent autour du
+nom en chrome, au-dessus des mots qui défilent ; de grandes lettres ondulent sur l’eau, qui les reflète ; quatre
+carreaux tournent et zooment ; trois solides tournent au-dessus d’un miroir ; une balle à damier rebondit dans une pièce
+de lignes ; des perles brillantes dansent ; un ruban plein de trous se tord ; deux jeux de cercles se croisent. L’option
+`text` change les mots qui défilent : des capitales (les minuscules le deviennent), des chiffres et `. , : ! ? - '`,
+avec `*` pour une étoile, `<` pour un cœur et `@` pour un visage ; tout autre signe, une lettre accentuée aussi, laisse
+un blanc. L’image montre les barres de cuivre.
+
+![L’effet demo](/media/megazillo/effects/demo.webp)
+
+**`demo_pc`** (`style: pc`) : le PC, quelques années plus tard, cinq chapitres à tour de rôle. Un tunnel de briques dont
+le fond bouge ; un vol au-dessus de montagnes et de lacs ; un nœud de métal poli ; le nom sur une plaque de métal, sous
+deux lampes qui passent ; un nuage de points qui va d’une forme à la suivante. L’image montre les deux derniers, deux
+fois plus vite.
+
+![L’effet demo_pc](/media/megazillo/effects/demo-pc.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -635,6 +658,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `bubbles` | `speed` |
 | `crossing` | `animals` : combien d’animaux traversent, `random` (un autre nombre à chaque fois, par défaut) ou de `1` à `10` ; `place` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester : `country` (la campagne), `city` (la ville), `jungle` (la jungle) ou `winter` (la neige) ; `hud` : les points des traversées faites (`true` par défaut ; sans eux, le nom de l’endroit et les mots de la fin restent) ; `speed` (à `1`, une nouvelle traversée toutes les 30 s) |
 | `crystals` | `speed` |
+| `demo` | `style` : `home` (l’ordinateur familial, par défaut) ou `pc` ; `chapter` : `tour` (les chapitres du style à tour de rôle, par défaut) ou celui où rester : `copper` (les barres de cuivre), `scroller` (les lettres qui ondulent), `rotozoom` (les carreaux), `solids` (les solides), `ball` (la balle), `beads` (les perles), `twister` (le ruban) ou `circles` (les cercles) avec `home`, `tunnel` (le tunnel), `land` (le vol), `knot` (le nœud), `bump` (la plaque) ou `dots` (les points) avec `pc` (la configuration refuse un chapitre de l’autre style) ; `text` : les mots qui défilent dans `copper` et `scroller`, 255 caractères au plus (un message d’accueil par défaut) : une quarantaine passe pendant un chapitre, les suivants quand il revient ; `speed` (à `1`, un nouveau chapitre toutes les 10 s) |
 | `demons` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `base` (la base lunaire), `citadel` (la citadelle), `foundry` (la fonderie) ou `inferno` (l’enfer) ; `hud` : la barre sous la vue (`true` par défaut ; sans elle, la vue prend toute la hauteur, et seuls restent l’arme, le nom du lieu et le score à la fin) ; `speed` (à `1`, une nouvelle carte toutes les 45 s) |
 | `dungeon` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `crypt` (la crypte), `sewers` (les égouts), `temple` (le temple) ou `forge` (la forge) ; `hud` : les quatre visages et leur vie, la carte et la ligne de texte (`true` par défaut ; sans eux, le nom du lieu reste, et pendant un combat le nom du monstre, sa force et les chiffres des coups) ; `speed` (à `1`, un nouveau niveau toutes les 45 s) |
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |

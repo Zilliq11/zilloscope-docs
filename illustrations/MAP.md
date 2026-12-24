@@ -144,6 +144,8 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/storm` | the storm effect (at sea, the lighthouse, the boat and two strikes of lightning) | `user/projects/megazillo-effects` | `E/storm*` |
 | `megazillo/effects/vu-meter` | the vu_meter effect (`finish: cream`), a sound that grows, then silence (record.ts `sound`) | `user/projects/megazillo-effects` | `E/vu_meter*` |
 | `megazillo/effects/vu-meter-cassette` | the vu_meter_cassette effect, the same sound | `user/projects/megazillo-effects` | `E/vu_meter*` |
+| `megazillo/effects/demo` | the demo effect (`chapter: copper`, the copper bars around the name, the words that go by) | `user/projects/megazillo-effects` | `E/demo.*`, `E/demo_*` |
+| `megazillo/effects/demo-pc` | the demo_pc effect (`speed: 2`, the plate under its two lamps, then the cloud of dots) | `user/projects/megazillo-effects` | `E/demo.*`, `E/demo_*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |
