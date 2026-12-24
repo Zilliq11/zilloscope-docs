@@ -33,8 +33,9 @@ The mock-ups stay out of git, in `projects/<name>/docs/mockups/`, and each round
 ### The C++
 
 The agent writes the chosen variant on the existing **drawing kits** rather than reinventing them: the core’s canvas,
-colours and drawings in letters (`drawing.h`), the `fx` kit (integer sines, sprites, paths, `cycles.h` for the draws), and the projects’ kits (the
-Zillominee’s `kit.h`, Megazillo’s `palette.h` and `pen.h`). It follows the rules of the core:
+colours and drawings in letters (`drawing.h`), the `fx` kit (integer sines, sprites, paths, the pen of pixel art,
+`cycles.h` for the draws), and the projects’ kits (the Zillominee’s `kit.h`, Megazillo’s `palette.h`). It follows the
+rules of the core:
 
 - the drawing depends on the time given, never on a clock of its own;
 - randomness comes only from the `Rng` received;

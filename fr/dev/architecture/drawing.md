@@ -30,8 +30,8 @@ color, scale)` dessine une petite image écrite en lignes de caractères, `#` al
 Une image en plusieurs couleurs s’écrit de la même façon, avec `zilloscope_gfx/drawing.h` : des lignes de lettres, une
 par pixel, `.` transparent (`drawing(rows)`), et une table qui donne sa couleur à chaque lettre (`Ink`, `make_inks`,
 `change_inks` pour une variante). `DRAWING_CHECK(rows, inks)` arrête la compilation sur des lignes de longueurs
-différentes ou sur une lettre sans couleur. C’est un format, gardé en flash : le code qui le dessine est celui du
-projet (`pen.h` de Megazillo).
+différentes ou sur une lettre sans couleur. C’est un format, gardé en flash : le crayon du kit `fx` le dessine
+(`zilloscope_fx/pen.h`, plus bas).
 
 Un texte plus long que sa colonne (une compagnie, un titre) : `ScrolledText` (`zilloscope_gfx/scroll.h`) le tient à son
 début, puis le fait défiler vers la gauche en boucle, compté depuis un moment que la vue donne (l’élément arrivé à
@@ -76,6 +76,13 @@ partout.
 `zilloscope_fx/hot.h`, inclus en tête d’un fichier d’effet, le fait compiler en `-O2` dans un firmware ESPHome compilé
 en `-Os`, sans changer ses pixels. `zilloscope_fx/PERFORMANCE.md` dit ce qui coûte sur l’ESP32 et comment l’éviter.
 
+`zilloscope_fx/pen.h` est le crayon du pixel art, `fx::Pen<W, H>` : des pixels entiers directement sur les octets du
+canevas, coupés aux bords, avec des entiers dans ses boucles. Il a des formes pleines (`put`, `span`, `rect`, `disc`),
+de la lumière ajoutée à ce qui est là (`add`, `mix`, `veil`, `glow`, `ring`), les dessins en lettres (`draw`, en miroir
+ou non ; `letters` pour des couleurs à soi) et des lettres de 3 × 5 (`text`, `outlined`, `centred`). La taille est
+celle du patron, pour que la largeur reste une constante dans chaque boucle : un projet nomme son crayon une fois
+(Megazillo : `megazillo::Pen`, dans son `pen.h`).
+
 `zilloscope_fx/brick_game.h` (`fx::BrickGame`) est un casse-brique qui joue tout seul, les règles seulement, pour toute
 taille : un projet donne ses raquettes et ses murs, le fait avancer pas à pas et le dessine (les `bricks` des deux projets).
 Un niveau dure 45 s et ne dépend que de sa graine : un miroir qui arrive en retard le rejoue depuis son premier pas.
@@ -93,8 +100,8 @@ deux projets).
 `zilloscope_fx/cycles.h` tire au hasard à partir du temps seul (`hash32`, `rng_of`, `cycle_at`) : un miroir qui arrive
 en retard retrouve les mêmes tirages.
 
-Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee ; `palette.h` et `pen.h` (le pixel art
-directement sur le canevas : formes, lumière, lettres de 3 × 5, dessins en lettres) de Megazillo. Une aide voulue par deux projets va dans `zilloscope_fx`.
+Chaque projet a aussi son kit, qui reste dans le projet : `kit.h` de la Zillominee ; `palette.h` de Megazillo, et son
+`pen.h`, le crayon du socle à sa taille. Une aide voulue par deux projets va dans `zilloscope_fx`.
 
 ## Les polices
 

@@ -30,7 +30,7 @@ draws a small picture written as rows of characters, `#` lit (an icon, a note, a
 A picture in several colours is written the same way, with `zilloscope_gfx/drawing.h`: rows of letters, one per pixel,
 `.` transparent (`drawing(rows)`), and a table that gives each letter its colour (`Ink`, `make_inks`, `change_inks` for
 a variant). `DRAWING_CHECK(rows, inks)` stops the build at rows of different lengths or at a letter without a colour.
-It is a format, kept in flash: the code that draws it is the project’s (Megazillo’s `pen.h`).
+It is a format, kept in flash: the pen of the `fx` kit draws it (`zilloscope_fx/pen.h`, below).
 
 A text longer than its column (an airline, a title): `ScrolledText` (`zilloscope_gfx/scroll.h`) holds it at its start,
 then scrolls it to the left in a loop, counted from a time the view gives (the item that came on screen), with a
@@ -74,6 +74,12 @@ Hashes, for what is drawn from a number rather than from a generator (a particle
 with `-Os`, without changing its pixels. `zilloscope_fx/PERFORMANCE.md` says what costs on the ESP32 and how to avoid
 it.
 
+`zilloscope_fx/pen.h` is the pen of pixel art, `fx::Pen<W, H>`: whole pixels straight on the canvas’s bytes, cut at the
+edges, with integers in its inner loops. It has plain shapes (`put`, `span`, `rect`, `disc`), light added to what is
+there (`add`, `mix`, `veil`, `glow`, `ring`), the drawings in letters (`draw`, mirrored or not; `letters` for colours
+of one’s own) and 3 × 5 letters (`text`, `outlined`, `centred`). The size is the template’s, so that the width stays a
+constant in every loop: a project names its pen once (Megazillo: `megazillo::Pen`, in its `pen.h`).
+
 `zilloscope_fx/brick_game.h` (`fx::BrickGame`) is a brick breaker that plays by itself, the rules only, for any size:
 a project gives its paddles and its walls, steps it, and draws it (the `bricks` of both projects). A level lasts 45 s and is
 played from its seed alone, so a mirror that joins late replays it from its first step.
@@ -90,8 +96,8 @@ project gives the seeds and the colours (the `life` of both projects).
 `zilloscope_fx/cycles.h` draws at random from the time only (`hash32`, `rng_of`, `cycle_at`): a mirror that joins late
 finds the same draws.
 
-Each project also has its kit, which stays in the project: the Zillominee’s `kit.h`; Megazillo’s `palette.h` and `pen.h`
-(pixel art straight on the canvas: shapes, light, 3 × 5 letters, the drawings in letters). A helper wanted by two projects goes into `zilloscope_fx`.
+Each project also has its kit, which stays in the project: the Zillominee’s `kit.h`; Megazillo’s `palette.h`, and its
+`pen.h`, the core’s pen at its size. A helper wanted by two projects goes into `zilloscope_fx`.
 
 ## The fonts
 
