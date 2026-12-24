@@ -88,6 +88,11 @@ ou non ; `letters` pour des couleurs à soi) et des lettres de 3 × 5 (`text`, `
 celle du patron, pour que la largeur reste une constante dans chaque boucle : un projet nomme son crayon une fois
 (Megazillo : `megazillo::Pen`, dans son `pen.h`).
 
+`zilloscope_fx/noise.h` est le bruit lissé des textures et des mouvements lents : des tirages sur une grille, joints
+par des pas lissés. En flottants, `fx::noise_row` remplit une rangée d’un coup et `fx::NoiseCursor` lit le long d’une
+rangée, à partir d’un tirage à soi (ou de `fx::unit`) ; en entiers, `fx::lattice_noise` et `fx::LatticeColumns<W>`
+lisent un treillis d’octets, pour ce qui se dessine à chaque pas.
+
 `zilloscope_fx/brick_game.h` (`fx::BrickGame`) est un casse-brique qui joue tout seul, les règles seulement, pour toute
 taille : un projet donne ses raquettes et ses murs, le fait avancer pas à pas et le dessine (les `bricks` des deux projets).
 Un niveau dure 45 s et ne dépend que de sa graine : un miroir qui arrive en retard le rejoue depuis son premier pas.

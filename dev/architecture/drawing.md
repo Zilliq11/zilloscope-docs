@@ -85,6 +85,11 @@ there (`add`, `mix`, `veil`, `glow`, `ring`), the drawings in letters (`draw`, m
 of one’s own) and 3 × 5 letters (`text`, `outlined`, `centred`). The size is the template’s, so that the width stays a
 constant in every loop: a project names its pen once (Megazillo: `megazillo::Pen`, in its `pen.h`).
 
+`zilloscope_fx/noise.h` is the smooth noise of textures and slow motions: draws on a grid, joined by smooth steps. In
+floats, `fx::noise_row` fills a row at once and `fx::NoiseCursor` reads along a row, from a draw of one’s own (or
+`fx::unit`); in whole numbers, `fx::lattice_noise` and `fx::LatticeColumns<W>` read a lattice of bytes, for what is
+drawn at every step.
+
 `zilloscope_fx/brick_game.h` (`fx::BrickGame`) is a brick breaker that plays by itself, the rules only, for any size:
 a project gives its paddles and its walls, steps it, and draws it (the `bricks` of both projects). A level lasts 45 s and is
 played from its seed alone, so a mirror that joins late replays it from its first step.
