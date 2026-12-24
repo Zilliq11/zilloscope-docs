@@ -66,7 +66,7 @@ Hashes, for what is drawn from a number rather than from a generator (a particle
 | `fx::channel(v)` | a colour channel rounded once and bounded to 0..255 |
 | `fx::smoothstep(t)`, `smoothstep(a, b, v)`, `ease(t)` | the smooth step 3t² − 2t³, of t, of v between a and b, or of any t (0 before 0, 1 after 1) |
 | `fx::bounce(v, n)` | there and back between 0 and n |
-| `fx::turn_of(x, y)` | the direction of a vector on the sine table (256 per turn): a quick arctangent, the same float everywhere |
+| `fx::turn_of(x, y)`, `fx::angle_of(x, y)` | the direction of a vector on the sine table (256 per turn), the same float everywhere: a quick arctangent from 0 to 256, within a quarter of a step, and a fine one from −128 to 128, for what steers a game |
 | `fx::decay(x)` | e⁻ˣ for x ≥ 0, the same float everywhere |
 | `fx::hsvf(h, s, v)` | a hue in turns, a saturation and a value to a colour in floats (`fx::Colorf`), to round once it is mixed |
 | `fx::word(rgb)`, `color_of`, `write(q, word)`, `between(a, b, k)` | a colour in one word, in the order of the canvas’s bytes, for fast loops: its three bytes written, two of them mixed |

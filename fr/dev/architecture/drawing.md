@@ -69,7 +69,7 @@ partout.
 | `fx::channel(v)` | une composante de couleur arrondie une fois et bornée à 0..255 |
 | `fx::smoothstep(t)`, `smoothstep(a, b, v)`, `ease(t)` | le pas lissé 3t² − 2t³, de t, de v entre a et b, ou d’un t quelconque (0 avant 0, 1 après 1) |
 | `fx::bounce(v, n)` | l’aller-retour entre 0 et n |
-| `fx::turn_of(x, y)` | la direction d’un vecteur sur la table de sinus (256 par tour) : une arctangente rapide, le même flottant partout |
+| `fx::turn_of(x, y)`, `fx::angle_of(x, y)` | la direction d’un vecteur sur la table de sinus (256 par tour), le même flottant partout : une arctangente rapide de 0 à 256, à un quart de pas près, et une précise de −128 à 128, pour ce qui dirige un jeu |
 | `fx::decay(x)` | e⁻ˣ pour x ≥ 0, le même flottant partout |
 | `fx::hsvf(h, s, v)` | une teinte en tours, une saturation et une valeur vers une couleur en flottants (`fx::Colorf`), à arrondir une fois mélangée |
 | `fx::word(rgb)`, `color_of`, `write(q, word)`, `between(a, b, k)` | une couleur en un mot, dans l’ordre des octets du canevas, pour les boucles rapides : ses trois octets écrits, deux couleurs mélangées |
