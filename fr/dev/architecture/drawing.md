@@ -7,7 +7,7 @@ Trois composants du socle servent à dessiner.
 | Composant | Contenu |
 |---|---|
 | `zilloscope_gfx` | le canevas, les couleurs, les polices, le générateur de hasard |
-| `zilloscope_fx` | le kit des effets : sinus entiers, sprites, tracés, dégradés, et la fiche des effets rapides |
+| `zilloscope_fx` | le kit des effets : sinus entiers, le crayon du pixel art, bruit, dégradés, et la fiche des effets rapides |
 | `zilloscope_fonts` | les polices bitmap |
 
 ## Le canevas
@@ -75,8 +75,7 @@ partout.
 | `fx::word(rgb)`, `color_of`, `write(q, word)`, `between(a, b, k)` | une couleur en un mot, dans l’ordre des octets du canevas, pour les boucles rapides : ses trois octets écrits, deux couleurs mélangées |
 | `fx::table_phase(now, rate)` | un angle sur la table tournant de `rate` millièmes de pas par seconde, exact quelle que soit la durée |
 | `fx::gradient` | une table de couleurs depuis des arrêts |
-| `fx::make_sprite`, `make_palette` | des sprites écrits en lignes de texte, et leurs variantes de couleurs |
-| `fx::Fb` | le canevas avec les aides du laboratoire : `set`, `add` (saturé), `max`, lignes, cercles, sprites, texte 5 × 7 |
+| `fx::text_pixels`, `mask_text`, `text_width` | la police 5 × 7 : ses pixels sur n’importe quelle surface, un texte dans un masque d’octets, sa largeur |
 
 `zilloscope_fx/hot.h`, inclus en tête d’un fichier d’effet, le fait compiler en `-O2` dans un firmware ESPHome compilé
 en `-Os`, sans changer ses pixels. `zilloscope_fx/PERFORMANCE.md` dit ce qui coûte sur l’ESP32 et comment l’éviter.
@@ -84,9 +83,12 @@ en `-Os`, sans changer ses pixels. `zilloscope_fx/PERFORMANCE.md` dit ce qui co�
 `zilloscope_fx/pen.h` est le crayon du pixel art, `fx::Pen<W, H>` : des pixels entiers directement sur les octets du
 canevas, coupés aux bords, avec des entiers dans ses boucles. Il a des formes pleines (`put`, `span`, `rect`, `disc`),
 de la lumière ajoutée à ce qui est là (`add`, `mix`, `veil`, `glow`, `ring`), les dessins en lettres (`draw`, en miroir
-ou non ; `letters` pour des couleurs à soi) et des lettres de 3 × 5 (`text`, `outlined`, `centred`). La taille est
-celle du patron, pour que la largeur reste une constante dans chaque boucle : un projet nomme son crayon une fois
-(Megazillo : `megazillo::Pen`, dans son `pen.h`).
+ou non ; `letters` pour des couleurs à soi ; `draw_scaled`, étiré) et des lettres de 3 × 5 (`text`, `outlined`,
+`centred`). Pour un effet porté ligne à ligne depuis une animation écrite en flottants, le même crayon prend des
+coordonnées flottantes coupées vers zéro et des composantes entières : `set`, `add` (saturé), `max`, `fill_rect`,
+`line`, `circle`, `fill_circle`, et `text` dans la police 5 × 7 ; une coordonnée qui n’est pas un nombre ne dessine
+rien. La taille est celle du patron, pour que la largeur reste une constante dans chaque boucle : un projet nomme son
+crayon une fois (Megazillo : `megazillo::Pen`, dans son `pen.h`).
 
 `zilloscope_fx/noise.h` est le bruit lissé des textures et des mouvements lents : des tirages sur une grille, joints
 par des pas lissés. En flottants, `fx::noise_row` remplit une rangée d’un coup et `fx::NoiseCursor` lit le long d’une

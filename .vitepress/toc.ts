@@ -985,8 +985,8 @@ export const TOC: TocSection[] = [
           'The canvas, the colours, the fonts and the fx drawing kit.',
           'Le canevas, les couleurs, les polices et le kit de dessin fx.'),
         planned: {
-          en: ['Canvas, colours, fonts.', 'The fx kit: sprites, integer sines, paths, hot.h.'],
-          fr: ['Canevas, couleurs, polices.', 'Le kit fx : sprites, sinus entiers, tracés, hot.h.'],
+          en: ['Canvas, colours, fonts.', 'The fx kit: integer sines, the pen of pixel art, noise, hot.h.'],
+          fr: ['Canevas, couleurs, polices.', 'Le kit fx : sinus entiers, le crayon du pixel art, bruit, hot.h.'],
         },
       },
       {

@@ -7,7 +7,7 @@ of the core serve to draw.
 | Component | Content |
 |---|---|
 | `zilloscope_gfx` | the canvas, the colours, the fonts, the random generator |
-| `zilloscope_fx` | the effects’ kit: integer sines, sprites, paths, gradients, and the sheet on fast effects |
+| `zilloscope_fx` | the effects’ kit: integer sines, the pen of pixel art, noise, gradients, and the sheet on fast effects |
 | `zilloscope_fonts` | the bitmap fonts |
 
 ## The canvas
@@ -72,8 +72,7 @@ Hashes, for what is drawn from a number rather than from a generator (a particle
 | `fx::word(rgb)`, `color_of`, `write(q, word)`, `between(a, b, k)` | a colour in one word, in the order of the canvas’s bytes, for fast loops: its three bytes written, two of them mixed |
 | `fx::table_phase(now, rate)` | an angle on the table turning at `rate` thousandths of a step per second, exact however long the time |
 | `fx::gradient` | a colour table from stops |
-| `fx::make_sprite`, `make_palette` | sprites written as lines of text, and their colour variants |
-| `fx::Fb` | the canvas with the lab’s helpers: `set`, `add` (saturated), `max`, lines, circles, sprites, 5 × 7 text |
+| `fx::text_pixels`, `mask_text`, `text_width` | the 5 × 7 font: its pixels on any surface, a text into a mask of bytes, its width |
 
 `zilloscope_fx/hot.h`, included at the top of an effect file, compiles it with `-O2` in an ESPHome firmware compiled
 with `-Os`, without changing its pixels. `zilloscope_fx/PERFORMANCE.md` says what costs on the ESP32 and how to avoid
@@ -81,9 +80,12 @@ it.
 
 `zilloscope_fx/pen.h` is the pen of pixel art, `fx::Pen<W, H>`: whole pixels straight on the canvas’s bytes, cut at the
 edges, with integers in its inner loops. It has plain shapes (`put`, `span`, `rect`, `disc`), light added to what is
-there (`add`, `mix`, `veil`, `glow`, `ring`), the drawings in letters (`draw`, mirrored or not; `letters` for colours
-of one’s own) and 3 × 5 letters (`text`, `outlined`, `centred`). The size is the template’s, so that the width stays a
-constant in every loop: a project names its pen once (Megazillo: `megazillo::Pen`, in its `pen.h`).
+there (`add`, `mix`, `veil`, `glow`, `ring`), the drawings in letters (`draw`, mirrored or not; `letters` for colours of
+one’s own; `draw_scaled`, stretched) and 3 × 5 letters (`text`, `outlined`, `centred`). For an effect ported line by
+line from an animation written in floats, the same pen takes float coordinates cut toward zero and whole channels:
+`set`, `add` (saturated), `max`, `fill_rect`, `line`, `circle`, `fill_circle`, and `text` in the 5 × 7 font; a
+coordinate that is not a number draws nothing. The size is the template’s, so that the width stays a constant in every
+loop: a project names its pen once (Megazillo: `megazillo::Pen`, in its `pen.h`).
 
 `zilloscope_fx/noise.h` is the smooth noise of textures and slow motions: draws on a grid, joined by smooth steps. In
 floats, `fx::noise_row` fills a row at once and `fx::NoiseCursor` reads along a row, from a draw of one’s own (or

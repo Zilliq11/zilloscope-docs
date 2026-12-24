@@ -129,9 +129,9 @@ What this example respects, and every effect must respect (in detail in [The rul
   `fx::max` accept two integer types.
 
 The drawing kits save rewriting everything: `zilloscope_gfx` (the canvas, its shapes, its colours, the drawings in
-letters of `drawing.h`), `zilloscope_fx` (`fx.h`: sine table, `Fb`, sprites, gradients; `pen.h`: the pen of pixel art;
-`cycles.h`: draws from the time only), and the projects’ own (the Zillominee’s `kit.h`, Megazillo’s `palette.h`). The
-project’s existing effects are the best models.
+letters of `drawing.h`), `zilloscope_fx` (`fx.h`: sine table, gradients; `pen.h`: the pen of pixel art; `cycles.h`:
+draws from the time only), and the projects’ own (the Zillominee’s `kit.h`, Megazillo’s `palette.h`). The project’s
+existing effects are the best models.
 
 ### An effect that uses capabilities
 

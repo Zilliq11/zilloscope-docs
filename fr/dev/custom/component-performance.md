@@ -51,7 +51,7 @@ Dans l’ordre où l’essayer ; la plupart gardent les pixels identiques :
 5. **Seulement là où ça compte** : chaque objet à sa portée, ligne par ligne ; une racine évitée quand le carré
    suffit.
 6. **Ce qui change lentement, à plus basse résolution** : une couleur par bloc de 4 × 4.
-7. **Écrire le canevas directement** (`canvas.data()`, ou `fx::Fb`).
+7. **Écrire le canevas directement** (`canvas.data()`, ou le crayon, `fx::Pen`).
 8. **Sans état, par hachage** : la position d’une particule calculée depuis le temps et un hachage de son cycle ne
    coûte rien à rejouer.
 9. **En dernier, une grille plus grossière** : elle change l’image.

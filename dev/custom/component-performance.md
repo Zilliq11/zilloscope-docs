@@ -50,7 +50,7 @@ In the order to try them; most keep the pixels identical:
 5. **Only where it matters**: each object within its reach, row by row; a square root avoided when the square
    decides.
 6. **What changes slowly, at a lower resolution**: one colour per 4 × 4 block.
-7. **Write the canvas directly** (`canvas.data()`, or `fx::Fb`).
+7. **Write the canvas directly** (`canvas.data()`, or the pen, `fx::Pen`).
 8. **Stateless, by hashing**: a particle’s position computed from the time and a hash of its cycle costs nothing to
    replay.
 9. **Last, a coarser grid**: it changes the picture.

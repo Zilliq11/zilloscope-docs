@@ -33,9 +33,9 @@ Les maquettes restent hors de git, dans `projects/<nom>/docs/mockups/`, et chaqu
 ### Le C++
 
 L’agent écrit la variante choisie sur les **kits de dessin** existants plutôt que d’en réinventer : le canevas, les
-couleurs et les dessins en lettres (`drawing.h`) du socle, le kit `fx` (sinus entiers, sprites, tracés, le crayon du
-pixel art, `cycles.h` pour les tirages), et les kits des projets (`kit.h` de la Zillominee, `palette.h` de Megazillo).
-Il suit les règles du socle :
+couleurs et les dessins en lettres (`drawing.h`) du socle, le kit `fx` (sinus entiers, le crayon du pixel art,
+`cycles.h` pour les tirages), et les kits des projets (`kit.h` de la Zillominee, `palette.h` de Megazillo). Il suit les
+règles du socle :
 
 - le dessin dépend du temps donné, jamais d’une horloge à lui ;
 - le hasard vient seulement du `Rng` reçu ;
