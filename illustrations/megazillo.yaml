@@ -3,7 +3,7 @@
 # Each entry is a recording of record.ts (Recording): an effect type with options, a screen slot alone, a
 # notification, a mode's view or a scenario; `still`: the time of the still image in s (default: the middle);
 # `parts`: several moments one after the other in the same image, each with its own options, `from` the seconds left out
-# at its start; `fps`: that of this image alone; `inputs`: values of Home Assistant in place of the simulator.json's, a
+# at its start; `fps`, `max_mb`: those of this image alone; `inputs`: values of Home Assistant in place of the simulator.json's, a
 # picture as a file of this folder.
 # No text of one language, so that the same images serve both; the exception is the doorbell notification of the
 # home page, whose text must mean something: one per language (decision of the user, 2026-11-28).
@@ -11,7 +11,7 @@ defaults:
   fps: 15
   cell: 4          # pixels per LED
   seconds: 4
-  max_mb: 3        # above it, the LEDs are drawn one pixel smaller
+  max_mb: 3        # above it, the LEDs are drawn one pixel smaller: at 2 pixels, the grid between them is lost
 illustrations:
   # Effects, by type, and some variants of their options
   effects/fire: { effect_type: fire }
@@ -253,12 +253,14 @@ illustrations:
     parts:
       - { from: 22.5, seconds: 7.5 }
     still: 4.4
+    max_mb: 5
   effects/getaway-dynamic:
     effect_type: getaway
     options: { zoom_level: dynamic, time: cycling, district: suburbs, hud: "false" }
     parts:
       - { from: 3.5, seconds: 13 }
     still: 12.5
+    max_mb: 8
   # fretboard: a riff on a stage, then the chorus of the blue neck on another one. The score and the needle, but neither
   # the title nor the result (in English); 7 s at most (max_mb)
   effects/fretboard:
@@ -280,6 +282,7 @@ illustrations:
     effect: marbles
     seconds: 22
     still: 12
+    max_mb: 4
     motion:
       - { at: 0, roll: 0, lean: 0 }
       - { at: 1.5, roll: 0, lean: 0 }

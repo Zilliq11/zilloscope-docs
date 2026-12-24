@@ -132,12 +132,12 @@
   "effects/getaway": {
     "recording": "f2d55afa4cf3b5b3",
     "frames": "3e6ce8822fb195d9",
-    "render": "736cd745d747aa54"
+    "render": "5bc7b8181738f69a"
   },
   "effects/getaway-dynamic": {
     "recording": "874b37c713cad670",
     "frames": "3444541be6072b57",
-    "render": "efe4787c68859d2d"
+    "render": "169b14f5b2e0c16a"
   },
   "effects/gold-runner": {
     "recording": "454ed3468631b3d5",
@@ -212,7 +212,7 @@
   "effects/marbles": {
     "recording": "48af1671a4c42faa",
     "frames": "2ddff7256d84d75e",
-    "render": "db8d997ea7a39ec2"
+    "render": "b301109ca077a3f6"
   },
   "effects/matrix": {
     "recording": "1a4b4f25d00fc184",
