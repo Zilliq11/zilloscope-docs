@@ -368,6 +368,31 @@ illustrations:
   views/flights: { view: flights, seconds: 8 }
   views/flights-radar: { view: flights, options: { card: "false" }, seconds: 6 }
   views/flights-board: { view: flights, options: { radar: "false" }, seconds: 8 }
+  # The same view for the page of the Zilloscope Flights integration: a busy sky, invented (aircraft, airlines, addresses
+  # outside the ICAO's), with one about to pass overhead, a light aircraft and an emergency; a line per aircraft, as in
+  # flights_contract.h. Its time is that of the recordings' clock; its three cards in turn, 4 s each
+  views/flights-nearby:
+    view: flights
+    options: { dwell_ms: "4000" }
+    seconds: 12
+    still: 2
+    inputs:
+      flights.contract: |-
+        v1;1795606198000;40;ok;;0
+        ~f00001,45,42,227,250,3400,-900,SOL214,,A20N,Solaris Air,NCE,ORY,A3,
+        ~f00002,-78,35,70,95,1500,0,SKY07,,DR40,,,,A1,
+        ~f00003,70,-125,330,290,8200,-1800,PXL77,,B738,Pixel Cargo,LIS,BRU,A3,E
+        ~f00004,-150,95,290,340,12400,2200,COS58,,A359,Cosmos Airways,CDG,JFK,A5,
+        ~f00005,-120,-165,200,55,4200,300,GLD3,,AS21,,,,B1,
+        ~f00006,190,110,15,430,31000,0,AUR631,,E190,Aurora Express,LYS,AMS,A3,
+        ~f00007,-60,-225,235,310,9600,2000,COS12,,B789,Cosmos Airways,ORY,FDF,A5,
+        ~f00008,20,-255,190,360,17500,1800,SOL88,,A321,Solaris Air,ORY,TLS,A3,
+        ~f00009,245,-95,205,450,36000,0,PXL31,,B763,Pixel Cargo,LEJ,BCN,A5,
+        ~f0000a,-225,-160,40,330,14800,-1500,AUR402,,A319,Aurora Express,BOD,CDG,A3,
+        ~f0000b,-140,250,135,460,38000,0,SOL950,,A20N,Solaris Air,DUB,FCO,A3,
+        ~f0000c,280,150,250,280,6800,-1100,COS301,,A339,Cosmos Airways,DXB,CDG,A5,
+        ~f0000d,110,300,150,390,24000,1200,NEB19,,C25B,Nebula Jets,LBG,GVA,A2,
+        ~f0000e,30,-390,5,250,11000,-800,AUR77,,AT76,Aurora Express,CFE,ORY,A2,
   # Backgrounds of the home page: long seamless loops (`loop`: seconds faded into the start)
   home/aurora: { effect_type: aurora, seconds: 12, loop: 2 }
   home/matrix: { effect_type: matrix, seconds: 12, loop: 2 }

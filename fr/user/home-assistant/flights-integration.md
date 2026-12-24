@@ -8,6 +8,21 @@ leur [mode `flights`](/fr/user/customize/modes#les-avions) a besoin, en un seul 
 Elle vit dans le dépôt, dans `integrations/zilloscope-flights/`. C’est un fork
 d’[ADSB Nearby Aircraft](https://github.com/matthewgall/homeassistant-nearbyaircraft) de Matthew Gall (MIT).
 
+## Ce que ça donne sur un afficheur
+
+Voici Megazillo avec un ciel inventé de quatorze avions, dans un rayon de 40 km autour de la maison :
+
+![Le mode flights de Megazillo, un ciel chargé : le radar à gauche, les fiches de trois avions tour à tour à droite](/media/megazillo/views/flights-nearby.webp)
+
+- **Sur le radar**, chaque avion avance sur sa route, dans la couleur de son altitude. Celui dont la fiche est affichée
+  est cerclé.
+- **`SOL214`**, un avion de ligne en approche, est l’avion que l’intégration suit : il va passer au-dessus de la maison,
+  et sa fiche compte les secondes.
+- **`SKY07`** est un avion léger : ni compagnie ni trajet, mais sa distance et sa direction.
+- **`PXL77`** signale une urgence : il est rouge, quelle que soit son altitude.
+
+Les autres dispositions, les couleurs et les réglages : [le mode `flights`](/fr/user/customize/modes#les-avions).
+
 ## L’installer
 
 L’intégration n’est pas dans HACS. Copiez le dossier `custom_components/zilloscope_flights/` de

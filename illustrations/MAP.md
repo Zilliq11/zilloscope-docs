@@ -170,6 +170,7 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/views/flights` | the flights mode's view, the radar and the cards (the sky of `megazillo.simulator.json`'s inputs) | `user/customize/modes`, `user/projects/megazillo` | `S/flights_view.cpp`, `components/zilloscope_gfx/radar.cpp`, `components/zilloscope_mode_flights/` |
 | `megazillo/views/flights-radar` | the same view, the radar alone (`card: false`) | `user/customize/modes` | the same |
 | `megazillo/views/flights-board` | the same view, the departure board (`radar: false`) | `user/customize/modes` | the same |
+| `megazillo/views/flights-nearby` | the same view, the radar and the cards, with an invented busy sky (`inputs` of the list): an aircraft about to pass overhead, a light aircraft, an emergency | `user/home-assistant/flights-integration` | the same, `components/zilloscope_mode_flights/flights_contract.h` (the sky's format) |
 | `megazillo/screens/splash` | the start screen | `index`, `user/projects/megazillo` | `S/splash.cpp` |
 | `megazillo/screens/waiting` | the waiting screen: Wi-Fi, Home Assistant, time | `user/home-assistant/device`, `user/appendix/troubleshooting`, `user/firmware/flash`, `index` | `S/waiting.cpp` |
 | `megazillo/screens/ota` | an update's progress | `_stubs`, `index`, `user/appendix/troubleshooting`, `user/firmware/update`, `user/projects/megazillo`, `user/start/everyday-use` | `S/ota_stream.cpp` |
