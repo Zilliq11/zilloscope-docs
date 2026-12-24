@@ -52,5 +52,5 @@ page follows the effect from the `live` messages, as a card follows it through t
 
 ## The bench’s options
 
-A trial’s options travel as text, one `key=value` line per option (`labText`), read the same way by the simulated
-device and by the mirrors (`sim/lab.h`).
+A trial’s options travel as text, one `key=value` line per option (`argumentLines`; the backslashes and the line breaks
+of a value are escaped), read the same way by the simulated device and by the mirrors (`sim/lab.h`).

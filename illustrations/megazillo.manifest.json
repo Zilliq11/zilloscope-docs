@@ -465,9 +465,19 @@
     "render": "9d041ab7fc26ee8a"
   },
   "effects/war-room": {
-    "recording": "0fdc2ddd5884676e",
+    "recording": "d1d38436520225a6",
     "frames": "d41c1d3e3a40c13b",
     "render": "a769f8be4b3e9e96"
+  },
+  "effects/war-room-archive": {
+    "recording": "3a67b929a15e0fab",
+    "frames": "0284533845dff8a8",
+    "render": "eff97dbd51aa1b63"
+  },
+  "effects/war-room-cinema": {
+    "recording": "7aaff01a2f84ded0",
+    "frames": "8f8603c8d07fb9be",
+    "render": "37ff9cae246c7301"
   },
   "effects/warp": {
     "recording": "278e1e141cf4a6aa",

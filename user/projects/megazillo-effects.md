@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 92 effects, made from 43 effect types: one type gives several effects with different options. In
+Megazillo has 94 effects, made from 43 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ::: info The images are excerpts
@@ -739,14 +739,25 @@ right. The whole band plays above it.
 
 ## The war room
 
-The end of the world, followed from a war room on a green phosphor screen (type `war_room`), in 42 seconds. The alert
-first: a radar fills up, while DEFCON goes from 5 to 1. Then the launches: a first missile, soon many others, over the
-map of the world, with a count of the impacts. Last, the explosion: a flash, a mushroom cloud, and GAME OVER. The
-missiles take other ways each time. The effect makes no sound.
+The end of the world, from the alert to the mushroom cloud, in three styles (type `war_room`). It changes a little each
+time: the ways of the missiles, or the city. The effect makes no sound.
 
-**`war_room`**: the whole scene, again and again.
+**`war_room`**: followed from a war room, on a green phosphor screen, in 42 seconds. The alert first: a radar fills up,
+while DEFCON goes from 5 to 1. Then the launches: a first missile, soon many others, over the map of the world, with a
+count of the impacts. Last, the explosion: a flash, a mushroom cloud, and GAME OVER.
 
 ![The war_room effect: the alert, the missiles over the world, the mushroom cloud](/media/megazillo/effects/war-room.webp)
+
+**`war_room_cinema`** (`style: cinema`): in colour, as in a film, in 43.5 seconds. A red alert and its countdown, a
+missile that leaves its pad by night, then its fall on a city: the flash, the shock wave that brings the buildings down,
+the cloud that rolls and cools, and the ash.
+
+![The war_room_cinema effect: the countdown, the launch, the blast over the city](/media/megazillo/effects/war-room-cinema.webp)
+
+**`war_room_archive`** (`style: archive`): the same launch and the same fall on an old brown reel, with its grain, its
+scratches and its specks, after the leader that counts from 5 to 1, in 34.5 seconds.
+
+![The war_room_archive effect: the leader of the reel, the launch, the cloud](/media/megazillo/effects/war-room-archive.webp)
 
 ## Type options
 
@@ -797,7 +808,7 @@ faster), `1` by default, unless stated otherwise.
 | `train` | `style`: `tour` (the six trains in turn, the default), `steam`, `bullet`, `freight`, `night`, `frontier` or `metro`; `landscape`: `own` (each train’s own, the default), or the one that every train crosses: `country`, `bay`, `plains`, `north`, `desert` or `city`; `light`: `cycle` (a day in 4 minutes, the default), `morning`, `day`, `evening` or `night` (the city is always at night); `weather`: petals, snow, rain and storms (`true` by default); `speed` |
 | `trees` | `speed` |
 | `vu_meter` | `style`: `dials` (two needles, the default) or `cassette` (a cassette deck); `finish`: `random` (drawn at the start, the default), `cream`, `blue`, `green` or `night` (of the dials only: the configuration refuses it with `style: cassette`); `speed`: the pace of the needles, the bars and the tape; requires the [mic](/user/capabilities/mic) capability |
-| `war_room` | `speed` (at `1`, a round every 42 s) |
+| `war_room` | `style`: `phosphor` (the green screen, the default), `cinema` (in colour) or `archive` (an old brown reel); `speed` (at `1`, a round every 42 s, 43.5 s or 34.5 s, by the style) |
 | `warp` | `hud`: Megazillo’s HUD (`true` by default); `tunnel`: rings rushing past during the jump; `colors`: rainbow streaks during the jump (`false` by default; they combine freely); `ludicrous`: a longer jump, which ends in a tunnel of tartan: `tour` (another tartan at each jump) or the one to keep: `red`, `green`, `blue` or `gold` (without it, the usual jump). With `ludicrous`, `hud` shows the names of the speeds, the warp factor and its gauge, and the configuration refuses `tunnel: true` and `colors: true`; `speed` |
 
 ## Choosing them

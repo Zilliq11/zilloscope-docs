@@ -137,8 +137,7 @@ async function paint() {
 
 /* The tiles mode's items in turn, as in Megazillo's YAML but quicker, with invented values: two counters, then two items
    of two rows. The Wi-Fi item has no value, so it is skipped: its icon is kept on the display, which has none here.
-   Chosen by the `item` service, not by a `dwell` of the test bench, which loses the lists of a mode's options
-   (thresholds, show_if) */
+   Chosen by the `item` service, each for EACH_MS */
 async function tiles() {
   const { fw, run } = await start('tiles', {
     'tiles.i0.r0': '1229870', 'tiles.i1.r0': '248',

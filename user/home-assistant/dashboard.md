@@ -1529,6 +1529,34 @@ views:
               columns: 3
               rows: 2
             name: war_room
+          - type: button
+            icon: mdi:rocket-launch
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: war_room_cinema
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: war_room_cinema
+          - type: button
+            icon: mdi:filmstrip
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: war_room_archive
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: war_room_archive
 ```
 
 :::

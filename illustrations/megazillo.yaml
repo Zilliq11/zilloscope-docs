@@ -284,6 +284,25 @@ illustrations:
       - { from: 20, seconds: 3.5 }
       - { from: 26.3, seconds: 6 }
     still: 5.5
+  # its cinema style: the last seconds of the countdown, the launch, the fall on the city, the blast and the cloud
+  effects/war-room-cinema:
+    effect_type: war_room
+    options: { style: cinema }
+    parts:
+      - { from: 12.5, seconds: 2.5 }
+      - { from: 16, seconds: 3.5 }
+      - { from: 24.6, seconds: 6.5 }
+    still: 10.5
+  # its archive style: the end of the leader, then the same moments; the grain of the film makes it heavy (max_mb)
+  effects/war-room-archive:
+    effect_type: war_room
+    options: { style: archive }
+    parts:
+      - { from: 3.6, seconds: 2.4 }
+      - { from: 7, seconds: 3 }
+      - { from: 15.6, seconds: 5.5 }
+    still: 9.5
+    max_mb: 8
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

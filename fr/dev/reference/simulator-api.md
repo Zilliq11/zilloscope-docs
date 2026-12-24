@@ -52,5 +52,6 @@ la page suit l’effet depuis les messages `live`, comme une carte le suit par l
 
 ## Les options du banc
 
-Les options d’un essai passent en texte, une ligne `clé=valeur` par option (`labText`), lues de la même façon par
-l’appareil simulé et par les miroirs (`sim/lab.h`).
+Les options d’un essai passent en texte, une ligne `clé=valeur` par option (`argumentLines` ; les barres obliques
+inverses et les retours à la ligne d’une valeur sont échappés), lues de la même façon par l’appareil simulé et par les
+miroirs (`sim/lab.h`).
