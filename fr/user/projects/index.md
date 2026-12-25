@@ -21,6 +21,14 @@ projects:
       - { label: LED, value: six dalles HUB75 de 64 × 32 }
       - { label: Carte, value: ESP32-S3 }
       - { label: Créateur, value: DrZoid }
+  - name: Zilloscope 32 × 8
+    link: /fr/user/projects/zillo
+    image: /media/zillo/cover.webp
+    alt: L’heure sur le Zilloscope 32 × 8
+    text: "En cours : le Zilloscope d’origine, dans le simulateur seulement pour l’instant."
+    facts:
+      - { label: Taille, value: 32 × 8 pixels (256 LED) }
+      - { label: Matériel, value: à compléter }
 ---
 
 # Tous les projets

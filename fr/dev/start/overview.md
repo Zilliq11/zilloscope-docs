@@ -19,6 +19,7 @@ et [Les outils](/fr/dev/tools/overview) se lisent sans agent.
 |---|---|---|
 | [Megazillo](/fr/user/projects/megazillo) | 192 × 64 | dalles HUB75, ESP32-S3 |
 | [Zillominee](/fr/user/projects/zillominee) | 35 × 25 | LED WS2812, ESP32 |
+| [Zilloscope 32 × 8](/fr/user/projects/zillo) (`zillo`, en cours) | 32 × 8 | simulateur seulement pour l’instant |
 
 Le **socle** (`components/`) fait tout ce qui ne dépend pas de la taille : le contrôleur, les modes, les
 notifications, le flux E1.31, la page web, les capabilities, les liaisons avec ESPHome. Il ne dessine aucun écran :
