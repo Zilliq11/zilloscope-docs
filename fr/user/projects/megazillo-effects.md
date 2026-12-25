@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 99 effets, tirés de 44 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 102 effets, tirés de 45 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ::: info Les images sont des extraits
@@ -824,6 +824,32 @@ ensemble.
 
 ![L’effet ducks_popart : quatre portraits de canards aux encres vives, qui parlent à tour de rôle](/media/megazillo/effects/ducks-popart.webp)
 
+## Les lamas
+
+Des lamas broutent dans un pré au pied des Andes, dans trois styles de dessin (type `llamas`). Ils lèvent la tête, remuent
+une oreille et font quelques pas ; quand sa mère se retourne, le bébé fait trois fois le tour d’elle au galop. Toutes les
+32 secondes environ, un autre lama arrive, et le troupeau le regarde. Il traverse au galop au premier plan, et une fois
+sur deux il tombe : le nez au sol, les fesses en l’air, il glisse dans un nuage de fumée, se relève, se secoue et repart.
+Ou bien il vient tout près de la vitre, de profil, rumine, tourne la tête vers vous, couche les oreilles et crache un jet
+d’eau, qui dégouline sur la vitre jusqu’au passage d’un essuie-glace ; de temps en temps, il fait seulement une bulle de
+chewing-gum.
+
+Les robes sont tirées au hasard : blanche, crème, brune, rousse, grise, noire, tachetée ou de deux couleurs, et parfois
+une robe rare : un bonnet et une couverture incas, une piñata en papier coloré qui sème ses bonbons, un lama fraîchement
+tondu, un autre avec la frange sur les yeux.
+
+**`llamas`** : en pixel art, avec des contours sombres et trois tons.
+
+![L’effet llamas : une chute dans la fumée, puis un jet d’eau sur la vitre](/media/megazillo/effects/llamas.webp)
+
+**`llamas_wool`** (`style: wool`) : en volumes doux, avec des boucles dans la laine.
+
+![L’effet llamas_wool : le galop, puis la tête qui tourne et crache](/media/megazillo/effects/llamas-wool.webp)
+
+**`llamas_weaving`** (`style: weaving`) : toute la scène tissée dans une couverture andine, sous un coucher de soleil.
+
+![L’effet llamas_weaving : une chute, puis la tête et son jet d’eau, en fils de laine](/media/megazillo/effects/llamas-weaving.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -853,6 +879,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `koi` | `style` : `cycling` (une journée entière, de l’aube à la nuit, par défaut), `day` (toujours le jour) ou `night` (toujours la nuit) ; `season` : `tour` (les quatre saisons à tour de rôle, par défaut) ou celle où rester : `spring` (le printemps), `summer` (l’été), `autumn` (l’automne) ou `winter` (l’hiver) ; `rain` : l’averse de l’été (`true` par défaut) ; `hud` : le nom de la saison quand elle commence (`true` par défaut) ; `speed` (à `1`, une journée dure 86 s ; avec `day` ou `night`, une autre saison toutes les 43 s) |
 | `life` | `style` : `colonies` (cinq couleurs qui grandissent, se rencontrent et se prennent du terrain, par défaut), `mandala` (un kaléidoscope) ou `machines` (les motifs célèbres, quatre scènes à tour de rôle) ; `speed` : `2` au plus (à `1`, un nouveau plateau toutes les 22 s) |
 | `lightbikes` | `style` : `above` (l’arène entière vue du dessus, par défaut), `arena` (en perspective, depuis les tribunes) ou `behind` (derrière l’un des pilotes) ; `speed` (à `1`, une nouvelle manche toutes les 25 s) |
+| `llamas` | `style` : `pixel` (des contours et trois tons, par défaut), `wool` (des volumes doux) ou `weaving` (une couverture andine) ; `speed` |
 | `marble_run` | `style` : `workshop` (la machine entière, par défaut) ou `close_up` (deux fois plus grande, en suivant une bille, puis une autre) ; `neon` : des traits de lumière dans le noir et des traînées derrière les billes, dans les deux styles (`false` par défaut) ; `speed` (à `1`, une bille toutes les 1,3 s) |
 | `marbles` | `count` : le nombre de billes, de `4` à `80` (`34` par défaut) ; pas de `speed` ; exige la capability [motion](/fr/user/capabilities/motion) |
 | `matrix` | `style` : `megazillo` (la pluie de glyphes de Megazillo, par défaut) ou `origin` (l’effet d’origine de la Zillominee, des traits qui tombent sur un fond vert sombre) ; `speed` |

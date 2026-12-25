@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 99 effects, made from 44 effect types: one type gives several effects with different options. In
+Megazillo has 102 effects, made from 45 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ::: info The images are excerpts
@@ -791,6 +791,31 @@ speaks. The inks change every 5.6 seconds, and from time to time they all shout 
 
 ![The ducks_popart effect: four portraits of ducks in bright inks, that talk in turn](/media/megazillo/effects/ducks-popart.webp)
 
+## The llamas
+
+Llamas graze in a field under the Andes, in three styles of drawing (type `llamas`). They look up, twitch an ear and walk
+a few steps; when its mother turns round, the baby gallops three times around her. About every 32 seconds, another llama
+comes, and the herd watches it. It gallops across the front, and one time in two it falls: nose to the ground, rump in
+the air, it slides in a cloud of smoke, gets up, shakes itself and goes. Or it comes right up to the glass, in profile,
+chews, turns its head to you, lays its ears back and spits a jet of water, which runs down the glass until a wiper
+passes; now and then, it only blows a bubble of gum.
+
+The coats are drawn at random: white, cream, brown, russet, grey, black, spotted or in two colours, and sometimes a rare
+one: a hat and a blanket of the Incas, a piñata of coloured paper that drops its sweets, a llama just shorn, another with
+its fringe over its eyes.
+
+**`llamas`**: as pixel art, with dark outlines and three tones.
+
+![The llamas effect: a fall in the smoke, then a jet of water on the glass](/media/megazillo/effects/llamas.webp)
+
+**`llamas_wool`** (`style: wool`): in soft volumes, with curls in the wool.
+
+![The llamas_wool effect: the gallop, then the head that turns and spits](/media/megazillo/effects/llamas-wool.webp)
+
+**`llamas_weaving`** (`style: weaving`): the whole scene woven in an Andean blanket, under a sunset.
+
+![The llamas_weaving effect: a fall, then the head and its jet of water, in threads of wool](/media/megazillo/effects/llamas-weaving.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -820,6 +845,7 @@ faster), `1` by default, unless stated otherwise.
 | `koi` | `style`: `cycling` (a whole day, from dawn to the night, the default), `day` or `night` (always that hour); `season`: `tour` (the four seasons in turn, the default) or the one to stay in: `spring`, `summer`, `autumn` or `winter`; `rain`: the shower of the summer (`true` by default); `hud`: the name of the season as it begins (`true` by default); `speed` (at `1`, a day lasts 86 s; with `day` or `night`, another season every 43 s) |
 | `life` | `style`: `colonies` (five colours that grow, meet and take land from each other, the default), `mandala` (a kaleidoscope) or `machines` (the famous patterns, four scenes in turn); `speed`: `2` at most (at `1`, a new board every 22 s) |
 | `lightbikes` | `style`: `above` (the whole arena from above, the default), `arena` (in perspective, from the stands) or `behind` (behind one of the riders); `speed` (at `1`, a new round every 25 s) |
+| `llamas` | `style`: `pixel` (outlines and three tones, the default), `wool` (soft volumes) or `weaving` (an Andean blanket); `speed` |
 | `marble_run` | `style`: `workshop` (the whole machine, the default) or `close_up` (twice as large, following a marble, then another); `neon`: lines of light in the dark and trails behind the marbles, in both styles (`false` by default); `speed` (at `1`, a marble every 1.3 s) |
 | `marbles` | `count`: the number of marbles, from `4` to `80` (`34` by default); no `speed`; requires the [motion](/user/capabilities/motion) capability |
 | `matrix` | `style`: `megazillo` (Megazillo’s glyph rain, the default) or `origin` (the Zillominee’s original effect, lines falling over a dark green background); `speed` |
