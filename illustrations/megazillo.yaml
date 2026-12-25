@@ -336,6 +336,29 @@ illustrations:
     options: { style: popart, quack: none }
     seconds: 6
     still: 1.5
+  # llamas: a fall in the smoke, then the head that turns, warns and spits, the water running down
+  effects/llamas:
+    effect_type: llamas
+    parts:
+      - { from: 5.6, seconds: 4 }
+      - { from: 48, seconds: 6 }
+    still: 8.5
+  # its wool style: the gallop, then a white head
+  effects/llamas-wool:
+    effect_type: llamas
+    options: { style: wool }
+    parts:
+      - { from: 111, seconds: 2.7 }
+      - { from: 168.5, seconds: 6 }
+    still: 7.2
+  # its weaving style: the fall, then the llama in its hat
+  effects/llamas-weaving:
+    effect_type: llamas
+    options: { style: weaving }
+    parts:
+      - { from: 5.6, seconds: 4 }
+      - { from: 207.5, seconds: 6 }
+    still: 8.5
   # marbles with the motion capability, the display moved as the simulator page's sliders do (record.ts `motion`):
   # upright, tilted right, then left, lying flat and circling, upright again, a tap on the frame
   effects/marbles:

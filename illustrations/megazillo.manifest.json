@@ -219,6 +219,21 @@
     "frames": "7cb9cb71f8571ec3",
     "render": "34b7e52a1824cfcc"
   },
+  "effects/llamas": {
+    "recording": "53116400df40c873",
+    "frames": "578f032a4861793a",
+    "render": "6f84f0608f9dd14a"
+  },
+  "effects/llamas-weaving": {
+    "recording": "07d1406abe7299f9",
+    "frames": "30ffe7afa3593875",
+    "render": "6f84f0608f9dd14a"
+  },
+  "effects/llamas-wool": {
+    "recording": "407d719ca6ede712",
+    "frames": "1f656eed17172666",
+    "render": "0a168fe9d10510c6"
+  },
   "effects/marble-run": {
     "recording": "34e14350ba5ded44",
     "frames": "aa3c7f344e3cca94",
