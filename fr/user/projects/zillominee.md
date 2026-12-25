@@ -1,8 +1,8 @@
 # Zillominee
 
-La Zillominee est un petit afficheur de 35 × 25 LED pour Home Assistant, le premier de la famille Zilloscope. Son
-firmware d’origine a été repris sur le socle Zilloscope : ses modes et ses effets gardent leurs noms d’origine
-(`time`, `meteo`, `feu`, `neige`…).
+La Zillominee est un petit afficheur de 35 × 25 LED pour Home Assistant, une variante du [Zilloscope
+d’origine](./zillo), en 32 × 8. Son firmware d’origine a été repris sur le socle Zilloscope : ses modes et ses effets
+gardent leurs noms d’origine (`time`, `meteo`, `feu`, `neige`…).
 
 ![L’heure sur la Zillominee](/media/zillominee/cover.webp)
 

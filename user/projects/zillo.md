@@ -12,7 +12,7 @@ and this page will be completed.
 
 | | |
 |---|---|
-| **Creator** | to be completed |
+| **Creator** | DrZoid |
 | **Screen** | 32 × 8 pixels (256 LEDs) |
 | **LEDs** | to be completed |
 | **Board** | to be completed |

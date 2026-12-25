@@ -549,8 +549,8 @@ export const TOC: TocSection[] = [
         'Every effect of Megazillo, with its image and its options; the options of its effect types.',
         'Tous les effets de Megazillo, avec leur image et leurs options ; les options de ses types d’effets.'),
       page('user/projects/zillo', 'Zilloscope 32 × 8 (in progress)', 'Zilloscope 32 × 8 (en cours)',
-        'The original 32 × 8 display, work in progress: what is done, what is left; its creator, hardware and screens to come.',
-        'L’afficheur d’origine en 32 × 8, en cours : ce qui est fait, ce qui reste ; son créateur, son matériel et ses écrans à venir.'),
+        'The original 32 × 8 display, work in progress: what is done, what is left; its hardware and screens to come.',
+        'L’afficheur d’origine en 32 × 8, en cours : ce qui est fait, ce qui reste ; son matériel et ses écrans à venir.'),
       {
         ...page('user/projects/add-your-project', 'Add your project', 'Ajouter votre projet',
           'What to send (name, creator, size, hardware, images, repository) and how.',
