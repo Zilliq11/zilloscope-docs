@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 94 effects, made from 43 effect types: one type gives several effects with different options. In
+Megazillo has 99 effects, made from 44 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ::: info The images are excerpts
@@ -759,6 +759,38 @@ scratches and its specks, after the leader that counts from 5 to 1, in 34.5 seco
 
 ![The war_room_archive effect: the leader of the reel, the launch, the cloud](/media/megazillo/effects/war-room-archive.webp)
 
+## The ducks
+
+Cartoon ducks, in five styles, each a little world of its own (type `ducks`). They wear any of ten costumes, from the
+pirate's hat to the propeller cap, and what they say shows in a balloon. The effect makes no sound.
+
+**`ducks`**: a mother and her ducklings swim in a line, while the day goes by over the pond, from the sun to the moon.
+Every 10 seconds, something happens: they answer their mother one by one, they dive one after the other, the last one
+falls asleep and has to catch up, a dragonfly makes them jump, or the mother comes back with a fish.
+
+![The ducks effect: a mother duck and her ducklings on the pond, by day and at sunset](/media/megazillo/effects/ducks.webp)
+
+**`ducks_bath`** (`style: bath`): rubber ducks in fancy dress on the waves of a bathtub, among the foam and the bubbles.
+Every 13 seconds, a large wave lifts them all.
+
+![The ducks_bath effect: rubber ducks on the waves of a bathtub, bubbles, a large wave](/media/megazillo/effects/ducks-bath.webp)
+
+**`ducks_dance`** (`style: dance`): a troupe on the beat, under a mirror ball, on a floor that lights up. Seven moves in
+turn, and now and then a wave that runs from one end of the line to the other.
+
+![The ducks_dance effect: ducks that dance in a line under a mirror ball](/media/megazillo/effects/ducks-dance.webp)
+
+**`ducks_squadron`** (`style: squadron`): ducks fly in formation over fields and farms, while the day goes by. Every 12
+seconds, something happens: a roll call, loops one after the other, a tired duck that falls and comes back under three
+balloons, or a cloud that leaves its wool on them.
+
+![The ducks_squadron effect: ducks that fly in formation over the fields, loops, a duck under three balloons](/media/megazillo/effects/ducks-squadron.webp)
+
+**`ducks_popart`** (`style: popart`): large portraits like screen prints, that talk in turn, their eyes on whoever
+speaks. The inks change every 5.6 seconds, and from time to time they all shout together.
+
+![The ducks_popart effect: four portraits of ducks in bright inks, that talk in turn](/media/megazillo/effects/ducks-popart.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -778,6 +810,7 @@ faster), `1` by default, unless stated otherwise.
 | `crystals` | `speed` |
 | `demo` | `style`: `home` (the home computer, the default) or `pc`; `chapter`: `tour` (the chapters of the style in turn, the default) or the one to stay in: `copper`, `scroller`, `rotozoom`, `solids`, `ball`, `beads`, `twister` or `circles` with `home`, `tunnel`, `land`, `knot`, `bump` or `dots` with `pc` (the configuration refuses a chapter of the other style); `text`: the words that go by in `copper` and `scroller`, 255 characters at most (a greeting by default): about 40 pass in a chapter, and the next ones when it comes back; `speed` (at `1`, a new chapter every 10 s) |
 | `demons` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `base` (the moon base), `citadel`, `foundry` or `inferno`; `hud`: the bar under the view (`true` by default; without it, the view takes the whole height, and only the weapon, the name of the place and the score at the end stay); `speed` (at `1`, a new map every 45 s) |
+| `ducks` | `style`: `pond` (a mother and her ducklings, the default), `bath` (the bathtub), `dance` (the troupe), `squadron` (in formation in the sky) or `popart` (the portraits); `ducks`: how many, from `2` to `9`, `6` by default (the ducklings of the pond; at most 7 in the dance; 2 to 6 portraits); `plumage`: `mixed` (the default) or the one they all have: `yellow`, `white`, `mallard`, `pink` or `blue` (not with `popart`); `costume`: `random` (each its own, the default), `none`, or the one they all wear: `party`, `crown`, `top_hat`, `pirate`, `cap`, `propeller`, `viking`, `santa`, `bow` or `shades`; `time`: `cycling` (a day in 96 s, the default), `day`, `sunset` or `night` (`pond` and `squadron` only); `quack`: what they say, `quack` (the default), `coin` (in French) or `none`; `gags`: what happens to them from time to time (`true` by default); `bubbles`: from `0` to `30`, `14` by default (`bath` only); `speed`. The configuration refuses an option that the style does not have |
 | `dungeon` | `place`: `tour` (the four places in turn, the default) or the one to stay in: `crypt`, `sewers`, `temple` or `forge`; `hud`: the four faces and their life, the map and the line of text (`true` by default; without them, the name of the place stays, and in a fight the name of the monster, its strength and the figures of the blows); `speed` (at `1`, a new level every 45 s) |
 | `fire` | `block`: the size of the fire’s cells, `1`, `2` (default) or `4` pixels; `speed`: `2` at most (a faster fire computes more steps per frame) |
 | `fireworks` | `new_year`: a countdown and wishes made of sparks at the start of each show; `close_up`: no town, shells almost twice as large (both `false` by default, they combine freely); `speed` (at `1`, a new show every 45 s) |

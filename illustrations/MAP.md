@@ -160,6 +160,11 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/war-room` | the war_room effect (the end of the alert, the missiles over the world, the flash and the cloud) | `user/projects/megazillo-effects` | `E/war_room*` |
 | `megazillo/effects/war-room-cinema` | the war_room_cinema effect (the countdown, the launch, the blast over the city) | `user/projects/megazillo-effects` | `E/war_room*` |
 | `megazillo/effects/war-room-archive` | the war_room_archive effect (the leader, the launch, the cloud) | `user/projects/megazillo-effects` | `E/war_room*` |
+| `megazillo/effects/ducks` | the ducks effect (two of the things that happen on the pond, by day and at sunset) | `user/projects/megazillo-effects` | `E/ducks*`, `E/toon*` |
+| `megazillo/effects/ducks-bath` | the ducks_bath effect (the bathtub, then the large wave) | `user/projects/megazillo-effects` | `E/ducks*`, `E/toon*` |
+| `megazillo/effects/ducks-dance` | the ducks_dance effect (three moves of the troupe) | `user/projects/megazillo-effects` | `E/ducks*`, `E/toon*` |
+| `megazillo/effects/ducks-squadron` | the ducks_squadron effect (the loops by day, the duck under its balloons at sunset) | `user/projects/megazillo-effects` | `E/ducks*`, `E/toon*` |
+| `megazillo/effects/ducks-popart` | the ducks_popart effect (the portraits, then the change of inks) | `user/projects/megazillo-effects` | `E/ducks*`, `E/toon*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

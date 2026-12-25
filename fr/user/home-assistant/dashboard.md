@@ -1558,6 +1558,76 @@ views:
               columns: 3
               rows: 2
             name: war_room_archive
+          - type: button
+            icon: mdi:feather
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: ducks
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: ducks
+          - type: button
+            icon: mdi:bathtub
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: ducks_bath
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: ducks_bath
+          - type: button
+            icon: mdi:dance-ballroom
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: ducks_dance
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: ducks_dance
+          - type: button
+            icon: mdi:bird
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: ducks_squadron
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: ducks_squadron
+          - type: button
+            icon: mdi:palette
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: esphome.megazillo_start_effect
+              data:
+                name: ducks_popart
+            hold_action:
+              action: none
+            grid_options:
+              columns: 3
+              rows: 2
+            name: ducks_popart
 ```
 
 :::

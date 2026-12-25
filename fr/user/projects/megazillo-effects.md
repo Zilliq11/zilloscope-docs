@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 94 effets, tirés de 43 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 99 effets, tirés de 44 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ::: info Les images sont des extraits
@@ -789,6 +789,41 @@ grain, ses rayures et ses poussières, après l’amorce qui compte de 5 à 1, e
 
 ![L’effet war_room_archive : l’amorce de la pellicule, le lancement, le champignon](/media/megazillo/effects/war-room-archive.webp)
 
+## Les canards
+
+Des canards de dessin animé, dans cinq styles, chacun avec son petit monde (type `ducks`). Ils portent l’un de dix
+costumes, du chapeau de pirate à la casquette à hélice, et ce qu’ils disent s’affiche dans une bulle. L’effet ne fait
+aucun son.
+
+**`ducks`** : une mère et ses canetons nagent en file, pendant que la journée passe sur la mare, du soleil à la lune.
+Toutes les 10 secondes, il se passe quelque chose : ils répondent à leur mère un par un, ils plongent l’un après
+l’autre, le dernier s’endort et doit rattraper la file, une libellule les fait sauter, ou la mère remonte avec un
+poisson.
+
+![L’effet ducks : une cane et ses canetons sur la mare, le jour et au coucher du soleil](/media/megazillo/effects/ducks.webp)
+
+**`ducks_bath`** (`style: bath`) : des canards de bain déguisés sur les vagues d’une baignoire, dans la mousse et les
+bulles. Toutes les 13 secondes, une grande vague les soulève tous.
+
+![L’effet ducks_bath : des canards de bain sur les vagues d’une baignoire, des bulles, une grande vague](/media/megazillo/effects/ducks-bath.webp)
+
+**`ducks_dance`** (`style: dance`) : une troupe qui danse en rythme, sous une boule à facettes, sur un sol qui s’allume.
+Sept pas de danse à tour de rôle et, de temps en temps, une ola qui court d’un bout à l’autre de la ligne.
+
+![L’effet ducks_dance : des canards qui dansent en ligne sous une boule à facettes](/media/megazillo/effects/ducks-dance.webp)
+
+**`ducks_squadron`** (`style: squadron`) : des canards volent en formation au-dessus des champs et des fermes, pendant
+que la journée passe. Toutes les 12 secondes, il se passe quelque chose : un appel, des loopings l’un après l’autre, un
+canard fatigué qui tombe et revient sous trois ballons, ou un nuage qui leur laisse sa laine sur le dos.
+
+![L’effet ducks_squadron : des canards en formation au-dessus des champs, des loopings, un canard sous trois ballons](/media/megazillo/effects/ducks-squadron.webp)
+
+**`ducks_popart`** (`style: popart`) : de grands portraits comme des sérigraphies, qui parlent à tour de rôle, les yeux
+tournés vers celui qui parle. Les encres changent toutes les 5,6 secondes et, de temps en temps, ils crient tous
+ensemble.
+
+![L’effet ducks_popart : quatre portraits de canards aux encres vives, qui parlent à tour de rôle](/media/megazillo/effects/ducks-popart.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -808,6 +843,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `crystals` | `speed` |
 | `demo` | `style` : `home` (l’ordinateur familial, par défaut) ou `pc` ; `chapter` : `tour` (les chapitres du style à tour de rôle, par défaut) ou celui où rester : `copper` (les barres de cuivre), `scroller` (les lettres qui ondulent), `rotozoom` (les carreaux), `solids` (les solides), `ball` (la balle), `beads` (les perles), `twister` (le ruban) ou `circles` (les cercles) avec `home`, `tunnel` (le tunnel), `land` (le vol), `knot` (le nœud), `bump` (la plaque) ou `dots` (les points) avec `pc` (la configuration refuse un chapitre de l’autre style) ; `text` : les mots qui défilent dans `copper` et `scroller`, 255 caractères au plus (un message d’accueil par défaut) : une quarantaine passe pendant un chapitre, les suivants quand il revient ; `speed` (à `1`, un nouveau chapitre toutes les 10 s) |
 | `demons` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `base` (la base lunaire), `citadel` (la citadelle), `foundry` (la fonderie) ou `inferno` (l’enfer) ; `hud` : la barre sous la vue (`true` par défaut ; sans elle, la vue prend toute la hauteur, et seuls restent l’arme, le nom du lieu et le score à la fin) ; `speed` (à `1`, une nouvelle carte toutes les 45 s) |
+| `ducks` | `style` : `pond` (une mère et ses canetons, par défaut), `bath` (la baignoire), `dance` (la troupe), `squadron` (en formation dans le ciel) ou `popart` (les portraits) ; `ducks` : combien, de `2` à `9`, `6` par défaut (les canetons de la mare ; 7 au plus dans la danse ; de 2 à 6 portraits) ; `plumage` : `mixed` (mélangés, par défaut) ou celui de tous : `yellow` (jaune), `white` (blanc), `mallard` (colvert), `pink` (rose) ou `blue` (bleu) (pas avec `popart`) ; `costume` : `random` (chacun le sien, par défaut), `none` (aucun), ou celui de tous : `party` (chapeau de fête), `crown` (couronne), `top_hat` (haut-de-forme), `pirate`, `cap` (casquette), `propeller` (casquette à hélice), `viking`, `santa` (bonnet de Noël), `bow` (nœud) ou `shades` (lunettes noires) ; `time` : `cycling` (une journée en 96 s, par défaut), `day` (le jour), `sunset` (le coucher du soleil) ou `night` (la nuit) (`pond` et `squadron` seulement) ; `quack` : ce qu’ils disent, `quack` (par défaut), `coin` (en français) ou `none` (rien) ; `gags` : ce qui leur arrive de temps en temps (`true` par défaut) ; `bubbles` : de `0` à `30`, `14` par défaut (`bath` seulement) ; `speed`. La configuration refuse une option que le style n’a pas |
 | `dungeon` | `place` : `tour` (les quatre lieux à tour de rôle, par défaut) ou celui où rester : `crypt` (la crypte), `sewers` (les égouts), `temple` (le temple) ou `forge` (la forge) ; `hud` : les quatre visages et leur vie, la carte et la ligne de texte (`true` par défaut ; sans eux, le nom du lieu reste, et pendant un combat le nom du monstre, sa force et les chiffres des coups) ; `speed` (à `1`, un nouveau niveau toutes les 45 s) |
 | `fire` | `block` : la taille des cellules du feu, `1`, `2` (par défaut) ou `4` pixels ; `speed` : `2` au plus (un feu plus rapide calcule plus de pas par image) |
 | `fireworks` | `new_year` : un compte à rebours et des vœux en étincelles au début de chaque feu ; `close_up` : sans la ville, des fusées presque deux fois plus grandes (les deux `false` par défaut, ils se combinent librement) ; `speed` (à `1`, un nouveau feu toutes les 45 s) |
