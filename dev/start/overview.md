@@ -19,6 +19,7 @@ and [The tools](/dev/tools/overview) read without an agent.
 |---|---|---|
 | [Megazillo](/user/projects/megazillo) | 192 × 64 | HUB75 panels, ESP32-S3 |
 | [Zillominee](/user/projects/zillominee) | 35 × 25 | WS2812 LEDs, ESP32 |
+| [Zilloscope 32 × 8](/user/projects/zillo) (`zillo`, work in progress) | 32 × 8 | simulator only for now |
 
 The **core** (`components/`) does everything that does not depend on the size: the controller, the modes, the
 notifications, the E1.31 stream, the web page, the capabilities, the bindings to ESPHome. It draws no screen:

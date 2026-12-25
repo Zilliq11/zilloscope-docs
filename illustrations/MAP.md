@@ -223,6 +223,12 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `zillominee/effects/vie-mandala` | the vie_mandala effect (the Game of Life), 35 × 25, 12 s from the start of a board | `user/projects/zillominee-effects` | `projects/zillominee/esphome/components/zillominee_effects/life.cpp`, `components/zilloscope_fx/life.cpp`, `zillominee.yaml` |
 | `zillominee/effects/vie-machines` | the vie_machines effect (the Game of Life), 35 × 25, 12 s from the start of a board | `user/projects/zillominee-effects` | `projects/zillominee/esphome/components/zillominee_effects/life.cpp`, `components/zilloscope_fx/life.cpp`, `zillominee.yaml` |
 
+## Recordings of the Zilloscope 32 × 8
+
+| Image | Shows | Used in | Depends on |
+|---|---|---|---|
+| `zillo/cover` | the clock view of the project `zillo`, 32 × 8 | `user/projects/index`, `user/projects/zillo` | `projects/zillo/esphome/`, `illustrations/zillo.yaml` |
+
 ## Home Assistant screenshots
 
 | Image | Shows | Used in | Depends on |

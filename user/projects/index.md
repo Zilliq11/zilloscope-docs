@@ -21,6 +21,14 @@ projects:
       - { label: LEDs, value: six 64 × 32 HUB75 panels }
       - { label: Board, value: ESP32-S3 }
       - { label: Creator, value: DrZoid }
+  - name: Zilloscope 32 × 8
+    link: /user/projects/zillo
+    image: /media/zillo/cover.webp
+    alt: The time on the Zilloscope 32 × 8
+    text: "Work in progress: the original Zilloscope, in the simulator only for now."
+    facts:
+      - { label: Size, value: 32 × 8 pixels (256 LEDs) }
+      - { label: Hardware, value: to be completed }
 ---
 
 # All projects

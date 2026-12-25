@@ -24,6 +24,7 @@ from the device's name.
 |---|---|---|---|
 | **Megazillo** | 192 × 64 | six 64 × 32 HUB75 panels | ESP32-S3 |
 | **Zillominee** | 35 × 25 | a WS2815 strip | ESP32 |
+| **[Zilloscope 32 × 8](/user/projects/zillo)** (work in progress) | 32 × 8 | to be completed | to be completed |
 
 The pictures in this guide come from Megazillo. The Zillominee does the same things, with its own drawings. The
 [Projects using Zilloscope](/user/projects/) section presents each display.
