@@ -116,9 +116,11 @@ effect: aim **under 12 ms** ([Fast on the ESP32](/dev/custom/component-performan
 without ESPHome’s pause ([Steps and determinism](/dev/architecture/steps-and-determinism)).
 
 In 10 bits the output takes longer (about 3 ms more on the bench; not measured in the loop), and it is an effect’s
-**worst** frame that counts. Megazillo’s five heaviest effects, measured in its loop in 10 bits, render in 8.5 to
-9.3 ms on average: the four whose worst frame stays under 13 ms miss no step; `life`, whose worst frame takes 17 ms,
-misses 0.4 % of them. In 12 bits a second one misses 2 %.
+**worst** frame that counts. Two of Megazillo’s effects missed steps in 10 bits and were made lighter, at identical
+pixels: `life`, whose average was 9 ms but whose worst frame took 17 (0.4 % of its steps late; 5.5 ms and 9 since), and
+the Earth of `orrery_orbit`, at 12.5 ms a frame (1.3 % late; 11.9 ms since, and none late). The Earth is the heaviest
+frame of the display, with little margin left; the other effects measured, whose worst frame stays under 13 ms, miss
+no step.
 
 ## How many panels
 

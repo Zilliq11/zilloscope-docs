@@ -121,9 +121,11 @@ environ 14 ms pour un effet : visez **moins de 12 ms** ([Rapide sur l’ESP32](/
 boucle tourne en continu, sans la pause d’ESPHome ([Pas et déterminisme](/fr/dev/architecture/steps-and-determinism)).
 
 En 10 bits la sortie est plus longue (environ 3 ms de plus sur le banc ; pas mesurée dans la boucle), et c’est la
-**pire** image d’un effet qui compte. Les cinq effets les plus lourds de Megazillo, mesurés dans sa boucle en 10 bits,
-se dessinent en 8,5 à 9,3 ms en moyenne : les quatre dont la pire image reste sous 13 ms ne ratent aucun pas ; `life`,
-dont la pire image prend 17 ms, en rate 0,4 %. En 12 bits, un deuxième en rate 2 %.
+**pire** image d’un effet qui compte. Deux effets de Megazillo rataient des pas en 10 bits et ont été allégés, à pixels
+identiques : `life`, à 9 ms en moyenne mais dont la pire image prenait 17 ms (0,4 % de ses pas en retard ; 5,5 ms et 9
+depuis), et la Terre d’`orrery_orbit`, à 12,5 ms par image (1,3 % en retard ; 11,9 ms depuis, et plus aucun). La Terre
+est l’image la plus lourde de l’afficheur, avec peu de marge ; les autres effets mesurés, dont la pire image reste sous
+13 ms, ne ratent aucun pas.
 
 ## Combien de dalles
 
