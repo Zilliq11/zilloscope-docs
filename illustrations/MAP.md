@@ -168,6 +168,9 @@ LED look (`web/common/display.ts`, `devices/megazillo.simulator.json`) and the r
 | `megazillo/effects/llamas` | the llamas effect (a fall in the smoke, the jet of water on the glass) | `user/projects/megazillo-effects` | `E/llamas*` |
 | `megazillo/effects/llamas-wool` | the llamas_wool effect (the gallop, the head that turns and spits) | `user/projects/megazillo-effects` | `E/llamas*` |
 | `megazillo/effects/llamas-weaving` | the llamas_weaving effect (the fall, the llama in its hat and its jet of water) | `user/projects/megazillo-effects` | `E/llamas*` |
+| `megazillo/effects/beach` | the beach effect (the cove, Nessie at the end of the day) | `user/projects/megazillo-effects` | `E/beach*`, `E/toon*` |
+| `megazillo/effects/beach-sky` | the beach_sky effect (the lagoon from above, Nessie comes up) | `user/projects/megazillo-effects` | `E/beach*`, `E/toon*` |
+| `megazillo/effects/beach-waterline` | the beach_waterline effect (half in the water, Nessie seen whole) | `user/projects/megazillo-effects` | `E/beach*`, `E/toon*` |
 | `megazillo/home/aurora` | aurora, a 12 s seamless loop: background of the home page | `index` | `E/aurora.cpp` |
 | `megazillo/home/matrix` | matrix, a 12 s seamless loop: background of the home page | `index` | `E/matrix.cpp` |
 | `megazillo/home/sunset` | sunset, a 12 s seamless loop: background of the home page; its still is the social cards' picture | `index` | `E/sunset.cpp` |

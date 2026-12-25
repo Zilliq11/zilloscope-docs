@@ -3,7 +3,7 @@
 Tous les effets de [Megazillo](/fr/user/projects/megazillo), un par un : ce qu’on voit, son image, et ce qui le
 règle.
 
-Megazillo a 102 effets, tirés de 45 types d’effets : un même type donne plusieurs effets avec des options différentes.
+Megazillo a 105 effets, tirés de 46 types d’effets : un même type donne plusieurs effets avec des options différentes.
 Entre parenthèses, les options de chacun dans le YAML.
 
 ::: info Les images sont des extraits
@@ -850,6 +850,29 @@ tondu, un autre avec la frange sur les yeux.
 
 ![L’effet llamas_weaving : une chute, puis la tête et son jet d’eau, en fils de laine](/media/megazillo/effects/llamas-weaving.webp)
 
+## La plage
+
+La détente au bord de la mer, en trois scènes (type `beach`). Environ une fois par minute, Nessie, le monstre du loch
+Ness, passe, ralentit, puis s’en va. Elle change à chaque fois : un béret écossais, son bébé avec elle, des lunettes de
+soleil et une bouée, ou rien du tout.
+
+**`beach`** : une crique, où une journée passe en trois minutes, du soleil de l’après-midi à la nuit près du feu. Les
+vagues montent sur le sable et le laissent mouillé, des dauphins sautent, un crabe file. Un lama fait la sieste dans un
+hamac entre deux palmiers, et soulève ses lunettes de soleil quand Nessie passe.
+
+![L’effet beach : une crique en fin de journée, un lama dans un hamac, Nessie au large](/media/megazillo/effects/beach.webp)
+
+**`beach_sky`** (`scene: sky`) : la plage vue du ciel, avec ses parasols, la houle qui arrive et un lama endormi dans
+une bouée. Nessie est d’abord une longue ombre sous le lagon, puis elle fait surface devant la plage.
+
+![L’effet beach_sky : un lagon et des parasols vus du ciel, Nessie qui fait surface devant la plage](/media/megazillo/effects/beach-sky.webp)
+
+**`beach_waterline`** (`scene: waterline`) : à moitié dans l’eau. Au-dessus, une île et un lama sur un flamant rose
+gonflable ; en dessous, des coraux, des poissons et un coffre qui laisse échapper des bulles. Ici, on voit Nessie
+entière, de la tête aux nageoires.
+
+![L’effet beach_waterline : un lama sur un flamant rose gonflable, des coraux sous l’eau, Nessie vue en entier](/media/megazillo/effects/beach-waterline.webp)
+
 ## Les options des types
 
 Toutes les options sont facultatives. `speed` règle l’allure de tout l’effet : de `0.25` (quatre fois plus lent) à `4`
@@ -861,6 +884,7 @@ Toutes les options sont facultatives. `speed` règle l’allure de tout l’effe
 | `aquarium` | `depth` : un plan de devant qui passe, des rayons de lumière doux, les poissons qui battent de la queue ; `inhabitants` : une épave, une baudroie, des anguilles de jardin, des éponges et des oursins ; `life` : un deuxième poisson-clown, un banc argenté, une tortue de mer (toutes à `false` par défaut, elles se combinent librement) ; `speed` |
 | `artillery` | `close_up` : deux fois plus grand, en suivant les tirs (`false` par défaut) ; `place` : `tour` (les quatre endroits à tour de rôle, par défaut) ou celui où rester, dans les deux vues : `meadow` (la prairie), `canyon` (le canyon), `snow` (la neige) ou `moon` (la lune) ; `hud` : les points et le vent (`true` par défaut ; sans eux, le nom de l’endroit et celui du vainqueur restent) ; `speed` (à `1`, une nouvelle bataille toutes les 55 s) |
 | `aurora` | `speed` |
+| `beach` | `scene` : `cove` (une journée au bord de la mer en trois minutes, par défaut), `sky` (vue du ciel) ou `waterline` (à moitié dans l’eau) ; `speed` (à `1`, Nessie passe environ une fois par minute) |
 | `blocks` | `blocks` : le style des blocs, `random` (un autre à chaque partie, par défaut), `gems` (pierres précieuses), `neon` (néons), `candy` (bonbons) ou `wood` (bois) ; `scene` : le décor, `random` (un autre à chaque partie, par défaut), `gems` (la grotte), `neon` (la ville la nuit), `candy` (les collines de crème) ou `wood` (la chambre d’enfant) ; les deux se combinent librement ; `speed` (à `1`, une nouvelle partie toutes les 44 s) |
 | `bombers` | `style` : `classic` (en plein jour, par défaut) ou `dark` (éclairé par les lampes, les mèches et les flammes) ; `arena` : `tour` (les quatre arènes à tour de rôle, par défaut), ou celle où rester : `garden` (jardin), `ice` (glace), `factory` (usine) ou `beach` (plage) ; `speed` (à `1`, une nouvelle manche toutes les 49 s) |
 | `bricks` | `style` : `classic` (une raquette en bas, par défaut), `duel` (deux raquettes sur les côtés, le mur entre elles, les briques de chacune comptées) ou `pictures` (le mur est une image en petites briques) ; `speed` (à `1`, un nouveau mur toutes les 45 s) |

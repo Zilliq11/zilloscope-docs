@@ -2,7 +2,7 @@
 
 Every effect of [Megazillo](/user/projects/megazillo), one by one: what it shows, its image, and what sets it.
 
-Megazillo has 102 effects, made from 45 effect types: one type gives several effects with different options. In
+Megazillo has 105 effects, made from 46 effect types: one type gives several effects with different options. In
 brackets, the options of each one in the YAML.
 
 ::: info The images are excerpts
@@ -816,6 +816,28 @@ its fringe over its eyes.
 
 ![The llamas_weaving effect: a fall, then the head and its jet of water, in threads of wool](/media/megazillo/effects/llamas-weaving.webp)
 
+## The beach
+
+Rest by the sea, in three scenes (type `beach`). About once a minute, Nessie, the Loch Ness monster, goes by, slows
+down and goes on her way. She changes every time: a tartan beret, her baby with her, sunglasses and a rubber ring, or
+nothing at all.
+
+**`beach`**: a cove, where a day goes by in three minutes, from the afternoon sun to a night by the fire. The waves come
+up the sand and leave it wet, dolphins leap, a crab runs past. A llama naps in a hammock between two palms, and lifts
+its sunglasses when Nessie goes by.
+
+![The beach effect: a cove at the end of the day, a llama in a hammock, Nessie off the shore](/media/megazillo/effects/beach.webp)
+
+**`beach_sky`** (`scene: sky`): the beach from above, with its parasols, the swell that rolls in and a llama asleep in a
+rubber ring. Nessie is first a long shadow under the lagoon, then she comes up in front of the beach.
+
+![The beach_sky effect: a lagoon and parasols from above, Nessie who comes up in front of the beach](/media/megazillo/effects/beach-sky.webp)
+
+**`beach_waterline`** (`scene: waterline`): half in the water. Above, an island and a llama on an inflatable flamingo;
+below, corals, fish and a chest that lets bubbles out. Here Nessie is seen whole, from the head to the flippers.
+
+![The beach_waterline effect: a llama on an inflatable flamingo, corals under the water, Nessie seen whole](/media/megazillo/effects/beach-waterline.webp)
+
 ## Type options
 
 All options are optional. `speed` sets the pace of the whole effect: from `0.25` (four times slower) to `4` (four times
@@ -827,6 +849,7 @@ faster), `1` by default, unless stated otherwise.
 | `aquarium` | `depth`: a near plane passing in front, soft light shafts, the fish beating their tails; `inhabitants`: a wreck, an anglerfish, garden eels, sponges and urchins; `life`: a second clownfish, a silver shoal, a sea turtle (all `false` by default, they combine freely); `speed` |
 | `artillery` | `close_up`: twice as large, following the shots (`false` by default); `place`: `tour` (the four places in turn, the default) or the one to stay in, in both views: `meadow`, `canyon`, `snow` or `moon`; `hud`: the points and the wind (`true` by default; without them, the name of the place and that of the winner stay); `speed` (at `1`, a new battle every 55 s) |
 | `aurora` | `speed` |
+| `beach` | `scene`: `cove` (a day by the sea in three minutes, the default), `sky` (from above) or `waterline` (half in the water); `speed` (at `1`, Nessie goes by about once a minute) |
 | `blocks` | `blocks`: the look of the blocks, `random` (another one each game, the default), `gems`, `neon`, `candy` or `wood`; `scene`: the scenery, `random` (another one each game, the default), `gems` (the cave), `neon` (the town at night), `candy` (the hills of cream) or `wood` (the nursery); the two combine freely; `speed` (at `1`, a new game every 44 s) |
 | `bombers` | `style`: `classic` (in daylight, the default) or `dark` (lit by the lamps, the fuses and the flames); `arena`: `tour` (the four arenas in turn, the default) or the one to stay in: `garden`, `ice`, `factory` or `beach`; `speed` (at `1`, a new round every 49 s) |
 | `bricks` | `style`: `classic` (a paddle at the bottom, the default), `duel` (two paddles at the sides, the wall between them, each one’s bricks counted) or `pictures` (the wall is a picture in small bricks); `speed` (at `1`, a new wall every 45 s) |
