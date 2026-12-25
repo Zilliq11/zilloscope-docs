@@ -48,7 +48,7 @@ Puis il l’enregistre (`register_effect`) et l’ajoute au YAML du projet.
 ### Rapide sur l’ESP32
 
 Chaque effet a un **budget de dessin** par pas de 33 ms : moins de 8 ms sur la Zillominee (ESP32), moins de 12 ms sur
-Megazillo (ESP32-S3, dont les dalles prennent déjà 13,7 ms par image). L’agent lit la fiche du socle,
+Megazillo (ESP32-S3, dont les dalles prennent déjà environ 14 ms par image). L’agent lit la fiche du socle,
 `components/zilloscope_fx/PERFORMANCE.md`, avant de concevoir l’effet, puis le mesure, du moins cher au plus réel :
 
 | Étage | Où | Ce qu’il dit |

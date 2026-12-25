@@ -38,6 +38,10 @@ goes to the panels in 13.7 ms instead of 29, at 16 MHz, without changing anythin
 It came from Megazillo’s fork (tag `v0.4.0-fastdraw.1`), measured there first. Megazillo takes the driver in
 its YAML, until ESPHome provides a recent enough version itself.
 
+Two more changes are in the fork and not proposed upstream yet: the option `HUB75_LSB_OE_WEIGHTING`, which gives the
+panels 174 levels a colour in 8 bits instead of 33, and the same fast drawing above 8 bits, which lets Megazillo run
+in 10 bits (236 levels). Megazillo takes its driver from the fork meanwhile.
+
 ## The rules
 
 A contribution to another project follows its rules. ESPHome, for example, refuses contributions by an autonomous

@@ -40,7 +40,7 @@ are enough. The firmware turns the picture the right way up.
 Two quirks of these panels are set in the device’s YAML:
 
 - green and blue are swapped in them (RBG order): the green and blue pins are swapped too;
-- the HUB75 clock runs at 16 MHz, 77 refreshes a second. At 20 MHz, the heaviest effects left the panels dark until
+- the HUB75 clock runs at 16 MHz, 72 refreshes a second in 10 bits a colour. At 20 MHz, the heaviest effects left the panels dark until
   a restart.
 
 The board also brings features that Megazillo uses:
@@ -106,7 +106,7 @@ display:
     layout_rows: 2
     layout: TOP_RIGHT_DOWN   # serpentine, bottom row upside down
     double_buffer: true
-    bit_depth: 8
+    bit_depth: 10            # 236 levels a colour
     clock_speed: 16MHZ       # not 20: heavy effects turned the panels off
     r1_pin: 4
     g1_pin: 6                # green and blue swapped (RBG panels)

@@ -40,6 +40,10 @@ par plan de bits. Une image passe aux dalles en 13,7 ms au lieu de 29, à 16 MHz
 Elle vient du fork de Megazillo (tag `v0.4.0-fastdraw.1`), où elle a d’abord été mesurée. Megazillo prend le pilote dans
 son YAML, jusqu’à ce qu’ESPHome fournisse lui-même une version assez récente.
 
+Deux autres changements sont dans le fork et pas encore proposés en amont : l’option `HUB75_LSB_OE_WEIGHTING`, qui
+donne aux dalles 174 niveaux par couleur en 8 bits au lieu de 33, et le même dessin rapide au-dessus de 8 bits, qui
+laisse Megazillo tourner en 10 bits (236 niveaux). En attendant, Megazillo prend son pilote dans le fork.
+
 ## Les règles
 
 Une contribution à un autre projet suit ses règles. ESPHome, par exemple, refuse les contributions d’un agent

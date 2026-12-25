@@ -40,7 +40,7 @@ suffisent. Le firmware remet l’image à l’endroit.
 Deux particularités de ces dalles sont réglées dans le YAML de l’appareil :
 
 - le vert et le bleu y sont échangés (ordre RBG) : les broches du vert et du bleu le sont aussi ;
-- l’horloge HUB75 est à 16 MHz, soit 77 rafraîchissements par seconde. À 20 MHz, les effets les plus lourds
+- l’horloge HUB75 est à 16 MHz, soit 72 rafraîchissements par seconde en 10 bits par couleur. À 20 MHz, les effets les plus lourds
   laissaient les dalles noires jusqu’au redémarrage.
 
 La carte apporte aussi des fonctions que Megazillo utilise :
@@ -107,7 +107,7 @@ display:
     layout_rows: 2
     layout: TOP_RIGHT_DOWN   # serpentin, rangée du bas à l’envers
     double_buffer: true
-    bit_depth: 8
+    bit_depth: 10            # 236 niveaux par couleur
     clock_speed: 16MHZ       # pas 20 : les effets lourds éteignaient les dalles
     r1_pin: 4
     g1_pin: 6                # vert et bleu échangés (dalles RBG)

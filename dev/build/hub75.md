@@ -6,11 +6,11 @@ says how, and what is left of it for the effects.
 ## The driver
 
 ESPHome’s `hub75` component builds on the **esp-hub75** library. ESPHome 2026.11.3 provides version 0.3.5, whose
-frames can only live in internal RAM. Version 0.4.0 can put them in **PSRAM** (two 96 KB frames in 8 bits, double
-buffered), provided the PSRAM is octal at 80 MHz.
+frames can only live in internal RAM. Version 0.4.0 can put them in **PSRAM** (two frames, double buffered: 96 KB each
+in 8 bits, 120 KB in 10), provided the PSRAM is octal at 80 MHz.
 
 Megazillo needs at least **0.4.2**, which draws whole frames in the order of the DMA buffers (a change from Megazillo’s fork,
-merged upstream: [esp-hub75 #201](https://github.com/esphome-libs/esp-hub75/pull/201)): a frame goes to the panels in **13.7 ms** instead of 29 at the 16 MHz clock.
+merged upstream: [esp-hub75 #201](https://github.com/esphome-libs/esp-hub75/pull/201)): in 8 bits, a frame goes to the panels in **13.7 ms** instead of 29 at the 16 MHz clock.
 
 ```yaml
 esp32:
@@ -22,7 +22,7 @@ esp32:
       - name: esphome/esp-hub75
         source: https://github.com/docteurzoidberg/esp-hub75.git   # temporary, see below
         path: components/hub75
-        ref: 6c7311cc96c28b9af4b9ff90c087ab8863d598c7
+        ref: f999651036e8b788893fb21ee468c7519bde1923
     sdkconfig_options:
       CONFIG_HUB75_EXTERNAL_FRAMEBUFFERS: y
       CONFIG_HUB75_LSB_OE_WEIGHTING: y
@@ -41,8 +41,26 @@ the same time: of the 256 values of a colour, **33** levels are left on Megazill
 `HUB75_LSB_OE_WEIGHTING` lights each of these bits half as long as the next one: **174** levels, at the same refresh
 rate and with the same output time, for a white about 6 % dimmer.
 
-The option is not in esp-hub75 yet. **For now**, Megazillo takes the driver from its fork (0.4.2, the changes
-merged since, and this option); it will go back to an esp-hub75 release once the change is merged upstream.
+With the option, more bits per colour give more levels, above all in the dark. Megazillo runs in **10 bits**:
+
+| Per colour, with the option | 8 bits | 10 bits (Megazillo) | 12 bits |
+|---|---|---|---|
+| levels, of 256 values, at Megazillo’s usual brightness (30 %) | 174 | **236** | 253 |
+| of them for the values 0 to 63 | 12 | **44** | 61 |
+| refreshes a second, at 16 MHz | 77 | 72 | 69 |
+| white dimmer by about (calculated) | 6 % | 11 % | 16 % |
+
+The levels and the refresh rates in 8 and 10 bits come from the output signal measured on the board, those in 12 bits
+are calculated; the light itself was not measured. By eye, the dark trails of the fireworks are clearly better in 10
+bits than in 8, and only a little more in 12. At the lowest brightness the shortest bits can no longer be told apart:
+210 levels in 10 bits at 10 %.
+
+Above 8 bits, esp-hub75 leaves its fast whole-frame drawing and goes back to drawing pixel by pixel: on a bench
+without the core, a 10-bit frame took 35 ms to reach the panels, too long for 30 frames a second. Megazillo’s fork
+draws whole frames the fast way up to 12 bits: 12 ms in 10 bits, against 9 in 8.
+
+Neither the option nor this drawing is in esp-hub75 yet. **For now**, Megazillo takes the driver from its fork (0.4.2,
+the changes merged since, and these two); it will go back to an esp-hub75 release once they are merged upstream.
 
 ## The display
 
@@ -56,7 +74,7 @@ display:
     layout_rows: 2
     layout: TOP_RIGHT_DOWN
     double_buffer: true
-    bit_depth: 8
+    bit_depth: 10
     clock_speed: 16MHZ
     auto_clear_enabled: false      # the core writes whole frames
     update_interval: never         # the core pushes a frame at each step
@@ -66,7 +84,7 @@ display:
 |---|---|
 | `update_interval: never`, `auto_clear_enabled: false` | the core pushes a whole frame at each step |
 | no `brightness:` | the core sets the brightness (`max_brightness` × Home Assistant’s percentage, 0 when off) |
-| `double_buffer: true`, `bit_depth: 8` | no tearing; 8 bits per colour |
+| `double_buffer: true`, `bit_depth: 10` | no tearing; 10 bits per colour, 236 levels (above) |
 
 ## The clock and its limits
 
@@ -75,7 +93,7 @@ The HUB75 clock sets the panels’ refresh rate, and what the DMA reads from PSR
 | Clock | Refreshes per second | Frame to the panels | Result |
 |---|---|---|---|
 | 20 MHz | 96 | 11.6 ms | an effect that worked the PSRAM hard (plasmas, bubbles) starved the DMA: the output stopped, the panels stayed dark until a restart |
-| **16 MHz** | 77 | 13.7 ms | all 33 effects hold |
+| **16 MHz** | 77 in 8 bits, 72 in 10 | 13.7 ms in 8 bits | the output never stopped |
 
 Megazillo runs at 16 MHz. An effect that moves a lot of memory is watched on the panels, not only timed: the loop sees
 nothing when the output stops.
@@ -92,10 +110,15 @@ board’s G pins go to blue, the B pins to green, in the YAML.
 
 ## The budget left
 
-In the device’s loop, per frame: the HUB75 output 13.7 ms (15.4 at worst), the core’s tick about 3 ms, the other
-components about 1.5 ms (the inertial unit’s reading among them, 0.64 ms). About 14 ms are left for an effect: aim
-**under 12 ms** ([Fast on the ESP32](/dev/custom/component-performance)). The loop runs continuously, without ESPHome’s
-pause ([Steps and determinism](/dev/architecture/steps-and-determinism)).
+In the device’s loop, per frame, measured in 8 bits: the HUB75 output 13.7 ms (15.4 at worst), the core’s tick about
+3 ms, the other components about 1.5 ms (the inertial unit’s reading among them, 0.64 ms). About 14 ms are left for an
+effect: aim **under 12 ms** ([Fast on the ESP32](/dev/custom/component-performance)). The loop runs continuously,
+without ESPHome’s pause ([Steps and determinism](/dev/architecture/steps-and-determinism)).
+
+In 10 bits the output takes longer (about 3 ms more on the bench; not measured in the loop), and it is an effect’s
+**worst** frame that counts. Megazillo’s five heaviest effects, measured in its loop in 10 bits, render in 8.5 to
+9.3 ms on average: the four whose worst frame stays under 13 ms miss no step; `life`, whose worst frame takes 17 ms,
+misses 0.4 % of them. In 12 bits a second one misses 2 %.
 
 ## How many panels
 
@@ -111,6 +134,9 @@ estimates, drawn from Megazillo’s measurements:
   frame’s copy and its conversion into bit planes. The effect adds 0.04 to 0.6 µs a pixel, and the core’s tick and
   the other components about 4.5 ms. Every effect therefore holds up to about 16,000 pixels, and the lightest up to
   21,000 to 25,000. To be measured: the core’s tick may grow with the frame.
+
+In 10 bits, as Megazillo runs, the refresh is 6 % lower (72 a second for 12,288 pixels) and the output longer: both
+limits come a little earlier.
 
 Beyond that: `bit_depth: 6` or `7` raises the refresh a lot, at the cost of coarser gradients.
 

@@ -47,7 +47,7 @@ Then it registers it (`register_effect`) and adds it to the project’s YAML.
 ### Fast on the ESP32
 
 Each effect has a **render budget** per 33 ms step: under 8 ms on the Zillominee (ESP32), under 12 ms on Megazillo
-(ESP32-S3, whose panels already take 13.7 ms a frame). The agent reads the core’s sheet,
+(ESP32-S3, whose panels already take about 14 ms a frame). The agent reads the core’s sheet,
 `components/zilloscope_fx/PERFORMANCE.md`, before designing the effect, then measures it, from the cheapest to the
 most real:
 
