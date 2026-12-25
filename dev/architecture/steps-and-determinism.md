@@ -40,7 +40,8 @@ against it:
 - everything is compiled with `-ffp-contract=off` (no fused multiply-add by one compiler and not by the other);
 - no `std::sin`, `std::cos` nor `std::exp` outside the core: the `fx` kit’s **sine table** (`fx::isin`,
   `fx::sin_phase`), or a table written out;
-- `fx::floor` instead of `std::floor`, exact and without a library call.
+- `fx::floor` instead of `std::floor`, and in the inner loops `fx::sqrt` and `fx::divide`: exact and without a library
+  call.
 
 ## The late mirror
 

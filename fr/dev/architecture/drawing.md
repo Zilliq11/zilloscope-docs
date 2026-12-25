@@ -61,8 +61,10 @@ partout.
 | Outil | Rôle |
 |---|---|
 | `fx::floor` | `std::floor` exact, sans appel de bibliothèque |
+| `fx::sqrt(v)`, `fx::divide(a, b)` | la racine carrée et la division, les mêmes flottants sans appel de bibliothèque |
+| `fx::clamp01(v)`, `fx::lerp(a, b, t)` | une valeur bornée à 0..1 ; le chemin de a à b |
 | `fx::isin`, `fx::icos`, `fx::isin8` | la table de sinus, 256 pas par tour |
-| `fx::wave(a)` | la table lue entre ses pas |
+| `fx::wave(a)`, `fx::cowave(a)` | la table lue entre ses pas, sinus et cosinus |
 | `fx::sin_phase(phase, période)`, `cos_phase` | le sinus d’une fraction de tour, exact quelle que soit la durée écoulée |
 | `fx::tmul`, `fx::round_js`, `fx::below`, `fx::rangef` | les calculs du laboratoire, à l’identique |
 | `fx::turn(now, period)`, `fx::units(radians)`, `fx::wrapf(x, n)` | un angle sur la table qui fait un tour par période ; des radians en pas de la table ; une position dans un monde qui boucle |

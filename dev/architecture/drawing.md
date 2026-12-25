@@ -58,8 +58,10 @@ Hashes, for what is drawn from a number rather than from a generator (a particle
 | Tool | Role |
 |---|---|
 | `fx::floor` | `std::floor`, exact, without a library call |
+| `fx::sqrt(v)`, `fx::divide(a, b)` | the square root and the division, the same floats without a library call |
+| `fx::clamp01(v)`, `fx::lerp(a, b, t)` | a value bounded to 0..1; the way from a to b |
 | `fx::isin`, `fx::icos`, `fx::isin8` | the sine table, 256 steps per turn |
-| `fx::wave(a)` | the table read between its steps |
+| `fx::wave(a)`, `fx::cowave(a)` | the table read between its steps, sine and cosine |
 | `fx::sin_phase(phase, period)`, `cos_phase` | the sine of a fraction of a turn, exact however long the time elapsed |
 | `fx::tmul`, `fx::round_js`, `fx::below`, `fx::rangef` | the lab’s computations, identical |
 | `fx::turn(now, period)`, `fx::units(radians)`, `fx::wrapf(x, n)` | an angle on the table turning once a period; radians as table steps; a position in a looping world |

@@ -40,7 +40,8 @@ Un même calcul en virgule flottante peut donner un résultat différent d’un 
   l’autre) ;
 - pas de `std::sin`, `std::cos` ni `std::exp` hors du socle : la **table de sinus** du kit `fx`
   (`fx::isin`, `fx::sin_phase`), ou une table écrite ;
-- `fx::floor` à la place de `std::floor`, exact et sans appel de bibliothèque.
+- `fx::floor` à la place de `std::floor`, et dans les boucles internes `fx::sqrt` et `fx::divide` : exacts et sans
+  appel de bibliothèque.
 
 ## Le miroir qui arrive en route
 
