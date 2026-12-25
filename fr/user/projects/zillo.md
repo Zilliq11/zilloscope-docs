@@ -12,7 +12,7 @@ des écrans provisoires, et cette page sera complétée.
 
 | | |
 |---|---|
-| **Créateur** | à compléter |
+| **Créateur** | DrZoid |
 | **Écran** | 32 × 8 pixels (256 LED) |
 | **LED** | à compléter |
 | **Carte** | à compléter |

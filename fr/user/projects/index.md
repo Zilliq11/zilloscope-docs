@@ -5,7 +5,7 @@ projects:
     link: /fr/user/projects/zillominee
     image: /media/zillominee/cover.webp
     alt: L’heure sur la Zillominee
-    text: Le premier afficheur Zilloscope, une petite matrice de LED pour le salon.
+    text: Une petite matrice de LED pour le salon, une variante du Zilloscope d’origine.
     facts:
       - { label: Taille, value: 35 × 25 pixels (875 LED) }
       - { label: LED, value: une bande WS2815 en serpentin }
@@ -29,6 +29,7 @@ projects:
     facts:
       - { label: Taille, value: 32 × 8 pixels (256 LED) }
       - { label: Matériel, value: à compléter }
+      - { label: Créateur, value: DrZoid }
 ---
 
 # Tous les projets

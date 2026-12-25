@@ -5,7 +5,7 @@ projects:
     link: /user/projects/zillominee
     image: /media/zillominee/cover.webp
     alt: The time on the Zillominee
-    text: The first Zilloscope display, a small LED matrix for the living room.
+    text: A small LED matrix for the living room, a variant of the original Zilloscope.
     facts:
       - { label: Size, value: 35 × 25 pixels (875 LEDs) }
       - { label: LEDs, value: a WS2815 strip wired as a serpentine }
@@ -29,6 +29,7 @@ projects:
     facts:
       - { label: Size, value: 32 × 8 pixels (256 LEDs) }
       - { label: Hardware, value: to be completed }
+      - { label: Creator, value: DrZoid }
 ---
 
 # All projects
